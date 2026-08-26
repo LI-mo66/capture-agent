@@ -1,0 +1,262 @@
+[
+  {
+    "ts": 1786116478.033611,
+    "domain": "internal-api-lark-api.feishu.cn",
+    "type": "28"
+  },
+  {
+    "ts": 1786116478.033833,
+    "domain": "internal-api-lark-api.feishu.cn",
+    "type": "1"
+  },
+  {
+    "ts": 1786116478.033959,
+    "domain": "internal-api-lark-api.feishu.cn",
+    "type": "65"
+  },
+  {
+    "ts": 1786116512.947818,
+    "domain": "www.apple.com",
+    "type": "28"
+  },
+  {
+    "ts": 1786116512.949096,
+    "domain": "www.apple.com",
+    "type": "1"
+  },
+  {
+    "ts": 1786116512.950015,
+    "domain": "api.apple-cloudkit.fe2.apple-dns.net",
+    "type": "1"
+  },
+  {
+    "ts": 1786116512.950456,
+    "domain": "us-sandbox-courier-4.push-apple.com.akadns.net",
+    "type": "1"
+  },
+  {
+    "ts": 1786116512.950575,
+    "domain": "1.courier-push-apple.com.akadns.net",
+    "type": "28"
+  },
+  {
+    "ts": 1786116512.95067,
+    "domain": "1.courier-push-apple.com.akadns.net",
+    "type": "1"
+  },
+  {
+    "ts": 1786116512.960688,
+    "domain": "www.microsoft.com",
+    "type": "28"
+  },
+  {
+    "ts": 1786116512.961001,
+    "domain": "www.microsoft.com",
+    "type": "1"
+  },
+  {
+    "ts": 1786116513.009584,
+    "domain": "apac-asia-courier-4.push-apple.com.akadns.net",
+    "type": "1"
+  },
+  {
+    "ts": 1786116538.056293,
+    "domain": "gateway.icloud.com",
+    "type": "28"
+  },
+  {
+    "ts": 1786116538.056703,
+    "domain": "gateway.icloud.com",
+    "type": "1"
+  },
+  {
+    "ts": 1786116543.396906,
+    "domain": "ada.openbld.net",
+    "type": "28"
+  },
+  {
+    "ts": 1786116543.39742,
+    "domain": "ada.openbld.net",
+    "type": "28"
+  },
+  {
+    "ts": 1786116543.959238,
+    "domain": "oth.eve.mdt.qq.com",
+    "type": "1"
+  },
+  {
+    "ts": 1786116546.156664,
+    "domain": "ios.rqd.qq.com",
+    "type": "28"
+  },
+  {
+    "ts": 1786116546.156859,
+    "domain": "ios.rqd.qq.com",
+    "type": "1"
+  },
+  {
+    "ts": 1786116546.202413,
+    "domain": "ins-8y4ghcjp.ias.tencent-cloud.net",
+    "type": "28"
+  },
+  {
+    "ts": 1786116546.202515,
+    "domain": "ins-8y4ghcjp.ias.tencent-cloud.net",
+    "type": "1"
+  },
+  {
+    "ts": 1786116546.255827,
+    "domain": "sso.ptlogin2.qq.com",
+    "type": "1"
+  },
+  {
+    "ts": 1786116546.255964,
+    "domain": "sso.ptlogin2.qq.com",
+    "type": "28"
+  },
+  {
+    "ts": 1786116546.350106,
+    "domain": "time1.cloud.tencent.com",
+    "type": "1"
+  },
+  {
+    "ts": 1786116546.441187,
+    "domain": "downv6.qq.com",
+    "type": "1"
+  },
+  {
+    "ts": 1786116546.441411,
+    "domain": "downv6.qq.com",
+    "type": "28"
+  },
+  {
+    "ts": 1786116546.824004,
+    "domain": "downv6.bytes.tcdnos.com",
+    "type": "1"
+  },
+  {
+    "ts": 1786116546.825377,
+    "domain": "downv6.bytes.tcdnos.com",
+    "type": "28"
+  },
+  {
+    "ts": 1786116546.981482,
+    "domain": "wx.mail.qq.com",
+    "type": "1"
+  },
+  {
+    "ts": 1786116546.983034,
+    "domain": "wx.mail.qq.com",
+    "type": "28"
+  },
+  {
+    "ts": 1786116547.39377,
+    "domain": "downv6.ydcdn.tcdnos.com",
+    "type": "1"
+  },
+  {
+    "ts": 1786116547.393967,
+    "domain": "downv6.ydcdn.tcdnos.com",
+    "type": "28"
+  },
+  {
+    "ts": 1786116547.823632,
+    "domain": "galileotelemetry.tencent.com",
+    "type": "1"
+  },
+  {
+    "ts": 1786116547.823741,
+    "domain": "galileotelemetry.tencent.com",
+    "type": "28"
+  },
+  {
+    "ts": 1786116548.549268,
+    "domain": "downv6.hwy.tcdnos.com",
+    "type": "1"
+  },
+  {
+    "ts": 1786116548.549429,
+    "domain": "downv6.hwy.tcdnos.com",
+    "type": "28"
+  },
+  {
+    "ts": 1786116548.957501,
+    "domain": "tpstelemetry.tencent.com",
+    "type": "1"
+  },
+  {
+    "ts": 1786116548.957738,
+    "domain": "tpstelemetry.tencent.com",
+    "type": "28"
+  },
+  {
+    "ts": 1786116551.812577,
+    "domain": "downv6.csy.tcdnos.com",
+    "type": "1"
+  },
+  {
+    "ts": 1786116551.812709,
+    "domain": "downv6.csy.tcdnos.com",
+    "type": "28"
+  },
+  {
+    "ts": 1786116552.005747,
+    "domain": "docs.qq.com",
+    "type": "1"
+  },
+  {
+    "ts": 1786116552.006046,
+    "domain": "docs.qq.com",
+    "type": "28"
+  },
+  {
+    "ts": 1786116552.1524,
+    "domain": "otheve.beacon.qq.com",
+    "type": "1"
+  },
+  {
+    "ts": 1786116552.153156,
+    "domain": "otheve.beacon.qq.com",
+    "type": "28"
+  },
+  {
+    "ts": 1786116552.483981,
+    "domain": "downv6.ydxz.tcdnos.com",
+    "type": "1"
+  },
+  {
+    "ts": 1786116552.484098,
+    "domain": "downv6.ydxz.tcdnos.com",
+    "type": "28"
+  },
+  {
+    "ts": 1786116552.888525,
+    "domain": "rdelivery.qq.com",
+    "type": "1"
+  },
+  {
+    "ts": 1786116552.88872,
+    "domain": "rdelivery.qq.com",
+    "type": "28"
+  },
+  {
+    "ts": 1786116567.258088,
+    "domain": "at.idqqimg.com",
+    "type": "1"
+  },
+  {
+    "ts": 1786116567.258401,
+    "domain": "at.idqqimg.com",
+    "type": "28"
+  },
+  {
+    "ts": 1786116567.307229,
+    "domain": "ins-1eou1dku.ias.tencent-cloud.net",
+    "type": "1"
+  },
+  {
+    "ts": 1786116567.307465,
+    "domain": "ins-1eou1dku.ias.tencent-cloud.net",
+    "type": "28"
+  }
+]

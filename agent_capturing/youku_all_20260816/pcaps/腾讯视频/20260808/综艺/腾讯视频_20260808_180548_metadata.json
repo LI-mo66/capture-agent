@@ -1,0 +1,66 @@
+{
+  "app_name": "腾讯视频",
+  "interface": "en0",
+  "interface_ip": "10.30.96.6",
+  "start_time": "2026-08-08T18:05:48.511601",
+  "max_size_per_file_mb": 100,
+  "max_file_count": 10,
+  "duration_limit_seconds": null,
+  "capture_filter": null,
+  "tshark_command": "/Applications/Wireshark.app/Contents/MacOS/tshark -i en0 -b filesize:100000 -b files:10 -w /Users/licktonli/Codes/agent_capturing/pcaps/腾讯视频/20260808/综艺/腾讯视频_20260808_180548.pcap -n -q",
+  "output_dir": "/Users/licktonli/Codes/agent_capturing/pcaps/腾讯视频/20260808/综艺",
+  "file_prefix": "腾讯视频_20260808_180548",
+  "files": [
+    {
+      "name": "腾讯视频_20260808_180548_00001_20260808180549.pcap",
+      "path": "/Users/licktonli/Codes/agent_capturing/pcaps/腾讯视频/20260808/综艺/腾讯视频_20260808_180548_00001_20260808180549.pcap",
+      "size_bytes": 100000788,
+      "size_human": "95.4 MB",
+      "mtime": "2026-08-08T18:11:23.607805"
+    },
+    {
+      "name": "腾讯视频_20260808_180548_00002_20260808181123.pcap",
+      "path": "/Users/licktonli/Codes/agent_capturing/pcaps/腾讯视频/20260808/综艺/腾讯视频_20260808_180548_00002_20260808181123.pcap",
+      "size_bytes": 58991568,
+      "size_human": "56.3 MB",
+      "mtime": "2026-08-08T18:13:33.178823"
+    },
+    {
+      "name": "dns_queries.pcap",
+      "path": "/Users/licktonli/Codes/agent_capturing/pcaps/腾讯视频/20260808/综艺/dns_queries.pcap",
+      "size_bytes": 17808,
+      "size_human": "17.4 KB",
+      "mtime": "2026-08-08T18:13:33.306125"
+    }
+  ],
+  "total_bytes": 159010164,
+  "exit_status": "completed",
+  "error_message": null,
+  "elapsed_seconds": 464.8,
+  "process_snapshots_count": 153,
+  "processes_seen": [
+    "ControlCe",
+    "Lark\\x20H",
+    "OBS",
+    "QQ",
+    "QQEXDOC",
+    "QQ\\x20Hel",
+    "StocksWid",
+    "SunloginC",
+    "Universal",
+    "WeChat",
+    "WeChatApp",
+    "amsengage",
+    "clash-ver",
+    "cloudd",
+    "com.apple",
+    "identitys",
+    "parsec-fb",
+    "python3.1",
+    "rapportd",
+    "replicato",
+    "sharingd"
+  ],
+  "dns_queries_count": 56,
+  "dns_pcap": "/Users/licktonli/Codes/agent_capturing/pcaps/腾讯视频/20260808/综艺/dns_queries.pcap"
+}

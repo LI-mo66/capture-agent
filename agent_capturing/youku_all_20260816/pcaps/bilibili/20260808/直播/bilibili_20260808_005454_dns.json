@@ -1,0 +1,377 @@
+[
+  {
+    "ts": 1786121700.594035,
+    "domain": "stun-2.chat.bilibili.com",
+    "type": "28"
+  },
+  {
+    "ts": 1786121700.594207,
+    "domain": "stun-2.chat.bilibili.com",
+    "type": "1"
+  },
+  {
+    "ts": 1786121700.594305,
+    "domain": "stun-3.chat.bilibili.com",
+    "type": "28"
+  },
+  {
+    "ts": 1786121700.594387,
+    "domain": "stun-3.chat.bilibili.com",
+    "type": "1"
+  },
+  {
+    "ts": 1786121700.599797,
+    "domain": "stun-4.chat.bilibili.com",
+    "type": "28"
+  },
+  {
+    "ts": 1786121700.599974,
+    "domain": "stun-4.chat.bilibili.com",
+    "type": "1"
+  },
+  {
+    "ts": 1786121700.600586,
+    "domain": "stun-5.chat.bilibili.com",
+    "type": "28"
+  },
+  {
+    "ts": 1786121700.600727,
+    "domain": "stun-5.chat.bilibili.com",
+    "type": "1"
+  },
+  {
+    "ts": 1786121700.600841,
+    "domain": "stun6-2.chat.bilibili.com",
+    "type": "28"
+  },
+  {
+    "ts": 1786121700.601004,
+    "domain": "stun6-2.chat.bilibili.com",
+    "type": "1"
+  },
+  {
+    "ts": 1786121700.60116,
+    "domain": "stun6-3.chat.bilibili.com",
+    "type": "28"
+  },
+  {
+    "ts": 1786121700.60127,
+    "domain": "stun6-3.chat.bilibili.com",
+    "type": "1"
+  },
+  {
+    "ts": 1786121700.601373,
+    "domain": "stun6-4.chat.bilibili.com",
+    "type": "28"
+  },
+  {
+    "ts": 1786121700.601479,
+    "domain": "stun6-4.chat.bilibili.com",
+    "type": "1"
+  },
+  {
+    "ts": 1786121700.601919,
+    "domain": "stun6-7.chat.bilibili.com",
+    "type": "28"
+  },
+  {
+    "ts": 1786121700.602042,
+    "domain": "stun6-7.chat.bilibili.com",
+    "type": "1"
+  },
+  {
+    "ts": 1786121700.717346,
+    "domain": "stun.chat.bilibili.com",
+    "type": "28"
+  },
+  {
+    "ts": 1786121700.717507,
+    "domain": "stun.chat.bilibili.com",
+    "type": "1"
+  },
+  {
+    "ts": 1786121700.717607,
+    "domain": "stun6.chat.bilibili.com",
+    "type": "28"
+  },
+  {
+    "ts": 1786121700.717696,
+    "domain": "stun6.chat.bilibili.com",
+    "type": "1"
+  },
+  {
+    "ts": 1786121707.520188,
+    "domain": "eu.i.posthog.com",
+    "type": "1"
+  },
+  {
+    "ts": 1786121707.521997,
+    "domain": "eu.i.posthog.com",
+    "type": "28"
+  },
+  {
+    "ts": 1786121723.993922,
+    "domain": "stun-1.chat.bilibili.com",
+    "type": "28"
+  },
+  {
+    "ts": 1786121723.994121,
+    "domain": "stun-1.chat.bilibili.com",
+    "type": "1"
+  },
+  {
+    "ts": 1786121723.99936,
+    "domain": "stun6-1.chat.bilibili.com",
+    "type": "28"
+  },
+  {
+    "ts": 1786121723.999492,
+    "domain": "stun6-1.chat.bilibili.com",
+    "type": "1"
+  },
+  {
+    "ts": 1786121724.003602,
+    "domain": "stun6-6.chat.bilibili.com",
+    "type": "28"
+  },
+  {
+    "ts": 1786121724.003712,
+    "domain": "stun6-6.chat.bilibili.com",
+    "type": "1"
+  },
+  {
+    "ts": 1786121784.098779,
+    "domain": "stun6.chat.bilibili.com",
+    "type": "28"
+  },
+  {
+    "ts": 1786121784.098926,
+    "domain": "stun6.chat.bilibili.com",
+    "type": "1"
+  },
+  {
+    "ts": 1786121835.563747,
+    "domain": "stun6.chat.bilibili.com",
+    "type": "28"
+  },
+  {
+    "ts": 1786121913.902728,
+    "domain": "stun.chat.bilibili.com",
+    "type": "28"
+  },
+  {
+    "ts": 1786121913.903039,
+    "domain": "stun.chat.bilibili.com",
+    "type": "1"
+  },
+  {
+    "ts": 1786121967.435897,
+    "domain": "time1.cloud.tencent.com",
+    "type": "1"
+  },
+  {
+    "ts": 1786121967.436119,
+    "domain": "time1.cloud.tencent.com",
+    "type": "28"
+  },
+  {
+    "ts": 1786121967.436291,
+    "domain": "cn.ntp.org.cn",
+    "type": "1"
+  },
+  {
+    "ts": 1786121967.436409,
+    "domain": "cn.ntp.org.cn",
+    "type": "28"
+  },
+  {
+    "ts": 1786121967.436527,
+    "domain": "ntp1.aliyun.com",
+    "type": "1"
+  },
+  {
+    "ts": 1786121967.436644,
+    "domain": "ntp1.aliyun.com",
+    "type": "28"
+  },
+  {
+    "ts": 1786121967.43683,
+    "domain": "edu.ntp.org.cn",
+    "type": "1"
+  },
+  {
+    "ts": 1786121967.437192,
+    "domain": "edu.ntp.org.cn",
+    "type": "28"
+  },
+  {
+    "ts": 1786121967.525628,
+    "domain": "ntp1.aliyun.com.gds.alibabadns.com",
+    "type": "28"
+  },
+  {
+    "ts": 1786121967.525893,
+    "domain": "ntp1.aliyun.com.gds.alibabadns.com",
+    "type": "1"
+  },
+  {
+    "ts": 1786122009.392294,
+    "domain": "doh-pure.onedns.net",
+    "type": "28"
+  },
+  {
+    "ts": 1786122009.392296,
+    "domain": "doh-pure.onedns.net",
+    "type": "28"
+  },
+  {
+    "ts": 1786122020.626996,
+    "domain": "b._dns-sd._udp.0.96.30.10.in-addr.arpa",
+    "type": "12"
+  },
+  {
+    "ts": 1786122024.162151,
+    "domain": "stun6.chat.bilibili.com",
+    "type": "1"
+  },
+  {
+    "ts": 1786122045.672213,
+    "domain": "eu.i.posthog.com",
+    "type": "1"
+  },
+  {
+    "ts": 1786122045.678912,
+    "domain": "eu.i.posthog.com",
+    "type": "28"
+  },
+  {
+    "ts": 1786122118.032187,
+    "domain": "internal-api-lark-api.feishu.cn",
+    "type": "28"
+  },
+  {
+    "ts": 1786122118.032517,
+    "domain": "internal-api-lark-api.feishu.cn",
+    "type": "1"
+  },
+  {
+    "ts": 1786122118.032677,
+    "domain": "internal-api-lark-api.feishu.cn",
+    "type": "65"
+  },
+  {
+    "ts": 1786122136.678076,
+    "domain": "doh-pure.onedns.net",
+    "type": "1"
+  },
+  {
+    "ts": 1786122136.678181,
+    "domain": "doh-pure.onedns.net",
+    "type": "1"
+  },
+  {
+    "ts": 1786122150.549163,
+    "domain": "ios.rqd.qq.com",
+    "type": "28"
+  },
+  {
+    "ts": 1786122150.549524,
+    "domain": "ios.rqd.qq.com",
+    "type": "1"
+  },
+  {
+    "ts": 1786122150.561506,
+    "domain": "apple.com",
+    "type": "28"
+  },
+  {
+    "ts": 1786122150.562374,
+    "domain": "apple.com",
+    "type": "1"
+  },
+  {
+    "ts": 1786122150.564258,
+    "domain": "www.apple.com",
+    "type": "28"
+  },
+  {
+    "ts": 1786122150.564734,
+    "domain": "www.apple.com",
+    "type": "1"
+  },
+  {
+    "ts": 1786122150.564992,
+    "domain": "api.apple-cloudkit.fe2.apple-dns.net",
+    "type": "1"
+  },
+  {
+    "ts": 1786122150.565464,
+    "domain": "1.courier-push-apple.com.akadns.net",
+    "type": "28"
+  },
+  {
+    "ts": 1786122150.565646,
+    "domain": "1.courier-push-apple.com.akadns.net",
+    "type": "1"
+  },
+  {
+    "ts": 1786122150.565728,
+    "domain": "1.courier-sandbox-push-apple.com.akadns.net",
+    "type": "28"
+  },
+  {
+    "ts": 1786122150.565809,
+    "domain": "1.courier-sandbox-push-apple.com.akadns.net",
+    "type": "1"
+  },
+  {
+    "ts": 1786122150.578616,
+    "domain": "gateway.icloud.com",
+    "type": "28"
+  },
+  {
+    "ts": 1786122150.579165,
+    "domain": "gateway.icloud.com",
+    "type": "1"
+  },
+  {
+    "ts": 1786122150.5821,
+    "domain": "www.microsoft.com",
+    "type": "28"
+  },
+  {
+    "ts": 1786122150.582394,
+    "domain": "www.microsoft.com",
+    "type": "1"
+  },
+  {
+    "ts": 1786122150.611019,
+    "domain": "ins-8y4ghcjp.ias.tencent-cloud.net",
+    "type": "28"
+  },
+  {
+    "ts": 1786122150.611375,
+    "domain": "ins-8y4ghcjp.ias.tencent-cloud.net",
+    "type": "1"
+  },
+  {
+    "ts": 1786122150.62316,
+    "domain": "us-sandbox-courier-4.push-apple.com.akadns.net",
+    "type": "28"
+  },
+  {
+    "ts": 1786122150.627315,
+    "domain": "apac-asia-courier-4.push-apple.com.akadns.net",
+    "type": "28"
+  },
+  {
+    "ts": 1786122150.627765,
+    "domain": "apac-asia-courier-4.push-apple.com.akadns.net",
+    "type": "1"
+  },
+  {
+    "ts": 1786122150.630389,
+    "domain": "us-sandbox-courier-4.push-apple.com.akadns.net",
+    "type": "1"
+  }
+]

@@ -1,0 +1,65 @@
+{
+  "app_name": "bilibili",
+  "interface": "en0",
+  "interface_ip": "10.30.96.6",
+  "start_time": "2026-08-07T22:54:19.813400",
+  "max_size_per_file_mb": 100,
+  "max_file_count": 10,
+  "duration_limit_seconds": null,
+  "capture_filter": null,
+  "tshark_command": "/Applications/Wireshark.app/Contents/MacOS/tshark -i en0 -b filesize:100000 -b files:10 -w /Users/licktonli/Codes/agent_capturing/pcaps/bilibili/20260807/首页/bilibili_20260807_225419.pcap -n -q",
+  "output_dir": "/Users/licktonli/Codes/agent_capturing/pcaps/bilibili/20260807/首页",
+  "file_prefix": "bilibili_20260807_225419",
+  "files": [
+    {
+      "name": "bilibili_20260807_225419_00001_20260807225420.pcap",
+      "path": "/Users/licktonli/Codes/agent_capturing/pcaps/bilibili/20260807/首页/bilibili_20260807_225419_00001_20260807225420.pcap",
+      "size_bytes": 100001392,
+      "size_human": "95.4 MB",
+      "mtime": "2026-08-07T22:55:36.453363"
+    },
+    {
+      "name": "bilibili_20260807_225419_00002_20260807225536.pcap",
+      "path": "/Users/licktonli/Codes/agent_capturing/pcaps/bilibili/20260807/首页/bilibili_20260807_225419_00002_20260807225536.pcap",
+      "size_bytes": 53143336,
+      "size_human": "50.7 MB",
+      "mtime": "2026-08-07T23:00:17.571049"
+    },
+    {
+      "name": "dns_queries.pcap",
+      "path": "/Users/licktonli/Codes/agent_capturing/pcaps/bilibili/20260807/首页/dns_queries.pcap",
+      "size_bytes": 7624,
+      "size_human": "7.4 KB",
+      "mtime": "2026-08-07T23:00:18.283376"
+    }
+  ],
+  "total_bytes": 153152352,
+  "exit_status": "completed",
+  "error_message": null,
+  "elapsed_seconds": 358.5,
+  "process_snapshots_count": 118,
+  "processes_seen": [
+    "ControlCe",
+    "FeatureAc",
+    "Feishu",
+    "Lark\\x20H",
+    "OBS",
+    "Python",
+    "Safari",
+    "SunloginC",
+    "amsengage",
+    "clash-ver",
+    "claude",
+    "cloudd",
+    "com.apple",
+    "identitys",
+    "nsurlsess",
+    "python3.1",
+    "rapportd",
+    "replicato",
+    "sharingd",
+    "webprivac"
+  ],
+  "dns_queries_count": 37,
+  "dns_pcap": "/Users/licktonli/Codes/agent_capturing/pcaps/bilibili/20260807/首页/dns_queries.pcap"
+}

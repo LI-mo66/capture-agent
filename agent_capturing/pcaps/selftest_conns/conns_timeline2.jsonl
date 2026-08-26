@@ -1,0 +1,131 @@
+{"ev": "start", "ts": 1787626900.1657574, "interval": 0.5, "psutil": "7.2.2"}
+{"ev": "open", "ts": 1787626900.1657574, "proto": "TCP", "lip": "172.171.53.1", "lport": 13626, "rip": "34.149.66.163", "rport": 443, "pid": 8756, "status": "ESTABLISHED", "proc": "claude.exe"}
+{"ev": "open", "ts": 1787626900.1657574, "proto": "TCP", "lip": "127.0.0.1", "lport": 52379, "rip": "127.0.0.1", "rport": 52380, "pid": 17448, "status": "ESTABLISHED", "proc": "python.exe"}
+{"ev": "open", "ts": 1787626900.1657574, "proto": "TCP", "lip": "127.0.0.1", "lport": 15721, "rip": "127.0.0.1", "rport": 56390, "pid": 4436, "status": "ESTABLISHED", "proc": "cc-switch.exe"}
+{"ev": "open", "ts": 1787626900.1657574, "proto": "TCP", "lip": "172.171.53.1", "lport": 12385, "rip": "101.226.95.60", "rport": 443, "pid": 1356, "status": "ESTABLISHED", "proc": "wetype_renderer.exe"}
+{"ev": "open", "ts": 1787626900.1657574, "proto": "TCP", "lip": "172.171.53.1", "lport": 60599, "rip": "160.79.104.10", "rport": 443, "pid": 8756, "status": "ESTABLISHED", "proc": "claude.exe"}
+{"ev": "open", "ts": 1787626900.1657574, "proto": "TCP", "lip": "127.0.0.1", "lport": 49855, "rip": "127.0.0.1", "rport": 49854, "pid": 3028, "status": "ESTABLISHED", "proc": "WindTerm.exe"}
+{"ev": "open", "ts": 1787626900.1657574, "proto": "TCP", "lip": "172.171.53.1", "lport": 22285, "rip": "8.8.4.4", "rport": 443, "pid": 11556, "status": "SYN_SENT", "proc": "msedgewebview2.exe"}
+{"ev": "open", "ts": 1787626900.1657574, "proto": "TCP", "lip": "172.171.53.1", "lport": 7680, "rip": "172.171.63.252", "rport": 59216, "pid": 0, "status": "TIME_WAIT"}
+{"ev": "open", "ts": 1787626900.1657574, "proto": "TCP", "lip": "127.0.0.1", "lport": 49854, "rip": "127.0.0.1", "rport": 49855, "pid": 3028, "status": "ESTABLISHED", "proc": "WindTerm.exe"}
+{"ev": "open", "ts": 1787626900.1657574, "proto": "TCP", "lip": "127.0.0.1", "lport": 58492, "rip": "127.0.0.1", "rport": 58493, "pid": 11336, "status": "ESTABLISHED", "proc": "cloudmusic.exe"}
+{"ev": "open", "ts": 1787626900.1657574, "proto": "TCP", "lip": "127.0.0.1", "lport": 56726, "rip": "127.0.0.1", "rport": 39798, "pid": 22660, "status": "ESTABLISHED", "proc": "SakuraCat.exe"}
+{"ev": "open", "ts": 1787626900.1657574, "proto": "TCP", "lip": "172.171.53.1", "lport": 12375, "rip": "111.124.200.84", "rport": 443, "pid": 11336, "status": "ESTABLISHED", "proc": "cloudmusic.exe"}
+{"ev": "open", "ts": 1787626900.1657574, "proto": "TCP", "lip": "127.0.0.1", "lport": 63412, "rip": "127.0.0.1", "rport": 15721, "pid": 27792, "status": "ESTABLISHED", "proc": "claude.exe"}
+{"ev": "open", "ts": 1787626900.1657574, "proto": "TCP", "lip": "172.171.53.1", "lport": 11457, "rip": "20.42.73.25", "rport": 443, "pid": 28444, "status": "ESTABLISHED", "proc": "chrome.exe"}
+{"ev": "open", "ts": 1787626900.1657574, "proto": "TCP", "lip": "172.171.53.1", "lport": 19850, "rip": "1.12.12.12", "rport": 443, "pid": 0, "status": "TIME_WAIT"}
+{"ev": "open", "ts": 1787626900.1657574, "proto": "TCP", "lip": "172.171.53.1", "lport": 49853, "rip": "172.171.51.200", "rport": 22, "pid": 3028, "status": "ESTABLISHED", "proc": "WindTerm.exe"}
+{"ev": "open", "ts": 1787626900.1657574, "proto": "TCP", "lip": "172.171.53.1", "lport": 55366, "rip": "172.171.51.200", "rport": 22, "pid": 3028, "status": "ESTABLISHED", "proc": "WindTerm.exe"}
+{"ev": "open", "ts": 1787626900.1657574, "proto": "TCP", "lip": "172.171.53.1", "lport": 7680, "rip": "172.171.49.202", "rport": 64454, "pid": 0, "status": "TIME_WAIT"}
+{"ev": "open", "ts": 1787626900.1657574, "proto": "TCP", "lip": "127.0.0.1", "lport": 58495, "rip": "127.0.0.1", "rport": 58494, "pid": 11336, "status": "ESTABLISHED", "proc": "cloudmusic.exe"}
+{"ev": "open", "ts": 1787626900.1657574, "proto": "TCP", "lip": "127.0.0.1", "lport": 55368, "rip": "127.0.0.1", "rport": 55367, "pid": 3028, "status": "ESTABLISHED", "proc": "WindTerm.exe"}
+{"ev": "open", "ts": 1787626900.1657574, "proto": "TCP", "lip": "127.0.0.1", "lport": 50215, "rip": "127.0.0.1", "rport": 28046, "pid": 5148, "status": "ESTABLISHED", "proc": "explorer.exe"}
+{"ev": "open", "ts": 1787626900.1657574, "proto": "TCP", "lip": "127.0.0.1", "lport": 56725, "rip": "127.0.0.1", "rport": 39798, "pid": 22660, "status": "ESTABLISHED", "proc": "SakuraCat.exe"}
+{"ev": "open", "ts": 1787626900.1657574, "proto": "TCP", "lip": "127.0.0.1", "lport": 28046, "rip": "127.0.0.1", "rport": 50215, "pid": 28444, "status": "ESTABLISHED", "proc": "chrome.exe"}
+{"ev": "open", "ts": 1787626900.1657574, "proto": "TCP", "lip": "172.171.53.1", "lport": 44221, "rip": "59.63.227.247", "rport": 443, "pid": 28444, "status": "ESTABLISHED", "proc": "chrome.exe"}
+{"ev": "open", "ts": 1787626900.1657574, "proto": "TCP", "lip": "172.171.53.1", "lport": 12381, "rip": "101.226.95.60", "rport": 443, "pid": 0, "status": "TIME_WAIT"}
+{"ev": "open", "ts": 1787626900.1657574, "proto": "TCP", "lip": "127.0.0.1", "lport": 58494, "rip": "127.0.0.1", "rport": 58495, "pid": 11336, "status": "ESTABLISHED", "proc": "cloudmusic.exe"}
+{"ev": "open", "ts": 1787626900.1657574, "proto": "TCP", "lip": "172.171.53.1", "lport": 33767, "rip": "40.79.154.192", "rport": 443, "pid": 28444, "status": "ESTABLISHED", "proc": "chrome.exe"}
+{"ev": "open", "ts": 1787626900.1657574, "proto": "TCP", "lip": "127.0.0.1", "lport": 55367, "rip": "127.0.0.1", "rport": 55368, "pid": 3028, "status": "ESTABLISHED", "proc": "WindTerm.exe"}
+{"ev": "open", "ts": 1787626900.1657574, "proto": "TCP", "lip": "172.171.53.1", "lport": 12384, "rip": "101.226.95.60", "rport": 443, "pid": 0, "status": "TIME_WAIT"}
+{"ev": "open", "ts": 1787626900.1657574, "proto": "TCP", "lip": "127.0.0.1", "lport": 52380, "rip": "127.0.0.1", "rport": 52379, "pid": 17448, "status": "ESTABLISHED", "proc": "python.exe"}
+{"ev": "open", "ts": 1787626900.1657574, "proto": "TCP", "lip": "172.171.53.1", "lport": 16245, "rip": "111.124.200.75", "rport": 443, "pid": 11336, "status": "ESTABLISHED", "proc": "cloudmusic.exe"}
+{"ev": "open", "ts": 1787626900.1657574, "proto": "TCP", "lip": "172.171.53.1", "lport": 44947, "rip": "23.37.17.215", "rport": 443, "pid": 28444, "status": "ESTABLISHED", "proc": "chrome.exe"}
+{"ev": "open", "ts": 1787626900.1657574, "proto": "TCP", "lip": "172.171.53.1", "lport": 7680, "rip": "172.171.63.252", "rport": 59155, "pid": 0, "status": "TIME_WAIT"}
+{"ev": "open", "ts": 1787626900.1657574, "proto": "TCP", "lip": "172.171.53.1", "lport": 16268, "rip": "160.79.104.10", "rport": 443, "pid": 8756, "status": "ESTABLISHED", "proc": "claude.exe"}
+{"ev": "open", "ts": 1787626900.1657574, "proto": "TCP", "lip": "127.0.0.1", "lport": 58493, "rip": "127.0.0.1", "rport": 58492, "pid": 11336, "status": "ESTABLISHED", "proc": "cloudmusic.exe"}
+{"ev": "open", "ts": 1787626900.1657574, "proto": "TCP", "lip": "172.171.53.1", "lport": 19415, "rip": "74.125.195.188", "rport": 5228, "pid": 28444, "status": "ESTABLISHED", "proc": "chrome.exe"}
+{"ev": "open", "ts": 1787626900.1657574, "proto": "TCP", "lip": "127.0.0.1", "lport": 15721, "rip": "127.0.0.1", "rport": 63412, "pid": 4436, "status": "ESTABLISHED", "proc": "cc-switch.exe"}
+{"ev": "open", "ts": 1787626900.1657574, "proto": "TCP", "lip": "172.171.53.1", "lport": 10953, "rip": "34.149.66.163", "rport": 443, "pid": 8756, "status": "ESTABLISHED", "proc": "claude.exe"}
+{"ev": "open", "ts": 1787626900.1657574, "proto": "TCP", "lip": "172.171.53.1", "lport": 7680, "rip": "172.171.63.252", "rport": 59190, "pid": 0, "status": "TIME_WAIT"}
+{"ev": "open", "ts": 1787626900.1657574, "proto": "TCP", "lip": "127.0.0.1", "lport": 57978, "rip": "127.0.0.1", "rport": 50215, "pid": 9308, "status": "ESTABLISHED", "proc": "msedge.exe"}
+{"ev": "open", "ts": 1787626900.1657574, "proto": "TCP", "lip": "172.171.53.1", "lport": 45990, "rip": "122.246.12.199", "rport": 443, "pid": 28444, "status": "ESTABLISHED", "proc": "chrome.exe"}
+{"ev": "open", "ts": 1787626900.1657574, "proto": "TCP", "lip": "172.171.53.1", "lport": 7680, "rip": "172.171.49.202", "rport": 64493, "pid": 0, "status": "TIME_WAIT"}
+{"ev": "open", "ts": 1787626900.1657574, "proto": "TCP", "lip": "127.0.0.1", "lport": 39798, "rip": "127.0.0.1", "rport": 56725, "pid": 22824, "status": "ESTABLISHED", "proc": "com.vortex.helper.exe"}
+{"ev": "open", "ts": 1787626900.1657574, "proto": "TCP", "lip": "127.0.0.1", "lport": 39798, "rip": "127.0.0.1", "rport": 56726, "pid": 22824, "status": "ESTABLISHED", "proc": "com.vortex.helper.exe"}
+{"ev": "open", "ts": 1787626900.1657574, "proto": "TCP", "lip": "172.171.53.1", "lport": 56146, "rip": "39.105.175.128", "rport": 443, "pid": 11336, "status": "CLOSE_WAIT", "proc": "cloudmusic.exe"}
+{"ev": "open", "ts": 1787626900.1657574, "proto": "TCP", "lip": "172.171.53.1", "lport": 44951, "rip": "47.102.128.206", "rport": 443, "pid": 0, "status": "TIME_WAIT"}
+{"ev": "open", "ts": 1787626900.1657574, "proto": "TCP", "lip": "172.171.53.1", "lport": 10959, "rip": "4.145.79.81", "rport": 443, "pid": 4828, "status": "ESTABLISHED", "proc": "svchost.exe"}
+{"ev": "open", "ts": 1787626900.1657574, "proto": "TCP", "lip": "172.171.53.1", "lport": 38273, "rip": "101.226.95.60", "rport": 443, "pid": 0, "status": "TIME_WAIT"}
+{"ev": "open", "ts": 1787626900.1657574, "proto": "TCP", "lip": "172.171.53.1", "lport": 7680, "rip": "172.171.49.202", "rport": 64475, "pid": 0, "status": "TIME_WAIT"}
+{"ev": "open", "ts": 1787626900.1657574, "proto": "TCP", "lip": "172.171.53.1", "lport": 18413, "rip": "8.8.4.4", "rport": 443, "pid": 11556, "status": "SYN_SENT", "proc": "msedgewebview2.exe"}
+{"ev": "open", "ts": 1787626900.1657574, "proto": "TCP", "lip": "172.171.53.1", "lport": 38274, "rip": "101.226.95.60", "rport": 443, "pid": 6204, "status": "ESTABLISHED", "proc": "wetype_server.exe"}
+{"ev": "open", "ts": 1787626900.1657574, "proto": "TCP", "lip": "fe80::1211:e96a:8da8:a6f4", "lport": 25510, "rip": "fe80::de81:bbd0:452:f46b", "rport": 7680, "pid": 7284, "status": "ESTABLISHED", "proc": "svchost.exe"}
+{"ev": "open", "ts": 1787626900.1657574, "proto": "TCP", "lip": "127.0.0.1", "lport": 56390, "rip": "127.0.0.1", "rport": 15721, "pid": 8756, "status": "ESTABLISHED", "proc": "claude.exe"}
+{"ev": "open", "ts": 1787626900.1657574, "proto": "TCP", "lip": "172.171.53.1", "lport": 23114, "rip": "202.101.48.33", "rport": 443, "pid": 0, "status": "TIME_WAIT"}
+{"ev": "open", "ts": 1787626900.1657574, "proto": "TCP", "lip": "172.171.53.1", "lport": 12382, "rip": "101.226.95.60", "rport": 443, "pid": 6204, "status": "ESTABLISHED", "proc": "wetype_server.exe"}
+{"ev": "open", "ts": 1787626900.1657574, "proto": "TCP", "lip": "172.171.53.1", "lport": 60245, "rip": "101.226.95.60", "rport": 443, "pid": 11080, "status": "ESTABLISHED", "proc": "wetype_update.exe"}
+{"ev": "open", "ts": 1787626900.1657574, "proto": "TCP", "lip": "172.171.53.1", "lport": 12379, "rip": "47.102.128.206", "rport": 443, "pid": 0, "status": "TIME_WAIT"}
+{"ev": "open", "ts": 1787626900.1657574, "proto": "TCP", "lip": "127.0.0.1", "lport": 50215, "rip": "127.0.0.1", "rport": 57978, "pid": 5148, "status": "ESTABLISHED", "proc": "explorer.exe"}
+{"ev": "poll", "ts": 1787626900.1657574, "n": 58, "n_anon": 106}
+{"ev": "open", "ts": 1787626900.6651442, "proto": "TCP", "lip": "172.171.53.1", "lport": 18420, "rip": "104.18.25.232", "rport": 80, "pid": 20816, "status": "SYN_SENT", "proc": "python.exe"}
+{"ev": "open", "ts": 1787626900.6651442, "proto": "TCP", "lip": "172.171.53.1", "lport": 18419, "rip": "172.66.147.243", "rport": 80, "pid": 20816, "status": "LAST_ACK", "proc": "python.exe"}
+{"ev": "close", "ts": 1787626900.6651442, "proto": "TCP", "lip": "172.171.53.1", "lport": 7680, "rip": "172.171.63.252", "rport": 59155, "pid": 0, "status": "TIME_WAIT"}
+{"ev": "poll", "ts": 1787626900.6651442, "n": 59, "n_anon": 106}
+{"ev": "chg", "ts": 1787626901.1670866, "proto": "TCP", "lip": "172.171.53.1", "lport": 18420, "rip": "104.18.25.232", "rport": 80, "pid": 20816, "status": "LAST_ACK"}
+{"ev": "close", "ts": 1787626901.1670866, "proto": "TCP", "lip": "172.171.53.1", "lport": 18419, "rip": "172.66.147.243", "rport": 80, "pid": 20816, "status": "LAST_ACK"}
+{"ev": "poll", "ts": 1787626901.1670866, "n": 58, "n_anon": 106}
+{"ev": "close", "ts": 1787626901.6629715, "proto": "TCP", "lip": "172.171.53.1", "lport": 18420, "rip": "104.18.25.232", "rport": 80, "pid": 20816, "status": "LAST_ACK"}
+{"ev": "poll", "ts": 1787626901.6629715, "n": 57, "n_anon": 106}
+{"ev": "open", "ts": 1787626902.1792374, "proto": "TCP", "lip": "172.171.53.1", "lport": 7680, "rip": "172.171.63.252", "rport": 59259, "pid": 0, "status": "TIME_WAIT"}
+{"ev": "poll", "ts": 1787626902.1792374, "n": 58, "n_anon": 106}
+{"ev": "poll", "ts": 1787626902.6594741, "n": 58, "n_anon": 106}
+{"ev": "close", "ts": 1787626903.05438, "proto": "TCP", "lip": "172.171.53.1", "lport": 13626, "rip": "34.149.66.163", "rport": 443, "pid": 8756, "status": "ESTABLISHED"}
+{"ev": "close", "ts": 1787626903.05438, "proto": "TCP", "lip": "127.0.0.1", "lport": 52379, "rip": "127.0.0.1", "rport": 52380, "pid": 17448, "status": "ESTABLISHED"}
+{"ev": "close", "ts": 1787626903.05438, "proto": "TCP", "lip": "127.0.0.1", "lport": 15721, "rip": "127.0.0.1", "rport": 56390, "pid": 4436, "status": "ESTABLISHED"}
+{"ev": "close", "ts": 1787626903.05438, "proto": "TCP", "lip": "172.171.53.1", "lport": 12385, "rip": "101.226.95.60", "rport": 443, "pid": 1356, "status": "ESTABLISHED"}
+{"ev": "close", "ts": 1787626903.05438, "proto": "TCP", "lip": "172.171.53.1", "lport": 60599, "rip": "160.79.104.10", "rport": 443, "pid": 8756, "status": "ESTABLISHED"}
+{"ev": "close", "ts": 1787626903.05438, "proto": "TCP", "lip": "127.0.0.1", "lport": 49855, "rip": "127.0.0.1", "rport": 49854, "pid": 3028, "status": "ESTABLISHED"}
+{"ev": "close", "ts": 1787626903.05438, "proto": "TCP", "lip": "172.171.53.1", "lport": 22285, "rip": "8.8.4.4", "rport": 443, "pid": 11556, "status": "SYN_SENT"}
+{"ev": "close", "ts": 1787626903.05438, "proto": "TCP", "lip": "172.171.53.1", "lport": 7680, "rip": "172.171.63.252", "rport": 59216, "pid": 0, "status": "TIME_WAIT"}
+{"ev": "close", "ts": 1787626903.05438, "proto": "TCP", "lip": "127.0.0.1", "lport": 49854, "rip": "127.0.0.1", "rport": 49855, "pid": 3028, "status": "ESTABLISHED"}
+{"ev": "close", "ts": 1787626903.05438, "proto": "TCP", "lip": "127.0.0.1", "lport": 58492, "rip": "127.0.0.1", "rport": 58493, "pid": 11336, "status": "ESTABLISHED"}
+{"ev": "close", "ts": 1787626903.05438, "proto": "TCP", "lip": "127.0.0.1", "lport": 56726, "rip": "127.0.0.1", "rport": 39798, "pid": 22660, "status": "ESTABLISHED"}
+{"ev": "close", "ts": 1787626903.05438, "proto": "TCP", "lip": "172.171.53.1", "lport": 12375, "rip": "111.124.200.84", "rport": 443, "pid": 11336, "status": "ESTABLISHED"}
+{"ev": "close", "ts": 1787626903.05438, "proto": "TCP", "lip": "127.0.0.1", "lport": 63412, "rip": "127.0.0.1", "rport": 15721, "pid": 27792, "status": "ESTABLISHED"}
+{"ev": "close", "ts": 1787626903.05438, "proto": "TCP", "lip": "172.171.53.1", "lport": 11457, "rip": "20.42.73.25", "rport": 443, "pid": 28444, "status": "ESTABLISHED"}
+{"ev": "close", "ts": 1787626903.05438, "proto": "TCP", "lip": "172.171.53.1", "lport": 19850, "rip": "1.12.12.12", "rport": 443, "pid": 0, "status": "TIME_WAIT"}
+{"ev": "close", "ts": 1787626903.05438, "proto": "TCP", "lip": "172.171.53.1", "lport": 49853, "rip": "172.171.51.200", "rport": 22, "pid": 3028, "status": "ESTABLISHED"}
+{"ev": "close", "ts": 1787626903.05438, "proto": "TCP", "lip": "172.171.53.1", "lport": 55366, "rip": "172.171.51.200", "rport": 22, "pid": 3028, "status": "ESTABLISHED"}
+{"ev": "close", "ts": 1787626903.05438, "proto": "TCP", "lip": "172.171.53.1", "lport": 7680, "rip": "172.171.49.202", "rport": 64454, "pid": 0, "status": "TIME_WAIT"}
+{"ev": "close", "ts": 1787626903.05438, "proto": "TCP", "lip": "127.0.0.1", "lport": 58495, "rip": "127.0.0.1", "rport": 58494, "pid": 11336, "status": "ESTABLISHED"}
+{"ev": "close", "ts": 1787626903.05438, "proto": "TCP", "lip": "127.0.0.1", "lport": 55368, "rip": "127.0.0.1", "rport": 55367, "pid": 3028, "status": "ESTABLISHED"}
+{"ev": "close", "ts": 1787626903.05438, "proto": "TCP", "lip": "127.0.0.1", "lport": 50215, "rip": "127.0.0.1", "rport": 28046, "pid": 5148, "status": "ESTABLISHED"}
+{"ev": "close", "ts": 1787626903.05438, "proto": "TCP", "lip": "127.0.0.1", "lport": 56725, "rip": "127.0.0.1", "rport": 39798, "pid": 22660, "status": "ESTABLISHED"}
+{"ev": "close", "ts": 1787626903.05438, "proto": "TCP", "lip": "127.0.0.1", "lport": 28046, "rip": "127.0.0.1", "rport": 50215, "pid": 28444, "status": "ESTABLISHED"}
+{"ev": "close", "ts": 1787626903.05438, "proto": "TCP", "lip": "172.171.53.1", "lport": 44221, "rip": "59.63.227.247", "rport": 443, "pid": 28444, "status": "ESTABLISHED"}
+{"ev": "close", "ts": 1787626903.05438, "proto": "TCP", "lip": "172.171.53.1", "lport": 12381, "rip": "101.226.95.60", "rport": 443, "pid": 0, "status": "TIME_WAIT"}
+{"ev": "close", "ts": 1787626903.05438, "proto": "TCP", "lip": "127.0.0.1", "lport": 58494, "rip": "127.0.0.1", "rport": 58495, "pid": 11336, "status": "ESTABLISHED"}
+{"ev": "close", "ts": 1787626903.05438, "proto": "TCP", "lip": "172.171.53.1", "lport": 33767, "rip": "40.79.154.192", "rport": 443, "pid": 28444, "status": "ESTABLISHED"}
+{"ev": "close", "ts": 1787626903.05438, "proto": "TCP", "lip": "127.0.0.1", "lport": 55367, "rip": "127.0.0.1", "rport": 55368, "pid": 3028, "status": "ESTABLISHED"}
+{"ev": "close", "ts": 1787626903.05438, "proto": "TCP", "lip": "172.171.53.1", "lport": 12384, "rip": "101.226.95.60", "rport": 443, "pid": 0, "status": "TIME_WAIT"}
+{"ev": "close", "ts": 1787626903.05438, "proto": "TCP", "lip": "127.0.0.1", "lport": 52380, "rip": "127.0.0.1", "rport": 52379, "pid": 17448, "status": "ESTABLISHED"}
+{"ev": "close", "ts": 1787626903.05438, "proto": "TCP", "lip": "172.171.53.1", "lport": 16245, "rip": "111.124.200.75", "rport": 443, "pid": 11336, "status": "ESTABLISHED"}
+{"ev": "close", "ts": 1787626903.05438, "proto": "TCP", "lip": "172.171.53.1", "lport": 44947, "rip": "23.37.17.215", "rport": 443, "pid": 28444, "status": "ESTABLISHED"}
+{"ev": "close", "ts": 1787626903.05438, "proto": "TCP", "lip": "172.171.53.1", "lport": 16268, "rip": "160.79.104.10", "rport": 443, "pid": 8756, "status": "ESTABLISHED"}
+{"ev": "close", "ts": 1787626903.05438, "proto": "TCP", "lip": "127.0.0.1", "lport": 58493, "rip": "127.0.0.1", "rport": 58492, "pid": 11336, "status": "ESTABLISHED"}
+{"ev": "close", "ts": 1787626903.05438, "proto": "TCP", "lip": "172.171.53.1", "lport": 19415, "rip": "74.125.195.188", "rport": 5228, "pid": 28444, "status": "ESTABLISHED"}
+{"ev": "close", "ts": 1787626903.05438, "proto": "TCP", "lip": "127.0.0.1", "lport": 15721, "rip": "127.0.0.1", "rport": 63412, "pid": 4436, "status": "ESTABLISHED"}
+{"ev": "close", "ts": 1787626903.05438, "proto": "TCP", "lip": "172.171.53.1", "lport": 10953, "rip": "34.149.66.163", "rport": 443, "pid": 8756, "status": "ESTABLISHED"}
+{"ev": "close", "ts": 1787626903.05438, "proto": "TCP", "lip": "172.171.53.1", "lport": 7680, "rip": "172.171.63.252", "rport": 59190, "pid": 0, "status": "TIME_WAIT"}
+{"ev": "close", "ts": 1787626903.05438, "proto": "TCP", "lip": "127.0.0.1", "lport": 57978, "rip": "127.0.0.1", "rport": 50215, "pid": 9308, "status": "ESTABLISHED"}
+{"ev": "close", "ts": 1787626903.05438, "proto": "TCP", "lip": "172.171.53.1", "lport": 45990, "rip": "122.246.12.199", "rport": 443, "pid": 28444, "status": "ESTABLISHED"}
+{"ev": "close", "ts": 1787626903.05438, "proto": "TCP", "lip": "172.171.53.1", "lport": 7680, "rip": "172.171.49.202", "rport": 64493, "pid": 0, "status": "TIME_WAIT"}
+{"ev": "close", "ts": 1787626903.05438, "proto": "TCP", "lip": "127.0.0.1", "lport": 39798, "rip": "127.0.0.1", "rport": 56725, "pid": 22824, "status": "ESTABLISHED"}
+{"ev": "close", "ts": 1787626903.05438, "proto": "TCP", "lip": "127.0.0.1", "lport": 39798, "rip": "127.0.0.1", "rport": 56726, "pid": 22824, "status": "ESTABLISHED"}
+{"ev": "close", "ts": 1787626903.05438, "proto": "TCP", "lip": "172.171.53.1", "lport": 56146, "rip": "39.105.175.128", "rport": 443, "pid": 11336, "status": "CLOSE_WAIT"}
+{"ev": "close", "ts": 1787626903.05438, "proto": "TCP", "lip": "172.171.53.1", "lport": 44951, "rip": "47.102.128.206", "rport": 443, "pid": 0, "status": "TIME_WAIT"}
+{"ev": "close", "ts": 1787626903.05438, "proto": "TCP", "lip": "172.171.53.1", "lport": 10959, "rip": "4.145.79.81", "rport": 443, "pid": 4828, "status": "ESTABLISHED"}
+{"ev": "close", "ts": 1787626903.05438, "proto": "TCP", "lip": "172.171.53.1", "lport": 38273, "rip": "101.226.95.60", "rport": 443, "pid": 0, "status": "TIME_WAIT"}
+{"ev": "close", "ts": 1787626903.05438, "proto": "TCP", "lip": "172.171.53.1", "lport": 7680, "rip": "172.171.49.202", "rport": 64475, "pid": 0, "status": "TIME_WAIT"}
+{"ev": "close", "ts": 1787626903.05438, "proto": "TCP", "lip": "172.171.53.1", "lport": 18413, "rip": "8.8.4.4", "rport": 443, "pid": 11556, "status": "SYN_SENT"}
+{"ev": "close", "ts": 1787626903.05438, "proto": "TCP", "lip": "172.171.53.1", "lport": 38274, "rip": "101.226.95.60", "rport": 443, "pid": 6204, "status": "ESTABLISHED"}
+{"ev": "close", "ts": 1787626903.05438, "proto": "TCP", "lip": "fe80::1211:e96a:8da8:a6f4", "lport": 25510, "rip": "fe80::de81:bbd0:452:f46b", "rport": 7680, "pid": 7284, "status": "ESTABLISHED"}
+{"ev": "close", "ts": 1787626903.05438, "proto": "TCP", "lip": "127.0.0.1", "lport": 56390, "rip": "127.0.0.1", "rport": 15721, "pid": 8756, "status": "ESTABLISHED"}
+{"ev": "close", "ts": 1787626903.05438, "proto": "TCP", "lip": "172.171.53.1", "lport": 23114, "rip": "202.101.48.33", "rport": 443, "pid": 0, "status": "TIME_WAIT"}
+{"ev": "close", "ts": 1787626903.05438, "proto": "TCP", "lip": "172.171.53.1", "lport": 12382, "rip": "101.226.95.60", "rport": 443, "pid": 6204, "status": "ESTABLISHED"}
+{"ev": "close", "ts": 1787626903.05438, "proto": "TCP", "lip": "172.171.53.1", "lport": 60245, "rip": "101.226.95.60", "rport": 443, "pid": 11080, "status": "ESTABLISHED"}
+{"ev": "close", "ts": 1787626903.05438, "proto": "TCP", "lip": "172.171.53.1", "lport": 12379, "rip": "47.102.128.206", "rport": 443, "pid": 0, "status": "TIME_WAIT"}
+{"ev": "close", "ts": 1787626903.05438, "proto": "TCP", "lip": "127.0.0.1", "lport": 50215, "rip": "127.0.0.1", "rport": 57978, "pid": 5148, "status": "ESTABLISHED"}
+{"ev": "close", "ts": 1787626903.05438, "proto": "TCP", "lip": "172.171.53.1", "lport": 7680, "rip": "172.171.63.252", "rport": 59259, "pid": 0, "status": "TIME_WAIT"}
+{"ev": "stop", "ts": 1787626903.05438, "duration": 2.889, "events": 130}

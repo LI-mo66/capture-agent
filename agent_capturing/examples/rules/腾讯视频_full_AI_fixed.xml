@@ -1,0 +1,229 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+推理依据：
+1. 腾讯视频_full的专属域名：work.medialab.qq.com（5次，最高频）、persist-conn.video.qq.com（3次）、vd6.l.qq.com（2次）、webrtcpunch.video.qq.com（2次）、staticfile.qq.com（2次）、vip.video.qq.com（2次）等，这些是腾讯视频核心服务域名，区分度高。
+2. 腾讯系共用域名：如pgdt.gtimg.cn、wfiles.gtimg.cn、gif.media.qpic.cn、vcover-hz-pic.puui.qpic.cn、vmmp.qpic.cn、beacon.cdn.qq.com、ltsyousw.gtimg.com、appcfg.v.qq.com、p.l.qq.com、otheve.beacon.qq.com、vm.gtimg.cn、i.gtimg.cn、ltshwy.gtimg.com、rpt.gdt.qq.com、mark.l.qq.com、cache.wuji.qq.com、node.video.qq.com、aegis.qq.com、galileotelemetry.tencent.com、vc.qpic.cn、report.meeting.tencent.com、dm.video.qq.com等，这些是腾讯云、CDN、统计、广告等通用服务，可能被其他腾讯应用共用，优先级较低。
+3. 完全无关域名：如szextshort.weixin.qq.com、szminorshort.weixin.qq.com、dns.weixin.qq.com.cn、webrtcice.video.qq.com（DNS查询88次，但无TLS SNI，可能为WebRTC ICE服务，非核心）、ins-gs1dm7ro.ias.tencent-cloud.net、ins-8y4ghcjp.ias.tencent-cloud.net、api.apple-cloudkit.fe2.apple-dns.net、imap.gmail.com等，这些是微信、苹果、谷歌服务，与腾讯视频无关，不应作为识别特征。
+4. 合并规则：video.qq.com出现多次（persist-conn.video.qq.com、webrtcpunch.video.qq.com、vip.video.qq.com、node.video.qq.com、dm.video.qq.com），可合并为匹配"video.qq.com"，但需注意可能被其他腾讯视频子服务共用，优先级设为2。
+5. 短域名约束：如"l.qq.com"（vd6.l.qq.com、p.l.qq.com、mark.l.qq.com）长度短，需加noletter防止误匹配；"gtimg.cn"（pgdt.gtimg.cn、wfiles.gtimg.cn、vm.gtimg.cn、i.gtimg.cn）长度短，需加noletter。
+6. 弱特征组合：如"gtimg.cn"系列域名单独区分度低，但可组合为多个子规则（AND关系）增强识别，但鉴于数据中仅出现1次，优先级设为3。
+7. 优先级分配：专属域名（work.medialab.qq.com）优先级1；高频专属域名（persist-conn.video.qq.com）优先级2；合并域名（video.qq.com）优先级2；CDN/通用域名（qpic.cn、gtimg.cn、gtimg.com、beacon.qq.com等）优先级3；短域名加noletter。
+-->
+<tencent_video_full>
+    <!-- 规则1：最高频专属域名 work.medialab.qq.com，出现5次，为腾讯视频核心媒体实验室服务，区分度极高 -->
+    <type value="1">
+        <priority>1</priority>
+        <min_plen>61</min_plen>
+        <max_plen>1460</max_plen>
+        <ssl_server>
+            <content>work.medialab.qq.com</content>
+            <offset>2000</offset>
+        </ssl_server>
+    </type>
+
+    <!-- 规则2：高频专属域名 persist-conn.video.qq.com，出现3次，为腾讯视频持久连接服务 -->
+    <type value="2">
+        <priority>2</priority>
+        <min_plen>61</min_plen>
+        <max_plen>1460</max_plen>
+        <ssl_server>
+            <content>persist-conn.video.qq.com</content>
+            <offset>2000</offset>
+        </ssl_server>
+    </type>
+
+    <!-- 规则3：合并 video.qq.com 子域，包括 persist-conn.video.qq.com、webrtcpunch.video.qq.com、vip.video.qq.com、node.video.qq.com、dm.video.qq.com，出现共7次，为腾讯视频核心服务，但可能被其他腾讯视频子服务共用，优先级2 -->
+    <type value="3">
+        <priority>2</priority>
+        <min_plen>61</min_plen>
+        <max_plen>1460</max_plen>
+        <ssl_server>
+            <content>video.qq.com</content>
+            <offset>2000</offset>
+        </ssl_server>
+    </type>
+
+    <!-- 规则4：专属域名 vd6.l.qq.com，出现2次，为腾讯视频CDN节点，但域名较短（l.qq.com），需加noletter防止误匹配 -->
+    <type value="4">
+        <priority>2</priority>
+        <min_plen>61</min_plen>
+        <max_plen>1460</max_plen>
+        <ssl_server>
+            <content>vd6.l.qq.com</content>
+            <offset>2000</offset>
+            <noletter>both</noletter>
+        </ssl_server>
+    </type>
+
+    <!-- 规则5：专属域名 webrtcpunch.video.qq.com，出现2次，为腾讯视频WebRTC打洞服务 -->
+    <type value="5">
+        <priority>2</priority>
+        <min_plen>61</min_plen>
+        <max_plen>1460</max_plen>
+        <ssl_server>
+            <content>webrtcpunch.video.qq.com</content>
+            <offset>2000</offset>
+        </ssl_server>
+    </type>
+
+    <!-- 规则6：专属域名 staticfile.qq.com，出现2次，为腾讯视频静态文件服务 -->
+    <type value="6">
+        <priority>2</priority>
+        <min_plen>61</min_plen>
+        <max_plen>1460</max_plen>
+        <ssl_server>
+            <content>staticfile.qq.com</content>
+            <offset>2000</offset>
+        </ssl_server>
+    </type>
+
+    <!-- 规则7：专属域名 vip.video.qq.com，出现2次，为腾讯视频VIP服务 -->
+    <type value="7">
+        <priority>2</priority>
+        <min_plen>61</min_plen>
+        <max_plen>1460</max_plen>
+        <ssl_server>
+            <content>vip.video.qq.com</content>
+            <offset>2000</offset>
+        </ssl_server>
+    </type>
+
+    <!-- 规则8：CDN域名 qpic.cn 系列，包括 gif.media.qpic.cn、vcover-hz-pic.puui.qpic.cn、vmmp.qpic.cn、vc.qpic.cn，出现共4次，为腾讯视频图片/媒体CDN，但可能被其他腾讯应用共用，优先级3，且域名较短（qpic.cn）需加noletter -->
+    <type value="8">
+        <priority>3</priority>
+        <min_plen>61</min_plen>
+        <max_plen>1460</max_plen>
+        <ssl_server>
+            <content>qpic.cn</content>
+            <offset>2000</offset>
+            <noletter>both</noletter>
+        </ssl_server>
+    </type>
+
+    <!-- 规则9：CDN域名 gtimg.cn 系列，包括 pgdt.gtimg.cn、wfiles.gtimg.cn、vm.gtimg.cn、i.gtimg.cn，出现共4次，为腾讯云CDN，可能被其他腾讯应用共用，优先级3，且域名较短（gtimg.cn）需加noletter -->
+    <type value="9">
+        <priority>3</priority>
+        <min_plen>61</min_plen>
+        <max_plen>1460</max_plen>
+        <ssl_server>
+            <content>gtimg.cn</content>
+            <offset>2000</offset>
+            <noletter>both</noletter>
+        </ssl_server>
+    </type>
+
+    <!-- 规则10：CDN域名 gtimg.com 系列，包括 ltsyousw.gtimg.com、ltshwy.gtimg.com，出现共2次，为腾讯云CDN，可能被其他腾讯应用共用，优先级3 -->
+    <type value="10">
+        <priority>3</priority>
+        <min_plen>61</min_plen>
+        <max_plen>1460</max_plen>
+        <ssl_server>
+            <content>gtimg.com</content>
+            <offset>2000</offset>
+        </ssl_server>
+    </type>
+
+    <!-- 规则11：通用服务域名 beacon.cdn.qq.com，出现1次，为腾讯视频信标上报，但可能被其他腾讯应用共用，优先级3 -->
+    <type value="11">
+        <priority>3</priority>
+        <min_plen>61</min_plen>
+        <max_plen>1460</max_plen>
+        <ssl_server>
+            <content>beacon.cdn.qq.com</content>
+            <offset>2000</offset>
+        </ssl_server>
+    </type>
+
+    <!-- 规则12：通用服务域名 appcfg.v.qq.com，出现1次，为腾讯视频应用配置，但可能被其他腾讯应用共用，优先级3 -->
+    <type value="12">
+        <priority>3</priority>
+        <min_plen>61</min_plen>
+        <max_plen>1460</max_plen>
+        <ssl_server>
+            <content>appcfg.v.qq.com</content>
+            <offset>2000</offset>
+        </ssl_server>
+    </type>
+
+    <!-- 规则13：短域名 l.qq.com 系列，包括 p.l.qq.com、mark.l.qq.com，出现共2次，为腾讯视频链接服务，但域名极短（l.qq.com）需加noletter，优先级3 -->
+    <type value="13">
+        <priority>3</priority>
+        <min_plen>61</min_plen>
+        <max_plen>1460</max_plen>
+        <ssl_server>
+            <content>l.qq.com</content>
+            <offset>2000</offset>
+            <noletter>both</noletter>
+        </ssl_server>
+    </type>
+
+    <!-- 规则14：通用上报域名 otheve.beacon.qq.com，出现1次，为腾讯视频事件上报，但可能被其他腾讯应用共用，优先级3 -->
+    <type value="14">
+        <priority>3</priority>
+        <min_plen>61</min_plen>
+        <max_plen>1460</max_plen>
+        <ssl_server>
+            <content>otheve.beacon.qq.com</content>
+            <offset>2000</offset>
+        </ssl_server>
+    </type>
+
+    <!-- 规则15：通用服务域名 rpt.gdt.qq.com，出现1次，为腾讯广点通上报，可能被其他腾讯应用共用，优先级3 -->
+    <type value="15">
+        <priority>3</priority>
+        <min_plen>61</min_plen>
+        <max_plen>1460</max_plen>
+        <ssl_server>
+            <content>rpt.gdt.qq.com</content>
+            <offset>2000</offset>
+        </ssl_server>
+    </type>
+
+    <!-- 规则16：通用服务域名 cache.wuji.qq.com，出现1次，为腾讯视频缓存服务，但可能被其他腾讯应用共用，优先级3 -->
+    <type value="16">
+        <priority>3</priority>
+        <min_plen>61</min_plen>
+        <max_plen>1460</max_plen>
+        <ssl_server>
+            <content>cache.wuji.qq.com</content>
+            <offset>2000</offset>
+        </ssl_server>
+    </type>
+
+    <!-- 规则17：通用服务域名 aegis.qq.com，出现1次，为腾讯视频安全服务，但可能被其他腾讯应用共用，优先级3 -->
+    <type value="17">
+        <priority>3</priority>
+        <min_plen>61</min_plen>
+        <max_plen>1460</max_plen>
+        <ssl_server>
+            <content>aegis.qq.com</content>
+            <offset>2000</offset>
+        </ssl_server>
+    </type>
+
+    <!-- 规则18：通用遥测域名 galileotelemetry.tencent.com，出现1次，为腾讯遥测服务，可能被其他腾讯应用共用，优先级3 -->
+    <type value="18">
+        <priority>3</priority>
+        <min_plen>61</min_plen>
+        <max_plen>1460</max_plen>
+        <ssl_server>
+            <content>galileotelemetry.tencent.com</content>
+            <offset>2000</offset>
+        </ssl_server>
+    </type>
+
+    <!-- 规则19：通用会议域名 report.meeting.tencent.com，出现1次，为腾讯会议上报，可能被其他腾讯应用共用，优先级3 -->
+    <type value="19">
+        <priority>3</priority>
+        <min_plen>61</min_plen>
+        <max_plen>1460</max_plen>
+        <ssl_server>
+            <content>report.meeting.tencent.com</content>
+            <offset>2000</offset>
+        </ssl_server>
+    </type>
+
+    <!-- 规则20：HTTP Host 规则，匹配 szextshort.weixin.qq.com（2次），但这是微信域名，与腾讯视频无关，不应作为识别特征，故不添加 -->
+    <!-- 规则21：HTTP User-Agent 规则，匹配 MicroMessenger Client（4次），但这是微信客户端标识，与腾讯视频无关，不应作为识别特征，故不添加 -->
+    <!-- 规则22：DNS查询 webrtcice.video.qq.com（88次），但无TLS SNI，可能为WebRTC ICE服务，非核心，且可能被其他应用共用，不作为独立规则 -->
+</tencent_video_full>

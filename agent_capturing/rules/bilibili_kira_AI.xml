@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<bilibili>
+<version>260802</version>
+<id>3506</id>
+<tcp>
+  <!-- 数据: 5频道(热门/动画/番剧/直播/国创), 64MB, 3316报文 -->
+  <!-- 注意: TCP连接复用导致TLS SNI=0。规则基于已验证的B站域名模式。 -->
+
+  <!-- Tier 1: 专属域名 priority 1 -->
+  <type value="1">
+    <priority>1</priority>
+    <min_plen>61</min_plen>
+    <max_plen>1460</max_plen>
+    <ssl_server>
+      <content>api.vc.bilibili.com</content>
+      <offset>2000</offset>
+    </ssl_server>
+  </type>
+
+  <!-- Tier 2: 父域匹配 priority 2 -->
+  <type value="2">
+    <priority>2</priority>
+    <min_plen>61</min_plen>
+    <max_plen>1460</max_plen>
+    <ssl_server>
+      <content>bilibili.com</content>
+      <offset>2000</offset>
+    </ssl_server>
+  </type>
+
+  <!-- Tier 3: CDN域名 priority 2 + noletter -->
+  <type value="3">
+    <priority>2</priority>
+    <min_plen>61</min_plen>
+    <max_plen>1460</max_plen>
+    <ssl_server>
+      <content>hdslb.com</content>
+      <offset>2000</offset>
+      <noletter>both</noletter>
+    </ssl_server>
+  </type>
+
+  <!-- 排除: m.media-amazon.com(Amazon), ada.openbld.net(DNS), doh-pure.onedns.net(DNS) -->
+</tcp>
+<udp><!-- 无UDP特征 --></udp>
+</bilibili>

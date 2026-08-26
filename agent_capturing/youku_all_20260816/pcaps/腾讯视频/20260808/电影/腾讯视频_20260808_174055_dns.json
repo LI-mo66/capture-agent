@@ -1,0 +1,492 @@
+[
+  {
+    "ts": 1786182058.413556,
+    "domain": "internal-api-security.feishu.cn",
+    "type": "1"
+  },
+  {
+    "ts": 1786182058.414101,
+    "domain": "internal-api-security.feishu.cn",
+    "type": "28"
+  },
+  {
+    "ts": 1786182058.474809,
+    "domain": "internal-api-security.feishu.cn.1046296236066394.w.cdngslb.com",
+    "type": "1"
+  },
+  {
+    "ts": 1786182058.474911,
+    "domain": "internal-api-security.feishu.cn.1046296236066394.w.cdngslb.com",
+    "type": "28"
+  },
+  {
+    "ts": 1786182058.767442,
+    "domain": "internal-api-security-tenant-probe.feishu.cn",
+    "type": "1"
+  },
+  {
+    "ts": 1786182058.768016,
+    "domain": "internal-api-security-tenant-probe.feishu.cn",
+    "type": "28"
+  },
+  {
+    "ts": 1786182058.821365,
+    "domain": "l7-online-self-max.s.dsa.cdnbuild.net",
+    "type": "1"
+  },
+  {
+    "ts": 1786182058.82169,
+    "domain": "l7-online-self-max.s.dsa.cdnbuild.net",
+    "type": "28"
+  },
+  {
+    "ts": 1786182094.35989,
+    "domain": "internal-api-lark-api.feishu.cn",
+    "type": "28"
+  },
+  {
+    "ts": 1786182094.360239,
+    "domain": "internal-api-lark-api.feishu.cn",
+    "type": "1"
+  },
+  {
+    "ts": 1786182094.360471,
+    "domain": "internal-api-lark-api.feishu.cn",
+    "type": "65"
+  },
+  {
+    "ts": 1786182118.449696,
+    "domain": "accounts.feishu.cn",
+    "type": "1"
+  },
+  {
+    "ts": 1786182118.450392,
+    "domain": "accounts.feishu.cn",
+    "type": "28"
+  },
+  {
+    "ts": 1786182118.514194,
+    "domain": "accounts.feishu.cn.queniurc.com",
+    "type": "1"
+  },
+  {
+    "ts": 1786182118.514525,
+    "domain": "accounts.feishu.cn.queniurc.com",
+    "type": "28"
+  },
+  {
+    "ts": 1786182118.951502,
+    "domain": "msg-frontier-lf.feishu.cn",
+    "type": "1"
+  },
+  {
+    "ts": 1786182118.951637,
+    "domain": "msg-frontier-lf.feishu.cn",
+    "type": "28"
+  },
+  {
+    "ts": 1786182119.008441,
+    "domain": "direct.frontier-lark-lb-v3.lf.bytelb.net",
+    "type": "1"
+  },
+  {
+    "ts": 1786182119.008726,
+    "domain": "direct.frontier-lark-lb-v3.lf.bytelb.net",
+    "type": "28"
+  },
+  {
+    "ts": 1786182124.889046,
+    "domain": "dns.weixin.qq.com.cn",
+    "type": "1"
+  },
+  {
+    "ts": 1786182124.889368,
+    "domain": "dns.weixin.qq.com.cn",
+    "type": "28"
+  },
+  {
+    "ts": 1786182163.803923,
+    "domain": "api100-eeft-mixed-quic-v6-lf.feishu.cn",
+    "type": "1"
+  },
+  {
+    "ts": 1786182163.804161,
+    "domain": "api100-eeft-mixed-quic-v6-lf.feishu.cn",
+    "type": "28"
+  },
+  {
+    "ts": 1786182325.256041,
+    "domain": "ohttp-relay1.fastly-edge.com",
+    "type": "65"
+  },
+  {
+    "ts": 1786182325.25641,
+    "domain": "ohttp-relay1.fastly-edge.com",
+    "type": "28"
+  },
+  {
+    "ts": 1786182325.256555,
+    "domain": "ohttp-relay1.fastly-edge.com",
+    "type": "1"
+  },
+  {
+    "ts": 1786182347.347723,
+    "domain": "time.asia.apple.com",
+    "type": "1"
+  },
+  {
+    "ts": 1786182347.540014,
+    "domain": "tpstelemetry.tencent.com",
+    "type": "1"
+  },
+  {
+    "ts": 1786182347.540172,
+    "domain": "tpstelemetry.tencent.com",
+    "type": "28"
+  },
+  {
+    "ts": 1786182364.532101,
+    "domain": "doh-pure.onedns.net",
+    "type": "1"
+  },
+  {
+    "ts": 1786182364.532289,
+    "domain": "doh-pure.onedns.net",
+    "type": "1"
+  },
+  {
+    "ts": 1786182413.457828,
+    "domain": "doh-pure.onedns.net",
+    "type": "28"
+  },
+  {
+    "ts": 1786182413.458327,
+    "domain": "doh-pure.onedns.net",
+    "type": "28"
+  },
+  {
+    "ts": 1786182495.084527,
+    "domain": "api100-eeft-gateway-quic-v6-lf.feishu.cn",
+    "type": "1"
+  },
+  {
+    "ts": 1786182495.085255,
+    "domain": "api100-eeft-gateway-quic-v6-lf.feishu.cn",
+    "type": "28"
+  },
+  {
+    "ts": 1786182708.382816,
+    "domain": "tnc3-aliec2.feishu.cn",
+    "type": "1"
+  },
+  {
+    "ts": 1786182708.38318,
+    "domain": "tnc3-aliec2.feishu.cn",
+    "type": "28"
+  },
+  {
+    "ts": 1786182708.442232,
+    "domain": "tnc3-aliec2.feishu.cn.230b2a2545cfa773.queniuck.com",
+    "type": "1"
+  },
+  {
+    "ts": 1786182708.442476,
+    "domain": "tnc3-aliec2.feishu.cn.230b2a2545cfa773.queniuck.com",
+    "type": "28"
+  },
+  {
+    "ts": 1786182942.601902,
+    "domain": "6.96.30.10.in-addr.arpa",
+    "type": "12"
+  },
+  {
+    "ts": 1786182943.651237,
+    "domain": "6.96.30.10.in-addr.arpa",
+    "type": "12"
+  },
+  {
+    "ts": 1786182947.507163,
+    "domain": "tpstelemetry.tencent.com",
+    "type": "1"
+  },
+  {
+    "ts": 1786182947.507479,
+    "domain": "tpstelemetry.tencent.com",
+    "type": "28"
+  },
+  {
+    "ts": 1786182947.507559,
+    "domain": "_dns.resolver.arpa",
+    "type": "64"
+  },
+  {
+    "ts": 1786182950.028581,
+    "domain": "api100-eeft-security-quic-v6-lf.feishu.cn",
+    "type": "1"
+  },
+  {
+    "ts": 1786182950.028816,
+    "domain": "api100-eeft-security-quic-v6-lf.feishu.cn",
+    "type": "28"
+  },
+  {
+    "ts": 1786182957.715478,
+    "domain": "api100-eeft-approval-quic-v6-lf.feishu.cn",
+    "type": "1"
+  },
+  {
+    "ts": 1786182957.715788,
+    "domain": "api100-eeft-approval-quic-v6-lf.feishu.cn",
+    "type": "28"
+  },
+  {
+    "ts": 1786182958.38841,
+    "domain": "internal-api-security.feishu.cn",
+    "type": "1"
+  },
+  {
+    "ts": 1786182958.38884,
+    "domain": "internal-api-security.feishu.cn",
+    "type": "28"
+  },
+  {
+    "ts": 1786182958.441377,
+    "domain": "internal-api-security.feishu.cn.1046296236066394.w.cdngslb.com",
+    "type": "1"
+  },
+  {
+    "ts": 1786182958.44152,
+    "domain": "internal-api-security.feishu.cn.1046296236066394.w.cdngslb.com",
+    "type": "28"
+  },
+  {
+    "ts": 1786182958.733573,
+    "domain": "internal-api-security-tenant-probe.feishu.cn",
+    "type": "1"
+  },
+  {
+    "ts": 1786182958.733736,
+    "domain": "internal-api-security-tenant-probe.feishu.cn",
+    "type": "28"
+  },
+  {
+    "ts": 1786182958.786081,
+    "domain": "internal-api-security-tenant-probe.feishu.cn.230b2a2545cfa773.queniuck.com",
+    "type": "1"
+  },
+  {
+    "ts": 1786182958.786312,
+    "domain": "internal-api-security-tenant-probe.feishu.cn.230b2a2545cfa773.queniuck.com",
+    "type": "28"
+  },
+  {
+    "ts": 1786182960.725298,
+    "domain": "doh-pure.onedns.net",
+    "type": "1"
+  },
+  {
+    "ts": 1786182960.725395,
+    "domain": "doh-pure.onedns.net",
+    "type": "1"
+  },
+  {
+    "ts": 1786182999.838116,
+    "domain": "ios.rqd.qq.com",
+    "type": "28"
+  },
+  {
+    "ts": 1786182999.838737,
+    "domain": "ios.rqd.qq.com",
+    "type": "1"
+  },
+  {
+    "ts": 1786182999.839875,
+    "domain": "apple.com",
+    "type": "28"
+  },
+  {
+    "ts": 1786182999.841243,
+    "domain": "apple.com",
+    "type": "1"
+  },
+  {
+    "ts": 1786182999.841848,
+    "domain": "api.apple-cloudkit.fe2.apple-dns.net",
+    "type": "28"
+  },
+  {
+    "ts": 1786182999.841953,
+    "domain": "api.apple-cloudkit.fe2.apple-dns.net",
+    "type": "1"
+  },
+  {
+    "ts": 1786182999.842938,
+    "domain": "www.apple.com",
+    "type": "28"
+  },
+  {
+    "ts": 1786182999.843324,
+    "domain": "www.apple.com",
+    "type": "1"
+  },
+  {
+    "ts": 1786182999.84385,
+    "domain": "1-courier.sandbox.push.apple.com",
+    "type": "28"
+  },
+  {
+    "ts": 1786182999.843956,
+    "domain": "1-courier.sandbox.push.apple.com",
+    "type": "1"
+  },
+  {
+    "ts": 1786182999.844055,
+    "domain": "1.courier-push-apple.com.akadns.net",
+    "type": "28"
+  },
+  {
+    "ts": 1786182999.844145,
+    "domain": "1.courier-push-apple.com.akadns.net",
+    "type": "1"
+  },
+  {
+    "ts": 1786182999.893037,
+    "domain": "ins-8y4ghcjp.ias.tencent-cloud.net",
+    "type": "28"
+  },
+  {
+    "ts": 1786182999.893609,
+    "domain": "ins-8y4ghcjp.ias.tencent-cloud.net",
+    "type": "1"
+  },
+  {
+    "ts": 1786182999.896085,
+    "domain": "apac-asia-courier-4.push-apple.com.akadns.net",
+    "type": "28"
+  },
+  {
+    "ts": 1786182999.8963,
+    "domain": "apac-asia-courier-4.push-apple.com.akadns.net",
+    "type": "1"
+  },
+  {
+    "ts": 1786182999.901765,
+    "domain": "us-sandbox-courier-4.push-apple.com.akadns.net",
+    "type": "28"
+  },
+  {
+    "ts": 1786182999.90194,
+    "domain": "us-sandbox-courier-4.push-apple.com.akadns.net",
+    "type": "1"
+  },
+  {
+    "ts": 1786182999.921634,
+    "domain": "gateway.icloud.com",
+    "type": "28"
+  },
+  {
+    "ts": 1786182999.92189,
+    "domain": "gateway.icloud.com",
+    "type": "1"
+  },
+  {
+    "ts": 1786182999.932755,
+    "domain": "www.microsoft.com",
+    "type": "28"
+  },
+  {
+    "ts": 1786182999.932973,
+    "domain": "www.microsoft.com",
+    "type": "1"
+  },
+  {
+    "ts": 1786183005.272434,
+    "domain": "doh-pure.onedns.net",
+    "type": "28"
+  },
+  {
+    "ts": 1786183005.272483,
+    "domain": "doh-pure.onedns.net",
+    "type": "28"
+  },
+  {
+    "ts": 1786183054.345202,
+    "domain": "internal-api-lark-api.feishu.cn",
+    "type": "28"
+  },
+  {
+    "ts": 1786183054.34527,
+    "domain": "internal-api-lark-api.feishu.cn",
+    "type": "1"
+  },
+  {
+    "ts": 1786183054.345365,
+    "domain": "internal-api-lark-api.feishu.cn",
+    "type": "65"
+  },
+  {
+    "ts": 1786183075.105522,
+    "domain": "ios.rqd.qq.com",
+    "type": "28"
+  },
+  {
+    "ts": 1786183075.107291,
+    "domain": "www.apple.com",
+    "type": "28"
+  },
+  {
+    "ts": 1786183075.107554,
+    "domain": "www.apple.com",
+    "type": "1"
+  },
+  {
+    "ts": 1786183075.107661,
+    "domain": "api.apple-cloudkit.fe2.apple-dns.net",
+    "type": "1"
+  },
+  {
+    "ts": 1786183075.10879,
+    "domain": "us-sandbox-courier-4.push-apple.com.akadns.net",
+    "type": "1"
+  },
+  {
+    "ts": 1786183075.108901,
+    "domain": "1.courier-push-apple.com.akadns.net",
+    "type": "28"
+  },
+  {
+    "ts": 1786183075.109001,
+    "domain": "1.courier-push-apple.com.akadns.net",
+    "type": "1"
+  },
+  {
+    "ts": 1786183075.156484,
+    "domain": "gateway.icloud.com",
+    "type": "1"
+  },
+  {
+    "ts": 1786183075.157983,
+    "domain": "ins-8y4ghcjp.ias.tencent-cloud.net",
+    "type": "28"
+  },
+  {
+    "ts": 1786183075.158458,
+    "domain": "ins-8y4ghcjp.ias.tencent-cloud.net",
+    "type": "1"
+  },
+  {
+    "ts": 1786183075.167112,
+    "domain": "apac-asia-courier-4.push-apple.com.akadns.net",
+    "type": "1"
+  },
+  {
+    "ts": 1786183075.185722,
+    "domain": "www.microsoft.com",
+    "type": "28"
+  },
+  {
+    "ts": 1786183075.185905,
+    "domain": "www.microsoft.com",
+    "type": "1"
+  }
+]

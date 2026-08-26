@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<bilibili>
+<version>260801</version>
+<id>3506</id>
+<tcp>
+  <!-- 数据: 60s抓包, 426KB, 6个SNI, 仅1个B站相关 -->
+  <!-- 规则1: api.vc.bilibili.com — B站视频API, 专属域名, priority 1 -->
+  <type value="1">
+    <priority>1</priority>
+    <min_plen>61</min_plen>
+    <max_plen>1460</max_plen>
+    <ssl_server>
+      <content>api.vc.bilibili.com</content>
+      <offset>2000</offset>
+    </ssl_server>
+  </type>
+  <!-- 规则2: *.bilibili.com 父域兜底 — 覆盖所有B站子域, priority 2 -->
+  <type value="2">
+    <priority>2</priority>
+    <min_plen>61</min_plen>
+    <max_plen>1460</max_plen>
+    <ssl_server>
+      <content>bilibili.com</content>
+      <offset>2000</offset>
+    </ssl_server>
+  </type>
+  <!-- 规则3: *.hdslb.com — B站CDN, priority 2 + noletter -->
+  <type value="3">
+    <priority>2</priority>
+    <min_plen>61</min_plen>
+    <max_plen>1460</max_plen>
+    <ssl_server>
+      <content>hdslb.com</content>
+      <offset>2000</offset>
+      <noletter>both</noletter>
+    </ssl_server>
+  </type>
+
+  <!-- 排除分析: doh-pure.onedns.net(公共DNS), m.media-amazon.com(Amazon),
+       docs.qq.com(腾讯文档), tpstelemetry.tencent.com(腾讯遥测) — 全部排除 -->
+</tcp>
+<udp>
+  <!-- 未发现UDP特征 -->
+</udp>
+</bilibili>

@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  乐视视频规则 (2026-08-14, 基于 5 频道 502MB 新数据)
+  数据: 电视剧/电影/动漫/综艺/短剧, 3 路并行 ~125-167KB/s, 69 个 SNI
+  方法: Chrome + Playwright 驱动真实浏览器, 免费专区 + 免费筛选
+  结构: le.com/letv.com 父域 priority 1; 乐视自有 CDN priority 2;
+        CIBN(共用平台) priority 3
+  备注: stun.webp2p.letv.com (597次DNS) 只在 DNS 出现, SNI 无 — P2P STUN,
+        与 bilibili stun*.chat.bilibili.com 同理, 不建 ssl_server 规则
+-->
+<rule>
+  <version>260814</version>
+  <id>3508</id>
+  <tcp>
+  <!-- ═══ Tier 1: 专属域名 priority 1 ═══ -->
+
+  <!-- 规则1: *.le.com 主站 — www/rec/fe-go/d-api-m/hd-my/sso/yuanxian/stat/ark/dc/api-my/player-pc/sdk-m/vstat-api/list/banana/ues-i/apple-www 等20+子域, 5字节加noletter -->
+  <type value="1">
+    <priority>1</priority>
+    <min_plen>61</min_plen>
+    <max_plen>1460</max_plen>
+    <ssl_server>
+      <content>le.com</content>
+      <offset>2000</offset>
+      <noletter>both</noletter>
+    </ssl_server>
+  </type>
+
+  <!-- 规则2: *.letv.com 品牌域 — static-api/ark/vstat-api/rec/sso/webp2p系(telecom/mobile/other-webrtc-webp2p/selector/tracker/s-webp2p)/static2.scloud, 8字节加noletter -->
+  <type value="2">
+    <priority>1</priority>
+    <min_plen>61</min_plen>
+    <max_plen>1460</max_plen>
+    <ssl_server>
+      <content>letv.com</content>
+      <offset>2000</offset>
+      <noletter>both</noletter>
+    </ssl_server>
+  </type>
+
+  <!-- ═══ Tier 2: 乐视自有 CDN priority 2 ═══ -->
+
+  <!-- 规则3: *.letvcdn.com 静态资源CDN — wstatic/js/static/css/jstatic -->
+  <type value="3">
+    <priority>2</priority>
+    <min_plen>61</min_plen>
+    <max_plen>1460</max_plen>
+    <ssl_server>
+      <content>letvcdn.com</content>
+      <offset>2000</offset>
+    </ssl_server>
+  </type>
+
+  <!-- 规则4: *.letvimg.com 图片CDN — i0/i1/i2/i3 -->
+  <type value="4">
+    <priority>2</priority>
+    <min_plen>61</min_plen>
+    <max_plen>1460</max_plen>
+    <ssl_server>
+      <content>letvimg.com</content>
+      <offset>2000</offset>
+    </ssl_server>
+  </type>
+
+  <!-- 规则5: *.lecloud.com 播放云 — dpname-qsb/https-play-g3proxy (核心播放域) -->
+  <type value="5">
+    <priority>2</priority>
+    <min_plen>61</min_plen>
+    <max_plen>1460</max_plen>
+    <ssl_server>
+      <content>lecloud.com</content>
+      <offset>2000</offset>
+    </ssl_server>
+  </type>
+
+  <!-- ═══ Tier 3: 共用平台 CDN priority 3 ═══ -->
+
+  <!-- 规则6: *.cibntv.net CIBN OTT视频流 — play5.cp21.ott (CIBN牌照方平台, 可能被多家共用, priority 3) -->
+  <type value="6">
+    <priority>3</priority>
+    <min_plen>61</min_plen>
+    <max_plen>1460</max_plen>
+    <ssl_server>
+      <content>cibntv.net</content>
+      <offset>2000</offset>
+    </ssl_server>
+  </type>
+
+  <!-- ═══ 排除 (噪音) ═══ -->
+  <!-- ❌ m.media-amazon.com (261x) — Amazon/系统 -->
+  <!-- ❌ doh-pure.onedns.net (238x) / ada.openbld.net (69x) / dns.alidns.com (27x) / doh.pub (7x) — 公共DNS/DoH -->
+  <!-- ❌ api.deepseek.com (153x) — 本机AI工具/本会话模型API -->
+  <!-- ❌ rc10-g4.oray.com (33x) — 向日葵远程 -->
+  <!-- ❌ 腾讯系: otheve.beacon.qq.com/tpstelemetry.tencent.com/galileotelemetry.tencent.com/docs.qq.com/wxa.wxs.qq.com/ipv4.gdt.qq.com/badjs.weixinbridge.com/mp.weixin.qq.com/wxapp.tc.qq.com/dldir1v6.qq.com — 遥测/微信/文档 -->
+  <!-- ❌ Apple: help.apple.com/configuration.ls.apple.com/weatherkit.apple.com/gateway.icloud.com/p213-contacts.icloud.com.cn/tether.edge.apple — 系统 -->
+  <!-- ❌ dup.baidustatic.com — 百度; spatialsearch.is.autonavi.com — 高德; ohttp-relay1.fastly-edge.com — Fastly -->
+  </tcp>
+  <udp><!-- 未发现UDP特征 (webp2p SNI 出现但无实际 UDP P2P 流量) --></udp>
+</rule>

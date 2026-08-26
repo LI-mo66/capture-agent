@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "uia": {
+      "command": "bunx",
+      "args": ["bun-uia"],
+      "description": "Windows UI Automation — 61 tools: native UIA ~13ms, cursor-free, locked-session support, screenshot, OCR, clipboard, window management"
+    }
+  }
+}

@@ -1,0 +1,84 @@
+{
+  "app_name": "bilibili",
+  "interface": "en0",
+  "interface_ip": "10.30.96.6",
+  "start_time": "2026-08-07T23:52:14.011953",
+  "max_size_per_file_mb": 30,
+  "max_file_count": 5,
+  "duration_limit_seconds": null,
+  "capture_filter": null,
+  "tshark_command": "/Applications/Wireshark.app/Contents/MacOS/tshark -i en0 -b filesize:30000 -b files:10 -w /Users/licktonli/Codes/agent_capturing/pcaps/bilibili/20260807/番剧/bilibili_20260807_235214.pcap -n -q -a files:5",
+  "output_dir": "/Users/licktonli/Codes/agent_capturing/pcaps/bilibili/20260807/番剧",
+  "file_prefix": "bilibili_20260807_235214",
+  "files": [
+    {
+      "name": "bilibili_20260807_235214_00001_20260807235214.pcap",
+      "path": "/Users/licktonli/Codes/agent_capturing/pcaps/bilibili/20260807/番剧/bilibili_20260807_235214_00001_20260807235214.pcap",
+      "size_bytes": 30001044,
+      "size_human": "28.6 MB",
+      "mtime": "2026-08-07T23:52:31.738470"
+    },
+    {
+      "name": "bilibili_20260807_235214_00002_20260807235231.pcap",
+      "path": "/Users/licktonli/Codes/agent_capturing/pcaps/bilibili/20260807/番剧/bilibili_20260807_235214_00002_20260807235231.pcap",
+      "size_bytes": 30000588,
+      "size_human": "28.6 MB",
+      "mtime": "2026-08-07T23:52:44.509356"
+    },
+    {
+      "name": "bilibili_20260807_235214_00003_20260807235244.pcap",
+      "path": "/Users/licktonli/Codes/agent_capturing/pcaps/bilibili/20260807/番剧/bilibili_20260807_235214_00003_20260807235244.pcap",
+      "size_bytes": 30000744,
+      "size_human": "28.6 MB",
+      "mtime": "2026-08-07T23:53:05.030159"
+    },
+    {
+      "name": "bilibili_20260807_235214_00004_20260807235305.pcap",
+      "path": "/Users/licktonli/Codes/agent_capturing/pcaps/bilibili/20260807/番剧/bilibili_20260807_235214_00004_20260807235305.pcap",
+      "size_bytes": 30000612,
+      "size_human": "28.6 MB",
+      "mtime": "2026-08-07T23:53:40.804120"
+    },
+    {
+      "name": "bilibili_20260807_235214_00005_20260807235340.pcap",
+      "path": "/Users/licktonli/Codes/agent_capturing/pcaps/bilibili/20260807/番剧/bilibili_20260807_235214_00005_20260807235340.pcap",
+      "size_bytes": 30001460,
+      "size_human": "28.6 MB",
+      "mtime": "2026-08-07T23:54:11.976349"
+    },
+    {
+      "name": "dns_queries.pcap",
+      "path": "/Users/licktonli/Codes/agent_capturing/pcaps/bilibili/20260807/番剧/dns_queries.pcap",
+      "size_bytes": 12012,
+      "size_human": "11.7 KB",
+      "mtime": "2026-08-07T23:54:12.530951"
+    }
+  ],
+  "total_bytes": 150016460,
+  "exit_status": "completed",
+  "error_message": null,
+  "elapsed_seconds": 118.6,
+  "process_snapshots_count": 39,
+  "processes_seen": [
+    "ControlCe",
+    "Lark\\x20H",
+    "OBS",
+    "QQ",
+    "QQEXDOC",
+    "QQ\\x20Hel",
+    "StocksWid",
+    "SunloginC",
+    "amsengage",
+    "clash-ver",
+    "claude",
+    "cloudd",
+    "com.apple",
+    "identitys",
+    "python3.1",
+    "rapportd",
+    "replicato",
+    "sharingd"
+  ],
+  "dns_queries_count": 40,
+  "dns_pcap": "/Users/licktonli/Codes/agent_capturing/pcaps/bilibili/20260807/番剧/dns_queries.pcap"
+}

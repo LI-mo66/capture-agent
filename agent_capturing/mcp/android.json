@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "scrcpy": {
+      "command": "npx",
+      "args": ["scrcpy-mcp"],
+      "description": "Android device control via ADB+scrcpy — 36 tools: ~33ms screenshots, ~5-10ms input, UI element finding, app management, shell, wireless debugging"
+    }
+  }
+}

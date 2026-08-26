@@ -1,0 +1,64 @@
+{
+  "app_name": "乐视",
+  "interface": "en0",
+  "interface_ip": "10.30.96.6",
+  "start_time": "2026-08-14T19:16:49.217555",
+  "max_size_per_file_mb": 100,
+  "max_file_count": 10,
+  "duration_limit_seconds": null,
+  "capture_filter": null,
+  "tshark_command": "/Applications/Wireshark.app/Contents/MacOS/tshark -i en0 -b filesize:100000 -b files:10 -w /Users/licktonli/Codes/agent_capturing/pcaps/乐视/20260814/动漫/乐视_20260814_191649.pcap -n -q",
+  "output_dir": "/Users/licktonli/Codes/agent_capturing/pcaps/乐视/20260814/动漫",
+  "file_prefix": "乐视_20260814_191649",
+  "files": [
+    {
+      "name": "乐视_20260814_191649_00001_20260814191649.pcap",
+      "path": "/Users/licktonli/Codes/agent_capturing/pcaps/乐视/20260814/动漫/乐视_20260814_191649_00001_20260814191649.pcap",
+      "size_bytes": 100001032,
+      "size_human": "95.4 MB",
+      "mtime": "2026-08-14T19:23:39.671989"
+    },
+    {
+      "name": "乐视_20260814_191649_00002_20260814192339.pcap",
+      "path": "/Users/licktonli/Codes/agent_capturing/pcaps/乐视/20260814/动漫/乐视_20260814_191649_00002_20260814192339.pcap",
+      "size_bytes": 4882912,
+      "size_human": "4.7 MB",
+      "mtime": "2026-08-14T19:24:03.284027"
+    },
+    {
+      "name": "dns_queries.pcap",
+      "path": "/Users/licktonli/Codes/agent_capturing/pcaps/乐视/20260814/动漫/dns_queries.pcap",
+      "size_bytes": 84512,
+      "size_human": "82.5 KB",
+      "mtime": "2026-08-14T19:24:03.552767"
+    }
+  ],
+  "total_bytes": 104968456,
+  "exit_status": "completed",
+  "error_message": null,
+  "elapsed_seconds": 434.4,
+  "process_snapshots_count": 143,
+  "processes_seen": [
+    "ControlCe",
+    "Google",
+    "Python",
+    "QQ",
+    "QQEXDOC",
+    "QQ\\x20Hel",
+    "SunloginC",
+    "WeChat",
+    "WeChatApp",
+    "adb",
+    "clash-ver",
+    "identitys",
+    "itunesclo",
+    "photoanal",
+    "python3.1",
+    "rapportd",
+    "replicato",
+    "sharingd",
+    "zotero"
+  ],
+  "dns_queries_count": 309,
+  "dns_pcap": "/Users/licktonli/Codes/agent_capturing/pcaps/乐视/20260814/动漫/dns_queries.pcap"
+}

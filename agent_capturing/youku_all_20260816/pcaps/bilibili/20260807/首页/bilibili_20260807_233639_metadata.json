@@ -1,0 +1,103 @@
+{
+  "app_name": "bilibili",
+  "interface": "en0",
+  "interface_ip": "10.30.96.6",
+  "start_time": "2026-08-07T23:36:39.578334",
+  "max_size_per_file_mb": 30,
+  "max_file_count": 5,
+  "duration_limit_seconds": null,
+  "capture_filter": null,
+  "tshark_command": "/Applications/Wireshark.app/Contents/MacOS/tshark -i en0 -b filesize:30000 -b files:10 -w /Users/licktonli/Codes/agent_capturing/pcaps/bilibili/20260807/首页/bilibili_20260807_233639.pcap -n -q -a files:5",
+  "output_dir": "/Users/licktonli/Codes/agent_capturing/pcaps/bilibili/20260807/首页",
+  "file_prefix": "bilibili_20260807_233639",
+  "files": [
+    {
+      "name": "bilibili_20260807_233639_00001_20260807233639.pcap",
+      "path": "/Users/licktonli/Codes/agent_capturing/pcaps/bilibili/20260807/首页/bilibili_20260807_233639_00001_20260807233639.pcap",
+      "size_bytes": 30000092,
+      "size_human": "28.6 MB",
+      "mtime": "2026-08-07T23:36:54.790322"
+    },
+    {
+      "name": "bilibili_20260807_233639_00002_20260807233654.pcap",
+      "path": "/Users/licktonli/Codes/agent_capturing/pcaps/bilibili/20260807/首页/bilibili_20260807_233639_00002_20260807233654.pcap",
+      "size_bytes": 30001076,
+      "size_human": "28.6 MB",
+      "mtime": "2026-08-07T23:37:13.458067"
+    },
+    {
+      "name": "bilibili_20260807_231310_00011_20260807233628.pcap",
+      "path": "/Users/licktonli/Codes/agent_capturing/pcaps/bilibili/20260807/首页/bilibili_20260807_231310_00011_20260807233628.pcap",
+      "size_bytes": 100001460,
+      "size_human": "95.4 MB",
+      "mtime": "2026-08-07T23:37:34.792613"
+    },
+    {
+      "name": "bilibili_20260807_233639_00003_20260807233713.pcap",
+      "path": "/Users/licktonli/Codes/agent_capturing/pcaps/bilibili/20260807/首页/bilibili_20260807_233639_00003_20260807233713.pcap",
+      "size_bytes": 30001400,
+      "size_human": "28.6 MB",
+      "mtime": "2026-08-07T23:37:35.303126"
+    },
+    {
+      "name": "bilibili_20260807_233639_00004_20260807233735.pcap",
+      "path": "/Users/licktonli/Codes/agent_capturing/pcaps/bilibili/20260807/首页/bilibili_20260807_233639_00004_20260807233735.pcap",
+      "size_bytes": 30000580,
+      "size_human": "28.6 MB",
+      "mtime": "2026-08-07T23:38:00.294935"
+    },
+    {
+      "name": "bilibili_20260807_233639_00005_20260807233800.pcap",
+      "path": "/Users/licktonli/Codes/agent_capturing/pcaps/bilibili/20260807/首页/bilibili_20260807_233639_00005_20260807233800.pcap",
+      "size_bytes": 30000524,
+      "size_human": "28.6 MB",
+      "mtime": "2026-08-07T23:38:17.883387"
+    },
+    {
+      "name": "dns_queries.pcap",
+      "path": "/Users/licktonli/Codes/agent_capturing/pcaps/bilibili/20260807/首页/dns_queries.pcap",
+      "size_bytes": 76336,
+      "size_human": "74.5 KB",
+      "mtime": "2026-08-07T23:38:18.108380"
+    },
+    {
+      "name": "bilibili_20260807_231310_00012_20260807233734.pcap",
+      "path": "/Users/licktonli/Codes/agent_capturing/pcaps/bilibili/20260807/首页/bilibili_20260807_231310_00012_20260807233734.pcap",
+      "size_bytes": 65990812,
+      "size_human": "62.9 MB",
+      "mtime": "2026-08-07T23:38:18.136121"
+    }
+  ],
+  "total_bytes": 316072280,
+  "exit_status": "completed",
+  "error_message": null,
+  "elapsed_seconds": 98.6,
+  "process_snapshots_count": 33,
+  "processes_seen": [
+    "ControlCe",
+    "FeatureAc",
+    "Lark\\x20H",
+    "OBS",
+    "Python",
+    "QQ",
+    "QQEXDOC",
+    "QQ\\x20Hel",
+    "Safari",
+    "SunloginC",
+    "amsengage",
+    "clash-ver",
+    "claude",
+    "cloudd",
+    "com.apple",
+    "identitys",
+    "nsurlsess",
+    "python3.1",
+    "rapportd",
+    "replicato",
+    "sharingd",
+    "trustd",
+    "webprivac"
+  ],
+  "dns_queries_count": 4,
+  "dns_pcap": "/Users/licktonli/Codes/agent_capturing/pcaps/bilibili/20260807/首页/dns_queries.pcap"
+}

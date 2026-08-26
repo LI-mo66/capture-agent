@@ -1,0 +1,342 @@
+[
+  {
+    "ts": 1786114929.050761,
+    "domain": "6.96.30.10.in-addr.arpa",
+    "type": "12"
+  },
+  {
+    "ts": 1786114959.127996,
+    "domain": "6.96.30.10.in-addr.arpa",
+    "type": "12"
+  },
+  {
+    "ts": 1786114964.074573,
+    "domain": "doh-pure.onedns.net",
+    "type": "1"
+  },
+  {
+    "ts": 1786114964.074717,
+    "domain": "doh-pure.onedns.net",
+    "type": "1"
+  },
+  {
+    "ts": 1786114971.215755,
+    "domain": "www.apple.com",
+    "type": "28"
+  },
+  {
+    "ts": 1786114971.215913,
+    "domain": "www.apple.com",
+    "type": "1"
+  },
+  {
+    "ts": 1786114971.21611,
+    "domain": "_dns.resolver.arpa",
+    "type": "64"
+  },
+  {
+    "ts": 1786114971.216187,
+    "domain": "us-sandbox-courier-4.push-apple.com.akadns.net",
+    "type": "28"
+  },
+  {
+    "ts": 1786114971.216341,
+    "domain": "us-sandbox-courier-4.push-apple.com.akadns.net",
+    "type": "1"
+  },
+  {
+    "ts": 1786114971.216517,
+    "domain": "1.courier-push-apple.com.akadns.net",
+    "type": "28"
+  },
+  {
+    "ts": 1786114971.216592,
+    "domain": "1.courier-push-apple.com.akadns.net",
+    "type": "1"
+  },
+  {
+    "ts": 1786114971.232763,
+    "domain": "gateway.icloud.com",
+    "type": "28"
+  },
+  {
+    "ts": 1786114971.235526,
+    "domain": "www.microsoft.com",
+    "type": "28"
+  },
+  {
+    "ts": 1786114971.235728,
+    "domain": "www.microsoft.com",
+    "type": "1"
+  },
+  {
+    "ts": 1786114971.28124,
+    "domain": "apac-asia-courier-4.push-apple.com.akadns.net",
+    "type": "28"
+  },
+  {
+    "ts": 1786114971.281763,
+    "domain": "apac-asia-courier-4.push-apple.com.akadns.net",
+    "type": "1"
+  },
+  {
+    "ts": 1786114972.391233,
+    "domain": "6.96.30.10.in-addr.arpa",
+    "type": "12"
+  },
+  {
+    "ts": 1786114973.435128,
+    "domain": "6.96.30.10.in-addr.arpa",
+    "type": "12"
+  },
+  {
+    "ts": 1786114975.528151,
+    "domain": "6.96.30.10.in-addr.arpa",
+    "type": "12"
+  },
+  {
+    "ts": 1786114979.699669,
+    "domain": "6.96.30.10.in-addr.arpa",
+    "type": "12"
+  },
+  {
+    "ts": 1786114986.290761,
+    "domain": "api.apple-cloudkit.fe2.apple-dns.net",
+    "type": "28"
+  },
+  {
+    "ts": 1786114986.291091,
+    "domain": "api.apple-cloudkit.fe2.apple-dns.net",
+    "type": "1"
+  },
+  {
+    "ts": 1786114987.745051,
+    "domain": "6.96.30.10.in-addr.arpa",
+    "type": "12"
+  },
+  {
+    "ts": 1786115032.408993,
+    "domain": "www.apple.com",
+    "type": "28"
+  },
+  {
+    "ts": 1786115032.409435,
+    "domain": "www.apple.com",
+    "type": "1"
+  },
+  {
+    "ts": 1786115032.409624,
+    "domain": "us-sandbox-courier-4.push-apple.com.akadns.net",
+    "type": "1"
+  },
+  {
+    "ts": 1786115032.410011,
+    "domain": "1.courier-push-apple.com.akadns.net",
+    "type": "28"
+  },
+  {
+    "ts": 1786115032.410222,
+    "domain": "1.courier-push-apple.com.akadns.net",
+    "type": "1"
+  },
+  {
+    "ts": 1786115032.41032,
+    "domain": "api.apple-cloudkit.fe2.apple-dns.net",
+    "type": "1"
+  },
+  {
+    "ts": 1786115032.420465,
+    "domain": "www.microsoft.com",
+    "type": "28"
+  },
+  {
+    "ts": 1786115032.420656,
+    "domain": "www.microsoft.com",
+    "type": "1"
+  },
+  {
+    "ts": 1786115032.4214,
+    "domain": "gateway.icloud.com",
+    "type": "1"
+  },
+  {
+    "ts": 1786115032.461434,
+    "domain": "apac-asia-courier-4.push-apple.com.akadns.net",
+    "type": "1"
+  },
+  {
+    "ts": 1786115047.533643,
+    "domain": "1.courier-push-apple.com.akadns.net",
+    "type": "28"
+  },
+  {
+    "ts": 1786115061.991531,
+    "domain": "internal-api-security.feishu.cn",
+    "type": "1"
+  },
+  {
+    "ts": 1786115061.991956,
+    "domain": "internal-api-security.feishu.cn",
+    "type": "28"
+  },
+  {
+    "ts": 1786115062.057693,
+    "domain": "internal-api-security.feishu.cn.1046296236066394.w.cdngslb.com",
+    "type": "28"
+  },
+  {
+    "ts": 1786115062.05958,
+    "domain": "internal-api-security.feishu.cn.1046296236066394.w.cdngslb.com",
+    "type": "1"
+  },
+  {
+    "ts": 1786115062.226727,
+    "domain": "internal-api-security-tenant-probe.feishu.cn",
+    "type": "1"
+  },
+  {
+    "ts": 1786115062.226931,
+    "domain": "internal-api-security-tenant-probe.feishu.cn",
+    "type": "28"
+  },
+  {
+    "ts": 1786115062.292503,
+    "domain": "l7-online-self-max.s.dsa.cdnbuild.net",
+    "type": "28"
+  },
+  {
+    "ts": 1786115062.292824,
+    "domain": "l7-online-self-max.s.dsa.cdnbuild.net",
+    "type": "1"
+  },
+  {
+    "ts": 1786115107.593265,
+    "domain": "www.apple.com",
+    "type": "28"
+  },
+  {
+    "ts": 1786115107.594478,
+    "domain": "www.apple.com",
+    "type": "1"
+  },
+  {
+    "ts": 1786115107.59869,
+    "domain": "api.apple-cloudkit.fe2.apple-dns.net",
+    "type": "1"
+  },
+  {
+    "ts": 1786115107.599002,
+    "domain": "1.courier-push-apple.com.akadns.net",
+    "type": "28"
+  },
+  {
+    "ts": 1786115107.59915,
+    "domain": "1.courier-push-apple.com.akadns.net",
+    "type": "1"
+  },
+  {
+    "ts": 1786115107.599356,
+    "domain": "1.courier-sandbox-push-apple.com.akadns.net",
+    "type": "28"
+  },
+  {
+    "ts": 1786115107.599526,
+    "domain": "1.courier-sandbox-push-apple.com.akadns.net",
+    "type": "1"
+  },
+  {
+    "ts": 1786115107.610353,
+    "domain": "gateway.icloud.com",
+    "type": "28"
+  },
+  {
+    "ts": 1786115107.611649,
+    "domain": "gateway.icloud.com",
+    "type": "1"
+  },
+  {
+    "ts": 1786115107.614751,
+    "domain": "www.microsoft.com",
+    "type": "28"
+  },
+  {
+    "ts": 1786115107.615364,
+    "domain": "www.microsoft.com",
+    "type": "1"
+  },
+  {
+    "ts": 1786115107.657198,
+    "domain": "us-sandbox-courier-4.push-apple.com.akadns.net",
+    "type": "1"
+  },
+  {
+    "ts": 1786115107.661822,
+    "domain": "apac-asia-courier-4.push-apple.com.akadns.net",
+    "type": "1"
+  },
+  {
+    "ts": 1786115107.662104,
+    "domain": "k128-inapp-yebinnet.gslb.yebinnet.com",
+    "type": "28"
+  },
+  {
+    "ts": 1786115107.662296,
+    "domain": "k128-inapp-yebinnet.gslb.yebinnet.com",
+    "type": "1"
+  },
+  {
+    "ts": 1786115172.726115,
+    "domain": "www.apple.com.download.ks-cdn.com",
+    "type": "28"
+  },
+  {
+    "ts": 1786115172.726314,
+    "domain": "www.apple.com.download.ks-cdn.com",
+    "type": "1"
+  },
+  {
+    "ts": 1786115172.728533,
+    "domain": "api.apple-cloudkit.fe2.apple-dns.net",
+    "type": "1"
+  },
+  {
+    "ts": 1786115172.729362,
+    "domain": "1.courier-push-apple.com.akadns.net",
+    "type": "28"
+  },
+  {
+    "ts": 1786115172.729795,
+    "domain": "1.courier-push-apple.com.akadns.net",
+    "type": "1"
+  },
+  {
+    "ts": 1786115172.732166,
+    "domain": "us-sandbox-courier-4.push-apple.com.akadns.net",
+    "type": "28"
+  },
+  {
+    "ts": 1786115172.733029,
+    "domain": "us-sandbox-courier-4.push-apple.com.akadns.net",
+    "type": "1"
+  },
+  {
+    "ts": 1786115172.739877,
+    "domain": "www.microsoft.com",
+    "type": "28"
+  },
+  {
+    "ts": 1786115172.740131,
+    "domain": "www.microsoft.com",
+    "type": "1"
+  },
+  {
+    "ts": 1786115172.781639,
+    "domain": "k128-inapp-yebinnet.gslb.yebinnet.com",
+    "type": "1"
+  },
+  {
+    "ts": 1786115172.788352,
+    "domain": "apac-asia-courier-4.push-apple.com.akadns.net",
+    "type": "28"
+  }
+]

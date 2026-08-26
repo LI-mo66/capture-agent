@@ -1,0 +1,62 @@
+{
+  "app_name": "优酷",
+  "interface": "en0",
+  "interface_ip": "10.30.96.6",
+  "start_time": "2026-08-16T16:07:19.164628",
+  "max_size_per_file_mb": 100,
+  "max_file_count": 10,
+  "duration_limit_seconds": null,
+  "capture_filter": null,
+  "tshark_command": "/Applications/Wireshark.app/Contents/MacOS/tshark -i en0 -b filesize:100000 -b files:10 -w /Users/licktonli/Codes/agent_capturing/pcaps/优酷/20260816/电视剧/优酷_20260816_160719.pcap -n -q",
+  "output_dir": "/Users/licktonli/Codes/agent_capturing/pcaps/优酷/20260816/电视剧",
+  "file_prefix": "优酷_20260816_160719",
+  "files": [
+    {
+      "name": "优酷_20260816_160719_00001_20260816160719.pcap",
+      "path": "/Users/licktonli/Codes/agent_capturing/pcaps/优酷/20260816/电视剧/优酷_20260816_160719_00001_20260816160719.pcap",
+      "size_bytes": 100001000,
+      "size_human": "95.4 MB",
+      "mtime": "2026-08-16T16:09:18.289454"
+    },
+    {
+      "name": "优酷_20260816_160719_00002_20260816160918.pcap",
+      "path": "/Users/licktonli/Codes/agent_capturing/pcaps/优酷/20260816/电视剧/优酷_20260816_160719_00002_20260816160918.pcap",
+      "size_bytes": 9981732,
+      "size_human": "9.5 MB",
+      "mtime": "2026-08-16T16:09:48.702002"
+    },
+    {
+      "name": "dns_queries.pcap",
+      "path": "/Users/licktonli/Codes/agent_capturing/pcaps/优酷/20260816/电视剧/dns_queries.pcap",
+      "size_bytes": 53680,
+      "size_human": "52.4 KB",
+      "mtime": "2026-08-16T16:09:48.752894"
+    }
+  ],
+  "total_bytes": 110036412,
+  "exit_status": "completed",
+  "error_message": null,
+  "elapsed_seconds": 149.6,
+  "process_snapshots_count": 50,
+  "processes_seen": [
+    "Code\\x20H",
+    "ControlCe",
+    "Google",
+    "Python",
+    "QQ",
+    "QQEXDOC",
+    "QQ\\x20Hel",
+    "SunloginC",
+    "WeChat",
+    "WeChatApp",
+    "adb",
+    "clash-ver",
+    "identitys",
+    "python3.1",
+    "rapportd",
+    "sharingd",
+    "zotero"
+  ],
+  "dns_queries_count": 183,
+  "dns_pcap": "/Users/licktonli/Codes/agent_capturing/pcaps/优酷/20260816/电视剧/dns_queries.pcap"
+}

@@ -1,0 +1,61 @@
+{
+  "app_name": "优酷",
+  "interface": "en0",
+  "interface_ip": "10.30.96.6",
+  "start_time": "2026-08-16T16:10:07.483404",
+  "max_size_per_file_mb": 100,
+  "max_file_count": 10,
+  "duration_limit_seconds": null,
+  "capture_filter": null,
+  "tshark_command": "/Applications/Wireshark.app/Contents/MacOS/tshark -i en0 -b filesize:100000 -b files:10 -w /Users/licktonli/Codes/agent_capturing/pcaps/优酷/20260816/电影/优酷_20260816_161007.pcap -n -q",
+  "output_dir": "/Users/licktonli/Codes/agent_capturing/pcaps/优酷/20260816/电影",
+  "file_prefix": "优酷_20260816_161007",
+  "files": [
+    {
+      "name": "优酷_20260816_161007_00001_20260816161007.pcap",
+      "path": "/Users/licktonli/Codes/agent_capturing/pcaps/优酷/20260816/电影/优酷_20260816_161007_00001_20260816161007.pcap",
+      "size_bytes": 100001028,
+      "size_human": "95.4 MB",
+      "mtime": "2026-08-16T16:13:55.664711"
+    },
+    {
+      "name": "优酷_20260816_161007_00002_20260816161355.pcap",
+      "path": "/Users/licktonli/Codes/agent_capturing/pcaps/优酷/20260816/电影/优酷_20260816_161007_00002_20260816161355.pcap",
+      "size_bytes": 5481720,
+      "size_human": "5.2 MB",
+      "mtime": "2026-08-16T16:14:13.258614"
+    },
+    {
+      "name": "dns_queries.pcap",
+      "path": "/Users/licktonli/Codes/agent_capturing/pcaps/优酷/20260816/电影/dns_queries.pcap",
+      "size_bytes": 51212,
+      "size_human": "50.0 KB",
+      "mtime": "2026-08-16T16:14:13.492975"
+    }
+  ],
+  "total_bytes": 105533960,
+  "exit_status": "completed",
+  "error_message": null,
+  "elapsed_seconds": 246.0,
+  "process_snapshots_count": 82,
+  "processes_seen": [
+    "Code\\x20H",
+    "ControlCe",
+    "Google",
+    "Python",
+    "QQ",
+    "QQEXDOC",
+    "SunloginC",
+    "WeChat",
+    "WeChatApp",
+    "adb",
+    "clash-ver",
+    "identitys",
+    "python3.1",
+    "rapportd",
+    "sharingd",
+    "zotero"
+  ],
+  "dns_queries_count": 173,
+  "dns_pcap": "/Users/licktonli/Codes/agent_capturing/pcaps/优酷/20260816/电影/dns_queries.pcap"
+}

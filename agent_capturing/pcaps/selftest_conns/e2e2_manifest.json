@@ -1,0 +1,41 @@
+{
+  "driver_pids": [
+    2792,
+    6284,
+    6624,
+    13392,
+    13592,
+    16944,
+    24276,
+    26552
+  ],
+  "hosts": [
+    {
+      "host": "www.iana.org",
+      "count": 7,
+      "bytes": 0,
+      "method": [
+        "GET"
+      ],
+      "sample": "https://www.iana.org/"
+    },
+    {
+      "host": "example.com",
+      "count": 1,
+      "bytes": 0,
+      "method": [
+        "GET"
+      ],
+      "sample": "https://example.com/"
+    },
+    {
+      "host": "cse.google.com",
+      "count": 1,
+      "bytes": 0,
+      "method": [
+        "GET"
+      ],
+      "sample": "https://cse.google.com/cse.js?cx=010470622406686203020:boq_dnseony"
+    }
+  ]
+}

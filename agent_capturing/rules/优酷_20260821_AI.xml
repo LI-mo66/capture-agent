@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  优酷视频规则 (2026-08-21, 基于 电视剧频道 60MB 新数据)
+  数据: Windows + chrome_driver(Playwright CDP), 60MB 抓包 2m38s, 65 SNI / 117 DNS 域名
+  结构: youku.com 父域 priority 1; 优酷专属 CDN (ott.cibntv.net 视频流/ykimg.alicdn.com 封面/
+        player-gw-s.aliyuncs.com 播放器网关) priority 2; 阿里共用 CDN priority 3
+  备注: SNI 稀疏 (最高8次), 视频流走连接复用+QUIC; DNS 中 ott.cibntv.net/player-gw-s
+        是视频流强特征, SNI 可见时优先匹配
+-->
+<rule>
+  <version>260821</version>
+  <id>3521</id>
+  <tcp>
+  <!-- ═══ Tier 1: youku.com 父域 priority 1 ═══ -->
+
+  <!-- 规则1: *.youku.com — www/v/static/missile/cnpassport/yk-ssp.ad 等, 6字节加noletter -->
+  <type value="1">
+    <priority>1</priority>
+    <min_plen>61</min_plen>
+    <max_plen>1460</max_plen>
+    <ssl_server>
+      <content>youku.com</content>
+      <offset>2000</offset>
+      <noletter>both</noletter>
+    </ssl_server>
+  </type>
+
+  <!-- ═══ Tier 2: 优酷专属 CDN priority 2 ═══ -->
+
+  <!-- 规则2: 视频流 CDN ott.cibntv.net (vali-g1/valipl-bkp1.cp31 子域实测确认) -->
+  <type value="2">
+    <priority>2</priority>
+    <min_plen>61</min_plen>
+    <max_plen>1460</max_plen>
+    <ssl_server>
+      <content>ott.cibntv.net</content>
+      <offset>2000</offset>
+    </ssl_server>
+  </type>
+
+  <!-- 规则3: 播放器网关 player-gw-s.aliyuncs.com (优酷播放器专属子域) -->
+  <type value="3">
+    <priority>2</priority>
+    <min_plen>61</min_plen>
+    <max_plen>1460</max_plen>
+    <ssl_server>
+      <content>player-gw-s.aliyuncs.com</content>
+      <offset>2000</offset>
+    </ssl_server>
+  </type>
+
+  <!-- 规则4: 封面图 ykimg.alicdn.com (优酷专属 alicdn 子域) -->
+  <type value="4">
+    <priority>2</priority>
+    <min_plen>61</min_plen>
+    <max_plen>1460</max_plen>
+    <ssl_server>
+      <content>ykimg.alicdn.com</content>
+      <offset>2000</offset>
+    </ssl_server>
+  </type>
+
+  <!-- ═══ Tier 3: 阿里共用 CDN priority 3 (noletter 约束防误伤) ═══ -->
+
+  <!-- 规则5: 静态资源共用 CDN o.alicdn.com -->
+  <type value="5">
+    <priority>3</priority>
+    <min_plen>61</min_plen>
+    <max_plen>1460</max_plen>
+    <ssl_server>
+      <content>o.alicdn.com</content>
+      <offset>2000</offset>
+      <noletter>both</noletter>
+    </ssl_server>
+  </type>
+
+  <!-- 规则6: pss-s.alicdn.com 播放鉴权 -->
+  <type value="6">
+    <priority>3</priority>
+    <min_plen>61</min_plen>
+    <max_plen>1460</max_plen>
+    <ssl_server>
+      <content>pss-s.alicdn.com</content>
+      <offset>2000</offset>
+      <noletter>both</noletter>
+    </ssl_server>
+  </type>
+
+  <!-- 规则7: g.alicdn.com 前端资源 -->
+  <type value="7">
+    <priority>3</priority>
+    <min_plen>61</min_plen>
+    <max_plen>1460</max_plen>
+    <ssl_server>
+      <content>g.alicdn.com</content>
+      <offset>2000</offset>
+      <noletter>both</noletter>
+    </ssl_server>
+  </type>
+  </tcp>
+</rule>

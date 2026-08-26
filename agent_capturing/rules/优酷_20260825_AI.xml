@@ -1,0 +1,155 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  优酷视频规则 (2026-08-25, 进程归因新流程: psutil 时间线 × tshark pcap)
+  数据: Windows + chrome_driver(Playwright CDP), 62.8MB / 4m24s / driver chrome 8 PID
+  方法: etljoin 五元组归因 → label=target 的 256 流 51.6MB (82.3%) 为唯一规则依据;
+        background (cc-switch/claude/cloudmusic 等 6.2MB) 与 unattributed (4.4MB)
+        域名一概不进规则 — 这是与 20260821 全量 pcap 规则的本质区别
+  佐证: CDP manifest 45 host 交叉验证; target 流 DNS 归属 26 域名
+  视频 CDN: vali-g1/valipl.cp31.ott.cibntv.net 22MB (TCP+QUIC 混合)
+  新增发现(vs 0821): m.ykimg.com 11.7MB 封面主域(旧规则只有 ykimg.alicdn.com)
+-->
+<rule>
+  <version>260825</version>
+  <id>3521</id>
+  <tcp>
+  <!-- ═══ Tier 1: youku.com 父域 priority 1 ═══ -->
+  <type value="1">
+    <priority>1</priority>
+    <min_plen>61</min_plen>
+    <max_plen>1460</max_plen>
+    <ssl_server>
+      <content>youku.com</content>
+      <offset>2000</offset>
+      <noletter>both</noletter>
+    </ssl_server>
+  </type>
+
+  <!-- ═══ Tier 2: 视频流 CDN + 优酷专属域 priority 2 ═══ -->
+
+  <!-- ott.cibntv.net: 视频流 CDN (vali-g1 13.3MB + valipl 8.6MB, 本轮 target 最大头) -->
+  <type value="2">
+    <priority>2</priority>
+    <min_plen>61</min_plen>
+    <max_plen>1460</max_plen>
+    <ssl_server>
+      <content>ott.cibntv.net</content>
+      <offset>2000</offset>
+    </ssl_server>
+  </type>
+
+  <!-- m.ykimg.com: 封面/图片主域 (本轮 target 第 2 大头 11.7MB, 0821 规则未覆盖) -->
+  <type value="3">
+    <priority>2</priority>
+    <min_plen>61</min_plen>
+    <max_plen>1460</max_plen>
+    <ssl_server>
+      <content>m.ykimg.com</content>
+      <offset>2000</offset>
+    </ssl_server>
+  </type>
+
+  <!-- ykimg.alicdn.com: 封面 alicdn 专属子域 -->
+  <type value="4">
+    <priority>2</priority>
+    <min_plen>61</min_plen>
+    <max_plen>1460</max_plen>
+    <ssl_server>
+      <content>ykimg.alicdn.com</content>
+      <offset>2000</offset>
+    </ssl_server>
+  </type>
+
+  <!-- player-gw-s.aliyuncs.com: 播放器网关 -->
+  <type value="5">
+    <priority>2</priority>
+    <min_plen>61</min_plen>
+    <max_plen>1460</max_plen>
+    <ssl_server>
+      <content>player-gw-s.aliyuncs.com</content>
+      <offset>2000</offset>
+    </ssl_server>
+  </type>
+
+  <!-- kacs-access.aliyuncs.com: 播放鉴权网关 (本轮新增) -->
+  <type value="6">
+    <priority>2</priority>
+    <min_plen>61</min_plen>
+    <max_plen>1460</max_plen>
+    <ssl_server>
+      <content>kacs-access.aliyuncs.com</content>
+      <offset>2000</offset>
+    </ssl_server>
+  </type>
+
+  <!-- ═══ Tier 3: 阿里共用 CDN priority 3 (noletter 防误伤) ═══ -->
+
+  <type value="7">
+    <priority>3</priority>
+    <min_plen>61</min_plen>
+    <max_plen>1460</max_plen>
+    <ssl_server>
+      <content>g.alicdn.com</content>
+      <offset>2000</offset>
+      <noletter>both</noletter>
+    </ssl_server>
+  </type>
+
+  <type value="8">
+    <priority>3</priority>
+    <min_plen>61</min_plen>
+    <max_plen>1460</max_plen>
+    <ssl_server>
+      <content>img.alicdn.com</content>
+      <offset>2000</offset>
+      <noletter>both</noletter>
+    </ssl_server>
+  </type>
+
+  <type value="9">
+    <priority>3</priority>
+    <min_plen>61</min_plen>
+    <max_plen>1460</max_plen>
+    <ssl_server>
+      <content>at.alicdn.com</content>
+      <offset>2000</offset>
+      <noletter>both</noletter>
+    </ssl_server>
+  </type>
+
+  <type value="10">
+    <priority>3</priority>
+    <min_plen>61</min_plen>
+    <max_plen>1460</max_plen>
+    <ssl_server>
+      <content>gw.alicdn.com</content>
+      <offset>2000</offset>
+      <noletter>both</noletter>
+    </ssl_server>
+  </type>
+
+  <!-- mmstat 系: 优酷埋点 (gm/yt/yt1/log.mmstat.com 全在 target DNS) -->
+  <type value="11">
+    <priority>3</priority>
+    <min_plen>61</min_plen>
+    <max_plen>1460</max_plen>
+    <ssl_server>
+      <content>mmstat.com</content>
+      <offset>2000</offset>
+      <noletter>both</noletter>
+    </ssl_server>
+  </type>
+
+  <!-- fourier.alibaba.com: 阿里数据上报 -->
+  <type value="12">
+    <priority>3</priority>
+    <min_plen>61</min_plen>
+    <max_plen>1460</max_plen>
+    <ssl_server>
+      <content>fourier.alibaba.com</content>
+      <offset>2000</offset>
+      <noletter>both</noletter>
+    </ssl_server>
+  </type>
+  </tcp>
+</rule>

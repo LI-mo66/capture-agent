@@ -1,0 +1,137 @@
+[
+  {
+    "ts": 1786706699.790999,
+    "domain": "stun.webp2p.letv.com",
+    "type": "1"
+  },
+  {
+    "ts": 1786706699.791073,
+    "domain": "stun.webp2p.letv.com",
+    "type": "28"
+  },
+  {
+    "ts": 1786706717.712995,
+    "domain": "stun.webp2p.letv.com",
+    "type": "28"
+  },
+  {
+    "ts": 1786706718.119938,
+    "domain": "stun.webp2p.letv.com",
+    "type": "28"
+  },
+  {
+    "ts": 1786706724.483583,
+    "domain": "stun.webp2p.letv.com",
+    "type": "28"
+  },
+  {
+    "ts": 1786706728.037303,
+    "domain": "rc10-g4.oray.com",
+    "type": "1"
+  },
+  {
+    "ts": 1786706746.685025,
+    "domain": "stun.webp2p.letv.com",
+    "type": "28"
+  },
+  {
+    "ts": 1786706754.686733,
+    "domain": "stun.webp2p.letv.com",
+    "type": "28"
+  },
+  {
+    "ts": 1786706766.948551,
+    "domain": "stun.webp2p.letv.com",
+    "type": "1"
+  },
+  {
+    "ts": 1786706766.948623,
+    "domain": "stun.webp2p.letv.com",
+    "type": "28"
+  },
+  {
+    "ts": 1786706778.940763,
+    "domain": "galileotelemetry.tencent.com",
+    "type": "1"
+  },
+  {
+    "ts": 1786706778.941089,
+    "domain": "galileotelemetry.tencent.com",
+    "type": "28"
+  },
+  {
+    "ts": 1786706783.603271,
+    "domain": "stun.webp2p.letv.com",
+    "type": "28"
+  },
+  {
+    "ts": 1786706783.716747,
+    "domain": "stun.webp2p.letv.com",
+    "type": "28"
+  },
+  {
+    "ts": 1786706790.239535,
+    "domain": "rc10-g4.oray.com",
+    "type": "1"
+  },
+  {
+    "ts": 1786706850.824462,
+    "domain": "rc10-g4.oray.com",
+    "type": "1"
+  },
+  {
+    "ts": 1786706853.13734,
+    "domain": "doh-pure.onedns.net",
+    "type": "28"
+  },
+  {
+    "ts": 1786706853.137388,
+    "domain": "doh-pure.onedns.net",
+    "type": "28"
+  },
+  {
+    "ts": 1786706911.348094,
+    "domain": "rc10-g4.oray.com",
+    "type": "1"
+  },
+  {
+    "ts": 1786706971.907625,
+    "domain": "rc10-g4.oray.com",
+    "type": "1"
+  },
+  {
+    "ts": 1786707000.429244,
+    "domain": "tpstelemetry.tencent.com",
+    "type": "1"
+  },
+  {
+    "ts": 1786707000.429454,
+    "domain": "tpstelemetry.tencent.com",
+    "type": "28"
+  },
+  {
+    "ts": 1786707032.603108,
+    "domain": "rc10-g4.oray.com",
+    "type": "1"
+  },
+  {
+    "ts": 1786707071.952366,
+    "domain": "doh-pure.onedns.net",
+    "type": "28"
+  },
+  {
+    "ts": 1786707071.952575,
+    "domain": "doh-pure.onedns.net",
+    "type": "28"
+  },
+  {
+    "ts": 1786707084.320251,
+    "domain": "doh-pure.onedns.net",
+    "type": "1"
+  },
+  {
+    "ts": 1786707084.320253,
+    "domain": "doh-pure.onedns.net",
+    "type": "1"
+  }
+]

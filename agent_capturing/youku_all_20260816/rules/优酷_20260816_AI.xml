@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  优酷视频规则 (2026-08-16, 基于 5 频道 522MB 新数据)
+  数据: 电视剧/电影/综艺/动漫/短剧, 451 个 SNI (73 唯一)
+  方法: Chrome + Playwright 驱动真实浏览器, 直连模式 (代理触发 0502-10101 风控)
+  结构: youku.com 父域 priority 1; 优酷图片CDN priority 2;
+        CIBN(与乐视共用) priority 3
+  备注: 优酷与乐视共用 ott.cibntv.net 播放流 CDN — cibntv.net 不能单独作为
+        优酷特征, 需配合 youku.com 上下文; 短剧频道 SNI 最密(204条, 连播刷新TLS)
+-->
+<rule>
+  <version>260816</version>
+  <id>3509</id>
+  <tcp>
+  <!-- ═══ Tier 1: 专属域名 priority 1 ═══ -->
+
+  <!-- 规则1: *.youku.com 主站 — acs(播放鉴权,36次)/un-acs(12)/static(7)/pis-pcdn(P2P CDN)/acg/pss-common/v/adx-open-service/yk-ssp.ad/cnpassport/kukuseg/cad/www 等13子域, 8字节加noletter -->
+  <type value="1">
+    <priority>1</priority>
+    <min_plen>61</min_plen>
+    <max_plen>1460</max_plen>
+    <ssl_server>
+      <content>youku.com</content>
+      <offset>2000</offset>
+      <noletter>both</noletter>
+    </ssl_server>
+  </type>
+
+  <!-- ═══ Tier 2: 优酷专属 CDN priority 2 ═══ -->
+
+  <!-- 规则2: *.ykimg.com 优酷图片CDN — m.ykimg.com (3次) -->
+  <type value="2">
+    <priority>2</priority>
+    <min_plen>61</min_plen>
+    <max_plen>1460</max_plen>
+    <ssl_server>
+      <content>ykimg.com</content>
+      <offset>2000</offset>
+    </ssl_server>
+  </type>
+
+  <!-- 规则3: ykimg.alicdn.com 优酷图片(阿里CDN托管) — 与泛 alicdn.com 共用, 但 ykimg 前缀专属优酷 -->
+  <type value="3">
+    <priority>2</priority>
+    <min_plen>61</min_plen>
+    <max_plen>1460</max_plen>
+    <ssl_server>
+      <content>ykimg.alicdn.com</content>
+      <offset>2000</offset>
+    </ssl_server>
+  </type>
+
+  <!-- 规则4: image.9xsecndns.cn 优酷图片CDN — 7次, 证书 CN=*.youku.com (阿里签发, 2026-08-16 实测), 归属优酷 -->
+  <type value="4">
+    <priority>2</priority>
+    <min_plen>61</min_plen>
+    <max_plen>1460</max_plen>
+    <ssl_server>
+      <content>image.9xsecndns.cn</content>
+      <offset>2000</offset>
+    </ssl_server>
+  </type>
+
+  <!-- ═══ Tier 3: 共用平台 CDN priority 3 ═══ -->
+
+  <!-- 规则5: *.cibntv.net CIBN OTT视频流 — valipl.cp31.ott/vali-g1.cp31.ott (CIBN牌照方平台, 与乐视共用, priority 3) -->
+  <type value="5">
+    <priority>3</priority>
+    <min_plen>61</min_plen>
+    <max_plen>1460</max_plen>
+    <ssl_server>
+      <content>cibntv.net</content>
+      <offset>2000</offset>
+    </ssl_server>
+  </type>
+
+  <!-- ═══ 排除 (噪音) ═══ -->
+  <!-- ❌ doh-pure.onedns.net (59x) / ada.openbld.net (31x) / dns.alidns.com (30x) — 公共DNS/DoH -->
+  <!-- ❌ m.media-amazon.com (42x) — Amazon/系统 -->
+  <!-- ❌ api.deepseek.com (30x) / chat.deepseek.com / hif-* — 本机AI工具 -->
+  <!-- ❌ Apple: captive.apple.com/ocsp2.apple.com/bag.itunes.apple.com/gateway.icloud*.cn/configuration.*.apple.com — 系统 -->
+  <!-- ❌ calendar.google.com (14x) / www.google.com (10x) — Google -->
+  <!-- ❌ mobile.events.data.microsoft.com (12x) — MS遥测 -->
+  <!-- ❌ 腾讯系: otheve.beacon.qq.com/tpstelemetry.tencent.com/sj.qq.com/docs.qq.com/i.gtimg.cn — 遥测/文档 -->
+  <!-- ❌ 广告: yktd.m.cn.miaozhen.com/cm.cn.miaozhen.com/pd.ads.cn.miaozhen.com (秒针, 证书 CN=*.m.cn.miaozhen.com 第三方监测) / v2.reachmax.cn/m.reachmax.cn / cn3-bid.adsrvr.cn/match.adsrvr.cn/enduser.adsrvr.cn / cm.pos.baidu.com / qzs.gdtimg.com -->
+  <!-- ❌ www.anthropic.com/claude.ai/raw.githubusercontent.com/releases.obsidian.md — 本机工具 -->
+  </tcp>
+  <udp><!-- 未发现UDP特征 (pis-pcdn.youku.com SNI 出现但无实际 UDP P2P 流量观测) --></udp>
+</rule>

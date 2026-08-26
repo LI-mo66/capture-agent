@@ -1,0 +1,410 @@
+[
+  {
+    "host": "gm.mmstat.com",
+    "count": 100,
+    "bytes": 0,
+    "method": [
+      "GET",
+      "POST"
+    ],
+    "sample": "https://gm.mmstat.com/yt/youku.pcweb.control"
+  },
+  {
+    "host": "acs.youku.com",
+    "count": 93,
+    "bytes": 0,
+    "method": [
+      "GET",
+      "POST"
+    ],
+    "sample": "https://acs.youku.com/h5/mtop.ykrec.recommendservice.recommend/1.0/?jsv=2.6.1&appKey=24679788&t=1787649228327&sign=26d11"
+  },
+  {
+    "host": "m.ykimg.com",
+    "count": 73,
+    "bytes": 0,
+    "method": [
+      "GET"
+    ],
+    "sample": "https://m.ykimg.com/058400006A042AC4B4355713AE820536?x-oss-process=image/resize,w_352/interlace,1/quality,Q_70"
+  },
+  {
+    "host": "img.alicdn.com",
+    "count": 62,
+    "bytes": 0,
+    "method": [
+      "GET"
+    ],
+    "sample": "https://img.alicdn.com/imgextra/i4/O1CN01sm6Pik1QpxWLtcGPd_!!6000000002026-2-tps-180-180.png"
+  },
+  {
+    "host": "g.alicdn.com",
+    "count": 55,
+    "bytes": 0,
+    "method": [
+      "GET"
+    ],
+    "sample": "https://g.alicdn.com/youku-node/pc-pages-v2/4.1.822/v2/static/css/Page.chunk.css"
+  },
+  {
+    "host": "liangcang-material.alicdn.com",
+    "count": 50,
+    "bytes": 0,
+    "method": [
+      "GET"
+    ],
+    "sample": "https://liangcang-material.alicdn.com/prod/upload/9f8f637de209431cb25ce7e4a0e951bc.webp.jpg?x-oss-process=image/resize,w"
+  },
+  {
+    "host": "ykimg.alicdn.com",
+    "count": 41,
+    "bytes": 0,
+    "method": [
+      "GET"
+    ],
+    "sample": "https://ykimg.alicdn.com/develop/image/2025-05-09/3a748f0610739b60b50dd903dfd3571d.png"
+  },
+  {
+    "host": "yt1.mmstat.com",
+    "count": 37,
+    "bytes": 0,
+    "method": [
+      "GET"
+    ],
+    "sample": "https://yt1.mmstat.com/yt/vp.vtslog?pv_scm=20140719.apircmd.feed.show_ffefaad54c434973b4d6&scm=20140719.apircmd.feed.sho"
+  },
+  {
+    "host": "fourier.alibaba.com",
+    "count": 30,
+    "bytes": 0,
+    "method": [
+      "GET"
+    ],
+    "sample": "https://fourier.alibaba.com/ts?url=&token=gv_ZgUcoTPUwXryla_Y4UxxmhFT9lEy70Z9XisfD1dvi5VMcY16KfFO1iKWVdpLsfF0sun5RNt-Y6K"
+  },
+  {
+    "host": "cnpassport.youku.com",
+    "count": 26,
+    "bytes": 0,
+    "method": [
+      "GET",
+      "POST"
+    ],
+    "sample": "https://cnpassport.youku.com/newlogin/qrcode/generate.do?appEntrance=youku&appName=youku&fromSite=23&returnUrl=http://qr"
+  },
+  {
+    "host": "valipl.cp31.ott.cibntv.net",
+    "count": 25,
+    "bytes": 0,
+    "method": [
+      "GET"
+    ],
+    "sample": "https://valipl.cp31.ott.cibntv.net/69747D28EFC367191955957AB/03000900006A8903D48BB78000000067022C82-8C47-4C8F-8F56-8A15C"
+  },
+  {
+    "host": "image.9xsecndns.cn",
+    "count": 20,
+    "bytes": 0,
+    "method": [
+      "GET"
+    ],
+    "sample": "https://image.9xsecndns.cn/image/uicon/73fe0e3ab1f81df957ddd7514a4f5f8c3c832c1eb905f8.jpg"
+  },
+  {
+    "host": "gw.alicdn.com",
+    "count": 17,
+    "bytes": 0,
+    "method": [
+      "GET"
+    ],
+    "sample": "https://gw.alicdn.com/imgextra/i2/O1CN01G2pBlc1jH83k0Uw4y_!!6000000004522-2-tps-72-72.png"
+  },
+  {
+    "host": "yk-ssp.ad.youku.com",
+    "count": 17,
+    "bytes": 0,
+    "method": [
+      "GET"
+    ],
+    "sample": "https://yk-ssp.ad.youku.com/ui?vs=2.2.18&site=1&p=22134&bt=pc&adext=&aw=w&os=win&osv=10&browsemode=0&connection_type=2&d"
+  },
+  {
+    "host": "yt.mmstat.com",
+    "count": 16,
+    "bytes": 0,
+    "method": [
+      "GET"
+    ],
+    "sample": "https://yt.mmstat.com/yt/youkuplayer.fdl.previewdoview?version=9.0.21&platform=windows&browser=chrome&browser_version=15"
+  },
+  {
+    "host": "gatherer.m.qq.com",
+    "count": 14,
+    "bytes": 0,
+    "method": [
+      "POST"
+    ],
+    "sample": "https://gatherer.m.qq.com/event/report"
+  },
+  {
+    "host": "static.youku.com",
+    "count": 14,
+    "bytes": 0,
+    "method": [
+      "GET"
+    ],
+    "sample": "https://static.youku.com/user/avatar/1350/36.png?x-oss-process=image/resize,m_fill,limit_0,h_310,w_310"
+  },
+  {
+    "host": "player-gw-s.aliyuncs.com",
+    "count": 12,
+    "bytes": 0,
+    "method": [
+      "POST"
+    ],
+    "sample": "https://player-gw-s.aliyuncs.com/control1"
+  },
+  {
+    "host": "v.youku.com",
+    "count": 10,
+    "bytes": 0,
+    "method": [
+      "GET"
+    ],
+    "sample": "https://v.youku.com/video?s=ffefaad54c434973b4d6&scm=20140719.apircmd.feed.show_ffefaad54c434973b4d6&scg_id=22916606"
+  },
+  {
+    "host": "otheve.beacon.qq.com",
+    "count": 8,
+    "bytes": 0,
+    "method": [
+      "POST"
+    ],
+    "sample": "https://otheve.beacon.qq.com/analytics/v2_upload?appkey=JS05KY1G393HQI"
+  },
+  {
+    "host": "log.mmstat.com",
+    "count": 7,
+    "bytes": 0,
+    "method": [
+      "GET"
+    ],
+    "sample": "https://log.mmstat.com/eg.js?t=1787649228416"
+  },
+  {
+    "host": "at.alicdn.com",
+    "count": 5,
+    "bytes": 0,
+    "method": [
+      "GET"
+    ],
+    "sample": "https://at.alicdn.com/t/a/font_2339008_7zlauw91v1u.woff2?t=1777364957502"
+  },
+  {
+    "host": "un-acs.youku.com",
+    "count": 5,
+    "bytes": 0,
+    "method": [
+      "GET"
+    ],
+    "sample": "https://un-acs.youku.com/h5/mtop.youku.play.ups.appinfo.get/1.1/?jsv=2.6.1&appKey=24679788&t=1787649230419&sign=b1bd6d37"
+  },
+  {
+    "host": "pss-common.youku.com",
+    "count": 5,
+    "bytes": 0,
+    "method": [
+      "GET"
+    ],
+    "sample": "https://pss-common.youku.com/pclog?cid=h5vodp2p&logtype=h5_event&subtype=webrtcspt&asn=0&loc=11&ver=9.9.15.10270&browser"
+  },
+  {
+    "host": "acg.youku.com",
+    "count": 4,
+    "bytes": 0,
+    "method": [
+      "GET"
+    ],
+    "sample": "https://acg.youku.com/webfile/MXuTjhi2xwu3jeUHAwkqRPuGmtnVoRXY.jpg?x-oss-process=image/resize,w_2074/interlace,1/quality"
+  },
+  {
+    "host": "ykad-data.youku.com",
+    "count": 4,
+    "bytes": 0,
+    "method": [
+      "GET"
+    ],
+    "sample": "https://ykad-data.youku.com/dot/data.json?utdid=zUoUI9RycRcCAd3iE7x%2BNxxq&cna=zUoUI9RycRcCAd3iE7x%2BNxxq&s=713110&v=164"
+  },
+  {
+    "host": "hudong.alicdn.com",
+    "count": 3,
+    "bytes": 0,
+    "method": [
+      "GET"
+    ],
+    "sample": "https://hudong.alicdn.com/api/data/v2/455a820cb0c34cf593ccdcae6152e6ae.js"
+  },
+  {
+    "host": "browsertdidticket.m.qq.com",
+    "count": 3,
+    "bytes": 0,
+    "method": [
+      "POST"
+    ],
+    "sample": "https://browsertdidticket.m.qq.com/"
+  },
+  {
+    "host": "www.youku.com",
+    "count": 2,
+    "bytes": 0,
+    "method": [
+      "GET"
+    ],
+    "sample": "https://www.youku.com/ku/webtv"
+  },
+  {
+    "host": "qzs.gdtimg.com",
+    "count": 2,
+    "bytes": 0,
+    "method": [
+      "GET"
+    ],
+    "sample": "https://qzs.gdtimg.com/union/res/pc/ylh-pc-ad-sdk.v1.20.20.js"
+  },
+  {
+    "host": "pc.pay.youku.com",
+    "count": 2,
+    "bytes": 0,
+    "method": [
+      "GET"
+    ],
+    "sample": "https://pc.pay.youku.com/api/v?callback=callback"
+  },
+  {
+    "host": "beacon.cdn.qq.com",
+    "count": 2,
+    "bytes": 0,
+    "method": [
+      "GET"
+    ],
+    "sample": "https://beacon.cdn.qq.com/sdk/4.5.30/beacon_web.min.js"
+  },
+  {
+    "host": "game.weixin.qq.com",
+    "count": 2,
+    "bytes": 0,
+    "method": [
+      "GET"
+    ],
+    "sample": "https://game.weixin.qq.com/cgi-bin/minigame/static/pc-gamesdk/wxgamesdkframe.html"
+  },
+  {
+    "host": "oth.str.beacon.qq.com",
+    "count": 2,
+    "bytes": 0,
+    "method": [
+      "POST"
+    ],
+    "sample": "https://oth.str.beacon.qq.com/trpc.beacon.configserver.BeaconConfigService/QueryConfig"
+  },
+  {
+    "host": "sdk.e.qq.com",
+    "count": 2,
+    "bytes": 0,
+    "method": [
+      "POST"
+    ],
+    "sample": "https://sdk.e.qq.com/activate"
+  },
+  {
+    "host": "o.alicdn.com",
+    "count": 2,
+    "bytes": 0,
+    "method": [
+      "GET"
+    ],
+    "sample": "https://o.alicdn.com/baxia/baxia-entry-gray/index.js"
+  },
+  {
+    "host": "wwc.alicdn.com",
+    "count": 2,
+    "bytes": 0,
+    "method": [
+      "GET"
+    ],
+    "sample": "https://wwc.alicdn.com/avatar/getAvatar.do?userIdStrV2=ssHRmY0nulh-d3iBDPNGlWTT&width=160&height=160&type=sns"
+  },
+  {
+    "host": "pss-s.alicdn.com",
+    "count": 2,
+    "bytes": 0,
+    "method": [
+      "POST"
+    ],
+    "sample": "https://pss-s.alicdn.com/iku/log/acc"
+  },
+  {
+    "host": "flysec.m.qq.com",
+    "count": 1,
+    "bytes": 0,
+    "method": [
+      "POST"
+    ],
+    "sample": "https://flysec.m.qq.com/jprx/1941"
+  },
+  {
+    "host": "fourier.taobao.com",
+    "count": 1,
+    "bytes": 0,
+    "method": [
+      "GET"
+    ],
+    "sample": "https://fourier.taobao.com/rp?ext=51&data=jm_zUoUI9RycRcCAd3iE7x+Nxxq&random=1127228412153386&href=https%3A%2F%2Fwww.you"
+  },
+  {
+    "host": "tfs.alipayobjects.com",
+    "count": 1,
+    "bytes": 0,
+    "method": [
+      "GET"
+    ],
+    "sample": "https://tfs.alipayobjects.com/images/partner/images/partner/T1IVXXXb0bXXXXXXXX"
+  },
+  {
+    "host": "pis-pcdn.youku.com",
+    "count": 1,
+    "bytes": 0,
+    "method": [
+      "POST"
+    ],
+    "sample": "https://pis-pcdn.youku.com/f/pcdn/i.php?p=00&o=200000&s=1"
+  },
+  {
+    "host": "vali-g1.cp31.ott.cibntv.net",
+    "count": 1,
+    "bytes": 0,
+    "method": [
+      "GET"
+    ],
+    "sample": "https://vali-g1.cp31.ott.cibntv.net/youku/6910-3211080282355268147262681472616739/03000C01006A825F6B7DDA48DCD5E66708F076"
+  },
+  {
+    "host": "adx-open-service.youku.com",
+    "count": 1,
+    "bytes": 0,
+    "method": [
+      "GET"
+    ],
+    "sample": "https://adx-open-service.youku.com/adx/feedback?adAbInfo=10012_100035&adDuration=28&adEffect=22035&adExchangeType=RTB&ad"
+  },
+  {
+    "host": "missile.youku.com",
+    "count": 1,
+    "bytes": 0,
+    "method": [
+      "GET"
+    ],
+    "sample": "https://missile.youku.com/missile/feedback?p=a4jgvrHIRZrO6yFmvC469oCYaFjMsgzjYQfhvh3L72lHftlhfXtyFNNZYk1Zp02lKzfydtz3rVQ"
+  }
+]

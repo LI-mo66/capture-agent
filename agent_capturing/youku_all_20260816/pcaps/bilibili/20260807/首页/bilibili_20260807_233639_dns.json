@@ -1,0 +1,22 @@
+[
+  {
+    "ts": 1786117013.331047,
+    "domain": "apple.com",
+    "type": "1"
+  },
+  {
+    "ts": 1786117013.740736,
+    "domain": "apple.com",
+    "type": "28"
+  },
+  {
+    "ts": 1786117063.499592,
+    "domain": "doh-pure.onedns.net",
+    "type": "28"
+  },
+  {
+    "ts": 1786117063.500198,
+    "domain": "doh-pure.onedns.net",
+    "type": "28"
+  }
+]

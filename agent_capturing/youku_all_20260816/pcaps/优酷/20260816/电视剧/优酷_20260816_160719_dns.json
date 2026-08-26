@@ -1,0 +1,917 @@
+[
+  {
+    "ts": 1786867644.339165,
+    "domain": "otheve.beacon.qq.com",
+    "type": "65"
+  },
+  {
+    "ts": 1786867644.339209,
+    "domain": "otheve.beacon.qq.com",
+    "type": "28"
+  },
+  {
+    "ts": 1786867644.339237,
+    "domain": "otheve.beacon.qq.com",
+    "type": "1"
+  },
+  {
+    "ts": 1786867655.792414,
+    "domain": "v.youku.com",
+    "type": "65"
+  },
+  {
+    "ts": 1786867655.792459,
+    "domain": "v.youku.com",
+    "type": "28"
+  },
+  {
+    "ts": 1786867655.792491,
+    "domain": "v.youku.com",
+    "type": "1"
+  },
+  {
+    "ts": 1786867656.343852,
+    "domain": "g.alicdn.com",
+    "type": "65"
+  },
+  {
+    "ts": 1786867656.343948,
+    "domain": "g.alicdn.com",
+    "type": "28"
+  },
+  {
+    "ts": 1786867656.344029,
+    "domain": "g.alicdn.com",
+    "type": "1"
+  },
+  {
+    "ts": 1786867656.350473,
+    "domain": "ykimg.alicdn.com",
+    "type": "65"
+  },
+  {
+    "ts": 1786867656.350589,
+    "domain": "ykimg.alicdn.com",
+    "type": "28"
+  },
+  {
+    "ts": 1786867656.350657,
+    "domain": "ykimg.alicdn.com",
+    "type": "1"
+  },
+  {
+    "ts": 1786867656.655581,
+    "domain": "m.ykimg.com",
+    "type": "65"
+  },
+  {
+    "ts": 1786867656.655657,
+    "domain": "m.ykimg.com",
+    "type": "28"
+  },
+  {
+    "ts": 1786867656.655709,
+    "domain": "m.ykimg.com",
+    "type": "1"
+  },
+  {
+    "ts": 1786867656.695946,
+    "domain": "at.alicdn.com",
+    "type": "65"
+  },
+  {
+    "ts": 1786867656.695987,
+    "domain": "at.alicdn.com",
+    "type": "28"
+  },
+  {
+    "ts": 1786867656.696029,
+    "domain": "at.alicdn.com",
+    "type": "1"
+  },
+  {
+    "ts": 1786867657.216363,
+    "domain": "pss-common.youku.com",
+    "type": "65"
+  },
+  {
+    "ts": 1786867657.216397,
+    "domain": "pss-common.youku.com",
+    "type": "28"
+  },
+  {
+    "ts": 1786867657.216436,
+    "domain": "pss-common.youku.com",
+    "type": "1"
+  },
+  {
+    "ts": 1786867657.240655,
+    "domain": "yk-ssp.ad.youku.com",
+    "type": "65"
+  },
+  {
+    "ts": 1786867657.240694,
+    "domain": "yk-ssp.ad.youku.com",
+    "type": "28"
+  },
+  {
+    "ts": 1786867657.240724,
+    "domain": "yk-ssp.ad.youku.com",
+    "type": "1"
+  },
+  {
+    "ts": 1786867657.306807,
+    "domain": "gw.alicdn.com",
+    "type": "65"
+  },
+  {
+    "ts": 1786867657.306848,
+    "domain": "gw.alicdn.com",
+    "type": "28"
+  },
+  {
+    "ts": 1786867657.306881,
+    "domain": "gw.alicdn.com",
+    "type": "1"
+  },
+  {
+    "ts": 1786867657.335646,
+    "domain": "content-autofill.googleapis.com",
+    "type": "65"
+  },
+  {
+    "ts": 1786867657.335688,
+    "domain": "content-autofill.googleapis.com",
+    "type": "28"
+  },
+  {
+    "ts": 1786867657.335718,
+    "domain": "content-autofill.googleapis.com",
+    "type": "1"
+  },
+  {
+    "ts": 1786867657.417409,
+    "domain": "static.youku.com",
+    "type": "65"
+  },
+  {
+    "ts": 1786867657.417509,
+    "domain": "static.youku.com",
+    "type": "28"
+  },
+  {
+    "ts": 1786867657.41765,
+    "domain": "static.youku.com",
+    "type": "1"
+  },
+  {
+    "ts": 1786867657.418962,
+    "domain": "image.9xsecndns.cn",
+    "type": "65"
+  },
+  {
+    "ts": 1786867657.418997,
+    "domain": "image.9xsecndns.cn",
+    "type": "28"
+  },
+  {
+    "ts": 1786867657.419039,
+    "domain": "image.9xsecndns.cn",
+    "type": "1"
+  },
+  {
+    "ts": 1786867657.419236,
+    "domain": "tfs.alipayobjects.com",
+    "type": "65"
+  },
+  {
+    "ts": 1786867657.419534,
+    "domain": "tfs.alipayobjects.com",
+    "type": "28"
+  },
+  {
+    "ts": 1786867657.419585,
+    "domain": "tfs.alipayobjects.com",
+    "type": "1"
+  },
+  {
+    "ts": 1786867657.564671,
+    "domain": "acg.youku.com",
+    "type": "65"
+  },
+  {
+    "ts": 1786867657.564715,
+    "domain": "acg.youku.com",
+    "type": "28"
+  },
+  {
+    "ts": 1786867657.564746,
+    "domain": "acg.youku.com",
+    "type": "1"
+  },
+  {
+    "ts": 1786867657.653835,
+    "domain": "wwc.alicdn.com",
+    "type": "65"
+  },
+  {
+    "ts": 1786867657.65392,
+    "domain": "wwc.alicdn.com",
+    "type": "28"
+  },
+  {
+    "ts": 1786867657.65396,
+    "domain": "wwc.alicdn.com",
+    "type": "1"
+  },
+  {
+    "ts": 1786867658.138557,
+    "domain": "ykad-data.youku.com",
+    "type": "65"
+  },
+  {
+    "ts": 1786867658.138607,
+    "domain": "ykad-data.youku.com",
+    "type": "28"
+  },
+  {
+    "ts": 1786867658.138643,
+    "domain": "ykad-data.youku.com",
+    "type": "1"
+  },
+  {
+    "ts": 1786867658.175556,
+    "domain": "vali-g1.cp31.ott.cibntv.net",
+    "type": "65"
+  },
+  {
+    "ts": 1786867658.175598,
+    "domain": "vali-g1.cp31.ott.cibntv.net",
+    "type": "28"
+  },
+  {
+    "ts": 1786867658.175632,
+    "domain": "vali-g1.cp31.ott.cibntv.net",
+    "type": "1"
+  },
+  {
+    "ts": 1786867658.329956,
+    "domain": "pis-pcdn.youku.com",
+    "type": "65"
+  },
+  {
+    "ts": 1786867658.33,
+    "domain": "pis-pcdn.youku.com",
+    "type": "28"
+  },
+  {
+    "ts": 1786867658.330038,
+    "domain": "pis-pcdn.youku.com",
+    "type": "1"
+  },
+  {
+    "ts": 1786867658.587005,
+    "domain": "kacs-access.aliyuncs.com",
+    "type": "65"
+  },
+  {
+    "ts": 1786867658.587047,
+    "domain": "kacs-access.aliyuncs.com",
+    "type": "28"
+  },
+  {
+    "ts": 1786867658.587078,
+    "domain": "kacs-access.aliyuncs.com",
+    "type": "1"
+  },
+  {
+    "ts": 1786867658.880241,
+    "domain": "pd.ads.cn.miaozhen.com",
+    "type": "65"
+  },
+  {
+    "ts": 1786867658.880283,
+    "domain": "pd.ads.cn.miaozhen.com",
+    "type": "28"
+  },
+  {
+    "ts": 1786867658.880319,
+    "domain": "pd.ads.cn.miaozhen.com",
+    "type": "1"
+  },
+  {
+    "ts": 1786867658.880499,
+    "domain": "yktd.m.cn.miaozhen.com",
+    "type": "65"
+  },
+  {
+    "ts": 1786867658.880541,
+    "domain": "yktd.m.cn.miaozhen.com",
+    "type": "28"
+  },
+  {
+    "ts": 1786867658.880574,
+    "domain": "yktd.m.cn.miaozhen.com",
+    "type": "1"
+  },
+  {
+    "ts": 1786867658.880825,
+    "domain": "cad.youku.com",
+    "type": "65"
+  },
+  {
+    "ts": 1786867658.880859,
+    "domain": "cad.youku.com",
+    "type": "28"
+  },
+  {
+    "ts": 1786867658.880896,
+    "domain": "cad.youku.com",
+    "type": "1"
+  },
+  {
+    "ts": 1786867659.767374,
+    "domain": "player-gw-s.aliyuncs.com",
+    "type": "65"
+  },
+  {
+    "ts": 1786867659.767462,
+    "domain": "player-gw-s.aliyuncs.com",
+    "type": "28"
+  },
+  {
+    "ts": 1786867659.767528,
+    "domain": "player-gw-s.aliyuncs.com",
+    "type": "1"
+  },
+  {
+    "ts": 1786867660.296856,
+    "domain": "acs.youku.com",
+    "type": "65"
+  },
+  {
+    "ts": 1786867660.296957,
+    "domain": "acs.youku.com",
+    "type": "28"
+  },
+  {
+    "ts": 1786867660.296995,
+    "domain": "acs.youku.com",
+    "type": "1"
+  },
+  {
+    "ts": 1786867663.164484,
+    "domain": "gm.mmstat.com",
+    "type": "65"
+  },
+  {
+    "ts": 1786867663.164556,
+    "domain": "gm.mmstat.com",
+    "type": "28"
+  },
+  {
+    "ts": 1786867663.164618,
+    "domain": "gm.mmstat.com",
+    "type": "1"
+  },
+  {
+    "ts": 1786867663.507854,
+    "domain": "cnpassport.youku.com",
+    "type": "65"
+  },
+  {
+    "ts": 1786867663.50791,
+    "domain": "cnpassport.youku.com",
+    "type": "28"
+  },
+  {
+    "ts": 1786867663.507957,
+    "domain": "cnpassport.youku.com",
+    "type": "1"
+  },
+  {
+    "ts": 1786867663.765814,
+    "domain": "liangcang-material.alicdn.com",
+    "type": "65"
+  },
+  {
+    "ts": 1786867663.765967,
+    "domain": "liangcang-material.alicdn.com",
+    "type": "28"
+  },
+  {
+    "ts": 1786867663.76608,
+    "domain": "liangcang-material.alicdn.com",
+    "type": "1"
+  },
+  {
+    "ts": 1786867663.766279,
+    "domain": "img.alicdn.com",
+    "type": "65"
+  },
+  {
+    "ts": 1786867663.766319,
+    "domain": "img.alicdn.com",
+    "type": "28"
+  },
+  {
+    "ts": 1786867663.766354,
+    "domain": "img.alicdn.com",
+    "type": "1"
+  },
+  {
+    "ts": 1786867666.389241,
+    "domain": "adx-open-service.youku.com",
+    "type": "65"
+  },
+  {
+    "ts": 1786867666.389305,
+    "domain": "adx-open-service.youku.com",
+    "type": "28"
+  },
+  {
+    "ts": 1786867666.389365,
+    "domain": "adx-open-service.youku.com",
+    "type": "1"
+  },
+  {
+    "ts": 1786867666.389662,
+    "domain": "missile.youku.com",
+    "type": "65"
+  },
+  {
+    "ts": 1786867666.38971,
+    "domain": "missile.youku.com",
+    "type": "28"
+  },
+  {
+    "ts": 1786867666.389757,
+    "domain": "missile.youku.com",
+    "type": "1"
+  },
+  {
+    "ts": 1786867669.375654,
+    "domain": "valipl.cp31.ott.cibntv.net",
+    "type": "65"
+  },
+  {
+    "ts": 1786867669.375712,
+    "domain": "valipl.cp31.ott.cibntv.net",
+    "type": "28"
+  },
+  {
+    "ts": 1786867669.375762,
+    "domain": "valipl.cp31.ott.cibntv.net",
+    "type": "1"
+  },
+  {
+    "ts": 1786867688.63241,
+    "domain": "cn3-bid.adsrvr.cn",
+    "type": "65"
+  },
+  {
+    "ts": 1786867688.632644,
+    "domain": "cn3-bid.adsrvr.cn",
+    "type": "28"
+  },
+  {
+    "ts": 1786867688.632765,
+    "domain": "cn3-bid.adsrvr.cn",
+    "type": "1"
+  },
+  {
+    "ts": 1786867688.886983,
+    "domain": "cm.pos.baidu.com",
+    "type": "65"
+  },
+  {
+    "ts": 1786867688.887062,
+    "domain": "cm.pos.baidu.com",
+    "type": "28"
+  },
+  {
+    "ts": 1786867688.887139,
+    "domain": "cm.pos.baidu.com",
+    "type": "1"
+  },
+  {
+    "ts": 1786867689.122019,
+    "domain": "match.adsrvr.cn",
+    "type": "65"
+  },
+  {
+    "ts": 1786867689.122096,
+    "domain": "match.adsrvr.cn",
+    "type": "28"
+  },
+  {
+    "ts": 1786867689.12217,
+    "domain": "match.adsrvr.cn",
+    "type": "1"
+  },
+  {
+    "ts": 1786867689.164964,
+    "domain": "enduser.adsrvr.cn",
+    "type": "65"
+  },
+  {
+    "ts": 1786867689.165038,
+    "domain": "enduser.adsrvr.cn",
+    "type": "28"
+  },
+  {
+    "ts": 1786867689.165095,
+    "domain": "enduser.adsrvr.cn",
+    "type": "1"
+  },
+  {
+    "ts": 1786867691.022555,
+    "domain": "itunes.apple.com",
+    "type": "65"
+  },
+  {
+    "ts": 1786867691.02274,
+    "domain": "itunes.apple.com",
+    "type": "28"
+  },
+  {
+    "ts": 1786867691.022837,
+    "domain": "itunes.apple.com",
+    "type": "1"
+  },
+  {
+    "ts": 1786867691.10151,
+    "domain": "itunes.apple.com.w.cdngslb.com",
+    "type": "65"
+  },
+  {
+    "ts": 1786867691.101579,
+    "domain": "itunes.apple.com.w.cdngslb.com",
+    "type": "1"
+  },
+  {
+    "ts": 1786867691.107788,
+    "domain": "itunes.apple.com.w.cdngslb.com",
+    "type": "28"
+  },
+  {
+    "ts": 1786867691.289632,
+    "domain": "ocsp2.apple.com",
+    "type": "65"
+  },
+  {
+    "ts": 1786867691.289771,
+    "domain": "ocsp2.apple.com",
+    "type": "28"
+  },
+  {
+    "ts": 1786867691.289858,
+    "domain": "ocsp2.apple.com",
+    "type": "1"
+  },
+  {
+    "ts": 1786867691.39015,
+    "domain": "ocsp2.apple.com.w.cdngslb.com",
+    "type": "65"
+  },
+  {
+    "ts": 1786867691.390278,
+    "domain": "ocsp2.apple.com.w.cdngslb.com",
+    "type": "28"
+  },
+  {
+    "ts": 1786867691.390362,
+    "domain": "ocsp2.apple.com.w.cdngslb.com",
+    "type": "1"
+  },
+  {
+    "ts": 1786867700.11053,
+    "domain": "yt.mmstat.com",
+    "type": "65"
+  },
+  {
+    "ts": 1786867700.110586,
+    "domain": "yt.mmstat.com",
+    "type": "28"
+  },
+  {
+    "ts": 1786867700.110633,
+    "domain": "yt.mmstat.com",
+    "type": "1"
+  },
+  {
+    "ts": 1786867702.143546,
+    "domain": "un-acs.youku.com",
+    "type": "65"
+  },
+  {
+    "ts": 1786867702.143593,
+    "domain": "un-acs.youku.com",
+    "type": "28"
+  },
+  {
+    "ts": 1786867702.143641,
+    "domain": "un-acs.youku.com",
+    "type": "1"
+  },
+  {
+    "ts": 1786867702.499704,
+    "domain": "chat.deepseek.com",
+    "type": "65"
+  },
+  {
+    "ts": 1786867702.499952,
+    "domain": "chat.deepseek.com",
+    "type": "28"
+  },
+  {
+    "ts": 1786867702.500158,
+    "domain": "chat.deepseek.com",
+    "type": "1"
+  },
+  {
+    "ts": 1786867702.56478,
+    "domain": "c51d9f2918f941319b9c5c5f5add2106.vip1.huaweicloudwaf.com",
+    "type": "28"
+  },
+  {
+    "ts": 1786867702.564879,
+    "domain": "c51d9f2918f941319b9c5c5f5add2106.vip1.huaweicloudwaf.com",
+    "type": "65"
+  },
+  {
+    "ts": 1786867702.564961,
+    "domain": "c51d9f2918f941319b9c5c5f5add2106.vip1.huaweicloudwaf.com",
+    "type": "1"
+  },
+  {
+    "ts": 1786867718.388254,
+    "domain": "vali-g1.cp31.ott.cibntv.net",
+    "type": "65"
+  },
+  {
+    "ts": 1786867718.388304,
+    "domain": "vali-g1.cp31.ott.cibntv.net",
+    "type": "28"
+  },
+  {
+    "ts": 1786867718.38835,
+    "domain": "vali-g1.cp31.ott.cibntv.net",
+    "type": "1"
+  },
+  {
+    "ts": 1786867719.327936,
+    "domain": "pss-s.alicdn.com",
+    "type": "65"
+  },
+  {
+    "ts": 1786867719.328004,
+    "domain": "pss-s.alicdn.com",
+    "type": "28"
+  },
+  {
+    "ts": 1786867719.328058,
+    "domain": "pss-s.alicdn.com",
+    "type": "1"
+  },
+  {
+    "ts": 1786867723.718629,
+    "domain": "cnpassport.youku.com",
+    "type": "65"
+  },
+  {
+    "ts": 1786867723.718792,
+    "domain": "cnpassport.youku.com",
+    "type": "28"
+  },
+  {
+    "ts": 1786867723.718963,
+    "domain": "cnpassport.youku.com",
+    "type": "1"
+  },
+  {
+    "ts": 1786867723.872971,
+    "domain": "cnpassport.youku.com",
+    "type": "28"
+  },
+  {
+    "ts": 1786867730.327146,
+    "domain": "player-gw-s.aliyuncs.com",
+    "type": "65"
+  },
+  {
+    "ts": 1786867730.327245,
+    "domain": "player-gw-s.aliyuncs.com",
+    "type": "28"
+  },
+  {
+    "ts": 1786867730.327304,
+    "domain": "player-gw-s.aliyuncs.com",
+    "type": "1"
+  },
+  {
+    "ts": 1786867733.28448,
+    "domain": "valipl.cp31.ott.cibntv.net",
+    "type": "65"
+  },
+  {
+    "ts": 1786867733.284564,
+    "domain": "valipl.cp31.ott.cibntv.net",
+    "type": "28"
+  },
+  {
+    "ts": 1786867733.284639,
+    "domain": "valipl.cp31.ott.cibntv.net",
+    "type": "1"
+  },
+  {
+    "ts": 1786867735.9219,
+    "domain": "content-autofill.googleapis.com",
+    "type": "65"
+  },
+  {
+    "ts": 1786867735.922074,
+    "domain": "content-autofill.googleapis.com",
+    "type": "28"
+  },
+  {
+    "ts": 1786867735.922141,
+    "domain": "content-autofill.googleapis.com",
+    "type": "1"
+  },
+  {
+    "ts": 1786867750.671398,
+    "domain": "gm.mmstat.com",
+    "type": "65"
+  },
+  {
+    "ts": 1786867750.671507,
+    "domain": "gm.mmstat.com",
+    "type": "28"
+  },
+  {
+    "ts": 1786867750.671558,
+    "domain": "gm.mmstat.com",
+    "type": "1"
+  },
+  {
+    "ts": 1786867750.675648,
+    "domain": "adx-open-service.youku.com",
+    "type": "65"
+  },
+  {
+    "ts": 1786867750.675723,
+    "domain": "adx-open-service.youku.com",
+    "type": "28"
+  },
+  {
+    "ts": 1786867750.675781,
+    "domain": "adx-open-service.youku.com",
+    "type": "1"
+  },
+  {
+    "ts": 1786867750.676444,
+    "domain": "missile.youku.com",
+    "type": "65"
+  },
+  {
+    "ts": 1786867750.676485,
+    "domain": "missile.youku.com",
+    "type": "28"
+  },
+  {
+    "ts": 1786867750.676528,
+    "domain": "missile.youku.com",
+    "type": "1"
+  },
+  {
+    "ts": 1786867752.123552,
+    "domain": "cad.youku.com",
+    "type": "65"
+  },
+  {
+    "ts": 1786867752.12374,
+    "domain": "cad.youku.com",
+    "type": "28"
+  },
+  {
+    "ts": 1786867752.12389,
+    "domain": "cad.youku.com",
+    "type": "1"
+  },
+  {
+    "ts": 1786867752.12477,
+    "domain": "yk-ssp.ad.youku.com",
+    "type": "65"
+  },
+  {
+    "ts": 1786867752.12489,
+    "domain": "yk-ssp.ad.youku.com",
+    "type": "28"
+  },
+  {
+    "ts": 1786867752.124975,
+    "domain": "yk-ssp.ad.youku.com",
+    "type": "1"
+  },
+  {
+    "ts": 1786867754.616676,
+    "domain": "dns.weixin.qq.com.cn",
+    "type": "1"
+  },
+  {
+    "ts": 1786867754.618006,
+    "domain": "dns.weixin.qq.com.cn",
+    "type": "28"
+  },
+  {
+    "ts": 1786867766.999026,
+    "domain": "yt.mmstat.com",
+    "type": "65"
+  },
+  {
+    "ts": 1786867766.999132,
+    "domain": "yt.mmstat.com",
+    "type": "28"
+  },
+  {
+    "ts": 1786867766.999173,
+    "domain": "yt.mmstat.com",
+    "type": "1"
+  },
+  {
+    "ts": 1786867767.003765,
+    "domain": "acs.youku.com",
+    "type": "65"
+  },
+  {
+    "ts": 1786867767.003826,
+    "domain": "acs.youku.com",
+    "type": "28"
+  },
+  {
+    "ts": 1786867767.003884,
+    "domain": "acs.youku.com",
+    "type": "1"
+  },
+  {
+    "ts": 1786867771.792667,
+    "domain": "yt1.mmstat.com",
+    "type": "65"
+  },
+  {
+    "ts": 1786867771.792748,
+    "domain": "yt1.mmstat.com",
+    "type": "28"
+  },
+  {
+    "ts": 1786867771.792809,
+    "domain": "yt1.mmstat.com",
+    "type": "1"
+  },
+  {
+    "ts": 1786867780.326314,
+    "domain": "pss-s.alicdn.com",
+    "type": "65"
+  },
+  {
+    "ts": 1786867780.326561,
+    "domain": "pss-s.alicdn.com",
+    "type": "28"
+  },
+  {
+    "ts": 1786867780.326665,
+    "domain": "pss-s.alicdn.com",
+    "type": "1"
+  },
+  {
+    "ts": 1786867785.663689,
+    "domain": "cnpassport.youku.com",
+    "type": "65"
+  },
+  {
+    "ts": 1786867785.663747,
+    "domain": "cnpassport.youku.com",
+    "type": "28"
+  },
+  {
+    "ts": 1786867785.663798,
+    "domain": "cnpassport.youku.com",
+    "type": "1"
+  },
+  {
+    "ts": 1786867786.560977,
+    "domain": "un-acs.youku.com",
+    "type": "65"
+  },
+  {
+    "ts": 1786867786.561026,
+    "domain": "un-acs.youku.com",
+    "type": "28"
+  },
+  {
+    "ts": 1786867786.561067,
+    "domain": "un-acs.youku.com",
+    "type": "1"
+  }
+]

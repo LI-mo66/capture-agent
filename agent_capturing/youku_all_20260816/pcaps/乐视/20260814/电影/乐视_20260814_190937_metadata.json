@@ -1,0 +1,63 @@
+{
+  "app_name": "乐视",
+  "interface": "en0",
+  "interface_ip": "10.30.96.6",
+  "start_time": "2026-08-14T19:09:37.010534",
+  "max_size_per_file_mb": 100,
+  "max_file_count": 10,
+  "duration_limit_seconds": null,
+  "capture_filter": null,
+  "tshark_command": "/Applications/Wireshark.app/Contents/MacOS/tshark -i en0 -b filesize:100000 -b files:10 -w /Users/licktonli/Codes/agent_capturing/pcaps/乐视/20260814/电影/乐视_20260814_190937.pcap -n -q",
+  "output_dir": "/Users/licktonli/Codes/agent_capturing/pcaps/乐视/20260814/电影",
+  "file_prefix": "乐视_20260814_190937",
+  "files": [
+    {
+      "name": "乐视_20260814_190937_00001_20260814190937.pcap",
+      "path": "/Users/licktonli/Codes/agent_capturing/pcaps/乐视/20260814/电影/乐视_20260814_190937_00001_20260814190937.pcap",
+      "size_bytes": 100000788,
+      "size_human": "95.4 MB",
+      "mtime": "2026-08-14T19:14:59.593712"
+    },
+    {
+      "name": "乐视_20260814_190937_00002_20260814191459.pcap",
+      "path": "/Users/licktonli/Codes/agent_capturing/pcaps/乐视/20260814/电影/乐视_20260814_190937_00002_20260814191459.pcap",
+      "size_bytes": 4921180,
+      "size_human": "4.7 MB",
+      "mtime": "2026-08-14T19:15:15.416004"
+    },
+    {
+      "name": "dns_queries.pcap",
+      "path": "/Users/licktonli/Codes/agent_capturing/pcaps/乐视/20260814/电影/dns_queries.pcap",
+      "size_bytes": 41372,
+      "size_human": "40.4 KB",
+      "mtime": "2026-08-14T19:15:15.531277"
+    }
+  ],
+  "total_bytes": 104963340,
+  "exit_status": "completed",
+  "error_message": null,
+  "elapsed_seconds": 338.5,
+  "process_snapshots_count": 112,
+  "processes_seen": [
+    "ControlCe",
+    "Google",
+    "Python",
+    "QQ",
+    "QQEXDOC",
+    "QQ\\x20Hel",
+    "SunloginC",
+    "WeChat",
+    "WeChatApp",
+    "adb",
+    "clash-ver",
+    "helpd",
+    "identitys",
+    "python3.1",
+    "rapportd",
+    "replicato",
+    "sharingd",
+    "zotero"
+  ],
+  "dns_queries_count": 135,
+  "dns_pcap": "/Users/licktonli/Codes/agent_capturing/pcaps/乐视/20260814/电影/dns_queries.pcap"
+}

@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<bilibili>
+    <!-- 
+    推理依据：
+    1. 主要特征：le3-api.game.bilibili.com 是bilibili游戏API专属域名，出现6次DNS查询，且解析到多个IP（61.147.236.101等），是强特征。
+    2. 次要特征：stun.chat.bilibili.com 和 stun6.chat.bilibili.com 是bilibili聊天STUN服务，出现4次，但STUN协议可能被其他应用共用，优先级稍低。
+    3. i1.hdslb.com 是bilibili CDN域名（hdslb为bilibili专属），出现1次，但较短，需加noletter约束。
+    4. 其他域名（api.apple-cloudkit.com, tether.edge.apple, 239.255.255.250:1900）与bilibili无关，忽略。
+    5. HTTP Host 239.255.255.250:1900 是SSDP协议，非bilibili特征，忽略。
+    -->
+
+    <!-- 规则1：le3-api.game.bilibili.com 是bilibili游戏API专属域名，出现6次DNS，解析到多个IP，强特征，优先级1 -->
+    <type value="1">
+        <priority>1</priority>
+        <min_plen>61</min_plen>
+        <max_plen>1460</max_plen>
+        <ssl_server>
+            <content>le3-api.game.bilibili.com</content>
+            <offset>2000</offset>
+        </ssl_server>
+    </type>
+
+    <!-- 规则2：stun.chat.bilibili.com 是bilibili聊天STUN服务，出现4次，但STUN可能被其他应用共用，优先级2 -->
+    <type value="2">
+        <priority>2</priority>
+        <min_plen>61</min_plen>
+        <max_plen>1460</max_plen>
+        <ssl_server>
+            <content>stun.chat.bilibili.com</content>
+            <offset>2000</offset>
+        </ssl_server>
+    </type>
+
+    <!-- 规则3：stun6.chat.bilibili.com 是bilibili聊天STUN IPv6服务，出现4次，优先级2 -->
+    <type value="3">
+        <priority>2</priority>
+        <min_plen>61</min_plen>
+        <max_plen>1460</max_plen>
+        <ssl_server>
+            <content>stun6.chat.bilibili.com</content>
+            <offset>2000</offset>
+        </ssl_server>
+    </type>
+
+    <!-- 规则4：i1.hdslb.com 是bilibili CDN域名（hdslb为bilibili专属），出现1次，但域名较短（i1.hdslb.com共13字节），加noletter约束防止误匹配，优先级3 -->
+    <type value="4">
+        <priority>3</priority>
+        <min_plen>61</min_plen>
+        <max_plen>1460</max_plen>
+        <ssl_server>
+            <content>i1.hdslb.com</content>
+            <offset>2000</offset>
+            <noletter>both</noletter>
+        </ssl_server>
+    </type>
+
+    <!-- 规则5：合并子域规则，匹配所有 *.bilibili.com 域名（如 le3-api.game.bilibili.com, stun.chat.bilibili.com, stun6.chat.bilibili.com, i1.hdslb.com 等），作为兜底规则，优先级5 -->
+    <type value="5">
+        <priority>5</priority>
+        <min_plen>61</min_plen>
+        <max_plen>1460</max_plen>
+        <ssl_server>
+            <content>bilibili.com</content>
+            <offset>2000</offset>
+            <noletter>both</noletter>
+        </ssl_server>
+    </type>
+
+    <!-- 规则6：合并子域规则，匹配所有 *.hdslb.com 域名（bilibili CDN专属），作为兜底规则，优先级5 -->
+    <type value="6">
+        <priority>5</priority>
+        <min_plen>61</min_plen>
+        <max_plen>1460</max_plen>
+        <ssl_server>
+            <content>hdslb.com</content>
+            <offset>2000</offset>
+            <noletter>both</noletter>
+        </ssl_server>
+    </type>
+</bilibili>

@@ -1,0 +1,62 @@
+{
+  "app_name": "优酷",
+  "interface": "en0",
+  "interface_ip": "10.30.96.6",
+  "start_time": "2026-08-16T16:21:50.112834",
+  "max_size_per_file_mb": 100,
+  "max_file_count": 10,
+  "duration_limit_seconds": null,
+  "capture_filter": null,
+  "tshark_command": "/Applications/Wireshark.app/Contents/MacOS/tshark -i en0 -b filesize:100000 -b files:10 -w /Users/licktonli/Codes/agent_capturing/pcaps/优酷/20260816/短剧/优酷_20260816_162150.pcap -n -q",
+  "output_dir": "/Users/licktonli/Codes/agent_capturing/pcaps/优酷/20260816/短剧",
+  "file_prefix": "优酷_20260816_162150",
+  "files": [
+    {
+      "name": "优酷_20260816_162150_00001_20260816162150.pcap",
+      "path": "/Users/licktonli/Codes/agent_capturing/pcaps/优酷/20260816/短剧/优酷_20260816_162150_00001_20260816162150.pcap",
+      "size_bytes": 100000700,
+      "size_human": "95.4 MB",
+      "mtime": "2026-08-16T16:33:35.320559"
+    },
+    {
+      "name": "优酷_20260816_162150_00002_20260816163335.pcap",
+      "path": "/Users/licktonli/Codes/agent_capturing/pcaps/优酷/20260816/短剧/优酷_20260816_162150_00002_20260816163335.pcap",
+      "size_bytes": 5004880,
+      "size_human": "4.8 MB",
+      "mtime": "2026-08-16T16:34:25.280092"
+    },
+    {
+      "name": "dns_queries.pcap",
+      "path": "/Users/licktonli/Codes/agent_capturing/pcaps/优酷/20260816/短剧/dns_queries.pcap",
+      "size_bytes": 156328,
+      "size_human": "152.7 KB",
+      "mtime": "2026-08-16T16:34:25.489918"
+    }
+  ],
+  "total_bytes": 105161908,
+  "exit_status": "completed",
+  "error_message": null,
+  "elapsed_seconds": 755.4,
+  "process_snapshots_count": 250,
+  "processes_seen": [
+    "Code\\x20H",
+    "ControlCe",
+    "Google",
+    "Python",
+    "QQ",
+    "QQEXDOC",
+    "QQ\\x20Hel",
+    "SunloginC",
+    "WeChat",
+    "WeChatApp",
+    "adb",
+    "clash-ver",
+    "identitys",
+    "python3.1",
+    "rapportd",
+    "sharingd",
+    "zotero"
+  ],
+  "dns_queries_count": 535,
+  "dns_pcap": "/Users/licktonli/Codes/agent_capturing/pcaps/优酷/20260816/短剧/dns_queries.pcap"
+}

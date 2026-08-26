@@ -1,0 +1,259 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<tencent_video>
+    <!-- 
+    推理依据：腾讯视频的核心业务域名包括video.qq.com及其子域（如persist-conn.video.qq.com、h5vv6.video.qq.com、finder.video.qq.com、pl.video.qq.com、union.video.qq.com、vip.video.qq.com等），这些域名是腾讯视频专属的，出现次数较多且具有强区分度。合并为video.qq.com可以覆盖所有子域，避免重复规则。设置priority 1，因为这是最直接的应用标识。
+    -->
+    <type value="1">
+        <priority>1</priority>
+        <min_plen>61</min_plen>
+        <max_plen>1460</max_plen>
+        <ssl_server>
+            <content>video.qq.com</content>
+            <offset>2000</offset>
+        </ssl_server>
+    </type>
+
+    <!-- 
+    推理依据：mmecoa.qpic.cn是腾讯视频的图片CDN域名，出现50次，频率最高，是腾讯视频的强特征。虽然qpic.cn可能被其他腾讯服务使用，但mmecoa子域是视频相关的。设置priority 1，因为高频率和专有性。
+    -->
+    <type value="2">
+        <priority>1</priority>
+        <min_plen>61</min_plen>
+        <max_plen>1460</max_plen>
+        <ssl_server>
+            <content>mmecoa.qpic.cn</content>
+            <offset>2000</offset>
+        </ssl_server>
+    </type>
+
+    <!-- 
+    推理依据：puui.qpic.cn是腾讯视频的媒体资源域名，出现2次。qpic.cn是腾讯CDN，但puui子域专用于视频。设置priority 2，因为频率较低但专有。
+    -->
+    <type value="3">
+        <priority>2</priority>
+        <min_plen>61</min_plen>
+        <max_plen>1460</max_plen>
+        <ssl_server>
+            <content>puui.qpic.cn</content>
+            <offset>2000</offset>
+        </ssl_server>
+    </type>
+
+    <!-- 
+    推理依据：gtimg.cn是腾讯通用CDN，但子域如gxh.material.qq.com、ltshwy.gtimg.com、vfiles.gtimg.cn、iv6.gtimg.cn、showv6.gtimg.cn、tvpic.gtimg.cn等与视频相关。合并为gtimg.cn可能误匹配，但结合video.qq.com的关联性，设置priority 3作为辅助特征。注意：gxh.material.qq.com是material子域，但属于qq.com，可单独处理。
+    -->
+    <type value="4">
+        <priority>3</priority>
+        <min_plen>61</min_plen>
+        <max_plen>1460</max_plen>
+        <ssl_server>
+            <content>gtimg.cn</content>
+            <offset>2000</offset>
+        </ssl_server>
+    </type>
+
+    <!-- 
+    推理依据：gxh.material.qq.com是腾讯视频的素材域名，出现7次，专有性强。设置priority 2。
+    -->
+    <type value="5">
+        <priority>2</priority>
+        <min_plen>61</min_plen>
+        <max_plen>1460</max_plen>
+        <ssl_server>
+            <content>gxh.material.qq.com</content>
+            <offset>2000</offset>
+        </ssl_server>
+    </type>
+
+    <!-- 
+    推理依据：video-caps.puui.qpic.cn是视频能力域名，出现3次，专有性强。设置priority 2。
+    -->
+    <type value="6">
+        <priority>2</priority>
+        <min_plen>61</min_plen>
+        <max_plen>1460</max_plen>
+        <ssl_server>
+            <content>video-caps.puui.qpic.cn</content>
+            <offset>2000</offset>
+        </ssl_server>
+    </type>
+
+    <!-- 
+    推理依据：config.ab.qq.com是腾讯视频的配置域名，出现2次，专有性强。设置priority 2。
+    -->
+    <type value="7">
+        <priority>2</priority>
+        <min_plen>61</min_plen>
+        <max_plen>1460</max_plen>
+        <ssl_server>
+            <content>config.ab.qq.com</content>
+            <offset>2000</offset>
+        </ssl_server>
+    </type>
+
+    <!-- 
+    推理依据：defaultts.tc.qq.com是腾讯视频的默认时间戳域名，出现2次，专有性强。设置priority 2。
+    -->
+    <type value="8">
+        <priority>2</priority>
+        <min_plen>61</min_plen>
+        <max_plen>1460</max_plen>
+        <ssl_server>
+            <content>defaultts.tc.qq.com</content>
+            <offset>2000</offset>
+        </ssl_server>
+    </type>
+
+    <!-- 
+    推理依据：finder.video.qq.com是腾讯视频的发现服务域名，出现2次，专有性强。设置priority 2。
+    -->
+    <type value="9">
+        <priority>2</priority>
+        <min_plen>61</min_plen>
+        <max_plen>1460</max_plen>
+        <ssl_server>
+            <content>finder.video.qq.com</content>
+            <offset>2000</offset>
+        </ssl_server>
+    </type>
+
+    <!-- 
+    推理依据：media-img.puui.qpic.cn是腾讯视频的媒体图片域名，出现2次，专有性强。设置priority 2。
+    -->
+    <type value="10">
+        <priority>2</priority>
+        <min_plen>61</min_plen>
+        <max_plen>1460</max_plen>
+        <ssl_server>
+            <content>media-img.puui.qpic.cn</content>
+            <offset>2000</offset>
+        </ssl_server>
+    </type>
+
+    <!-- 
+    推理依据：pl.video.qq.com是腾讯视频的播放列表域名，出现1次，但专有性强。设置priority 2。
+    -->
+    <type value="11">
+        <priority>2</priority>
+        <min_plen>61</min_plen>
+        <max_plen>1460</max_plen>
+        <ssl_server>
+            <content>pl.video.qq.com</content>
+            <offset>2000</offset>
+        </ssl_server>
+    </type>
+
+    <!-- 
+    推理依据：union.video.qq.com是腾讯视频的联合服务域名，出现1次，专有性强。设置priority 2。
+    -->
+    <type value="12">
+        <priority>2</priority>
+        <min_plen>61</min_plen>
+        <max_plen>1460</max_plen>
+        <ssl_server>
+            <content>union.video.qq.com</content>
+            <offset>2000</offset>
+        </ssl_server>
+    </type>
+
+    <!-- 
+    推理依据：vip.video.qq.com是腾讯视频的VIP域名，出现1次，专有性强。设置priority 2。
+    -->
+    <type value="13">
+        <priority>2</priority>
+        <min_plen>61</min_plen>
+        <max_plen>1460</max_plen>
+        <ssl_server>
+            <content>vip.video.qq.com</content>
+            <offset>2000</offset>
+        </ssl_server>
+    </type>
+
+    <!-- 
+    推理依据：community.image.video.qpic.cn是腾讯视频社区图片域名，出现1次，专有性强。设置priority 2。
+    -->
+    <type value="14">
+        <priority>2</priority>
+        <min_plen>61</min_plen>
+        <max_plen>1460</max_plen>
+        <ssl_server>
+            <content>community.image.video.qpic.cn</content>
+            <offset>2000</offset>
+        </ssl_server>
+    </type>
+
+    <!-- 
+    推理依据：vc.qpic.cn是腾讯视频的VC域名，出现1次，专有性强。设置priority 2。
+    -->
+    <type value="15">
+        <priority>2</priority>
+        <min_plen>61</min_plen>
+        <max_plen>1460</max_plen>
+        <ssl_server>
+            <content>vc.qpic.cn</content>
+            <offset>2000</offset>
+        </ssl_server>
+    </type>
+
+    <!-- 
+    推理依据：mark.l.qq.com是腾讯视频的标记域名，出现1次，专有性强。设置priority 2。
+    -->
+    <type value="16">
+        <priority>2</priority>
+        <min_plen>61</min_plen>
+        <max_plen>1460</max_plen>
+        <ssl_server>
+            <content>mark.l.qq.com</content>
+            <offset>2000</offset>
+        </ssl_server>
+    </type>
+
+    <!-- 
+    推理依据：webrtcice.video.qq.com在DNS中出现，是腾讯视频的WebRTC ICE域名，专有性强。设置priority 2。
+    -->
+    <type value="17">
+        <priority>2</priority>
+        <min_plen>61</min_plen>
+        <max_plen>1460</max_plen>
+        <ssl_server>
+            <content>webrtcice.video.qq.com</content>
+            <offset>2000</offset>
+        </ssl_server>
+    </type>
+
+    <!-- 
+    推理依据：HTTP Host中szextshort.weixin.qq.com出现105次，但这是微信的扩展短域名，与腾讯视频无关，不应包含。其他Host如qh.qlogo.cn、mmbiz.qpic.cn是腾讯通用服务，不专属于视频。因此不添加HTTP Host规则，避免误匹配。
+    -->
+
+    <!-- 
+    推理依据：HTTP User-Agent中MicroMessenger Client出现110次，这是微信客户端标识，不是腾讯视频专属。腾讯视频可能通过微信内嵌浏览器访问，但UA不是唯一特征。不添加UA规则。
+    -->
+
+    <!-- 
+    推理依据：DNS查询中ins-8y4ghcjp.ias.tencent-cloud.net是腾讯云内部服务，与视频无关。showv6.gtimg.cn、iv6.gtimg.cn、mmecoa.qpic.cn等已在SSL规则中覆盖。dns.alidns.com是公共DNS，不相关。因此不添加DNS规则。
+    -->
+
+    <!-- 
+    推理依据：对于短域名（<=8字节），如vc.qpic.cn（长度8），需要加noletter约束防止误匹配。但vc.qpic.cn已经足够长且专有，暂不加。其他短域名如qq.com（长度6）但已合并到video.qq.com规则中。
+    -->
+
+    <!-- 
+    推理依据：腾讯系共用域名如wx.qlogo.cn、res.wx.qq.com、mp.weixin.qq.com、channels.weixin.qq.com、badjs.weixinbridge.com等，与腾讯视频无关，不包含。
+    -->
+
+    <!-- 
+    推理依据：通用上报域名如otheve.beacon.qq.com、galileotelemetry.tencent.com、api.dcl.qq.com、ios.rqd.qq.com等，是腾讯通用遥测，不专属于视频，不包含。
+    -->
+
+    <!-- 
+    推理依据：完全无关域名如dns.alidns.com、api.apple-cloudkit.fe2.apple-dns.net、time-ios.g.aaplimg.com等，不包含。
+    -->
+
+    <!-- 
+    推理依据：组合规则：对于弱特征如gtimg.cn（通用CDN），可以与其他规则组合，但这里已用priority 3单独处理。不需要额外组合。
+    -->
+
+    <!-- 
+    推理依据：对于出现次数少但专有的域名（如pl.video.qq.com等），设置priority 2，因为虽然频率低但区分度高。
+    -->
+</tencent_video>

@@ -1,0 +1,69 @@
+{
+  "app_name": "腾讯视频",
+  "interface": "en0",
+  "interface_ip": "10.30.96.6",
+  "start_time": "2026-08-08T17:17:16.532952",
+  "max_size_per_file_mb": 100,
+  "max_file_count": 10,
+  "duration_limit_seconds": null,
+  "capture_filter": null,
+  "tshark_command": "/Applications/Wireshark.app/Contents/MacOS/tshark -i en0 -b filesize:100000 -b files:10 -w /Users/licktonli/Codes/agent_capturing/pcaps/腾讯视频/20260808/体育/腾讯视频_20260808_171716.pcap -n -q",
+  "output_dir": "/Users/licktonli/Codes/agent_capturing/pcaps/腾讯视频/20260808/体育",
+  "file_prefix": "腾讯视频_20260808_171716",
+  "files": [
+    {
+      "name": "腾讯视频_20260808_171716_00001_20260808171717.pcap",
+      "path": "/Users/licktonli/Codes/agent_capturing/pcaps/腾讯视频/20260808/体育/腾讯视频_20260808_171716_00001_20260808171717.pcap",
+      "size_bytes": 100001144,
+      "size_human": "95.4 MB",
+      "mtime": "2026-08-08T17:21:04.301783"
+    },
+    {
+      "name": "腾讯视频_20260808_171716_00002_20260808172104.pcap",
+      "path": "/Users/licktonli/Codes/agent_capturing/pcaps/腾讯视频/20260808/体育/腾讯视频_20260808_171716_00002_20260808172104.pcap",
+      "size_bytes": 57990588,
+      "size_human": "55.3 MB",
+      "mtime": "2026-08-08T17:23:29.725172"
+    },
+    {
+      "name": "dns_queries.pcap",
+      "path": "/Users/licktonli/Codes/agent_capturing/pcaps/腾讯视频/20260808/体育/dns_queries.pcap",
+      "size_bytes": 21660,
+      "size_human": "21.2 KB",
+      "mtime": "2026-08-08T17:23:29.902200"
+    }
+  ],
+  "total_bytes": 158013392,
+  "exit_status": "unknown",
+  "error_message": null,
+  "elapsed_seconds": 373.4,
+  "process_snapshots_count": 123,
+  "processes_seen": [
+    "CloudTele",
+    "ControlCe",
+    "Lark\\x20H",
+    "OBS",
+    "QQ",
+    "QQEXDOC",
+    "QQ\\x20Hel",
+    "StocksWid",
+    "SunloginC",
+    "Universal",
+    "Wallpaper",
+    "WeChat",
+    "WeChatApp",
+    "amsengage",
+    "clash-ver",
+    "cloudd",
+    "com.apple",
+    "identitys",
+    "nsurlsess",
+    "python3.1",
+    "rapportd",
+    "replicato",
+    "sharingd",
+    "trustd"
+  ],
+  "dns_queries_count": 70,
+  "dns_pcap": "/Users/licktonli/Codes/agent_capturing/pcaps/腾讯视频/20260808/体育/dns_queries.pcap"
+}

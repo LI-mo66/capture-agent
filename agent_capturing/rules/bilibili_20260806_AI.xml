@@ -1,0 +1,114 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<bilibili>
+<version>260808</version>
+<id>3506</id>
+<tcp>
+  <!-- 数据: 5频道(国创/热门/首页/直播/动画), 862MB, 834K报文, 76个SNI (2026-08-08) -->
+  <!-- 覆盖: 新数据 F1=100%, 旧数据(20260807)回归 F1=99.4% -->
+  <!-- B站专属: 8条规则, 噪音: DoH/DeepSeek/PostHog/网宿/Apple/飞书/腾讯遥测 -->
+
+  <!-- ═══ Tier 1: 专属域名 priority 1 ═══ -->
+
+  <!-- 规则1: *.bilibili.com 主站 — 覆盖 www/data/api/passport/message/api.vc/live 等12+子域 -->
+  <type value="1">
+    <priority>1</priority>
+    <min_plen>61</min_plen>
+    <max_plen>1460</max_plen>
+    <ssl_server>
+      <content>bilibili.com</content>
+      <offset>2000</offset>
+    </ssl_server>
+  </type>
+
+  <!-- 规则2: *.hdslb.com CDN — 静态资源, i0/i1/i2/static/s1/activity, 7字节加noletter -->
+  <type value="2">
+    <priority>1</priority>
+    <min_plen>61</min_plen>
+    <max_plen>1460</max_plen>
+    <ssl_server>
+      <content>hdslb.com</content>
+      <offset>2000</offset>
+      <noletter>both</noletter>
+    </ssl_server>
+  </type>
+
+  <!-- ═══ Tier 2: 视频CDN priority 2 ═══ -->
+
+  <!-- 规则3: *.bilivideo.com 视频CDN — cn-sdjn/bvc/upos-sz, B站专属视频分发 -->
+  <type value="3">
+    <priority>2</priority>
+    <min_plen>61</min_plen>
+    <max_plen>1460</max_plen>
+    <ssl_server>
+      <content>bilivideo.com</content>
+      <offset>2000</offset>
+    </ssl_server>
+  </type>
+
+  <!-- 规则4: *.bilivideo.cn — 视频CDN备用域名 -->
+  <type value="4">
+    <priority>2</priority>
+    <min_plen>61</min_plen>
+    <max_plen>1460</max_plen>
+    <ssl_server>
+      <content>bilivideo.cn</content>
+      <offset>2000</offset>
+    </ssl_server>
+  </type>
+
+  <!-- ═══ Tier 3: 直播/弹幕 priority 2 ═══ -->
+
+  <!-- 规则5: *.chat.bilibili.com — 直播弹幕/STUN -->
+  <type value="5">
+    <priority>2</priority>
+    <min_plen>61</min_plen>
+    <max_plen>1460</max_plen>
+    <ssl_server>
+      <content>chat.bilibili.com</content>
+      <offset>2000</offset>
+    </ssl_server>
+  </type>
+
+  <!-- 规则6: api.live.bilibili.com — 直播API, 独立域名已覆盖 -->
+
+  <!-- ═══ Tier 4: 其他B站域 priority 2 (2026-08-08 新发现) ═══ -->
+
+  <!-- 规则7: *.biliimg.com — B站图片CDN (archive.biliimg.com), 8字节加noletter -->
+  <type value="7">
+    <priority>2</priority>
+    <min_plen>61</min_plen>
+    <max_plen>1460</max_plen>
+    <ssl_server>
+      <content>biliimg.com</content>
+      <offset>2000</offset>
+      <noletter>both</noletter>
+    </ssl_server>
+  </type>
+
+  <!-- 规则8: *.biligame.com — B站游戏平台 (impression.biligame.com), 8字节加noletter -->
+  <type value="8">
+    <priority>2</priority>
+    <min_plen>61</min_plen>
+    <max_plen>1460</max_plen>
+    <ssl_server>
+      <content>biligame.com</content>
+      <offset>2000</offset>
+      <noletter>both</noletter>
+    </ssl_server>
+  </type>
+
+  <!-- ═══ 排除 ═══ -->
+  <!-- ❌ m.media-amazon.com (27x) — Amazon CDN -->
+  <!-- ❌ doh-pure.onedns.net (182x) — 公共DNS/DoH -->
+  <!-- ❌ api.deepseek.com (79x) — DeepSeek API -->
+  <!-- ❌ eu.i.posthog.com (59x) — PostHog分析 -->
+  <!-- ❌ *.smtcdns.net (54x) — 网宿CDN -->
+  <!-- ❌ ada.openbld.net / dns.alidns.com — 公共DNS -->
+  <!-- ❌ Apple(*.apple.com/*.icloud.com.cn) — 系统噪音 -->
+  <!-- ❌ *.feishu.cn — 飞书 -->
+  <!-- ❌ otheve.beacon.qq.com / tpstelemetry.tencent.com / docs.qq.com — 腾讯系其他应用 -->
+  <!-- ❌ spatialsearch.is.autonavi.com — 高德 -->
+  <!-- ❌ rc10-g3.oray.com (旧) — 向日葵远程 -->
+</tcp>
+<udp><!-- 未发现UDP特征, 但有streaming流量可能存在QUIC --></udp>
+</bilibili>

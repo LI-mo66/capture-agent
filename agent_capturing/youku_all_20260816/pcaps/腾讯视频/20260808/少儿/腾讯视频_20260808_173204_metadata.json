@@ -1,0 +1,66 @@
+{
+  "app_name": "腾讯视频",
+  "interface": "en0",
+  "interface_ip": "10.30.96.6",
+  "start_time": "2026-08-08T17:32:04.079547",
+  "max_size_per_file_mb": 100,
+  "max_file_count": 10,
+  "duration_limit_seconds": null,
+  "capture_filter": null,
+  "tshark_command": "/Applications/Wireshark.app/Contents/MacOS/tshark -i en0 -b filesize:100000 -b files:10 -w /Users/licktonli/Codes/agent_capturing/pcaps/腾讯视频/20260808/少儿/腾讯视频_20260808_173204.pcap -n -q",
+  "output_dir": "/Users/licktonli/Codes/agent_capturing/pcaps/腾讯视频/20260808/少儿",
+  "file_prefix": "腾讯视频_20260808_173204",
+  "files": [
+    {
+      "name": "腾讯视频_20260808_173204_00001_20260808173204.pcap",
+      "path": "/Users/licktonli/Codes/agent_capturing/pcaps/腾讯视频/20260808/少儿/腾讯视频_20260808_173204_00001_20260808173204.pcap",
+      "size_bytes": 100000164,
+      "size_human": "95.4 MB",
+      "mtime": "2026-08-08T17:35:37.438516"
+    },
+    {
+      "name": "腾讯视频_20260808_173204_00002_20260808173537.pcap",
+      "path": "/Users/licktonli/Codes/agent_capturing/pcaps/腾讯视频/20260808/少儿/腾讯视频_20260808_173204_00002_20260808173537.pcap",
+      "size_bytes": 64587308,
+      "size_human": "61.6 MB",
+      "mtime": "2026-08-08T17:38:27.117842"
+    },
+    {
+      "name": "dns_queries.pcap",
+      "path": "/Users/licktonli/Codes/agent_capturing/pcaps/腾讯视频/20260808/少儿/dns_queries.pcap",
+      "size_bytes": 12136,
+      "size_human": "11.9 KB",
+      "mtime": "2026-08-08T17:38:27.497895"
+    }
+  ],
+  "total_bytes": 164599608,
+  "exit_status": "completed",
+  "error_message": null,
+  "elapsed_seconds": 383.5,
+  "process_snapshots_count": 127,
+  "processes_seen": [
+    "ControlCe",
+    "Lark\\x20H",
+    "Microsoft",
+    "OBS",
+    "QQ",
+    "QQEXDOC",
+    "QQ\\x20Hel",
+    "StocksWid",
+    "SunloginC",
+    "WeChat",
+    "WeChatApp",
+    "WeatherWi",
+    "amsengage",
+    "clash-ver",
+    "cloudd",
+    "com.apple",
+    "identitys",
+    "python3.1",
+    "rapportd",
+    "replicato",
+    "sharingd"
+  ],
+  "dns_queries_count": 39,
+  "dns_pcap": "/Users/licktonli/Codes/agent_capturing/pcaps/腾讯视频/20260808/少儿/dns_queries.pcap"
+}

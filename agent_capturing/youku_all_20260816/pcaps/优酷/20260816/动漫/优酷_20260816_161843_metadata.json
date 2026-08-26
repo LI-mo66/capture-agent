@@ -1,0 +1,62 @@
+{
+  "app_name": "优酷",
+  "interface": "en0",
+  "interface_ip": "10.30.96.6",
+  "start_time": "2026-08-16T16:18:43.850028",
+  "max_size_per_file_mb": 100,
+  "max_file_count": 10,
+  "duration_limit_seconds": null,
+  "capture_filter": null,
+  "tshark_command": "/Applications/Wireshark.app/Contents/MacOS/tshark -i en0 -b filesize:100000 -b files:10 -w /Users/licktonli/Codes/agent_capturing/pcaps/优酷/20260816/动漫/优酷_20260816_161843.pcap -n -q",
+  "output_dir": "/Users/licktonli/Codes/agent_capturing/pcaps/优酷/20260816/动漫",
+  "file_prefix": "优酷_20260816_161843",
+  "files": [
+    {
+      "name": "优酷_20260816_161843_00001_20260816161844.pcap",
+      "path": "/Users/licktonli/Codes/agent_capturing/pcaps/优酷/20260816/动漫/优酷_20260816_161843_00001_20260816161844.pcap",
+      "size_bytes": 100000240,
+      "size_human": "95.4 MB",
+      "mtime": "2026-08-16T16:21:24.422596"
+    },
+    {
+      "name": "优酷_20260816_161843_00002_20260816162124.pcap",
+      "path": "/Users/licktonli/Codes/agent_capturing/pcaps/优酷/20260816/动漫/优酷_20260816_161843_00002_20260816162124.pcap",
+      "size_bytes": 5264536,
+      "size_human": "5.0 MB",
+      "mtime": "2026-08-16T16:21:36.482112"
+    },
+    {
+      "name": "dns_queries.pcap",
+      "path": "/Users/licktonli/Codes/agent_capturing/pcaps/优酷/20260816/动漫/dns_queries.pcap",
+      "size_bytes": 50156,
+      "size_human": "49.0 KB",
+      "mtime": "2026-08-16T16:21:36.552162"
+    }
+  ],
+  "total_bytes": 105314932,
+  "exit_status": "completed",
+  "error_message": null,
+  "elapsed_seconds": 172.7,
+  "process_snapshots_count": 57,
+  "processes_seen": [
+    "Code\\x20H",
+    "ControlCe",
+    "Google",
+    "Obsidian",
+    "Python",
+    "QQ",
+    "QQEXDOC",
+    "SunloginC",
+    "WeChat",
+    "WeChatApp",
+    "adb",
+    "clash-ver",
+    "identitys",
+    "python3.1",
+    "rapportd",
+    "sharingd",
+    "zotero"
+  ],
+  "dns_queries_count": 181,
+  "dns_pcap": "/Users/licktonli/Codes/agent_capturing/pcaps/优酷/20260816/动漫/dns_queries.pcap"
+}

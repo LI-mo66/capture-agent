@@ -1,0 +1,102 @@
+[
+  {
+    "ts": 1786121035.206855,
+    "domain": "doh-pure.onedns.net",
+    "type": "28"
+  },
+  {
+    "ts": 1786121035.206885,
+    "domain": "doh-pure.onedns.net",
+    "type": "28"
+  },
+  {
+    "ts": 1786121042.500323,
+    "domain": "b._dns-sd._udp.0.96.30.10.in-addr.arpa",
+    "type": "12"
+  },
+  {
+    "ts": 1786121044.583432,
+    "domain": "eu.i.posthog.com",
+    "type": "1"
+  },
+  {
+    "ts": 1786121044.589547,
+    "domain": "eu.i.posthog.com",
+    "type": "28"
+  },
+  {
+    "ts": 1786121053.999097,
+    "domain": "galileotelemetry.tencent.com",
+    "type": "1"
+  },
+  {
+    "ts": 1786121053.9993,
+    "domain": "galileotelemetry.tencent.com",
+    "type": "28"
+  },
+  {
+    "ts": 1786121086.731937,
+    "domain": "eu.i.posthog.com",
+    "type": "1"
+  },
+  {
+    "ts": 1786121086.732184,
+    "domain": "eu.i.posthog.com",
+    "type": "28"
+  },
+  {
+    "ts": 1786121158.03462,
+    "domain": "internal-api-lark-api.feishu.cn",
+    "type": "28"
+  },
+  {
+    "ts": 1786121158.034849,
+    "domain": "internal-api-lark-api.feishu.cn",
+    "type": "1"
+  },
+  {
+    "ts": 1786121158.034973,
+    "domain": "internal-api-lark-api.feishu.cn",
+    "type": "65"
+  },
+  {
+    "ts": 1786121268.127536,
+    "domain": "api100-eeft-security-quic-v6-lf.feishu.cn",
+    "type": "1"
+  },
+  {
+    "ts": 1786121268.127796,
+    "domain": "api100-eeft-security-quic-v6-lf.feishu.cn",
+    "type": "28"
+  },
+  {
+    "ts": 1786121270.143852,
+    "domain": "apple-relay.cloudflare.com",
+    "type": "65"
+  },
+  {
+    "ts": 1786121270.143963,
+    "domain": "apple-relay.cloudflare.com",
+    "type": "28"
+  },
+  {
+    "ts": 1786121270.144058,
+    "domain": "apple-relay.cloudflare.com",
+    "type": "1"
+  },
+  {
+    "ts": 1786121278.040034,
+    "domain": "internal-api-lark-api.feishu.cn",
+    "type": "28"
+  },
+  {
+    "ts": 1786121278.040351,
+    "domain": "internal-api-lark-api.feishu.cn",
+    "type": "1"
+  },
+  {
+    "ts": 1786121278.04047,
+    "domain": "internal-api-lark-api.feishu.cn",
+    "type": "65"
+  }
+]

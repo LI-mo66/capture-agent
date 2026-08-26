@@ -1,0 +1,187 @@
+[
+  {
+    "ts": 1786114472.478187,
+    "domain": "apple.com",
+    "type": "28"
+  },
+  {
+    "ts": 1786114472.478815,
+    "domain": "apple.com",
+    "type": "1"
+  },
+  {
+    "ts": 1786114473.691146,
+    "domain": "6.96.30.10.in-addr.arpa",
+    "type": "12"
+  },
+  {
+    "ts": 1786114474.715397,
+    "domain": "6.96.30.10.in-addr.arpa",
+    "type": "12"
+  },
+  {
+    "ts": 1786114476.745446,
+    "domain": "6.96.30.10.in-addr.arpa",
+    "type": "12"
+  },
+  {
+    "ts": 1786114480.939493,
+    "domain": "6.96.30.10.in-addr.arpa",
+    "type": "12"
+  },
+  {
+    "ts": 1786114489.134812,
+    "domain": "6.96.30.10.in-addr.arpa",
+    "type": "12"
+  },
+  {
+    "ts": 1786114505.93115,
+    "domain": "6.96.30.10.in-addr.arpa",
+    "type": "12"
+  },
+  {
+    "ts": 1786114536.097033,
+    "domain": "6.96.30.10.in-addr.arpa",
+    "type": "12"
+  },
+  {
+    "ts": 1786114558.037474,
+    "domain": "internal-api-lark-api.feishu.cn",
+    "type": "28"
+  },
+  {
+    "ts": 1786114558.037952,
+    "domain": "internal-api-lark-api.feishu.cn",
+    "type": "1"
+  },
+  {
+    "ts": 1786114558.038598,
+    "domain": "internal-api-lark-api.feishu.cn",
+    "type": "65"
+  },
+  {
+    "ts": 1786114566.129477,
+    "domain": "6.96.30.10.in-addr.arpa",
+    "type": "12"
+  },
+  {
+    "ts": 1786114597.128181,
+    "domain": "6.96.30.10.in-addr.arpa",
+    "type": "12"
+  },
+  {
+    "ts": 1786114625.151099,
+    "domain": "doh-pure.onedns.net",
+    "type": "28"
+  },
+  {
+    "ts": 1786114625.151212,
+    "domain": "doh-pure.onedns.net",
+    "type": "28"
+  },
+  {
+    "ts": 1786114628.130482,
+    "domain": "6.96.30.10.in-addr.arpa",
+    "type": "12"
+  },
+  {
+    "ts": 1786114658.13471,
+    "domain": "6.96.30.10.in-addr.arpa",
+    "type": "12"
+  },
+  {
+    "ts": 1786114689.134172,
+    "domain": "6.96.30.10.in-addr.arpa",
+    "type": "12"
+  },
+  {
+    "ts": 1786114720.134578,
+    "domain": "6.96.30.10.in-addr.arpa",
+    "type": "12"
+  },
+  {
+    "ts": 1786114751.103913,
+    "domain": "6.96.30.10.in-addr.arpa",
+    "type": "12"
+  },
+  {
+    "ts": 1786114762.185895,
+    "domain": "ntp1.aliyun.com",
+    "type": "1"
+  },
+  {
+    "ts": 1786114762.187064,
+    "domain": "ntp1.aliyun.com",
+    "type": "28"
+  },
+  {
+    "ts": 1786114762.188241,
+    "domain": "cn.ntp.org.cn",
+    "type": "1"
+  },
+  {
+    "ts": 1786114762.188773,
+    "domain": "cn.ntp.org.cn",
+    "type": "28"
+  },
+  {
+    "ts": 1786114762.189284,
+    "domain": "edu.ntp.org.cn",
+    "type": "1"
+  },
+  {
+    "ts": 1786114762.189655,
+    "domain": "edu.ntp.org.cn",
+    "type": "28"
+  },
+  {
+    "ts": 1786114762.190164,
+    "domain": "time1.cloud.tencent.com",
+    "type": "1"
+  },
+  {
+    "ts": 1786114762.190611,
+    "domain": "time1.cloud.tencent.com",
+    "type": "28"
+  },
+  {
+    "ts": 1786114762.244701,
+    "domain": "ntp1.aliyun.com.gds.alibabadns.com",
+    "type": "28"
+  },
+  {
+    "ts": 1786114762.248974,
+    "domain": "ntp1.aliyun.com.gds.alibabadns.com",
+    "type": "1"
+  },
+  {
+    "ts": 1786114763.381531,
+    "domain": "6.96.30.10.in-addr.arpa",
+    "type": "12"
+  },
+  {
+    "ts": 1786114764.409908,
+    "domain": "6.96.30.10.in-addr.arpa",
+    "type": "12"
+  },
+  {
+    "ts": 1786114766.495329,
+    "domain": "6.96.30.10.in-addr.arpa",
+    "type": "12"
+  },
+  {
+    "ts": 1786114770.67335,
+    "domain": "6.96.30.10.in-addr.arpa",
+    "type": "12"
+  },
+  {
+    "ts": 1786114779.072667,
+    "domain": "6.96.30.10.in-addr.arpa",
+    "type": "12"
+  },
+  {
+    "ts": 1786114795.10111,
+    "domain": "6.96.30.10.in-addr.arpa",
+    "type": "12"
+  }
+]

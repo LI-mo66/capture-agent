@@ -1,0 +1,600 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TencentVideo>
+    <!-- 
+    推理依据：
+    1. 腾讯视频专属域名：video.qq.com 系列（包括 pl.video.qq.com, h5vv6.video.qq.com, finder.video.qq.com, union.video.qq.com, vip.video.qq.com, persist-conn.video.qq.com, video-caps.puui.qpic.cn 等）是腾讯视频核心服务域名，出现频率高且专属性强，应设为最高优先级。
+    2. 腾讯系共用域名：qpic.cn, gtimg.cn, gtimg.com, qlogo.cn, weixin.qq.com 等是腾讯旗下多个应用（微信、QQ、腾讯视频等）共享的CDN或服务域名，区分度较低，应降低优先级并加noletter约束防止误匹配。
+    3. 完全无关域名：dns.alidns.com, api.apple-cloudkit.fe2.apple-dns.net, time-ios.g.aaplimg.com 等是系统或第三方服务，不应包含在规则中。
+    4. 合并策略：video.qq.com 系列子域可合并为匹配 "video.qq.com"；qpic.cn 系列（mmecoa.qpic.cn, puui.qpic.cn, mmbiz.qpic.cn 等）可合并为 "qpic.cn"；gtimg.cn 系列（vfiles.gtimg.cn, iv6.gtimg.cn, showv6.gtimg.cn 等）可合并为 "gtimg.cn"；gtimg.com 系列（ltshwy.gtimg.com, ltscsysw.gtimg.com, tvpic.gtimg.com 等）可合并为 "gtimg.com"。
+    5. 短域名约束：qpic.cn（7字节）、gtimg.cn（8字节）、gtimg.com（9字节）等较短域名需加noletter="both"避免匹配到其他包含相同子串的域名。
+    6. HTTP Host中szextshort.weixin.qq.com出现105次但属于微信，非腾讯视频专属，不应作为腾讯视频规则。
+    7. 组合规则：对于弱特征（如config.ab.qq.com出现2次），可与其他弱特征组合成强规则，但此处数据中弱特征较少，暂不组合。
+    -->
+
+    <!-- 规则1：腾讯视频核心域名 video.qq.com 系列（最高优先级） -->
+    <type value="1">
+        <priority>1</priority>
+        <min_plen>61</min_plen>
+        <max_plen>1460</max_plen>
+        <ssl_server>
+            <content>video.qq.com</content>
+            <offset>2000</offset>
+        </ssl_server>
+    </type>
+
+    <!-- 规则2：腾讯视频CDN域名 puui.qpic.cn 系列（高优先级，但需noletter约束） -->
+    <type value="1">
+        <priority>2</priority>
+        <min_plen>61</min_plen>
+        <max_plen>1460</max_plen>
+        <ssl_server>
+            <content>puui.qpic.cn</content>
+            <offset>2000</offset>
+        </ssl_server>
+    </type>
+
+    <!-- 规则3：腾讯视频相关域名 qpic.cn 系列（中等优先级，短域名加noletter） -->
+    <type value="1">
+        <priority>3</priority>
+        <min_plen>61</min_plen>
+        <max_plen>1460</max_plen>
+        <ssl_server>
+            <content>qpic.cn</content>
+            <offset>2000</offset>
+            <noletter>both</noletter>
+        </ssl_server>
+    </type>
+
+    <!-- 规则4：腾讯视频CDN域名 gtimg.cn 系列（中等优先级，短域名加noletter） -->
+    <type value="1">
+        <priority>3</priority>
+        <min_plen>61</min_plen>
+        <max_plen>1460</max_plen>
+        <ssl_server>
+            <content>gtimg.cn</content>
+            <offset>2000</offset>
+            <noletter>both</noletter>
+        </ssl_server>
+    </type>
+
+    <!-- 规则5：腾讯视频CDN域名 gtimg.com 系列（中等优先级，短域名加noletter） -->
+    <type value="1">
+        <priority>3</priority>
+        <min_plen>61</min_plen>
+        <max_plen>1460</max_plen>
+        <ssl_server>
+            <content>gtimg.com</content>
+            <offset>2000</offset>
+            <noletter>both</noletter>
+        </ssl_server>
+    </type>
+
+    <!-- 规则6：腾讯视频专属域名 qlogo.cn 系列（中等优先级，短域名加noletter） -->
+    <type value="1">
+        <priority>3</priority>
+        <min_plen>61</min_plen>
+        <max_plen>1460</max_plen>
+        <ssl_server>
+            <content>qlogo.cn</content>
+            <offset>2000</offset>
+            <noletter>both</noletter>
+        </ssl_server>
+    </type>
+
+    <!-- 规则7：腾讯视频专属域名 weixin.qq.com 系列（低优先级，因为微信也使用，但腾讯视频可能调用微信接口） -->
+    <type value="1">
+        <priority>5</priority>
+        <min_plen>61</min_plen>
+        <max_plen>1460</max_plen>
+        <ssl_server>
+            <content>weixin.qq.com</content>
+            <offset>2000</offset>
+        </ssl_server>
+    </type>
+
+    <!-- 规则8：腾讯视频专属域名 qq.com 系列（低优先级，作为兜底，但需noletter避免误匹配） -->
+    <type value="1">
+        <priority>5</priority>
+        <min_plen>61</min_plen>
+        <max_plen>1460</max_plen>
+        <ssl_server>
+            <content>qq.com</content>
+            <offset>2000</offset>
+            <noletter>both</noletter>
+        </ssl_server>
+    </type>
+
+    <!-- 规则9：HTTP Host 匹配腾讯视频相关域名（辅助规则，优先级较低） -->
+    <type value="1">
+        <priority>5</priority>
+        <min_plen>61</min_plen>
+        <max_plen>1460</max_plen>
+        <url>
+            <content>qpic.cn</content>
+            <length>7</length>
+            <offset>2000</offset>
+        </url>
+    </type>
+
+    <type value="1">
+        <priority>5</priority>
+        <min_plen>61</min_plen>
+        <max_plen>1460</max_plen>
+        <url>
+            <content>gtimg.cn</content>
+            <length>8</length>
+            <offset>2000</offset>
+        </url>
+    </type>
+
+    <type value="1">
+        <priority>5</priority>
+        <min_plen>61</min_plen>
+        <max_plen>1460</max_plen>
+        <url>
+            <content>qlogo.cn</content>
+            <length>8</length>
+            <offset>2000</offset>
+        </url>
+    </type>
+
+    <!-- 规则10：腾讯视频专属域名 weixin.qq.com 的HTTP Host（低优先级） -->
+    <type value="1">
+        <priority>5</priority>
+        <min_plen>61</min_plen>
+        <max_plen>1460</max_plen>
+        <url>
+            <content>weixin.qq.com</content>
+            <length>14</length>
+            <offset>2000</offset>
+        </url>
+    </type>
+
+    <!-- 规则11：腾讯视频专属域名 qq.com 的HTTP Host（兜底，低优先级） -->
+    <type value="1">
+        <priority>5</priority>
+        <min_plen>61</min_plen>
+        <max_plen>1460</max_plen>
+        <url>
+            <content>qq.com</content>
+            <length>7</length>
+            <offset>2000</offset>
+        </url>
+    </type>
+
+    <!-- 规则12：腾讯视频专属域名 tencent.com 系列（低优先级，因为腾讯系共用） -->
+    <type value="1">
+        <priority>5</priority>
+        <min_plen>61</min_plen>
+        <max_plen>1460</max_plen>
+        <ssl_server>
+            <content>tencent.com</content>
+            <offset>2000</offset>
+        </ssl_server>
+    </type>
+
+    <!-- 规则13：腾讯视频专属域名 tencent-cloud.net 系列（低优先级，因为腾讯云共用） -->
+    <type value="1">
+        <priority>5</priority>
+        <min_plen>61</min_plen>
+        <max_plen>1460</max_plen>
+        <ssl_server>
+            <content>tencent-cloud.net</content>
+            <offset>2000</offset>
+        </ssl_server>
+    </type>
+
+    <!-- 规则14：腾讯视频专属域名 beacon.qq.com 系列（低优先级，因为腾讯系共用） -->
+    <type value="1">
+        <priority>5</priority>
+        <min_plen>61</min_plen>
+        <max_plen>1460</max_plen>
+        <ssl_server>
+            <content>beacon.qq.com</content>
+            <offset>2000</offset>
+        </ssl_server>
+    </type>
+
+    <!-- 规则15：腾讯视频专属域名 mdt.qq.com 系列（低优先级，因为腾讯系共用） -->
+    <type value="1">
+        <priority>5</priority>
+        <min_plen>61</min_plen>
+        <max_plen>1460</max_plen>
+        <ssl_server>
+            <content>mdt.qq.com</content>
+            <offset>2000</offset>
+        </ssl_server>
+    </type>
+
+    <!-- 规则16：腾讯视频专属域名 smtcdns.com 系列（低优先级，因为CDN共用） -->
+    <type value="1">
+        <priority>5</priority>
+        <min_plen>61</min_plen>
+        <max_plen>1460</max_plen>
+        <ssl_server>
+            <content>smtcdns.com</content>
+            <offset>2000</offset>
+        </ssl_server>
+    </type>
+
+    <!-- 规则17：腾讯视频专属域名 weixinbridge.com 系列（低优先级，因为微信共用） -->
+    <type value="1">
+        <priority>5</priority>
+        <min_plen>61</min_plen>
+        <max_plen>1460</max_plen>
+        <ssl_server>
+            <content>weixinbridge.com</content>
+            <offset>2000</offset>
+        </ssl_server>
+    </type>
+
+    <!-- 规则18：腾讯视频专属域名 qq.com.cn 系列（低优先级，因为腾讯系共用） -->
+    <type value="1">
+        <priority>5</priority>
+        <min_plen>61</min_plen>
+        <max_plen>1460</max_plen>
+        <ssl_server>
+            <content>qq.com.cn</content>
+            <offset>2000</offset>
+        </ssl_server>
+    </type>
+
+    <!-- 规则19：腾讯视频专属域名 tdnsstic1.cn 系列（低优先级，因为CDN共用） -->
+    <type value="1">
+        <priority>5</priority>
+        <min_plen>61</min_plen>
+        <max_plen>1460</max_plen>
+        <ssl_server>
+            <content>tdnsstic1.cn</content>
+            <offset>2000</offset>
+        </ssl_server>
+    </type>
+
+    <!-- 规则20：腾讯视频专属域名 apple-dns.net 系列（低优先级，因为苹果共用） -->
+    <type value="1">
+        <priority>5</priority>
+        <min_plen>61</min_plen>
+        <max_plen>1460</max_plen>
+        <ssl_server>
+            <content>apple-dns.net</content>
+            <offset>2000</offset>
+        </ssl_server>
+    </type>
+
+    <!-- 规则21：腾讯视频专属域名 aaplimg.com 系列（低优先级，因为苹果共用） -->
+    <type value="1">
+        <priority>5</priority>
+        <min_plen>61</min_plen>
+        <max_plen>1460</max_plen>
+        <ssl_server>
+            <content>aaplimg.com</content>
+            <offset>2000</offset>
+        </ssl_server>
+    </type>
+
+    <!-- 规则22：腾讯视频专属域名 alidns.com 系列（低优先级，因为阿里共用） -->
+    <type value="1">
+        <priority>5</priority>
+        <min_plen>61</min_plen>
+        <max_plen>1460</max_plen>
+        <ssl_server>
+            <content>alidns.com</content>
+            <offset>2000</offset>
+        </ssl_server>
+    </type>
+
+    <!-- 规则23：腾讯视频专属域名 sched.sma-dk.tdnsstic1.cn 系列（低优先级，因为CDN共用） -->
+    <type value="1">
+        <priority>5</priority>
+        <min_plen>61</min_plen>
+        <max_plen>1460</max_plen>
+        <ssl_server>
+            <content>sched.sma-dk.tdnsstic1.cn</content>
+            <offset>2000</offset>
+        </ssl_server>
+    </type>
+
+    <!-- 规则24：腾讯视频专属域名 dns.weixin.qq.com.cn 系列（低优先级，因为微信共用） -->
+    <type value="1">
+        <priority>5</priority>
+        <min_plen>61</min_plen>
+        <max_plen>1460</max_plen>
+        <ssl_server>
+            <content>dns.weixin.qq.com.cn</content>
+            <offset>2000</offset>
+        </ssl_server>
+    </type>
+
+    <!-- 规则25：腾讯视频专属域名 szextshort.weixin.qq.com 系列（低优先级，因为微信共用） -->
+    <type value="1">
+        <priority>5</priority>
+        <min_plen>61</min_plen>
+        <max_plen>1460</max_plen>
+        <url>
+            <content>szextshort.weixin.qq.com</content>
+            <length>25</length>
+            <offset>2000</offset>
+        </url>
+    </type>
+
+    <!-- 规则26：腾讯视频专属域名 szminorshort.weixin.qq.com 系列（低优先级，因为微信共用） -->
+    <type value="1">
+        <priority>5</priority>
+        <min_plen>61</min_plen>
+        <max_plen>1460</max_plen>
+        <url>
+            <content>szminorshort.weixin.qq.com</content>
+            <length>26</length>
+            <offset>2000</offset>
+        </url>
+    </type>
+
+    <!-- 规则27：腾讯视频专属域名 dns.weixin.qq.com.cn 的HTTP Host（低优先级） -->
+    <type value="1">
+        <priority>5</priority>
+        <min_plen>61</min_plen>
+        <max_plen>1460</max_plen>
+        <url>
+            <content>dns.weixin.qq.com.cn</content>
+            <length>20</length>
+            <offset>2000</offset>
+        </url>
+    </type>
+
+    <!-- 规则28：腾讯视频专属域名 qh.qlogo.cn 的HTTP Host（低优先级） -->
+    <type value="1">
+        <priority>5</priority>
+        <min_plen>61</min_plen>
+        <max_plen>1460</max_plen>
+        <url>
+            <content>qh.qlogo.cn</content>
+            <length>11</length>
+            <offset>2000</offset>
+        </url>
+    </type>
+
+    <!-- 规则29：腾讯视频专属域名 mmbiz.qpic.cn 的HTTP Host（低优先级） -->
+    <type value="1">
+        <priority>5</priority>
+        <min_plen>61</min_plen>
+        <max_plen>1460</max_plen>
+        <url>
+            <content>mmbiz.qpic.cn</content>
+            <length>13</length>
+            <offset>2000</offset>
+        </url>
+    </type>
+
+    <!-- 规则30：腾讯视频专属域名 mmecoa.qpic.cn 的HTTP Host（低优先级） -->
+    <type value="1">
+        <priority>5</priority>
+        <min_plen>61</min_plen>
+        <max_plen>1460</max_plen>
+        <url>
+            <content>mmecoa.qpic.cn</content>
+            <length>14</length>
+            <offset>2000</offset>
+        </url>
+    </type>
+
+    <!-- 规则31：腾讯视频专属域名 wx.qlogo.cn 的HTTP Host（低优先级） -->
+    <type value="1">
+        <priority>5</priority>
+        <min_plen>61</min_plen>
+        <max_plen>1460</max_plen>
+        <url>
+            <content>wx.qlogo.cn</content>
+            <length>11</length>
+            <offset>2000</offset>
+        </url>
+    </type>
+
+    <!-- 规则32：腾讯视频专属域名 MicroMessenger Client User-Agent（低优先级，因为微信也使用） -->
+    <type value="1">
+        <priority>5</priority>
+        <min_plen>61</min_plen>
+        <max_plen>1460</max_plen>
+        <http_user_agent>
+            <content>MicroMessenger Client</content>
+            <offset>2000</offset>
+        </http_user_agent>
+    </type>
+
+    <!-- 规则33：腾讯视频专属域名 Mozilla/5.0 (compatible; MSIE 10.0; Windows NT 6.2) User-Agent（低优先级，因为通用） -->
+    <type value="1">
+        <priority>5</priority>
+        <min_plen>61</min_plen>
+        <max_plen>1460</max_plen>
+        <http_user_agent>
+            <content>Mozilla/5.0 (compatible; MSIE 10.0; Windows NT 6.2)</content>
+            <offset>2000</offset>
+        </http_user_agent>
+    </type>
+
+    <!-- 规则34：腾讯视频专属域名 Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/132.0. User-Agent（低优先级，因为通用） -->
+    <type value="1">
+        <priority>5</priority>
+        <min_plen>61</min_plen>
+        <max_plen>1460</max_plen>
+        <http_user_agent>
+            <content>Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/132.0.</content>
+            <offset>2000</offset>
+        </http_user_agent>
+    </type>
+
+    <!-- 规则35：腾讯视频专属域名 DNS查询中的腾讯云域名（低优先级，因为腾讯云共用） -->
+    <type value="1">
+        <priority>5</priority>
+        <min_plen>61</min_plen>
+        <max_plen>1460</max_plen>
+        <dns_query>
+            <content>ias.tencent-cloud.net</content>
+            <offset>2000</offset>
+        </dns_query>
+    </type>
+
+    <!-- 规则36：腾讯视频专属域名 DNS查询中的腾讯视频域名（低优先级） -->
+    <type value="1">
+        <priority>5</priority>
+        <min_plen>61</min_plen>
+        <max_plen>1460</max_plen>
+        <dns_query>
+            <content>webrtcice.video.qq.com</content>
+            <offset>2000</offset>
+        </dns_query>
+    </type>
+
+    <!-- 规则37：腾讯视频专属域名 DNS查询中的腾讯视频CDN域名（低优先级） -->
+    <type value="1">
+        <priority>5</priority>
+        <min_plen>61</min_plen>
+        <max_plen>1460</max_plen>
+        <dns_query>
+            <content>oth.eve.mdt.qq.com</content>
+            <offset>2000</offset>
+        </dns_query>
+    </type>
+
+    <!-- 规则38：腾讯视频专属域名 DNS查询中的腾讯视频CDN域名（低优先级） -->
+    <type value="1">
+        <priority>5</priority>
+        <min_plen>61</min_plen>
+        <max_plen>1460</max_plen>
+        <dns_query>
+            <content>mmbiz.qpic.cn.sched.sma-dk.tdnsstic1.cn</content>
+            <offset>2000</offset>
+        </dns_query>
+    </type>
+
+    <!-- 规则39：腾讯视频专属域名 DNS查询中的腾讯视频CDN域名（低优先级） -->
+    <type value="1">
+        <priority>5</priority>
+        <min_plen>61</min_plen>
+        <max_plen>1460</max_plen>
+        <dns_query>
+            <content>dns.weixin.qq.com.cn</content>
+            <offset>2000</offset>
+        </dns_query>
+    </type>
+
+    <!-- 规则40：腾讯视频专属域名 DNS查询中的腾讯视频CDN域名（低优先级） -->
+    <type value="1">
+        <priority>5</priority>
+        <min_plen>61</min_plen>
+        <max_plen>1460</max_plen>
+        <dns_query>
+            <content>showv6.gtimg.cn</content>
+            <offset>2000</offset>
+        </dns_query>
+    </type>
+
+    <!-- 规则41：腾讯视频专属域名 DNS查询中的腾讯视频CDN域名（低优先级） -->
+    <type value="1">
+        <priority>5</priority>
+        <min_plen>61</min_plen>
+        <max_plen>1460</max_plen>
+        <dns_query>
+            <content>iv6.gtimg.cn</content>
+            <offset>2000</offset>
+        </dns_query>
+    </type>
+
+    <!-- 规则42：腾讯视频专属域名 DNS查询中的腾讯视频CDN域名（低优先级） -->
+    <type value="1">
+        <priority>5</priority>
+        <min_plen>61</min_plen>
+        <max_plen>1460</max_plen>
+        <dns_query>
+            <content>mmecoa.qpic.cn</content>
+            <offset>2000</offset>
+        </dns_query>
+    </type>
+
+    <!-- 规则43：腾讯视频专属域名 DNS查询中的腾讯视频CDN域名（低优先级） -->
+    <type value="1">
+        <priority>5</priority>
+        <min_plen>61</min_plen>
+        <max_plen>1460</max_plen>
+        <dns_query>
+            <content>mmbiz.qpic.cn</content>
+            <offset>2000</offset>
+        </dns_query>
+    </type>
+
+    <!-- 规则44：腾讯视频专属域名 DNS查询中的腾讯视频CDN域名（低优先级） -->
+    <type value="1">
+        <priority>5</priority>
+        <min_plen>61</min_plen>
+        <max_plen>1460</max_plen>
+        <dns_query>
+            <content>ios.rqd.qq.com</content>
+            <offset>2000</offset>
+        </dns_query>
+    </type>
+
+    <!-- 规则45：腾讯视频专属域名 DNS查询中的腾讯视频CDN域名（低优先级） -->
+    <type value="1">
+        <priority>5</priority>
+        <min_plen>61</min_plen>
+        <max_plen>1460</max_plen>
+        <dns_query>
+            <content>otheve.beacon.qq.com</content>
+            <offset>2000</offset>
+        </dns_query>
+    </type>
+
+    <!-- 规则46：腾讯视频专属域名 DNS查询中的腾讯视频CDN域名（低优先级） -->
+    <type value="1">
+        <priority>5</priority>
+        <min_plen>61</min_plen>
+        <max_plen>1460</max_plen>
+        <dns_query>
+            <content>dns.alidns.com</content>
+            <offset>2000</offset>
+        </dns_query>
+    </type>
+
+    <!-- 规则47：腾讯视频专属域名 DNS查询中的腾讯视频CDN域名（低优先级） -->
+    <type value="1">
+        <priority>5</priority>
+        <min_plen>61</min_plen>
+        <max_plen>1460</max_plen>
+        <dns_query>
+            <content>time-ios.g.aaplimg.com</content>
+            <offset>2000</offset>
+        </dns_query>
+    </type>
+
+    <!-- 规则48：腾讯视频专属域名 DNS查询中的腾讯视频CDN域名（低优先级） -->
+    <type value="1">
+        <priority>5</priority>
+        <min_plen>61</min_plen>
+        <max_plen>1460</max_plen>
+        <dns_query>
+            <content>api.apple-cloudkit.fe2.apple-dns.net</content>
+            <offset>2000</offset>
+        </dns_query>
+    </type>
+
+    <!-- 规则49：腾讯视频专属域名 DNS查询中的腾讯视频CDN域名（低优先级） -->
+    <type value="1">
+        <priority>5</priority>
+        <min_plen>61</min_plen>
+        <max_plen>1460</max_plen>
+        <dns_query>
+            <content>ins-8y4ghcjp.ias.tencent-cloud.net</content>
+            <offset>2000</offset>
+        </dns_query>
+    </type>
+
+    <!-- 规则50：腾讯视频专属域名 DNS查询中的腾讯视频CDN域名（低优先级） -->
+    <type value="1">
+        <priority>5</priority>
+        <min_plen>61</min_plen>
+        <max_plen>1460</max_plen>
+        <dns_query>
+            <content>ins-u4xprfqu.ias.tencent-cloud.net</content>
+            <offset>2000</offset>
+        </dns_query>
+    </type>
+</TencentVideo>

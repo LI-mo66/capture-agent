@@ -1,0 +1,64 @@
+{
+  "app_name": "bilibili",
+  "interface": "en0",
+  "interface_ip": "10.30.96.6",
+  "start_time": "2026-08-08T00:54:54.743092",
+  "max_size_per_file_mb": 100,
+  "max_file_count": 2,
+  "duration_limit_seconds": null,
+  "capture_filter": null,
+  "tshark_command": "/Applications/Wireshark.app/Contents/MacOS/tshark -i en0 -b filesize:100000 -b files:10 -w /Users/licktonli/Codes/agent_capturing/pcaps/bilibili/20260808/直播/bilibili_20260808_005454.pcap -n -q -a files:2",
+  "output_dir": "/Users/licktonli/Codes/agent_capturing/pcaps/bilibili/20260808/直播",
+  "file_prefix": "bilibili_20260808_005454",
+  "files": [
+    {
+      "name": "bilibili_20260808_005454_00001_20260808005455.pcap",
+      "path": "/Users/licktonli/Codes/agent_capturing/pcaps/bilibili/20260808/直播/bilibili_20260808_005454_00001_20260808005455.pcap",
+      "size_bytes": 100000372,
+      "size_human": "95.4 MB",
+      "mtime": "2026-08-08T01:00:23.720959"
+    },
+    {
+      "name": "bilibili_20260808_005454_00002_20260808010023.pcap",
+      "path": "/Users/licktonli/Codes/agent_capturing/pcaps/bilibili/20260808/直播/bilibili_20260808_005454_00002_20260808010023.pcap",
+      "size_bytes": 100000400,
+      "size_human": "95.4 MB",
+      "mtime": "2026-08-08T01:02:40.125165"
+    },
+    {
+      "name": "dns_queries.pcap",
+      "path": "/Users/licktonli/Codes/agent_capturing/pcaps/bilibili/20260808/直播/dns_queries.pcap",
+      "size_bytes": 22528,
+      "size_human": "22.0 KB",
+      "mtime": "2026-08-08T01:02:40.891027"
+    }
+  ],
+  "total_bytes": 200023300,
+  "exit_status": "completed",
+  "error_message": null,
+  "elapsed_seconds": 466.2,
+  "process_snapshots_count": 153,
+  "processes_seen": [
+    "ControlCe",
+    "Feishu",
+    "Lark\\x20H",
+    "OBS",
+    "QQ",
+    "QQEXDOC",
+    "QQ\\x20Hel",
+    "SunloginC",
+    "WeatherWi",
+    "amsengage",
+    "clash-ver",
+    "cloudd",
+    "com.apple",
+    "dataacces",
+    "identitys",
+    "python3.1",
+    "rapportd",
+    "replicato",
+    "sharingd"
+  ],
+  "dns_queries_count": 75,
+  "dns_pcap": "/Users/licktonli/Codes/agent_capturing/pcaps/bilibili/20260808/直播/dns_queries.pcap"
+}

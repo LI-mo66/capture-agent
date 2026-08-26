@@ -1,0 +1,64 @@
+{
+  "app_name": "乐视",
+  "interface": "en0",
+  "interface_ip": "10.30.96.6",
+  "start_time": "2026-08-14T19:24:30.013080",
+  "max_size_per_file_mb": 100,
+  "max_file_count": 10,
+  "duration_limit_seconds": null,
+  "capture_filter": null,
+  "tshark_command": "/Applications/Wireshark.app/Contents/MacOS/tshark -i en0 -b filesize:100000 -b files:10 -w /Users/licktonli/Codes/agent_capturing/pcaps/乐视/20260814/综艺/乐视_20260814_192430.pcap -n -q",
+  "output_dir": "/Users/licktonli/Codes/agent_capturing/pcaps/乐视/20260814/综艺",
+  "file_prefix": "乐视_20260814_192430",
+  "files": [
+    {
+      "name": "乐视_20260814_192430_00001_20260814192430.pcap",
+      "path": "/Users/licktonli/Codes/agent_capturing/pcaps/乐视/20260814/综艺/乐视_20260814_192430_00001_20260814192430.pcap",
+      "size_bytes": 100000540,
+      "size_human": "95.4 MB",
+      "mtime": "2026-08-14T19:31:22.255850"
+    },
+    {
+      "name": "乐视_20260814_192430_00002_20260814193122.pcap",
+      "path": "/Users/licktonli/Codes/agent_capturing/pcaps/乐视/20260814/综艺/乐视_20260814_192430_00002_20260814193122.pcap",
+      "size_bytes": 5386452,
+      "size_human": "5.1 MB",
+      "mtime": "2026-08-14T19:31:31.549848"
+    },
+    {
+      "name": "dns_queries.pcap",
+      "path": "/Users/licktonli/Codes/agent_capturing/pcaps/乐视/20260814/综艺/dns_queries.pcap",
+      "size_bytes": 8044,
+      "size_human": "7.9 KB",
+      "mtime": "2026-08-14T19:31:31.692738"
+    }
+  ],
+  "total_bytes": 105395036,
+  "exit_status": "completed",
+  "error_message": null,
+  "elapsed_seconds": 421.7,
+  "process_snapshots_count": 139,
+  "processes_seen": [
+    "ControlCe",
+    "Google",
+    "Python",
+    "QQ",
+    "QQEXDOC",
+    "QQ\\x20Hel",
+    "SunloginC",
+    "WeChat",
+    "WeChatApp",
+    "adb",
+    "clash-ver",
+    "dataacces",
+    "helpd",
+    "identitys",
+    "python3.1",
+    "rapportd",
+    "replicato",
+    "sharingd",
+    "zotero"
+  ],
+  "dns_queries_count": 27,
+  "dns_pcap": "/Users/licktonli/Codes/agent_capturing/pcaps/乐视/20260814/综艺/dns_queries.pcap"
+}

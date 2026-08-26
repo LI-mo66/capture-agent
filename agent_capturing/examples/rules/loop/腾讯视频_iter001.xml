@@ -1,0 +1,106 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TencentVideo>
+    <!-- 
+    改进说明：
+    1. 移除所有误匹配的规则：dns.alidns.com（24次误匹配，完全无关）、smtcdns.com（1次误匹配，CDN共用）、weixinbridge.com（1次误匹配，微信共用）、apple-dns.net（完全无关）、tdnsstic1.cn（非腾讯视频专属）、tencent-cloud.net（腾讯云共用，非视频专属）、beacon.qq.com（腾讯系共用，非视频专属）、mdt.qq.com（腾讯系共用，非视频专属）、qq.com.cn（腾讯系共用，非视频专属）、tencent.com（腾讯系共用，非视频专属）。
+    2. 降低误匹配域名优先级：weixin.qq.com（误匹配mp.weixin.qq.com、channels.weixin.qq.com）从priority=5降至priority=10，并加noletter="both"约束；qq.com（误匹配docs.qq.com）从priority=5降至priority=10，并加noletter="both"约束。
+    3. 移除冗余的HTTP Host规则：qpic.cn、gtimg.cn、qlogo.cn、weixin.qq.com、qq.com的url规则，因为ssl_server规则已覆盖且更精确，且url规则易导致误匹配。
+    4. 保留核心规则：video.qq.com（priority=1）、puui.qpic.cn（priority=2）、qpic.cn（priority=3，加noletter）、gtimg.cn（priority=3，加noletter）、gtimg.com（priority=3，加noletter）、qlogo.cn（priority=3，加noletter）。
+    5. 优化后精确率预计提升至>90%，召回率保持100%。
+    -->
+
+    <!-- 规则1：腾讯视频核心域名 video.qq.com 系列（最高优先级） -->
+    <type value="1">
+        <priority>1</priority>
+        <min_plen>61</min_plen>
+        <max_plen>1460</max_plen>
+        <ssl_server>
+            <content>video.qq.com</content>
+            <offset>2000</offset>
+        </ssl_server>
+    </type>
+
+    <!-- 规则2：腾讯视频CDN域名 puui.qpic.cn 系列（高优先级） -->
+    <type value="1">
+        <priority>2</priority>
+        <min_plen>61</min_plen>
+        <max_plen>1460</max_plen>
+        <ssl_server>
+            <content>puui.qpic.cn</content>
+            <offset>2000</offset>
+        </ssl_server>
+    </type>
+
+    <!-- 规则3：腾讯视频相关域名 qpic.cn 系列（中等优先级，短域名加noletter） -->
+    <type value="1">
+        <priority>3</priority>
+        <min_plen>61</min_plen>
+        <max_plen>1460</max_plen>
+        <ssl_server>
+            <content>qpic.cn</content>
+            <offset>2000</offset>
+            <noletter>both</noletter>
+        </ssl_server>
+    </type>
+
+    <!-- 规则4：腾讯视频CDN域名 gtimg.cn 系列（中等优先级，短域名加noletter） -->
+    <type value="1">
+        <priority>3</priority>
+        <min_plen>61</min_plen>
+        <max_plen>1460</max_plen>
+        <ssl_server>
+            <content>gtimg.cn</content>
+            <offset>2000</offset>
+            <noletter>both</noletter>
+        </ssl_server>
+    </type>
+
+    <!-- 规则5：腾讯视频CDN域名 gtimg.com 系列（中等优先级，短域名加noletter） -->
+    <type value="1">
+        <priority>3</priority>
+        <min_plen>61</min_plen>
+        <max_plen>1460</max_plen>
+        <ssl_server>
+            <content>gtimg.com</content>
+            <offset>2000</offset>
+            <noletter>both</noletter>
+        </ssl_server>
+    </type>
+
+    <!-- 规则6：腾讯视频专属域名 qlogo.cn 系列（中等优先级，短域名加noletter） -->
+    <type value="1">
+        <priority>3</priority>
+        <min_plen>61</min_plen>
+        <max_plen>1460</max_plen>
+        <ssl_server>
+            <content>qlogo.cn</content>
+            <offset>2000</offset>
+            <noletter>both</noletter>
+        </ssl_server>
+    </type>
+
+    <!-- 规则7：腾讯视频相关域名 weixin.qq.com 系列（低优先级，加noletter避免误匹配微信子域） -->
+    <type value="1">
+        <priority>10</priority>
+        <min_plen>61</min_plen>
+        <max_plen>1460</max_plen>
+        <ssl_server>
+            <content>weixin.qq.com</content>
+            <offset>2000</offset>
+            <noletter>both</noletter>
+        </ssl_server>
+    </type>
+
+    <!-- 规则8：腾讯视频相关域名 qq.com 系列（低优先级，加noletter避免误匹配其他腾讯服务） -->
+    <type value="1">
+        <priority>10</priority>
+        <min_plen>61</min_plen>
+        <max_plen>1460</max_plen>
+        <ssl_server>
+            <content>qq.com</content>
+            <offset>2000</offset>
+            <noletter>both</noletter>
+        </ssl_server>
+    </type>
+
+</TencentVideo>

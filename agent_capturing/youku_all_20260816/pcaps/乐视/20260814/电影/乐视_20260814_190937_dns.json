@@ -1,0 +1,677 @@
+[
+  {
+    "ts": 1786705800.416413,
+    "domain": "tpstelemetry.tencent.com",
+    "type": "1"
+  },
+  {
+    "ts": 1786705800.416829,
+    "domain": "tpstelemetry.tencent.com",
+    "type": "28"
+  },
+  {
+    "ts": 1786705812.966818,
+    "domain": "rc10-g4.oray.com",
+    "type": "1"
+  },
+  {
+    "ts": 1786705814.519112,
+    "domain": "stun.webp2p.letv.com",
+    "type": "1"
+  },
+  {
+    "ts": 1786705814.519333,
+    "domain": "stun.webp2p.letv.com",
+    "type": "28"
+  },
+  {
+    "ts": 1786705814.602184,
+    "domain": "stun.webp2p.letv.com",
+    "type": "28"
+  },
+  {
+    "ts": 1786705814.684554,
+    "domain": "stun.webp2p.letv.com",
+    "type": "28"
+  },
+  {
+    "ts": 1786705814.746605,
+    "domain": "stun.webp2p.letv.com",
+    "type": "28"
+  },
+  {
+    "ts": 1786705814.808191,
+    "domain": "stun.webp2p.letv.com",
+    "type": "28"
+  },
+  {
+    "ts": 1786705814.869998,
+    "domain": "stun.webp2p.letv.com",
+    "type": "28"
+  },
+  {
+    "ts": 1786705814.932342,
+    "domain": "stun.webp2p.letv.com",
+    "type": "28"
+  },
+  {
+    "ts": 1786705814.994847,
+    "domain": "stun.webp2p.letv.com",
+    "type": "28"
+  },
+  {
+    "ts": 1786705815.057068,
+    "domain": "stun.webp2p.letv.com",
+    "type": "28"
+  },
+  {
+    "ts": 1786705815.120704,
+    "domain": "stun.webp2p.letv.com",
+    "type": "28"
+  },
+  {
+    "ts": 1786705815.183189,
+    "domain": "stun.webp2p.letv.com",
+    "type": "28"
+  },
+  {
+    "ts": 1786705815.246476,
+    "domain": "stun.webp2p.letv.com",
+    "type": "28"
+  },
+  {
+    "ts": 1786705815.312885,
+    "domain": "stun.webp2p.letv.com",
+    "type": "28"
+  },
+  {
+    "ts": 1786705816.159554,
+    "domain": "stun.webp2p.letv.com",
+    "type": "28"
+  },
+  {
+    "ts": 1786705821.065082,
+    "domain": "stun.webp2p.letv.com",
+    "type": "28"
+  },
+  {
+    "ts": 1786705821.602395,
+    "domain": "stun.webp2p.letv.com",
+    "type": "28"
+  },
+  {
+    "ts": 1786705822.192081,
+    "domain": "stun.webp2p.letv.com",
+    "type": "28"
+  },
+  {
+    "ts": 1786705824.66697,
+    "domain": "stun.webp2p.letv.com",
+    "type": "28"
+  },
+  {
+    "ts": 1786705843.24519,
+    "domain": "doh-pure.onedns.net",
+    "type": "28"
+  },
+  {
+    "ts": 1786705843.245229,
+    "domain": "doh-pure.onedns.net",
+    "type": "28"
+  },
+  {
+    "ts": 1786705844.325834,
+    "domain": "stun.webp2p.letv.com",
+    "type": "28"
+  },
+  {
+    "ts": 1786705844.39347,
+    "domain": "stun.webp2p.letv.com",
+    "type": "28"
+  },
+  {
+    "ts": 1786705844.459305,
+    "domain": "stun.webp2p.letv.com",
+    "type": "28"
+  },
+  {
+    "ts": 1786705852.004542,
+    "domain": "stun.webp2p.letv.com",
+    "type": "28"
+  },
+  {
+    "ts": 1786705864.457508,
+    "domain": "stun.webp2p.letv.com",
+    "type": "28"
+  },
+  {
+    "ts": 1786705867.15605,
+    "domain": "stun.webp2p.letv.com",
+    "type": "28"
+  },
+  {
+    "ts": 1786705873.983961,
+    "domain": "rc10-g4.oray.com",
+    "type": "1"
+  },
+  {
+    "ts": 1786705874.439006,
+    "domain": "stun.webp2p.letv.com",
+    "type": "28"
+  },
+  {
+    "ts": 1786705884.51385,
+    "domain": "stun.webp2p.letv.com",
+    "type": "28"
+  },
+  {
+    "ts": 1786705884.562623,
+    "domain": "stun.webp2p.letv.com",
+    "type": "28"
+  },
+  {
+    "ts": 1786705899.009266,
+    "domain": "doh-pure.onedns.net",
+    "type": "1"
+  },
+  {
+    "ts": 1786705899.009359,
+    "domain": "doh-pure.onedns.net",
+    "type": "1"
+  },
+  {
+    "ts": 1786705908.996913,
+    "domain": "stun.webp2p.letv.com",
+    "type": "28"
+  },
+  {
+    "ts": 1786705915.10297,
+    "domain": "stun.webp2p.letv.com",
+    "type": "28"
+  },
+  {
+    "ts": 1786705915.167549,
+    "domain": "stun.webp2p.letv.com",
+    "type": "28"
+  },
+  {
+    "ts": 1786705915.230075,
+    "domain": "stun.webp2p.letv.com",
+    "type": "28"
+  },
+  {
+    "ts": 1786705915.29476,
+    "domain": "stun.webp2p.letv.com",
+    "type": "28"
+  },
+  {
+    "ts": 1786705915.358911,
+    "domain": "stun.webp2p.letv.com",
+    "type": "28"
+  },
+  {
+    "ts": 1786705915.422499,
+    "domain": "stun.webp2p.letv.com",
+    "type": "28"
+  },
+  {
+    "ts": 1786705915.490641,
+    "domain": "stun.webp2p.letv.com",
+    "type": "28"
+  },
+  {
+    "ts": 1786705915.556642,
+    "domain": "stun.webp2p.letv.com",
+    "type": "28"
+  },
+  {
+    "ts": 1786705915.621392,
+    "domain": "stun.webp2p.letv.com",
+    "type": "28"
+  },
+  {
+    "ts": 1786705915.686332,
+    "domain": "stun.webp2p.letv.com",
+    "type": "28"
+  },
+  {
+    "ts": 1786705915.729107,
+    "domain": "stun.webp2p.letv.com",
+    "type": "28"
+  },
+  {
+    "ts": 1786705915.794046,
+    "domain": "stun.webp2p.letv.com",
+    "type": "28"
+  },
+  {
+    "ts": 1786705915.860941,
+    "domain": "stun.webp2p.letv.com",
+    "type": "28"
+  },
+  {
+    "ts": 1786705923.189661,
+    "domain": "stun.webp2p.letv.com",
+    "type": "28"
+  },
+  {
+    "ts": 1786705924.453355,
+    "domain": "stun.webp2p.letv.com",
+    "type": "28"
+  },
+  {
+    "ts": 1786705924.522232,
+    "domain": "stun.webp2p.letv.com",
+    "type": "28"
+  },
+  {
+    "ts": 1786705931.227496,
+    "domain": "stun.webp2p.letv.com",
+    "type": "28"
+  },
+  {
+    "ts": 1786705931.363371,
+    "domain": "stun.webp2p.letv.com",
+    "type": "28"
+  },
+  {
+    "ts": 1786705934.191381,
+    "domain": "stun.webp2p.letv.com",
+    "type": "28"
+  },
+  {
+    "ts": 1786705934.475716,
+    "domain": "rc10-g4.oray.com",
+    "type": "1"
+  },
+  {
+    "ts": 1786705934.481937,
+    "domain": "stun.webp2p.letv.com",
+    "type": "28"
+  },
+  {
+    "ts": 1786705935.148963,
+    "domain": "stun.webp2p.letv.com",
+    "type": "28"
+  },
+  {
+    "ts": 1786705935.725782,
+    "domain": "stun.webp2p.letv.com",
+    "type": "28"
+  },
+  {
+    "ts": 1786705935.866091,
+    "domain": "stun.webp2p.letv.com",
+    "type": "28"
+  },
+  {
+    "ts": 1786705935.936927,
+    "domain": "stun.webp2p.letv.com",
+    "type": "28"
+  },
+  {
+    "ts": 1786705945.166799,
+    "domain": "stun.webp2p.letv.com",
+    "type": "28"
+  },
+  {
+    "ts": 1786705945.24354,
+    "domain": "stun.webp2p.letv.com",
+    "type": "28"
+  },
+  {
+    "ts": 1786705945.307029,
+    "domain": "stun.webp2p.letv.com",
+    "type": "28"
+  },
+  {
+    "ts": 1786705945.543289,
+    "domain": "stun.webp2p.letv.com",
+    "type": "28"
+  },
+  {
+    "ts": 1786705945.891301,
+    "domain": "stun.webp2p.letv.com",
+    "type": "28"
+  },
+  {
+    "ts": 1786705950.884323,
+    "domain": "stun.webp2p.letv.com",
+    "type": "28"
+  },
+  {
+    "ts": 1786705951.448421,
+    "domain": "stun.webp2p.letv.com",
+    "type": "28"
+  },
+  {
+    "ts": 1786705953.191768,
+    "domain": "stun.webp2p.letv.com",
+    "type": "28"
+  },
+  {
+    "ts": 1786705953.265083,
+    "domain": "stun.webp2p.letv.com",
+    "type": "28"
+  },
+  {
+    "ts": 1786705965.186653,
+    "domain": "stun.webp2p.letv.com",
+    "type": "28"
+  },
+  {
+    "ts": 1786705967.751404,
+    "domain": "ohttp-relay1.fastly-edge.com",
+    "type": "65"
+  },
+  {
+    "ts": 1786705967.751697,
+    "domain": "ohttp-relay1.fastly-edge.com",
+    "type": "28"
+  },
+  {
+    "ts": 1786705967.751841,
+    "domain": "ohttp-relay1.fastly-edge.com",
+    "type": "1"
+  },
+  {
+    "ts": 1786705975.235023,
+    "domain": "stun.webp2p.letv.com",
+    "type": "28"
+  },
+  {
+    "ts": 1786705982.032528,
+    "domain": "apple.com",
+    "type": "28"
+  },
+  {
+    "ts": 1786705982.032698,
+    "domain": "apple.com",
+    "type": "1"
+  },
+  {
+    "ts": 1786705982.035371,
+    "domain": "www.apple.com",
+    "type": "28"
+  },
+  {
+    "ts": 1786705982.036263,
+    "domain": "www.apple.com",
+    "type": "1"
+  },
+  {
+    "ts": 1786705982.03792,
+    "domain": "api.apple-cloudkit.fe2.apple-dns.net",
+    "type": "1"
+  },
+  {
+    "ts": 1786705982.038784,
+    "domain": "1.courier-sandbox-push-apple.com.akadns.net",
+    "type": "28"
+  },
+  {
+    "ts": 1786705982.038907,
+    "domain": "1.courier-sandbox-push-apple.com.akadns.net",
+    "type": "1"
+  },
+  {
+    "ts": 1786705982.039013,
+    "domain": "1-courier.push.apple.com",
+    "type": "28"
+  },
+  {
+    "ts": 1786705982.039117,
+    "domain": "1-courier.push.apple.com",
+    "type": "1"
+  },
+  {
+    "ts": 1786705982.047652,
+    "domain": "gateway.icloud.com",
+    "type": "28"
+  },
+  {
+    "ts": 1786705982.047866,
+    "domain": "gateway.icloud.com",
+    "type": "1"
+  },
+  {
+    "ts": 1786705982.092006,
+    "domain": "k128-inapp-yebinnet.gslb.yebinnet.com",
+    "type": "28"
+  },
+  {
+    "ts": 1786705982.093914,
+    "domain": "us-sandbox-courier-4.push-apple.com.akadns.net",
+    "type": "28"
+  },
+  {
+    "ts": 1786705982.094213,
+    "domain": "apac-asia-courier-4.push-apple.com.akadns.net",
+    "type": "28"
+  },
+  {
+    "ts": 1786705982.097324,
+    "domain": "k128-inapp-yebinnet.gslb.yebinnet.com",
+    "type": "1"
+  },
+  {
+    "ts": 1786705982.097602,
+    "domain": "apac-asia-courier-4.push-apple.com.akadns.net",
+    "type": "1"
+  },
+  {
+    "ts": 1786705982.097834,
+    "domain": "us-sandbox-courier-4.push-apple.com.akadns.net",
+    "type": "1"
+  },
+  {
+    "ts": 1786705985.228969,
+    "domain": "stun.webp2p.letv.com",
+    "type": "28"
+  },
+  {
+    "ts": 1786705985.303561,
+    "domain": "stun.webp2p.letv.com",
+    "type": "28"
+  },
+  {
+    "ts": 1786705986.396224,
+    "domain": "stun.webp2p.letv.com",
+    "type": "28"
+  },
+  {
+    "ts": 1786705994.47615,
+    "domain": "stun.webp2p.letv.com",
+    "type": "28"
+  },
+  {
+    "ts": 1786705994.925289,
+    "domain": "rc10-g4.oray.com",
+    "type": "1"
+  },
+  {
+    "ts": 1786706004.574528,
+    "domain": "stun.webp2p.letv.com",
+    "type": "28"
+  },
+  {
+    "ts": 1786706012.089416,
+    "domain": "www.apple.com",
+    "type": "28"
+  },
+  {
+    "ts": 1786706012.090044,
+    "domain": "1.courier-sandbox-push-apple.com.akadns.net",
+    "type": "28"
+  },
+  {
+    "ts": 1786706012.090448,
+    "domain": "1-courier.push.apple.com",
+    "type": "28"
+  },
+  {
+    "ts": 1786706015.282734,
+    "domain": "stun.webp2p.letv.com",
+    "type": "28"
+  },
+  {
+    "ts": 1786706015.503599,
+    "domain": "stun.webp2p.letv.com",
+    "type": "28"
+  },
+  {
+    "ts": 1786706016.210206,
+    "domain": "stun.webp2p.letv.com",
+    "type": "28"
+  },
+  {
+    "ts": 1786706023.416424,
+    "domain": "stun.webp2p.letv.com",
+    "type": "28"
+  },
+  {
+    "ts": 1786706024.125931,
+    "domain": "stun.webp2p.letv.com",
+    "type": "28"
+  },
+  {
+    "ts": 1786706024.52384,
+    "domain": "stun.webp2p.letv.com",
+    "type": "28"
+  },
+  {
+    "ts": 1786706025.247066,
+    "domain": "stun.webp2p.letv.com",
+    "type": "28"
+  },
+  {
+    "ts": 1786706030.282575,
+    "domain": "stun.webp2p.letv.com",
+    "type": "28"
+  },
+  {
+    "ts": 1786706032.968365,
+    "domain": "stun.webp2p.letv.com",
+    "type": "28"
+  },
+  {
+    "ts": 1786706045.340409,
+    "domain": "stun.webp2p.letv.com",
+    "type": "28"
+  },
+  {
+    "ts": 1786706045.39199,
+    "domain": "stun.webp2p.letv.com",
+    "type": "28"
+  },
+  {
+    "ts": 1786706055.967417,
+    "domain": "rc10-g4.oray.com",
+    "type": "1"
+  },
+  {
+    "ts": 1786706056.125234,
+    "domain": "stun.webp2p.letv.com",
+    "type": "28"
+  },
+  {
+    "ts": 1786706056.365402,
+    "domain": "stun.webp2p.letv.com",
+    "type": "28"
+  },
+  {
+    "ts": 1786706061.523596,
+    "domain": "stun.webp2p.letv.com",
+    "type": "28"
+  },
+  {
+    "ts": 1786706062.080335,
+    "domain": "stun.webp2p.letv.com",
+    "type": "28"
+  },
+  {
+    "ts": 1786706065.370479,
+    "domain": "stun.webp2p.letv.com",
+    "type": "28"
+  },
+  {
+    "ts": 1786706075.392651,
+    "domain": "stun.webp2p.letv.com",
+    "type": "28"
+  },
+  {
+    "ts": 1786706085.413617,
+    "domain": "stun.webp2p.letv.com",
+    "type": "28"
+  },
+  {
+    "ts": 1786706085.85978,
+    "domain": "stun.webp2p.letv.com",
+    "type": "28"
+  },
+  {
+    "ts": 1786706086.256131,
+    "domain": "stun.webp2p.letv.com",
+    "type": "28"
+  },
+  {
+    "ts": 1786706086.474639,
+    "domain": "stun.webp2p.letv.com",
+    "type": "28"
+  },
+  {
+    "ts": 1786706086.888049,
+    "domain": "stun.webp2p.letv.com",
+    "type": "28"
+  },
+  {
+    "ts": 1786706086.977308,
+    "domain": "stun.webp2p.letv.com",
+    "type": "28"
+  },
+  {
+    "ts": 1786706095.429794,
+    "domain": "stun.webp2p.letv.com",
+    "type": "1"
+  },
+  {
+    "ts": 1786706095.429861,
+    "domain": "stun.webp2p.letv.com",
+    "type": "28"
+  },
+  {
+    "ts": 1786706097.699237,
+    "domain": "dns.weixin.qq.com.cn",
+    "type": "1"
+  },
+  {
+    "ts": 1786706097.699668,
+    "domain": "dns.weixin.qq.com.cn",
+    "type": "28"
+  },
+  {
+    "ts": 1786706105.458296,
+    "domain": "stun.webp2p.letv.com",
+    "type": "28"
+  },
+  {
+    "ts": 1786706106.086537,
+    "domain": "stun.webp2p.letv.com",
+    "type": "28"
+  },
+  {
+    "ts": 1786706106.294183,
+    "domain": "stun.webp2p.letv.com",
+    "type": "28"
+  },
+  {
+    "ts": 1786706111.037248,
+    "domain": "stun.webp2p.letv.com",
+    "type": "28"
+  },
+  {
+    "ts": 1786706111.506209,
+    "domain": "stun.webp2p.letv.com",
+    "type": "28"
+  }
+]

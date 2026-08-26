@@ -1,0 +1,141 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  腾讯视频规则 (2026-08-08 迭代, 基于 5 频道 762MB 新数据)
+  数据: 体育/电视剧/少儿/电影/综艺, 78万报文, 100个SNI
+  迭代: 移除 mmecoa.qpic.cn(微信电商CDN噪音, domain-map 确认)
+        新增 video.qpic.cn 父域(合并 image/vip.image/live.image/community.image)
+        新增 ltsyd.qq.com(证书 CN=flvtxycdn.video.qq.com, 腾讯视频CDN, 27次)
+        新增 apdcdn.tc.qq.com(apd-vlive 视频直播流 CDN)
+        新增 cache.wuji.qq.com(播放器配置缓存, 12次)
+-->
+<rule>
+  <version>260808</version>
+  <id>3507</id>
+  <tcp>
+    <!-- 专属主域: video.qq.com (persist-conn/h5vv6/pl/webrtczb/txycdn1-7/iwan/infozb6/finder/vip/union) -->
+    <type value="1">
+      <priority>1</priority>
+      <min_ppl>16</min_ppl>
+      <max_ppl>4060</max_ppl>
+      <ssl_server>
+        <content>video.qq.com</content>
+        <offset>2000</offset>
+      </ssl_server>
+    </type>
+    <!-- 专属主站: v.qq.com -->
+    <type value="2">
+      <priority>1</priority>
+      <min_ppl>16</min_ppl>
+      <max_ppl>4060</max_ppl>
+      <ssl_server>
+        <content>v.qq.com</content>
+        <offset>2000</offset>
+      </ssl_server>
+    </type>
+    <!-- 视频图片 CDN: puui.qpic.cn (vcover/media-img/video-caps) -->
+    <type value="3">
+      <priority>2</priority>
+      <min_ppl>16</min_ppl>
+      <max_ppl>4060</max_ppl>
+      <ssl_server>
+        <content>puui.qpic.cn</content>
+        <offset>2000</offset>
+      </ssl_server>
+    </type>
+    <!-- 腾讯视频专属图片域: video.qpic.cn (image/vip.image/live.image/community.image) -->
+    <type value="4">
+      <priority>2</priority>
+      <min_ppl>16</min_ppl>
+      <max_ppl>4060</max_ppl>
+      <ssl_server>
+        <content>video.qpic.cn</content>
+        <offset>2000</offset>
+      </ssl_server>
+    </type>
+    <!-- 视频流 CDN: ltsyd.qq.com (证书 CN=flvtxycdn.video.qq.com, 27次高频) -->
+    <type value="5">
+      <priority>3</priority>
+      <min_ppl>16</min_ppl>
+      <max_ppl>4060</max_ppl>
+      <ssl_server>
+        <content>ltsyd.qq.com</content>
+        <offset>2000</offset>
+      </ssl_server>
+    </type>
+    <!-- 腾讯云 CDN 辅助: gtimg.cn (tvpic) / tc.qq.com (apd-vlive 直播流) -->
+    <type value="6">
+      <priority>3</priority>
+      <min_ppl>16</min_ppl>
+      <max_ppl>4060</max_ppl>
+      <ssl_server>
+        <content>gtimg.cn</content>
+        <offset>2000</offset>
+      </ssl_server>
+    </type>
+    <type value="7">
+      <priority>3</priority>
+      <min_ppl>16</min_ppl>
+      <max_ppl>4060</max_ppl>
+      <ssl_server>
+        <content>apdcdn.tc.qq.com</content>
+        <offset>2000</offset>
+      </ssl_server>
+    </type>
+    <!-- 播放器配置缓存 -->
+    <type value="8">
+      <priority>3</priority>
+      <min_ppl>16</min_ppl>
+      <max_ppl>4060</max_ppl>
+      <ssl_server>
+        <content>cache.wuji.qq.com</content>
+        <offset>2000</offset>
+      </ssl_server>
+    </type>
+    <!-- 历史保留: 素材/标记/配置/WebRTC 等 -->
+    <type value="9">
+      <priority>2</priority>
+      <min_ppl>16</min_ppl>
+      <max_ppl>4060</max_ppl>
+      <ssl_server>
+        <content>gxh.material.qq.com</content>
+        <offset>2000</offset>
+      </ssl_server>
+    </type>
+    <type value="10">
+      <priority>2</priority>
+      <min_ppl>16</min_ppl>
+      <max_ppl>4060</max_ppl>
+      <ssl_server>
+        <content>config.ab.qq.com</content>
+        <offset>2000</offset>
+      </ssl_server>
+    </type>
+    <type value="11">
+      <priority>2</priority>
+      <min_ppl>16</min_ppl>
+      <max_ppl>4060</max_ppl>
+      <ssl_server>
+        <content>mark.l.qq.com</content>
+        <offset>2000</offset>
+      </ssl_server>
+    </type>
+    <type value="12">
+      <priority>2</priority>
+      <min_ppl>16</min_ppl>
+      <max_ppl>4060</max_ppl>
+      <ssl_server>
+        <content>vc.qpic.cn</content>
+        <offset>2000</offset>
+      </ssl_server>
+    </type>
+    <type value="13">
+      <priority>2</priority>
+      <min_ppl>16</min_ppl>
+      <max_ppl>4060</max_ppl>
+      <ssl_server>
+        <content>webrtcice.video.qq.com</content>
+        <offset>2000</offset>
+      </ssl_server>
+    </type>
+  </tcp>
+</rule>

@@ -1,0 +1,451 @@
+{
+ "type": "视频类",
+ "apps": [
+  {
+   "app": "腾讯视频",
+   "type": "视频类",
+   "platform": "web",
+   "url": "https://v.qq.com",
+   "explored_at": "2026-07-12",
+   "sections": [
+    {
+     "name": "首页",
+     "url": "https://v.qq.com",
+     "route": "/",
+     "content": "推荐视频流+分类入口",
+     "traffic_expected": "推荐API + 封面CDN + 广告"
+    },
+    {
+     "name": "搜索",
+     "url": "https://v.qq.com/x/search/",
+     "route": "/x/search/",
+     "content": "搜索结果",
+     "traffic_expected": "搜索API + 联想词 + 封面CDN"
+    },
+    {
+     "name": "视频详情",
+     "url": "https://v.qq.com/x/cover/{id}.html",
+     "route": "/x/cover/",
+     "content": "视频详情+剧集+评论",
+     "traffic_expected": "详情API + 评论 + 推荐"
+    },
+    {
+     "name": "播放页",
+     "url": "同上",
+     "route": "同上",
+     "content": "视频播放器",
+     "traffic_expected": "m3u8/ts视频流 + 播放统计 + 广告"
+    },
+    {
+     "name": "VIP",
+     "url": "https://film.qq.com",
+     "route": "/x/cover/",
+     "content": "VIP专享",
+     "traffic_expected": "VIP API + 会员鉴权"
+    },
+    {
+     "name": "直播",
+     "url": "https://live.qq.com",
+     "route": "独立域名",
+     "content": "直播频道",
+     "traffic_expected": "直播流 + 弹幕 + WebRTC"
+    }
+   ],
+   "interactions": [
+    {
+     "action": "浏览首页",
+     "steps": [
+      "打开v.qq.com",
+      "滚动3-5次"
+     ],
+     "duration_sec": 15
+    },
+    {
+     "action": "搜索视频",
+     "steps": [
+      "点击搜索框",
+      "输入关键词",
+      "回车"
+     ],
+     "duration_sec": 10
+    },
+    {
+     "action": "播放视频",
+     "steps": [
+      "点击视频封面",
+      "等待播放",
+      "播放30秒"
+     ],
+     "duration_sec": 40
+    },
+    {
+     "action": "切换清晰度",
+     "steps": [
+      "点击清晰度按钮",
+      "选1080p"
+     ],
+     "duration_sec": 10
+    }
+   ],
+   "total_sections": 6,
+   "mcp_friendly": true,
+   "notes": "TLS SNI丰富(53个)。CDN(qpic.cn/gtimg.cn)与微信共用。专属: *.video.qq.com。",
+   "rule_f1": 97.3
+  },
+  {
+   "app": "哔哩哔哩",
+   "type": "视频类",
+   "platform": "web",
+   "url": "https://www.bilibili.com",
+   "explored_at": "2026-07-31",
+   "sections": [
+    {
+     "name": "首页",
+     "url": "https://www.bilibili.com",
+     "route": "/",
+     "content": "轮播图+推荐流+直播区",
+     "traffic_expected": "推荐API + 封面CDN + 直播缩略图"
+    },
+    {
+     "name": "热门",
+     "url": "https://www.bilibili.com/v/popular/all",
+     "route": "/v/popular/all",
+     "content": "全站热门排行",
+     "traffic_expected": "排行榜API + 封面CDN"
+    },
+    {
+     "name": "动画",
+     "url": "https://www.bilibili.com/v/anime",
+     "route": "/v/anime",
+     "content": "动画分区",
+     "traffic_expected": "分区API + 封面CDN"
+    },
+    {
+     "name": "音乐",
+     "url": "https://www.bilibili.com/c/music/",
+     "route": "/c/music/",
+     "content": "音乐分区",
+     "traffic_expected": "分区API + 封面CDN"
+    },
+    {
+     "name": "舞蹈",
+     "url": "https://www.bilibili.com/c/dance/",
+     "route": "/c/dance/",
+     "content": "舞蹈分区",
+     "traffic_expected": "分区API + 封面CDN"
+    },
+    {
+     "name": "游戏",
+     "url": "https://www.bilibili.com/c/game/",
+     "route": "/c/game/",
+     "content": "游戏分区",
+     "traffic_expected": "分区API + 封面CDN"
+    },
+    {
+     "name": "知识",
+     "url": "https://www.bilibili.com/c/knowledge/",
+     "route": "/c/knowledge/",
+     "content": "知识分区",
+     "traffic_expected": "分区API + 封面CDN"
+    },
+    {
+     "name": "科技数码",
+     "url": "https://www.bilibili.com/c/tech/",
+     "route": "/c/tech/",
+     "content": "科技数码分区",
+     "traffic_expected": "分区API + 封面CDN"
+    },
+    {
+     "name": "鬼畜",
+     "url": "https://www.bilibili.com/c/kichiku/",
+     "route": "/c/kichiku/",
+     "content": "鬼畜分区",
+     "traffic_expected": "分区API + 封面CDN"
+    },
+    {
+     "name": "时尚美妆",
+     "url": "https://www.bilibili.com/c/fashion/",
+     "route": "/c/fashion/",
+     "content": "时尚美妆分区",
+     "traffic_expected": "分区API + 封面CDN"
+    },
+    {
+     "name": "娱乐",
+     "url": "https://www.bilibili.com/c/ent/",
+     "route": "/c/ent/",
+     "content": "娱乐分区",
+     "traffic_expected": "分区API + 封面CDN"
+    },
+    {
+     "name": "影视",
+     "url": "https://www.bilibili.com/c/cinephile/",
+     "route": "/c/cinephile/",
+     "content": "影视分区",
+     "traffic_expected": "影视API + 海报CDN"
+    },
+    {
+     "name": "电影",
+     "url": "https://www.bilibili.com/v/movie",
+     "route": "/v/movie",
+     "content": "放映厅",
+     "traffic_expected": "电影API + 海报CDN"
+    },
+    {
+     "name": "资讯",
+     "url": "https://www.bilibili.com/c/information/",
+     "route": "/c/information/",
+     "content": "资讯分区",
+     "traffic_expected": "分区API + 封面CDN"
+    },
+    {
+     "name": "美食",
+     "url": "https://www.bilibili.com/c/food/",
+     "route": "/c/food/",
+     "content": "美食分区",
+     "traffic_expected": "分区API + 封面CDN"
+    },
+    {
+     "name": "动物",
+     "url": "https://www.bilibili.com/c/animal/",
+     "route": "/c/animal/",
+     "content": "动物圈分区",
+     "traffic_expected": "分区API + 封面CDN"
+    },
+    {
+     "name": "VLOG",
+     "url": "https://www.bilibili.com/v/vlog",
+     "route": "/v/vlog",
+     "content": "VLOG分区",
+     "traffic_expected": "分区API + 封面CDN"
+    },
+    {
+     "name": "汽车",
+     "url": "https://www.bilibili.com/c/car/",
+     "route": "/c/car/",
+     "content": "汽车分区",
+     "traffic_expected": "分区API + 封面CDN"
+    },
+    {
+     "name": "体育运动",
+     "url": "https://www.bilibili.com/c/sports/",
+     "route": "/c/sports/",
+     "content": "体育运动分区",
+     "traffic_expected": "分区API + 封面CDN"
+    },
+    {
+     "name": "直播",
+     "url": "https://live.bilibili.com",
+     "route": "独立域名",
+     "content": "直播频道",
+     "traffic_expected": "直播流 + WebRTC + STUN"
+    },
+    {
+     "name": "搜索",
+     "url": "https://search.bilibili.com/all?keyword={query}",
+     "route": "独立域名",
+     "content": "搜索结果",
+     "traffic_expected": "搜索API + 封面CDN"
+    },
+    {
+     "name": "活动",
+     "url": "https://www.bilibili.com/blackboard/activity-list.html",
+     "route": "/blackboard/",
+     "content": "活动列表",
+     "traffic_expected": "活动API + 封面CDN"
+    },
+    {
+     "name": "视频播放",
+     "url": "https://www.bilibili.com/video/{BV号}",
+     "route": "/video/",
+     "content": "播放器+弹幕+评论+推荐",
+     "traffic_expected": "视频流(m3u8/ts) + 弹幕WS + 评论API + 推荐API"
+    },
+    {
+     "name": "个人空间",
+     "url": "https://space.bilibili.com",
+     "route": "独立域名",
+     "content": "UP主主页+动态",
+     "traffic_expected": "空间API + 头像CDN"
+    },
+    {
+     "name": "番剧(修正)",
+     "url": "https://www.bilibili.com/anime/",
+     "route": "/anime/",
+     "content": "番剧索引(服务端渲染)",
+     "traffic_expected": "番剧API + 封面CDN"
+    }
+   ],
+   "interactions": [
+    {
+     "action": "浏览首页",
+     "steps": [
+      "打开bilibili.com",
+      "滚动5次触发懒加载"
+     ],
+     "duration_sec": 20
+    },
+    {
+     "action": "切换频道",
+     "steps": [
+      "点击导航栏分区标签"
+     ],
+     "duration_sec": 5
+    },
+    {
+     "action": "搜索视频",
+     "steps": [
+      "点击搜索框",
+      "输入关键词",
+      "回车"
+     ],
+     "duration_sec": 10
+    },
+    {
+     "action": "播放视频",
+     "steps": [
+      "点击封面",
+      "等待播放器加载",
+      "播放30秒"
+     ],
+     "duration_sec": 40
+    },
+    {
+     "action": "浏览分区",
+     "steps": [
+      "打开分区URL",
+      "滚动3次"
+     ],
+     "duration_sec": 15
+    }
+   ],
+   "total_sections": 26,
+   "mcp_friendly": true,
+   "url_pattern": "首页+分区: /v/{category}(无尾斜杠), /c/{category}/(有尾斜杠)。直播/搜索/空间: 独立域名。播放: /video/{BV号}。活动: /blackboard/。",
+   "notes": "26个section(上半年只探索了5个)。22个分区(v/系列无标题需JS渲染,c/系列有标题)。直播独立域名live.bilibili.com。TLS SNI极稀疏(110MB仅2个bilibili SNI)。视频流加密CDN(hdslb.com)。桌面端Electron盲打,必须Web端。 URL修正: 番剧=/anime/(非/v/bangumi); /v/guochuang为SPA空壳。",
+   "rule_f1": 100.0
+  },
+  {
+   "app": "优酷",
+   "type": "视频类",
+   "platform": "web",
+   "url": "https://www.youku.com",
+   "site_type": "SSR-C",
+   "cdn_type": "专属",
+   "explored_at": "2026-08-16",
+   "type_checks": {
+    "card_is_a": true,
+    "ax_has_url": true,
+    "autoplay": false,
+    "channel_direct_open": "OK",
+    "login_wall": false
+   },
+   "sections": [
+    {
+     "name": "首页",
+     "url": "https://www.youku.com/ku/webhome",
+     "route": "/ku/webhome",
+     "content": "推荐流(触发x5sec验证码)",
+     "traffic_expected": "推荐API+封面CDN"
+    },
+    {
+     "name": "电视剧",
+     "url": "https://www.youku.com/ku/webtv",
+     "route": "/ku/webtv",
+     "content": "剧集列表,卡片为<a>链接",
+     "traffic_expected": "列表API+封面CDN"
+    },
+    {
+     "name": "动漫",
+     "url": "https://www.youku.com/ku/webcomic",
+     "route": "/ku/webcomic",
+     "content": "动漫列表",
+     "traffic_expected": "列表API+封面CDN"
+    },
+    {
+     "name": "电影",
+     "url": "https://www.youku.com/ku/webmovie",
+     "route": "/ku/webmovie",
+     "content": "电影列表",
+     "traffic_expected": "列表API+封面CDN"
+    },
+    {
+     "name": "综艺",
+     "url": "https://www.youku.com/ku/webvariety",
+     "route": "/ku/webvariety",
+     "content": "综艺列表",
+     "traffic_expected": "列表API+封面CDN"
+    },
+    {
+     "name": "短剧",
+     "url": "https://www.youku.com/ku/webduanju",
+     "route": "/ku/webduanju",
+     "content": "短剧列表(swiper轮播,卡片少)",
+     "traffic_expected": "列表API+封面CDN"
+    },
+    {
+     "name": "播放页",
+     "url": "https://v.youku.com/video?s={vid}",
+     "route": "/video",
+     "content": "视频播放器",
+     "traffic_expected": "视频流+播放统计+广告"
+    }
+   ],
+   "notes": "x5sec滑块验证码(首页触发,需人工);代理风控0502-10101(必须direct);卡片=v.youku.com/video?s=<vid>;视频流CDN待确认",
+   "rule_f1": 100.0
+  },
+  {
+   "app": "芒果TV",
+   "type": "视频类",
+   "platform": "web",
+   "url": "https://www.mgtv.com",
+   "site_type": "SSR-C",
+   "cdn_type": "专属",
+   "explored_at": "2026-08-12",
+   "type_checks": {
+    "card_is_a": true,
+    "ax_has_url": true,
+    "autoplay": false,
+    "channel_direct_open": "OK",
+    "login_wall": false
+   },
+   "sections": [
+    {
+     "name": "首页",
+     "url": "https://www.mgtv.com",
+     "route": "/",
+     "content": "轮播+推荐流(swiper卡片非play链接)",
+     "traffic_expected": "推荐API+封面CDN+广告"
+    },
+    {
+     "name": "电视剧",
+     "url": "https://www.mgtv.com/tv/",
+     "route": "/tv/",
+     "content": "热播剧集/新剧速递, 卡片是<a>链接",
+     "traffic_expected": "列表API+封面CDN"
+    },
+    {
+     "name": "综艺",
+     "url": "https://www.mgtv.com/show/",
+     "route": "/show/",
+     "content": "综艺列表",
+     "traffic_expected": "列表API+封面CDN"
+    },
+    {
+     "name": "电影",
+     "url": "https://www.mgtv.com/movie/",
+     "route": "/movie/",
+     "content": "电影列表",
+     "traffic_expected": "列表API+封面CDN"
+    },
+    {
+     "name": "视频详情",
+     "url": "https://www.mgtv.com/b/{seriesId}/{videoId}.html",
+     "route": "/b/",
+     "content": "播放页(广告倒计时8s)",
+     "traffic_expected": "播放API+视频CDN+广告"
+    }
+   ],
+   "notes": "隐私弹窗需点同意; 有前贴片广告; VIP内容非会员限试看; 视频URL模式 /b/\\d+/\\d+.html"
+  }
+ ]
+}

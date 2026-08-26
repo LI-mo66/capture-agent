@@ -1,0 +1,192 @@
+[
+  {
+    "ts": 1786707154.464346,
+    "domain": "rc10-g4.oray.com",
+    "type": "1"
+  },
+  {
+    "ts": 1786707183.469382,
+    "domain": "ada.openbld.net",
+    "type": "28"
+  },
+  {
+    "ts": 1786707183.469676,
+    "domain": "ada.openbld.net",
+    "type": "28"
+  },
+  {
+    "ts": 1786707214.834674,
+    "domain": "rc10-g4.oray.com",
+    "type": "1"
+  },
+  {
+    "ts": 1786707216.106531,
+    "domain": "otheve.beacon.qq.com",
+    "type": "1"
+  },
+  {
+    "ts": 1786707216.107155,
+    "domain": "otheve.beacon.qq.com",
+    "type": "28"
+  },
+  {
+    "ts": 1786707275.66564,
+    "domain": "rc10-g4.oray.com",
+    "type": "1"
+  },
+  {
+    "ts": 1786707307.393222,
+    "domain": "oth.eve.mdt.qq.com",
+    "type": "1"
+  },
+  {
+    "ts": 1786707336.119849,
+    "domain": "rc10-g4.oray.com",
+    "type": "1"
+  },
+  {
+    "ts": 1786707396.521098,
+    "domain": "rc10-g4.oray.com",
+    "type": "1"
+  },
+  {
+    "ts": 1786707405.563501,
+    "domain": "time.asia.apple.com",
+    "type": "1"
+  },
+  {
+    "ts": 1786707405.564359,
+    "domain": "time.asia.apple.com",
+    "type": "28"
+  },
+  {
+    "ts": 1786707457.980437,
+    "domain": "rc10-g4.oray.com",
+    "type": "1"
+  },
+  {
+    "ts": 1786707457.982092,
+    "domain": "rc10-g4.oray.com",
+    "type": "28"
+  },
+  {
+    "ts": 1786707518.554586,
+    "domain": "rc10-g4.oray.com",
+    "type": "1"
+  },
+  {
+    "ts": 1786707571.071322,
+    "domain": "apple.com",
+    "type": "28"
+  },
+  {
+    "ts": 1786707571.072953,
+    "domain": "apple.com",
+    "type": "1"
+  },
+  {
+    "ts": 1786707571.07529,
+    "domain": "www.apple.com",
+    "type": "28"
+  },
+  {
+    "ts": 1786707571.075651,
+    "domain": "www.apple.com",
+    "type": "1"
+  },
+  {
+    "ts": 1786707571.075793,
+    "domain": "api.apple-cloudkit.fe2.apple-dns.net",
+    "type": "28"
+  },
+  {
+    "ts": 1786707571.075976,
+    "domain": "api.apple-cloudkit.fe2.apple-dns.net",
+    "type": "1"
+  },
+  {
+    "ts": 1786707571.076095,
+    "domain": "1-courier.sandbox.push.apple.com",
+    "type": "28"
+  },
+  {
+    "ts": 1786707571.076606,
+    "domain": "1-courier.sandbox.push.apple.com",
+    "type": "1"
+  },
+  {
+    "ts": 1786707571.07677,
+    "domain": "1-courier.push.apple.com",
+    "type": "28"
+  },
+  {
+    "ts": 1786707571.07688,
+    "domain": "1-courier.push.apple.com",
+    "type": "1"
+  },
+  {
+    "ts": 1786707571.092221,
+    "domain": "gateway.icloud.com",
+    "type": "28"
+  },
+  {
+    "ts": 1786707571.09256,
+    "domain": "gateway.icloud.com",
+    "type": "1"
+  },
+  {
+    "ts": 1786707571.119789,
+    "domain": "us-sandbox-courier-4.push-apple.com.akadns.net",
+    "type": "28"
+  },
+  {
+    "ts": 1786707571.120085,
+    "domain": "k128-inapp-yebinnet.gslb.yebinnet.com",
+    "type": "28"
+  },
+  {
+    "ts": 1786707571.120276,
+    "domain": "k128-inapp-yebinnet.gslb.yebinnet.com",
+    "type": "1"
+  },
+  {
+    "ts": 1786707571.128772,
+    "domain": "apac-asia-courier-4.push-apple.com.akadns.net",
+    "type": "28"
+  },
+  {
+    "ts": 1786707571.130233,
+    "domain": "apac-asia-courier-4.push-apple.com.akadns.net",
+    "type": "1"
+  },
+  {
+    "ts": 1786707571.130444,
+    "domain": "us-sandbox-courier-4.push-apple.com.akadns.net",
+    "type": "1"
+  },
+  {
+    "ts": 1786707572.410415,
+    "domain": "ipv4only.arpa",
+    "type": "28"
+  },
+  {
+    "ts": 1786707572.410598,
+    "domain": "_dns.resolver.arpa",
+    "type": "64"
+  },
+  {
+    "ts": 1786707572.485768,
+    "domain": "1-courier.sandbox.push.apple.com",
+    "type": "28"
+  },
+  {
+    "ts": 1786707572.485976,
+    "domain": "1-courier.push.apple.com",
+    "type": "28"
+  },
+  {
+    "ts": 1786707579.694766,
+    "domain": "rc10-g4.oray.com",
+    "type": "1"
+  }
+]

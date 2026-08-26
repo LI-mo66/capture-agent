@@ -1,0 +1,53 @@
+[
+ {
+  "app": "腾讯视频",
+  "date": "2026-07-12",
+  "pcap": "11 files, 525K packets",
+  "best_f1": 98.3,
+  "best_rules": 8,
+  "key_features": [
+   "video.qq.com",
+   "puui.qpic.cn",
+   "qpic.cn",
+   "gtimg.cn",
+   "gtimg.com"
+  ],
+  "method": "AI + Loop 3轮迭代"
+ },
+ {
+  "app": "腾讯视频_full",
+  "date": "2026-07-13",
+  "pcap": "1 file, 60MB, 80K packets, 进程+DNS多源采集",
+  "best_f1": 97.3,
+  "best_rules": 19,
+  "key_features": [
+   "video.qq.com",
+   "work.medialab.qq.com",
+   "puui.qpic.cn",
+   "gtimg.cn"
+  ],
+  "method": "AI Pipeline (macos-mcp操作+抓包+DeepSeek生成)"
+ },
+ {
+  "app": "优酷",
+  "date": "2026-08-16",
+  "pcap": "5 channels, 522MB, 451 SNI flows",
+  "best_f1": 100.0,
+  "best_rules": 5,
+  "key_features": [
+   "youku.com(acs/un-acs/static/pis-pcdn等13子域)",
+   "ykimg.com",
+   "ykimg.alicdn.com",
+   "image.9xsecndns.cn(证书CN=*.youku.com)",
+   "cibntv.net(与乐视共用OTT流,priority3)"
+  ],
+  "noise": [
+   "DoH(onedns/openbld/alidns)",
+   "deepseek",
+   "Apple/Google/MS遥测",
+   "腾讯遥测",
+   "秒针miaozhen",
+   "广告adsrvr/reachmax"
+  ]
+ }
+]

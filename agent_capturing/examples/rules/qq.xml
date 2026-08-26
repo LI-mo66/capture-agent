@@ -1,0 +1,614 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<qq>
+<version>201113</version><id>4506</id>
+<tcp>
+	<type value="1">
+		<priority>5</priority>
+		<min_plen>4</min_plen>
+		<max_plen>1380</max_plen>
+		<content_length>  
+			<offset>0</offset>  
+			<byte_number>10</byte_number>  
+			<differ_value>0</differ_value>  
+		</content_length>
+		<byte>
+			<content>0x02</content>
+			<offset>2</offset>
+		</byte>
+		<byte>
+			<content>0x03</content>
+			<offset>-1</offset>
+		</byte>
+	</type>
+	<type value="2">
+		<priority>5</priority>
+		<possible></possible>
+		<min_plen>41</min_plen>
+		<max_plen>1380</max_plen>
+		<byte>
+			<content>0x0c</content>
+			<offset>0</offset>
+		</byte>
+		<byte>
+			<content>0x12</content>
+			<offset>5</offset>
+		</byte>
+	</type>
+	<type value="3">
+		<priority>5</priority>
+		<payload_length>39</payload_length>
+		<byte>
+			<content>0x27</content>
+			<offset>0</offset>
+			</byte>
+		<byte>
+			<content>0x14</content>
+			<offset>5</offset>
+		</byte>
+	</type>		
+	<type value="4">
+		<priority>5</priority>
+		<min_plen>62</min_plen>
+		<max_plen>1460</max_plen>
+		<string>
+			<content>CONNECT</content>
+			<offset>2000</offset>
+			<string_length>7</string_length>
+		</string>
+		<string>
+			<content>tencent.com</content>
+			<offset>2000</offset>
+			<string_length>11</string_length>
+		</string>			
+	</type>	 
+    <type value="5">
+		<priority>5</priority>			
+		<min_plen>5</min_plen>
+		<max_plen>1460</max_plen>
+		<content_length>
+			<offset>0</offset>
+			<byte_number>10</byte_number>
+			<differ_value>0</differ_value>
+		</content_length>
+		<string>
+			<content>0x02 21</content>
+			<offset>2</offset>
+			<string_length>2</string_length>
+		</string>
+		<byte>
+			<content>0x03</content>
+			<offset>-1</offset>
+		</byte>
+	</type>	
+	<type value="6">
+		<priority>5</priority>
+		<min_plen>6</min_plen>
+		<max_plen>1460</max_plen>
+		<string>
+			<content>0x02 25 15</content>
+			<offset>2</offset>
+			<string_length>3</string_length>
+		</string>
+		<byte>
+			<content>0x03</content>
+			<offset>-1</offset>
+		</byte>
+	</type>	
+    <type value="7">
+		<priority>5</priority>
+		<min_plen>8</min_plen>
+		<max_plen>1460</max_plen>
+		<string>
+			<content>0x00 00 01</content>
+			<offset>0</offset>
+			<string_length>3</string_length>
+		</string>
+		<string>
+			<content>0x00 00 00 08</content>
+			<offset>4</offset>
+			<string_length>4</string_length>
+		</string>
+	</type>	
+    <type value="8">
+		<priority>5</priority>
+		<min_plen>61</min_plen> 
+        <max_plen>1460</max_plen> 
+        <http_hdr>               
+	        <content>gchatpic_new</content>  
+			<offset>2000</offset>
+	        <length>12</length>
+        </http_hdr>                         
+	</type>	
+    <type value="9">
+		<priority>5</priority>			
+		<min_plen>20</min_plen>
+		<max_plen>1460</max_plen>
+		<string>
+			<content>0x0d 0a 0d 0a 28 00 00 00</content>
+			<offset>2000</offset>
+			<string_length>8</string_length>
+		</string>
+        <string>
+            <content>0xae ff d3 10 10 ff</content>
+            <offset>2000</offset>
+            <string_length>6</string_length>
+        </string>		
+	</type>
+	<type value="10">  
+        <priority>2</priority>    
+        <min_plen>61</min_plen> 
+        <max_plen>1460</max_plen> 
+        <http_agent>              
+	        <content>QQ/</content>  
+	        <length>3</length>
+            <offset>2000</offset>
+            <noletter>left</noletter>					   
+        </http_agent>     
+    </type>
+	<type value="11">
+		<priority>5</priority>			
+		<min_plen>10</min_plen>
+		<max_plen>1460</max_plen>
+		<string>
+			<content>com.tencent.mqq</content>
+			<offset>2000</offset>
+			<string_length>15</string_length>
+		</string>			
+	</type>
+	<type value="12">
+		<priority>5</priority>			
+		<min_plen>10</min_plen>
+		<max_plen>1460</max_plen>
+		<string>
+			<content>com.tencent.mobileqq</content>
+			<offset>2000</offset>
+			<string_length>20</string_length>
+		</string>			
+	</type>
+	<type value="13">  
+        <priority>5</priority>    
+        <min_plen>61</min_plen> 
+        <max_plen>1460</max_plen> 
+        <http_hdr>              
+	        <content>QQVersion</content>  
+	        <length>9</length>
+            <offset>2000</offset>					   
+        </http_hdr> 
+		<url>              
+	        <content>qq.com</content>  
+	        <length>6</length>
+            <offset>2000</offset>					   
+        </url>		
+    </type>
+	<type value="14">  
+        <priority>5</priority>    
+        <min_plen>61</min_plen> 
+        <max_plen>1460</max_plen> 
+        <http_ref>              
+	        <content>http://im.qq.com/mobileqq</content>  
+	        <length>25</length>
+            <offset>2000</offset>					   
+        </http_ref> 	
+    </type>
+	<type value="15">  
+        <priority>5</priority>    
+        <min_plen>61</min_plen> 
+        <max_plen>1460</max_plen> 
+        <http_hdr>              
+	        <content>/g?b=qq</content>  
+	        <length>7</length>
+            <offset>2000</offset>					   
+        </http_hdr> 	
+    </type>
+	<type value="16">  
+        <priority>5</priority>    
+        <min_plen>61</min_plen> 
+        <max_plen>1460</max_plen> 
+        <http_hdr>              
+	        <content>appid=30244</content>  
+	        <length>11</length>
+            <offset>2000</offset>					   
+        </http_hdr>
+		<url>              
+	        <content>weiyun.com</content>  
+	        <length>10</length>
+            <offset>2000</offset>					   
+        </url>
+    </type>
+	<type value="17">  
+        <priority>5</priority>    
+        <min_plen>61</min_plen> 
+        <max_plen>1460</max_plen> 
+        <http_hdr>              
+	        <content>pcqq_iphone</content>  
+	        <length>11</length>
+            <offset>2000</offset>					   
+        </http_hdr>
+    </type>
+	<type value="18">  
+        <priority>5</priority>    
+        <min_plen>61</min_plen> 
+        <max_plen>1460</max_plen> 
+        <http_hdr>              
+	        <content>/pc/qqclient/</content>  
+	        <length>13</length>
+            <offset>2000</offset>					   
+        </http_hdr>
+    </type>
+	<type value="19">  
+        <priority>5</priority>    
+        <min_plen>61</min_plen> 
+        <max_plen>1460</max_plen> 
+        <http_hdr>              
+	        <content>pcqq_friend</content>  
+	        <length>11</length>
+            <offset>2000</offset>					   
+        </http_hdr>
+    </type>
+	<type value="20">  
+        <priority>5</priority>    
+        <min_plen>61</min_plen> 
+        <max_plen>1460</max_plen> 
+        <url>              
+	        <content>223.167.104.34</content>  
+	        <length>14</length>
+            <offset>2000</offset>					   
+        </url>
+    </type>
+	<type value="21">  
+        <priority>5</priority>    
+        <min_plen>61</min_plen> 
+        <max_plen>1460</max_plen> 
+        <http_hdr>              
+	        <content>CLIENT.QQ</content>  
+	        <length>9</length>
+            <offset>2000</offset>					   
+        </http_hdr>
+    </type>
+	<type value="22">  
+        <priority>5</priority>    
+        <min_plen>61</min_plen> 
+        <max_plen>1460</max_plen> 
+        <http_hdr>              
+	        <content>appid=4294967295</content>  
+	        <length>16</length>
+            <offset>2000</offset>					   
+        </http_hdr>
+    </type>
+	<type value="23">  
+        <priority>5</priority>    
+        <min_plen>61</min_plen> 
+        <max_plen>1460</max_plen> 
+        <http_hdr>              
+	        <content>find.qq.com</content>  
+	        <length>11</length>
+            <offset>2000</offset>					   
+        </http_hdr>
+    </type>
+	<type value="24">  
+        <priority>5</priority>    
+        <min_plen>61</min_plen> 
+        <max_plen>1460</max_plen> 
+        <http_hdr>              
+	        <content>AndroidQQ</content>  
+	        <length>9</length>
+            <offset>2000</offset>					   
+        </http_hdr>
+    </type>
+	<type value="25">  
+        <priority>5</priority>    
+        <min_plen>61</min_plen> 
+        <max_plen>1460</max_plen> 
+        <http_hdr>              
+	        <content>/qqshow/</content>  
+	        <length>8</length>
+            <offset>2000</offset>					   
+        </http_hdr>
+    </type>
+    		<type value="26">  
+        <priority>5</priority>    
+        <min_plen>61</min_plen> 
+        <max_plen>1460</max_plen> 
+        <ssl_server>              
+	        <content>rdt.tfogc.com</content>  
+            <offset>2000</offset>					   
+        </ssl_server> 	
+	</type>
+		<type value="27">  
+        <priority>1</priority>    
+        <min_plen>61</min_plen> 
+        <max_plen>1460</max_plen> 
+        <ssl_server>              
+	        <content>qzones</content>  
+            <offset>2000</offset>					   
+        </ssl_server> 	
+		<ssl_server>              
+	        <content>qq.com</content>  
+            <offset>2000</offset>					   
+        </ssl_server> 
+    </type>
+		<type value="28">  
+        <priority>2</priority>    
+        <min_plen>61</min_plen> 
+        <max_plen>1460</max_plen> 
+        <ssl_server>              
+	        <content>qlogo.cn</content>  
+            <offset>2000</offset>					   
+        </ssl_server> 	
+    </type>
+		<type value="29">  
+        <priority>5</priority>    
+        <min_plen>61</min_plen> 
+        <max_plen>1460</max_plen> 
+        <ssl_server>              
+	        <content>gchat.qpic.cn</content>  
+            <offset>2000</offset>					   
+        </ssl_server> 	
+    </type>
+	<type value="30">
+        <priority>5</priority>
+        <min_plen>20</min_plen>
+        <max_plen>1460</max_plen>
+        <string>
+            <content>0x02 37 27 08</content>
+            <offset>2</offset>
+            <string_length>4</string_length>
+        </string>
+        <string>
+            <content>0x03 00 00 00 01 01 01 00 00 68 6a</content>
+            <offset>13</offset>
+            <string_length>11</string_length>
+        </string>
+    </type>
+    	<type value="31">  
+        <priority>2</priority>    
+        <min_plen>1</min_plen> 
+        <max_plen>1460</max_plen> 
+        <url>              
+	        <content>sqimg.qq.com</content>  
+	        <length>12</length>
+            <offset>2000</offset>					   
+        </url>
+    </type>
+        	<type value="32">  
+        <priority>2</priority>    
+        <min_plen>1</min_plen> 
+        <max_plen>1460</max_plen> 
+        <ssl_server>              
+	        <content>im.qq.com</content>  
+	        <length>9</length>
+            <offset>2000</offset>					   
+        </ssl_server>
+    </type>
+        	<type value="33">  
+        <priority>2</priority>    
+        <min_plen>1</min_plen> 
+        <max_plen>1460</max_plen> 
+        <url>              
+	        <content>.qq.com</content>  
+	        <length>6</length>
+            <offset>2000</offset>					   
+        </url>
+         <http_hdr>              
+	        <content>bid=kandian</content>  
+	        <length>7</length>
+          <offset>2000</offset>					   
+        </http_hdr>
+    </type>
+    <type value="34">  
+        <priority>2</priority>    
+        <min_plen>1</min_plen> 
+        <max_plen>1460</max_plen> 
+        <url>              
+	        <content>qqpublic.qpic.cn</content>  
+	        <length>16</length>
+            <offset>2000</offset>					   
+        </url>
+    </type>
+         	<type value="35">  
+        <priority>3</priority>    
+        <min_plen>1</min_plen> 
+        <max_plen>1460</max_plen> 
+        <ssl_server>              
+	        <content>mqq-plugin.qq.com</content>  
+	        <length>17</length>
+            <offset>2000</offset>					   
+        </ssl_server>
+         </type>
+           <type value="36">  
+        <priority>2</priority>    
+        <min_plen>1</min_plen> 
+        <max_plen>1460</max_plen> 
+        <url>              
+	        <content>q.qlogo.cn</content>  
+	        <length>10</length>
+            <offset>2000</offset>					   
+        </url>
+    </type>
+		<type value="37">  
+        <priority>5</priority>    
+        <min_plen>61</min_plen> 
+        <max_plen>1460</max_plen> 
+		<url>              
+	        <content>.qq.com</content>  
+	        <length>7</length>
+            <offset>2000</offset>					   
+        </url>		
+    </type>
+		<type value="38">  
+        <priority>5</priority>    
+        <min_plen>61</min_plen> 
+        <max_plen>1460</max_plen> 
+        <http_hdr>              
+	        <content>qq_locale</content>  
+	        <length>9</length>
+            <offset>2000</offset>					   
+        </http_hdr> 	
+    </type>
+	<type value="39">  
+        <priority>5</priority>    
+        <min_plen>61</min_plen> 
+        <max_plen>1460</max_plen> 
+        <ssl_server>              
+	        <content>zplan-lite.cdn-go.cn</content>  
+            <offset>2000</offset>					   
+        </ssl_server> 	
+    </type>
+</tcp>
+<udp>
+	<type value="1">
+		<priority>5</priority>
+		<min_plen>2</min_plen>
+		<max_plen>1420</max_plen>
+		<byte>
+			<content>0x02</content>
+			<offset>0</offset>
+		</byte>
+		<byte>
+			<content>0x03</content>
+			<offset>-1</offset>
+		</byte>
+	</type>
+	<type value="2">
+		<priority>5</priority>			
+		<min_plen>14</min_plen>
+		<max_plen>1460</max_plen>
+		<byte>
+			<content>0x03</content>
+			<offset>0</offset>
+		</byte>
+		<string>
+			<content>0x00 00</content>
+			<offset>12</offset>
+			<string_length>2</string_length>
+		</string>
+	</type>		
+	<type value="3">
+		<priority>5</priority>
+		<min_plen>3</min_plen>
+		<max_plen>1460</max_plen>
+		<string>
+			<content>0x28 00 00 00</content>
+			<offset>0</offset>
+			<string_length>4</string_length>
+		</string>		
+        <string>
+            <content>0xae ff d3 10 18</content>
+            <offset>20</offset>
+            <string_length>5</string_length>
+        </string>	
+		</type>			
+		<type value="4">
+		    <priority>5</priority>
+			<min_plen>0</min_plen>
+			<max_plen>1460</max_plen>
+		    <ip>
+	            <dir>both</dir>	                   
+	            <self>58.251.62.164</self> 
+	            <netmask>255.255.255.255</netmask>
+	        </ip>  
+	        <port>   
+                <start>9001</start> 
+                <end>9001</end>           
+            </port>
+	    </type>	 
+	    <type value="5">
+		    <priority>5</priority>
+			<min_plen>0</min_plen>
+			<max_plen>1460</max_plen>
+		    <ip>
+	            <dir>both</dir>	                   
+	            <self>124.115.3.205</self> 
+	            <netmask>255.255.255.0</netmask>
+	        </ip>	               
+	    </type>	
+	    <type value="6">
+			<priority>5</priority>
+			<min_plen>6</min_plen>
+			<max_plen>1460</max_plen>			
+			<string>
+				<content>0x02 00</content>
+				<offset>0</offset>
+				<string_length>2</string_length>
+			</string>
+			<content_length>  
+				<offset>2</offset>  
+				<byte_number>1</byte_number>  
+				<differ_value>0</differ_value>  
+			</content_length>
+			<string>
+				<content>0x07 21 00</content>
+				<offset>3</offset>
+				<string_length>3</string_length>
+			</string>
+	    </type>	
+	    <type value="7">
+			<priority>5</priority>
+			<min_plen>4</min_plen>
+			<max_plen>1460</max_plen>
+			<string>
+				<content>0x05 25 15</content>
+				<offset>0</offset>
+				<string_length>3</string_length>
+			</string>
+			<byte>
+				<content>0x03</content>
+				<offset>-1</offset>
+			</byte>
+		</type>	
+		<type value="8">
+			<priority>5</priority>			
+			<min_plen>8</min_plen>
+			<max_plen>1460</max_plen>
+			<byte>
+				<content>0x01</content>
+				<offset>0</offset>
+			</byte>
+			<string>
+				<content>0x00 00 00 01</content>
+				<offset>4</offset>
+				<string_length>4</string_length>
+			</string>
+		</type> 	
+        <type value="9">
+			<priority>5</priority>
+			<min_plen>9</min_plen>
+			<max_plen>1460</max_plen>
+			<string>
+				<content>Tencentdl</content>
+				<offset>2000</offset>
+				<string_length>9</string_length>
+			</string>			
+	    </type>
+	<type value="10">
+		<priority>5</priority>
+		<min_plen>10</min_plen>
+		<max_plen>1460</max_plen>
+		<string>
+			<content>0x02 00</content>
+			<offset>0</offset>
+			<string_length>2</string_length>
+		</string>		
+        <string>
+            <content>0x06 00 00</content>
+            <offset>7</offset>
+            <string_length>3</string_length>
+        </string>
+        <string>
+            <content>0x00 00 00 00</content>
+            <offset>14</offset>
+            <string_length>4</string_length>
+        </string>        	
+		</type>
+	<type value="11">
+		<priority>5</priority>
+		<min_plen>10</min_plen>
+		<max_plen>1460</max_plen>
+		<string>
+			<content>0x00 00 00 60 03 76 63 73 62 68 76 63 74 65 75 77 79 6B 7A 77 72 78 70 64 71 6F 66 61 7A 74 69 69</content>
+			<offset>0</offset>
+			<string_length>32</string_length>
+		</string>
+		</type>						    						
+</udp>
+</qq>
