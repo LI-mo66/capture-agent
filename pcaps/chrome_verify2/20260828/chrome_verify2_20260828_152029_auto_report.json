@@ -1,0 +1,95 @@
+{
+  "ok": true,
+  "steps": {
+    "tab1": {
+      "url": "https://example.com/",
+      "page": "https://example.com/"
+    },
+    "tshark_ready": true,
+    "tab2": {
+      "url": "https://www.iana.org/",
+      "page": "https://www.iana.org/"
+    },
+    "instance_b": {
+      "url": "https://example.org/",
+      "pid": 16988
+    },
+    "capture_exit": 0
+  },
+  "metadata": {
+    "file_prefix": "chrome_verify2_20260828_152029",
+    "target_names": [
+      "chrome.exe"
+    ],
+    "target_pids": [
+      3888,
+      8048,
+      10796,
+      15204,
+      29296,
+      30452,
+      39524,
+      40044
+    ],
+    "target_roots": [
+      3888,
+      8048,
+      10796,
+      15204,
+      29296,
+      30452,
+      39524,
+      40044
+    ],
+    "proc_ownership": "E:\\clone_capture_process\\capture-agent\\pcaps\\chrome_verify2\\20260828\\chrome_verify2_20260828_152029_proc_ownership.jsonl",
+    "conn_timeline": "E:\\clone_capture_process\\capture-agent\\pcaps\\chrome_verify2\\20260828\\chrome_verify2_20260828_152029_conns_timeline.jsonl",
+    "exit_status": "stalled"
+  },
+  "summary": {
+    "bytes_by_label": {
+      "target": 1535384,
+      "unattributed": 171782,
+      "background": 764239
+    },
+    "top_processes": [
+      [
+        "chrome.exe(10796)",
+        1535384
+      ],
+      [
+        "?(0)",
+        582738
+      ],
+      [
+        "claude.exe(19608)",
+        55404
+      ],
+      [
+        "Code.exe(12116)",
+        50943
+      ],
+      [
+        "QQLiveService.exe(23248)",
+        24941
+      ]
+    ],
+    "flows_total": 183,
+    "target_flows": 31,
+    "collected_new_procs": 0,
+    "bg_chrome_flows": 27,
+    "ownership": {
+      "roots": [
+        3888,
+        8048,
+        10796,
+        15204,
+        29296,
+        30452,
+        39524,
+        40044
+      ],
+      "member_chrome_pids": 9,
+      "nonmember_chrome_pids": 9
+    }
+  }
+}

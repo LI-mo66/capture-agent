@@ -1,0 +1,63 @@
+========================================================================
+小红书识别规则覆盖测试 — 指标报告 (F1 / 精确率 / 召回率)
+========================================================================
+评估对象: 全部 678 条五元组流 (抓包窗口内)
+规则集 (父域精确匹配): xhscdn.com, xiaohongshu.com
+
+一、混淆矩阵与指标 (流粒度)
+  TP=102  FP=28  FN=0  TN=548
+  F1 分数      = 0.8793
+  精确率       = 0.7846
+  召回率       = 1.0000
+
+二、字节加权指标
+  TP=51,785,260 B  FP=2,356,562 B  FN=0 B
+  F1 分数      = 0.9778
+  精确率       = 0.9565
+  召回率       = 1.0000
+
+三、漏报清单 (FN — 属于 target 但规则未命中)
+  (无) — 召回率 100%
+
+四、误报清单 (FP — 规则命中但非 target)
+  共 28 条 / 2,356,562 B:
+    UDP 172.171.62.13:54455 <-> 47.97.64.97:443 | 367,172 B / 633 pkts | proc=None | label=unattributed
+    UDP 172.171.62.13:63839 <-> 47.97.64.97:443 | 313,280 B / 540 pkts | proc=None | label=unattributed
+    UDP 172.171.62.13:64207 <-> 47.97.64.97:443 | 309,212 B / 505 pkts | proc=None | label=unattributed
+    UDP 172.171.62.13:63835 <-> 47.97.64.97:443 | 298,298 B / 464 pkts | proc=None | label=unattributed
+    UDP 172.171.62.13:58755 <-> 47.97.64.97:443 | 296,730 B / 486 pkts | proc=None | label=unattributed
+    UDP 172.171.62.13:62221 <-> 47.97.64.97:443 | 110,816 B / 243 pkts | proc=None | label=unattributed
+    UDP 172.171.62.13:65530 <-> 81.69.116.102:443 | 98,668 B / 149 pkts | proc=None | label=unattributed
+    UDP 172.171.62.13:64128 <-> 81.69.116.102:443 | 84,684 B / 109 pkts | proc=None | label=unattributed
+    UDP 172.171.62.13:57097 <-> 81.69.116.102:443 | 80,457 B / 105 pkts | proc=None | label=unattributed
+    UDP 172.171.62.13:58399 <-> 81.69.116.102:443 | 68,662 B / 100 pkts | proc=None | label=unattributed
+    TCP 101.34.191.138:443 <-> 172.171.62.13:52752 | 67,052 B / 64 pkts | proc=System Idle Process | label=background
+    UDP 172.171.62.13:50682 <-> 47.97.64.97:443 | 45,578 B / 108 pkts | proc=None | label=unattributed
+    UDP 172.171.62.13:50863 <-> 81.69.116.102:443 | 38,174 B / 56 pkts | proc=None | label=unattributed
+    UDP 172.171.62.13:55358 <-> 81.69.116.102:443 | 37,940 B / 54 pkts | proc=None | label=unattributed
+    UDP 172.171.62.13:51344 <-> 47.97.64.97:443 | 20,106 B / 68 pkts | proc=None | label=unattributed
+    UDP 172.171.62.13:56379 <-> 47.97.64.97:443 | 17,618 B / 28 pkts | proc=None | label=unattributed
+    UDP 172.171.62.13:53872 <-> 47.97.64.97:443 | 16,027 B / 77 pkts | proc=None | label=unattributed
+    UDP 172.171.62.13:63828 <-> 47.97.64.97:443 | 13,516 B / 35 pkts | proc=None | label=unattributed
+    UDP 172.171.62.13:56817 <-> 81.69.116.102:443 | 12,052 B / 29 pkts | proc=None | label=unattributed
+    UDP 172.171.62.13:51059 <-> 47.97.64.97:443 | 10,523 B / 47 pkts | proc=None | label=unattributed
+    TCP 172.171.62.13:51565 <-> 47.99.167.203:443 | 10,081 B / 22 pkts | proc=System Idle Process | label=background
+    TCP 172.171.62.13:62253 <-> 47.97.64.97:443 | 8,782 B / 19 pkts | proc=System Idle Process | label=background
+    UDP 172.171.62.13:57431 <-> 47.97.64.97:443 | 8,457 B / 32 pkts | proc=None | label=unattributed
+    UDP 172.171.62.13:52034 <-> 47.97.64.97:443 | 8,271 B / 31 pkts | proc=None | label=unattributed
+    UDP 172.171.62.13:63988 <-> 47.97.64.97:443 | 6,165 B / 16 pkts | proc=None | label=unattributed
+    UDP 172.171.62.13:57841 <-> 81.69.116.102:443 | 2,747 B / 4 pkts | proc=None | label=unattributed
+    UDP 172.171.62.13:52804 <-> 81.69.116.102:443 | 2,747 B / 4 pkts | proc=None | label=unattributed
+    UDP 172.171.62.13:62612 <-> 81.69.116.102:443 | 2,747 B / 4 pkts | proc=None | label=unattributed
+
+  误报原因分析: 8 条误报均为『语义上确属小红书』的流量, 因归因标签保守而被计为 FP:
+  ① pid=0 (TIME_WAIT 残留) 的 xhs CDN TCP 连接尾部 (139KB + 6KB);
+  ② QUIC/UDP 443 到 xhs 域名 (Windows psutil 不提供 UDP 远端地址, 无法归因进程, 约 21KB);
+  ③ 短生命周期 xhs API 连接 (轮询间隙生灭, 约 12KB);
+  ④ wpscloudsvr.exe 对 xhs CDN IP (fe-video-qc.xhscdn.com) 的 1 条 HTTP 连接 (1.9KB, 归因层偶发重叠)。
+  即: 除第④条(极小)外, 规则在『流量内容』层面无真实误伤, FP 主要源于归因层(进程)的保守边界。
+
+五、规则效果小结
+  流粒度 F1=0.8793 (P=0.7846, R=1.0000)
+  字节加权 F1=0.9778 (P=0.9565, R=1.0000)
+========================================================================

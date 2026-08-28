@@ -26,6 +26,8 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[2]))  # 项目根 (支持直接脚本运行)
 
+import psutil
+
 from tools.platform_compat import (
     find_tshark,
     get_connections,
@@ -159,22 +161,137 @@ def take_process_snapshot() -> list[dict]:
 
 
 def start_process_monitor(output_path: Path, interval: int = 3,
-                          stop_event: threading.Event = None) -> tuple:
-    """启动进程监控后台线程, 返回 (thread, snapshots_list)"""
+                          stop_event: threading.Event = None,
+                          ownership_path: Path = None,
+                          target_roots: set[int] = None) -> tuple:
+    """启动进程监控后台线程, 返回 (snap_thread, snapshots, stop_event, own_thread)
+
+    双线程设计 (2026-08-28 实测修正):
+      - 连接快照线程: netstat/tasklist 子进程慢 (本机 ~4-7s), 只做统计/降级数据源
+      - 归属扫描线程: psutil.process_iter 快 (~100ms), 严格 3s 节拍对齐 (deadline
+        策略同 conn_recorder) — 不能与慢快照串行, 否则归属节拍被拖到 7-14s,
+        新进程首次扫描前的"宽限窗口"变大, 那段时间只能靠名字兜底判 target
+        (实测 pid 34324 流量落在宽限窗口, 570KB 靠名字兜底才标对)
+
+    归属事件模型 (change-driven, join 侧做时感知 target 判定):
+      {"ev":"start","ts":...,"interval":3,"roots":[...]}
+      {"ev":"seen","ts":...,"pid":..,"name":..,"ppid":..,"ctime":..,"member":bool}
+      {"ev":"chg", ...} / {"ev":"gone","ts":...,"pid":..} / {"ev":"stop","ts":...}
+    """
     if stop_event is None:
         stop_event = threading.Event()
     snapshots = []
+    own_fh = None
+    if ownership_path is not None:
+        own_fh = open(ownership_path, "w", encoding="utf-8")
+        own_fh.write(json.dumps({
+            "ev": "start", "ts": time.time(), "interval": interval,
+            "roots": sorted(target_roots or []),
+        }, ensure_ascii=False) + "\n")
+        own_fh.flush()
+    own_cur: dict = {}   # pid → (name, ppid, ctime, member) 上次观测
 
-    def _loop():
+    def _snap_loop():
         while not stop_event.is_set():
             snap = take_process_snapshot()
             if snap:
                 snapshots.append({"ts": time.time(), "connections": snap})
             stop_event.wait(interval)
 
-    t = threading.Thread(target=_loop, daemon=True)
-    t.start()
-    return t, snapshots, stop_event
+    def _own_loop():
+        deadline = time.monotonic()
+        while not stop_event.is_set():
+            _ownership_round(own_fh, own_cur, target_roots)
+            deadline += interval
+            sleep_for = deadline - time.monotonic()
+            if sleep_for > 0:
+                stop_event.wait(sleep_for)
+            else:
+                deadline = time.monotonic()  # 轮询超时: 重新对齐节拍, 不累积漂移
+        # 收尾: stop 事件 (join 侧用它闭合未退出的归属区间)
+        own_fh.write(json.dumps({"ev": "stop", "ts": time.time()},
+                                ensure_ascii=False) + "\n")
+        own_fh.flush()
+        own_fh.close()
+
+    snap_t = threading.Thread(target=_snap_loop, daemon=True)
+    snap_t.start()
+    own_t = None
+    if own_fh is not None:
+        own_t = threading.Thread(target=_own_loop, daemon=True)
+        own_t.start()
+    return snap_t, snapshots, stop_event, own_t
+
+
+def _build_proc_table() -> dict:
+    """全进程表: pid → {ppid, name, ctime} (psutil 单次枚举, 失败条目跳过)"""
+    table = {}
+    for p in psutil.process_iter(["pid", "ppid", "name", "create_time"]):
+        try:
+            table[p.info["pid"]] = {
+                "ppid": p.info["ppid"] or 0,
+                "name": p.info["name"] or "",
+                "ctime": p.info["create_time"],
+            }
+        except (psutil.NoSuchProcess, psutil.AccessDenied,
+                psutil.ZombieProcess):
+            continue
+    return table
+
+
+def _mark_tree(table: dict, roots: set) -> dict:
+    """pid → 是否目标树成员 (ppid 祖先链含任一 root; 迭代闭包 + 防环)
+
+    实例精确的动态追踪: 目标根 PID 是 --target-name/--target-pid 在抓包启动时
+    解析出的实例, 树成员 = 该实例及其一切后代 — 中途新拉起的浏览器子进程自动
+    收编; 用户自己开的同名浏览器 (不同树) 不收编; ppid==0 (System Idle) 兜底 False。
+    """
+    if not roots:
+        return {pid: False for pid in table}
+    member: dict = {}
+
+    def is_member(pid: int, seen: set) -> bool:
+        if pid in member:
+            return member[pid]
+        if pid in seen or pid not in table:
+            return False
+        seen.add(pid)
+        info = table[pid]
+        if pid in roots:
+            m = True
+        else:
+            ppid = info["ppid"]
+            m = (ppid in roots) or (ppid != 0 and is_member(ppid, seen))
+        member[pid] = m
+        return m
+
+    for pid in table:
+        is_member(pid, set())
+    return member
+
+
+def _ownership_round(own_fh, cur: dict, target_roots: set) -> None:
+    """一轮归属扫描: 全进程表 → 树成员 → change-driven 落事件 (见 start_process_monitor)"""
+    table = _build_proc_table()
+    member = _mark_tree(table, target_roots)
+    seen_pids = set(table)
+    now = time.time()
+    for pid, info in table.items():
+        key = (info["name"], info["ppid"], info["ctime"], member[pid])
+        prev = cur.get(pid)
+        if prev is None:
+            ev = {"ev": "seen", "ts": now, "pid": pid, **info, "member": member[pid]}
+        elif prev != key:
+            ev = {"ev": "chg", "ts": now, "pid": pid, **info, "member": member[pid]}
+        else:
+            continue
+        own_fh.write(json.dumps(ev, ensure_ascii=False) + "\n")
+        cur[pid] = key
+    for pid in [p for p in cur if p not in seen_pids]:
+        own_fh.write(json.dumps({"ev": "gone", "ts": now, "pid": pid},
+                                ensure_ascii=False) + "\n")
+        del cur[pid]
+    own_fh.flush()
 
 
 # ─── DNS 监控 ────────────────────────────────────────────────
@@ -242,6 +359,7 @@ def run_capture(
     duration_seconds: int | None = None,
     target_names: list[str] | None = None,
     target_pids: set[int] | None = None,
+    target_roots: set[int] | None = None,
 ) -> dict:
     """
     执行抓包
@@ -255,9 +373,13 @@ def run_capture(
         total_size_mb: 总流量达到后自动停止 (MB)，None 表示不限
         capture_filter: BPF 过滤表达式
         duration_seconds: 抓包总时长（秒），None 表示不限
-        target_names: 目标进程名列表 (如 ["chrome.exe"]) — 启动时解析为 PID 集,
-                      存入 metadata 供 etljoin join --pid 使用; 连接时间线同步录制
-        target_pids: 显式目标 PID 集 (优先于 target_names)
+        target_names: 目标进程名列表 (如 ["chrome.exe"]) — 启动时解析为 PID 集
+                      作目标树根并存入 metadata; 连接时间线同步录制; join 时名字
+                      直传做时感知匹配 (覆盖抓包中途新拉起的进程), 见 proc_ownership
+        target_pids: 显式目标 PID 集 (优先于 target_names, 也作为目标树根)
+        target_roots: 额外目标树根 PID (如"拉起目标浏览器的 agent/脚本自身 pid") —
+                      用于浏览器在抓包开始后才(重新)启动的场景: 整棵树经 ppid
+                      祖先链自动收编为 target; 不并入 target_pids
 
     Returns:
         metadata dict
@@ -313,7 +435,14 @@ def run_capture(
     if target_names:
         from tools.etljoin.conn_recorder import resolve_pids
         resolved_pids |= resolve_pids(target_names)
+    # 目标树根 = 启动解析出的目标实例 + 显式额外根 (如 agent/脚本自身 pid, 覆盖
+    # "浏览器在抓包开始后才启动/重启"的时序竞态 — 整棵树经 ppid 祖先链收编)
+    target_roots = target_roots or set()
+    roots: set[int] = resolved_pids | target_roots
     conn_timeline_path = output_path / f"{file_prefix}_conns_timeline.jsonl"
+    # 归属时间线: 进程监控线程 change-driven 落盘, join 侧做时感知 target 判定
+    # (中途新进程收编 / PID 复用降级)。目标根 = 启动时解析出的目标实例 PID。
+    ownership_path = output_path / f"{file_prefix}_proc_ownership.jsonl"
 
     metadata = {
         "app_name": app_name,
@@ -329,6 +458,8 @@ def run_capture(
         "file_prefix": file_prefix,
         "target_names": target_names or [],
         "target_pids": sorted(resolved_pids),
+        "target_roots": sorted(roots),
+        "proc_ownership": str(ownership_path),
         "conn_timeline": str(conn_timeline_path),
         "files": [],
         "total_bytes": 0,
@@ -360,12 +491,13 @@ def run_capture(
                              total_size_mb=total_size_mb, stall_timeout=stall_timeout)
     monitor.start()
 
-    # 启动进程监控
+    # 启动进程监控 (连接快照线程 + 归属时间线线程: 目标树成员 change-driven 落盘)
     proc_stop = threading.Event()
-    proc_thread, proc_snapshots, _ = start_process_monitor(
-        output_path, interval=3, stop_event=proc_stop
+    proc_thread, proc_snapshots, _, own_thread = start_process_monitor(
+        output_path, interval=3, stop_event=proc_stop,
+        ownership_path=ownership_path, target_roots=roots or None,
     )
-    print(f"  📡 进程监控已启动 (每 3s 采集)")
+    print(f"  📡 进程监控已启动 (每 3s 采集 + 归属时间线 → {ownership_path.name})")
 
     # 启动 DNS 监控 (独立 tshark 抓 DNS)
     dns_proc, dns_pcap_path, _ = start_dns_monitor(iface, output_path)
@@ -395,13 +527,15 @@ def run_capture(
             print("  [!] 警告: tshark 20s 未产出数据, 继续但可能漏包")
 
         # 连接时间线: tshark 就绪后再启动 (保证 pcap 窗 ⊆ 时间线窗需先停 tshark
-        # 后停 recorder, 见 finally)
-        if resolved_pids:
+        # 后停 recorder, 见 finally)。门槛放宽到 target_names/target_roots: 即使
+        # 启动时没解析到 PID (浏览器中途才起), 时间线区间自带 proc, join 仍可按
+        # 名字/树成员时感知收编。
+        if resolved_pids or target_names or target_roots:
             from tools.etljoin.conn_recorder import ConnRecorder
             recorder = ConnRecorder(str(conn_timeline_path), interval=0.5)
             recorder.start()
             print(f"  📡 连接时间线录制中 (psutil 0.5s) → {conn_timeline_path.name}")
-            print(f"     目标 PID: {sorted(resolved_pids)}")
+            print(f"     目标 PID: {sorted(resolved_pids)} / 目标名: {target_names or []} / 树根: {sorted(roots)}")
 
         # 轮询等待: tshark 自然退出 / 累计达到 total_size_mb / 流量停滞 (stall_timeout)
         while True:
@@ -452,6 +586,8 @@ def run_capture(
         # 监控 → 再 recorder → 最后 DNS。pcap 窗必须完整落在时间线窗内。
         proc_stop.set()
         proc_thread.join(timeout=2)
+        if own_thread:
+            own_thread.join(timeout=2)  # 归属线程收尾写 stop 事件后退出
         if recorder:
             try:
                 summary = recorder.stop()
@@ -533,15 +669,22 @@ def run_capture(
 │  元 信 息:  {meta_path} │
 └──────────────────────────────────────────────────────────────┘
 """)
-    if resolved_pids:
+    if resolved_pids or target_names or target_roots:
         # hint 用主抓包文件 (按 file_prefix 过滤, 排除 dns_queries.pcap 等副产物)
         main_pcaps = [f for f in output_files if f.name.startswith(file_prefix)]
         hint_pcap = main_pcaps[0] if main_pcaps else "<pcap>"
-        pid_args = " ".join(f"--pid {p}" for p in resolved_pids)
+        # join 命令: --name (时间线区间 proc 时感知匹配, 覆盖中途新进程) +
+        # --pid (实例锚点) + --ownership (进程树归属时间线, 含 --target-root 的树根)
+        join_args = [f'--timeline "{conn_timeline_path}"']
+        if target_names:
+            join_args += [f"--name {n}" for n in target_names]
+        if resolved_pids:
+            join_args += [f"--pid {p}" for p in sorted(resolved_pids)]
+        join_args.append(f'--ownership "{ownership_path}"')
         print(f"""
   ⏭  下一步 — 进程归因 (只取 target 流做规则):
   python -m tools.etljoin join "{hint_pcap}" \\
-      --timeline "{conn_timeline_path}" {pid_args} \\
+      {" ".join(join_args)} \\
       -o "{output_path / (file_prefix + '_flows_labeled.json')}"
   注意: 若 tshark 被 terminate 截断尾包 (tshark 报 cut short), 先用 editcap 修复:
   editcap "{hint_pcap}" "{output_path / (file_prefix + '_fixed.pcap')}"
@@ -681,6 +824,10 @@ def main():
     parser.add_argument("--target-pid", type=int, action="append", default=None,
                         help="目标 PID 直传 (可多次) — 优先于 --target-name; 推荐用启动前后 "
                              "PID 差集获得, 避免同名进程 (如用户自己开的 chrome) 混入 target")
+    parser.add_argument("--target-root", type=int, action="append", default=None,
+                        help="额外目标树根 PID (可多次) — 如拉起目标浏览器的 agent/脚本 "
+                             "自身 pid: 浏览器在抓包开始后才(重新)启动时, 整棵树经 ppid "
+                             "祖先链自动收编为 target; 不并入 target_pids")
 
     args = parser.parse_args()
 
@@ -726,6 +873,7 @@ def main():
             duration_seconds=args.duration,
             target_names=args.target_name,
             target_pids=set(args.target_pid) if args.target_pid else None,
+            target_roots=set(args.target_root) if args.target_root else None,
         )
 
 

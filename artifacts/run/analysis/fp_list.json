@@ -1,0 +1,506 @@
+[
+ {
+  "key": [
+   "UDP",
+   "172.171.62.13",
+   54455,
+   "47.97.64.97",
+   443
+  ],
+  "bytes": 367172,
+  "pkts": 633,
+  "first": 1787907038.980721,
+  "last": 1787907071.346123,
+  "remote_ip": "47.97.64.97",
+  "remote_port": 443,
+  "proc": null,
+  "label": "unattributed",
+  "note": ""
+ },
+ {
+  "key": [
+   "UDP",
+   "172.171.62.13",
+   63839,
+   "47.97.64.97",
+   443
+  ],
+  "bytes": 313280,
+  "pkts": 540,
+  "first": 1787906988.258334,
+  "last": 1787907011.223303,
+  "remote_ip": "47.97.64.97",
+  "remote_port": 443,
+  "proc": null,
+  "label": "unattributed",
+  "note": ""
+ },
+ {
+  "key": [
+   "UDP",
+   "172.171.62.13",
+   64207,
+   "47.97.64.97",
+   443
+  ],
+  "bytes": 309212,
+  "pkts": 505,
+  "first": 1787907086.235347,
+  "last": 1787907099.460351,
+  "remote_ip": "47.97.64.97",
+  "remote_port": 443,
+  "proc": null,
+  "label": "unattributed",
+  "note": ""
+ },
+ {
+  "key": [
+   "UDP",
+   "172.171.62.13",
+   63835,
+   "47.97.64.97",
+   443
+  ],
+  "bytes": 298298,
+  "pkts": 464,
+  "first": 1787907015.789322,
+  "last": 1787907037.48298,
+  "remote_ip": "47.97.64.97",
+  "remote_port": 443,
+  "proc": null,
+  "label": "unattributed",
+  "note": ""
+ },
+ {
+  "key": [
+   "UDP",
+   "172.171.62.13",
+   58755,
+   "47.97.64.97",
+   443
+  ],
+  "bytes": 296730,
+  "pkts": 486,
+  "first": 1787907115.210662,
+  "last": 1787907135.924701,
+  "remote_ip": "47.97.64.97",
+  "remote_port": 443,
+  "proc": null,
+  "label": "unattributed",
+  "note": ""
+ },
+ {
+  "key": [
+   "UDP",
+   "172.171.62.13",
+   62221,
+   "47.97.64.97",
+   443
+  ],
+  "bytes": 110816,
+  "pkts": 243,
+  "first": 1787906974.640344,
+  "last": 1787906984.96578,
+  "remote_ip": "47.97.64.97",
+  "remote_port": 443,
+  "proc": null,
+  "label": "unattributed",
+  "note": ""
+ },
+ {
+  "key": [
+   "UDP",
+   "172.171.62.13",
+   65530,
+   "81.69.116.102",
+   443
+  ],
+  "bytes": 98668,
+  "pkts": 149,
+  "first": 1787906987.737426,
+  "last": 1787906993.933407,
+  "remote_ip": "81.69.116.102",
+  "remote_port": 443,
+  "proc": null,
+  "label": "unattributed",
+  "note": ""
+ },
+ {
+  "key": [
+   "UDP",
+   "172.171.62.13",
+   64128,
+   "81.69.116.102",
+   443
+  ],
+  "bytes": 84684,
+  "pkts": 109,
+  "first": 1787907047.260266,
+  "last": 1787907073.266001,
+  "remote_ip": "81.69.116.102",
+  "remote_port": 443,
+  "proc": null,
+  "label": "unattributed",
+  "note": ""
+ },
+ {
+  "key": [
+   "UDP",
+   "172.171.62.13",
+   57097,
+   "81.69.116.102",
+   443
+  ],
+  "bytes": 80457,
+  "pkts": 105,
+  "first": 1787906972.571829,
+  "last": 1787907070.253242,
+  "remote_ip": "81.69.116.102",
+  "remote_port": 443,
+  "proc": null,
+  "label": "unattributed",
+  "note": ""
+ },
+ {
+  "key": [
+   "UDP",
+   "172.171.62.13",
+   58399,
+   "81.69.116.102",
+   443
+  ],
+  "bytes": 68662,
+  "pkts": 100,
+  "first": 1787907035.248376,
+  "last": 1787907127.919132,
+  "remote_ip": "81.69.116.102",
+  "remote_port": 443,
+  "proc": null,
+  "label": "unattributed",
+  "note": ""
+ },
+ {
+  "key": [
+   "TCP",
+   "101.34.191.138",
+   443,
+   "172.171.62.13",
+   52752
+  ],
+  "bytes": 67052,
+  "pkts": 64,
+  "first": 1787907075.071234,
+  "last": 1787907075.178706,
+  "remote_ip": "101.34.191.138",
+  "remote_port": 443,
+  "proc": "System Idle Process",
+  "label": "background",
+  "note": "other process"
+ },
+ {
+  "key": [
+   "UDP",
+   "172.171.62.13",
+   50682,
+   "47.97.64.97",
+   443
+  ],
+  "bytes": 45578,
+  "pkts": 108,
+  "first": 1787907137.398864,
+  "last": 1787907160.410479,
+  "remote_ip": "47.97.64.97",
+  "remote_port": 443,
+  "proc": null,
+  "label": "unattributed",
+  "note": ""
+ },
+ {
+  "key": [
+   "UDP",
+   "172.171.62.13",
+   50863,
+   "81.69.116.102",
+   443
+  ],
+  "bytes": 38174,
+  "pkts": 56,
+  "first": 1787907089.849371,
+  "last": 1787907090.226316,
+  "remote_ip": "81.69.116.102",
+  "remote_port": 443,
+  "proc": null,
+  "label": "unattributed",
+  "note": ""
+ },
+ {
+  "key": [
+   "UDP",
+   "172.171.62.13",
+   55358,
+   "81.69.116.102",
+   443
+  ],
+  "bytes": 37940,
+  "pkts": 54,
+  "first": 1787907133.804268,
+  "last": 1787907134.156965,
+  "remote_ip": "81.69.116.102",
+  "remote_port": 443,
+  "proc": null,
+  "label": "unattributed",
+  "note": ""
+ },
+ {
+  "key": [
+   "UDP",
+   "172.171.62.13",
+   51344,
+   "47.97.64.97",
+   443
+  ],
+  "bytes": 20106,
+  "pkts": 68,
+  "first": 1787906988.535721,
+  "last": 1787906998.091671,
+  "remote_ip": "47.97.64.97",
+  "remote_port": 443,
+  "proc": null,
+  "label": "unattributed",
+  "note": ""
+ },
+ {
+  "key": [
+   "UDP",
+   "172.171.62.13",
+   56379,
+   "47.97.64.97",
+   443
+  ],
+  "bytes": 17618,
+  "pkts": 28,
+  "first": 1787907136.250325,
+  "last": 1787907136.426683,
+  "remote_ip": "47.97.64.97",
+  "remote_port": 443,
+  "proc": null,
+  "label": "unattributed",
+  "note": ""
+ },
+ {
+  "key": [
+   "UDP",
+   "172.171.62.13",
+   53872,
+   "47.97.64.97",
+   443
+  ],
+  "bytes": 16027,
+  "pkts": 77,
+  "first": 1787906975.158466,
+  "last": 1787906983.694826,
+  "remote_ip": "47.97.64.97",
+  "remote_port": 443,
+  "proc": null,
+  "label": "unattributed",
+  "note": ""
+ },
+ {
+  "key": [
+   "UDP",
+   "172.171.62.13",
+   63828,
+   "47.97.64.97",
+   443
+  ],
+  "bytes": 13516,
+  "pkts": 35,
+  "first": 1787907091.737634,
+  "last": 1787907099.313128,
+  "remote_ip": "47.97.64.97",
+  "remote_port": 443,
+  "proc": null,
+  "label": "unattributed",
+  "note": ""
+ },
+ {
+  "key": [
+   "UDP",
+   "172.171.62.13",
+   56817,
+   "81.69.116.102",
+   443
+  ],
+  "bytes": 12052,
+  "pkts": 29,
+  "first": 1787906988.583141,
+  "last": 1787907078.646454,
+  "remote_ip": "81.69.116.102",
+  "remote_port": 443,
+  "proc": null,
+  "label": "unattributed",
+  "note": ""
+ },
+ {
+  "key": [
+   "UDP",
+   "172.171.62.13",
+   51059,
+   "47.97.64.97",
+   443
+  ],
+  "bytes": 10523,
+  "pkts": 47,
+  "first": 1787907039.44329,
+  "last": 1787907070.673716,
+  "remote_ip": "47.97.64.97",
+  "remote_port": 443,
+  "proc": null,
+  "label": "unattributed",
+  "note": ""
+ },
+ {
+  "key": [
+   "TCP",
+   "172.171.62.13",
+   51565,
+   "47.99.167.203",
+   443
+  ],
+  "bytes": 10081,
+  "pkts": 22,
+  "first": 1787906975.085598,
+  "last": 1787906975.263615,
+  "remote_ip": "47.99.167.203",
+  "remote_port": 443,
+  "proc": "System Idle Process",
+  "label": "background",
+  "note": "other process"
+ },
+ {
+  "key": [
+   "TCP",
+   "172.171.62.13",
+   62253,
+   "47.97.64.97",
+   443
+  ],
+  "bytes": 8782,
+  "pkts": 19,
+  "first": 1787907136.288978,
+  "last": 1787907136.712873,
+  "remote_ip": "47.97.64.97",
+  "remote_port": 443,
+  "proc": "System Idle Process",
+  "label": "background",
+  "note": "other process"
+ },
+ {
+  "key": [
+   "UDP",
+   "172.171.62.13",
+   57431,
+   "47.97.64.97",
+   443
+  ],
+  "bytes": 8457,
+  "pkts": 32,
+  "first": 1787907115.212669,
+  "last": 1787907135.692567,
+  "remote_ip": "47.97.64.97",
+  "remote_port": 443,
+  "proc": null,
+  "label": "unattributed",
+  "note": ""
+ },
+ {
+  "key": [
+   "UDP",
+   "172.171.62.13",
+   52034,
+   "47.97.64.97",
+   443
+  ],
+  "bytes": 8271,
+  "pkts": 31,
+  "first": 1787907137.485397,
+  "last": 1787907156.999394,
+  "remote_ip": "47.97.64.97",
+  "remote_port": 443,
+  "proc": null,
+  "label": "unattributed",
+  "note": ""
+ },
+ {
+  "key": [
+   "UDP",
+   "172.171.62.13",
+   63988,
+   "47.97.64.97",
+   443
+  ],
+  "bytes": 6165,
+  "pkts": 16,
+  "first": 1787907037.134341,
+  "last": 1787907037.254156,
+  "remote_ip": "47.97.64.97",
+  "remote_port": 443,
+  "proc": null,
+  "label": "unattributed",
+  "note": ""
+ },
+ {
+  "key": [
+   "UDP",
+   "172.171.62.13",
+   57841,
+   "81.69.116.102",
+   443
+  ],
+  "bytes": 2747,
+  "pkts": 4,
+  "first": 1787907041.219263,
+  "last": 1787907041.232958,
+  "remote_ip": "81.69.116.102",
+  "remote_port": 443,
+  "proc": null,
+  "label": "unattributed",
+  "note": ""
+ },
+ {
+  "key": [
+   "UDP",
+   "172.171.62.13",
+   52804,
+   "81.69.116.102",
+   443
+  ],
+  "bytes": 2747,
+  "pkts": 4,
+  "first": 1787907119.622385,
+  "last": 1787907119.639028,
+  "remote_ip": "81.69.116.102",
+  "remote_port": 443,
+  "proc": null,
+  "label": "unattributed",
+  "note": ""
+ },
+ {
+  "key": [
+   "UDP",
+   "172.171.62.13",
+   62612,
+   "81.69.116.102",
+   443
+  ],
+  "bytes": 2747,
+  "pkts": 4,
+  "first": 1787907144.274971,
+  "last": 1787907144.287483,
+  "remote_ip": "81.69.116.102",
+  "remote_port": 443,
+  "proc": null,
+  "label": "unattributed",
+  "note": ""
+ }
+]

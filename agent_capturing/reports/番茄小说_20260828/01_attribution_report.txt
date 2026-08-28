@@ -1,0 +1,63 @@
+========================================================================
+番茄小说网页流量抓包实验 — 进程归因统计报告 (Attribution Report)
+========================================================================
+目标平台: 番茄小说 (fanqienovel.com, 字节跳动旗下免费小说平台)
+抓包网卡: 以太网 (Realtek PCIe GbE Family Controller, 1 Gbps, IPv4 172.171.62.13)
+抓包方式: tshark 4.6.x (Npcap, 非管理员 AdminOnly=0) + psutil 连接时间线 + 进程树归属时间线
+抓包窗口: 2026-08-28 17:45:35 ~ 17:48:39 (持续 184.2s)
+停止条件: 整机网卡累计抓包流量 >= 60 MiB (62,914,560 B), 实际触发: threshold (completed)
+抓包文件: 番茄小说_20260828_174531_00001_20260828174536.pcap (63,856,904 B) + dns_queries.pcap (30,500 B)
+
+一、捕获总量
+  报文总数: 107,852 (IPv4 TCP/UDP 计入流 / IPv6 跳过 756 / 其他协议帧 35,707)
+  计入流的字节: 58,034,489 B (55.35 MiB) —— 归因统计口径
+  (抓包文件 63.9MB 与计入流 58.0MB 之差 = IPv6/非TCP-UDP帧, 不参与进程归因)
+
+二、三类归因结果
+  标签                  流数                       字节      占总流量%
+  target (chrome.exe 番茄小说浏览)      272         42,575,718      73.36%
+  background (本机其他进程流量)          59         14,937,850      25.74%
+  unattributed (无法映射进程)          219            520,921       0.90%
+  合计                 550           58,034,489     100.00%
+  ETW 二期触发线检查 (unattributed>2%): 未触发 (0.90% < 2%)
+
+三、target 流量构成 (按父域精确匹配)
+  父域                   字节      占 target%   实测 host (SNI/DNS)
+  byteimg.com         21,732,517    51.05%    p1-tt / p3-novel / p3-novel-sign / p6-novel /
+                                             p6-novel-sign / p9-novel / p9-novel-sign .byteimg.com
+  fqnovelstatic.com    7,678,425    18.03%    lf-fe.fqnovelstatic.com
+  fanqienovel.com      4,937,839    11.60%    fanqienovel.com (主站/页/API)
+  fqnovelpic.com       4,479,520    10.52%    p3-reading-sign / p9-reading-sign .fqnovelpic.com
+  zijieapi.com         2,531,057     5.95%    mcs / mon / privacy / security / vcs .zijieapi.com
+  bytetos.com            419,202     0.98%    lf-c-flwb / lf3-sec / lf6-awef .bytetos.com
+  baidu.com              203,979     0.48%    hm.baidu.com (页面嵌入百度统计)
+  yhgfb-cn-static.com    124,784     0.29%    lf-headquarters-speed / lf-rc1
+  bytedance.com          117,636     0.28%    abtestvm / mssdk / ttwid
+  bytegoofy.com          103,511     0.24%    lf-security / lf1-cdn-tos
+  ugsdk.cn                84,405     0.20%    imc.ugsdk.cn (登录SDK)
+  usergrowth.com.cn       38,305     0.09%    safe.usergrowth.com.cn
+  gvt2.com                37,963     0.09%    beacons.gcp.gvt2.com (chrome 连通性)
+  ibytedapm.com           25,240     0.06%    lf3-short.ibytedapm.com (APM)
+  googleapis.com          20,589     0.05%    update.googleapis.com (chrome 更新)
+  (无域名映射)            40,746     0.10%    —
+
+四、background 流量 (Top 进程)
+  cc-switch.exe                    10,639,409 B  (本机后台同步工具, 最大背景源)
+  ? (pid=0, TIME_WAIT 残留)         2,889,559 B
+  claude.exe (本会话 API)           1,253,907 B
+  wpscloudsvr.exe                      36,123 B
+  OneDrive.exe                         26,704 B
+  msedge.exe                           22,666 B
+  VirtualCameraService.exe             21,904 B
+  QQLiveLCService.exe                  11,834 B
+
+五、unattributed 构成说明
+  0.90% (520,921 B): 无法映射进程的流量, 主要为 psutil 连接表对 UDP 远端地址盲区
+  (QUIC/UDP 443)、轮询间隙 (<1s) 生灭的短连接、pid=0 TIME_WAIT 残留尾部。
+  低于 2% 阈值, 归因质量良好。
+
+六、结论
+  目标流量 target 占 73.36%, 归因完整性 unattributed 仅 0.90%, 数据质量优秀。
+  番茄小说流量高度集中在字节系 CDN: byteimg (小说图片) + fqnovelstatic (静态) +
+  fanqienovel (主站) + fqnovelpic (阅读图片) 四域合计占 target 91.2%。
+========================================================================

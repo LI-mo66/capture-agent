@@ -1,0 +1,12 @@
+﻿[
+    {
+        "PrefixLength":  64,
+        "IPAddress":  "fe80::4144:a9d4:9318:267%9",
+        "AddressFamily":  23
+    },
+    {
+        "PrefixLength":  20,
+        "IPAddress":  "172.171.62.13",
+        "AddressFamily":  2
+    }
+]

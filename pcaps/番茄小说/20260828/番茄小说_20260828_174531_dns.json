@@ -1,0 +1,462 @@
+[
+  {
+    "ts": 1787910336.811447,
+    "domain": "api.anthropic.com",
+    "type": "1"
+  },
+  {
+    "ts": 1787910337.52267,
+    "domain": "fanqienovel.com",
+    "type": "65"
+  },
+  {
+    "ts": 1787910337.522826,
+    "domain": "fanqienovel.com",
+    "type": "1"
+  },
+  {
+    "ts": 1787910338.393343,
+    "domain": "lf-security.bytegoofy.com",
+    "type": "65"
+  },
+  {
+    "ts": 1787910338.393646,
+    "domain": "lf-security.bytegoofy.com",
+    "type": "1"
+  },
+  {
+    "ts": 1787910338.394161,
+    "domain": "privacy.zijieapi.com",
+    "type": "65"
+  },
+  {
+    "ts": 1787910338.394445,
+    "domain": "privacy.zijieapi.com",
+    "type": "1"
+  },
+  {
+    "ts": 1787910338.39486,
+    "domain": "lf-c-flwb.bytetos.com",
+    "type": "65"
+  },
+  {
+    "ts": 1787910338.394993,
+    "domain": "lf-c-flwb.bytetos.com",
+    "type": "1"
+  },
+  {
+    "ts": 1787910338.395312,
+    "domain": "hm.baidu.com",
+    "type": "65"
+  },
+  {
+    "ts": 1787910338.395426,
+    "domain": "hm.baidu.com",
+    "type": "1"
+  },
+  {
+    "ts": 1787910338.396255,
+    "domain": "lf1-cdn-tos.bytegoofy.com",
+    "type": "65"
+  },
+  {
+    "ts": 1787910338.396423,
+    "domain": "lf1-cdn-tos.bytegoofy.com",
+    "type": "1"
+  },
+  {
+    "ts": 1787910338.396818,
+    "domain": "lf-fe.fqnovelstatic.com",
+    "type": "65"
+  },
+  {
+    "ts": 1787910338.396964,
+    "domain": "lf-fe.fqnovelstatic.com",
+    "type": "1"
+  },
+  {
+    "ts": 1787910338.398883,
+    "domain": "p6-novel.byteimg.com",
+    "type": "65"
+  },
+  {
+    "ts": 1787910338.399032,
+    "domain": "p6-novel.byteimg.com",
+    "type": "1"
+  },
+  {
+    "ts": 1787910338.399347,
+    "domain": "p3-novel.byteimg.com",
+    "type": "65"
+  },
+  {
+    "ts": 1787910338.399456,
+    "domain": "p3-novel.byteimg.com",
+    "type": "1"
+  },
+  {
+    "ts": 1787910338.51347,
+    "domain": "lf3-sec.bytetos.com",
+    "type": "65"
+  },
+  {
+    "ts": 1787910338.513606,
+    "domain": "lf3-sec.bytetos.com",
+    "type": "1"
+  },
+  {
+    "ts": 1787910339.170902,
+    "domain": "vcs.zijieapi.com",
+    "type": "65"
+  },
+  {
+    "ts": 1787910339.171163,
+    "domain": "vcs.zijieapi.com",
+    "type": "1"
+  },
+  {
+    "ts": 1787910339.18181,
+    "domain": "p1-tt.byteimg.com",
+    "type": "65"
+  },
+  {
+    "ts": 1787910339.181946,
+    "domain": "p1-tt.byteimg.com",
+    "type": "1"
+  },
+  {
+    "ts": 1787910339.182861,
+    "domain": "lf-headquarters-speed.yhgfb-cn-static.com",
+    "type": "65"
+  },
+  {
+    "ts": 1787910339.182993,
+    "domain": "lf-headquarters-speed.yhgfb-cn-static.com",
+    "type": "1"
+  },
+  {
+    "ts": 1787910340.192955,
+    "domain": "p1-tt.byteimg.com",
+    "type": "65"
+  },
+  {
+    "ts": 1787910340.19315,
+    "domain": "p1-tt.byteimg.com",
+    "type": "1"
+  },
+  {
+    "ts": 1787910340.193368,
+    "domain": "lf-headquarters-speed.yhgfb-cn-static.com",
+    "type": "1"
+  },
+  {
+    "ts": 1787910340.31941,
+    "domain": "mcs.zijieapi.com",
+    "type": "65"
+  },
+  {
+    "ts": 1787910340.319558,
+    "domain": "mcs.zijieapi.com",
+    "type": "1"
+  },
+  {
+    "ts": 1787910340.320148,
+    "domain": "lf-rc1.yhgfb-cn-static.com",
+    "type": "65"
+  },
+  {
+    "ts": 1787910340.320299,
+    "domain": "lf-rc1.yhgfb-cn-static.com",
+    "type": "1"
+  },
+  {
+    "ts": 1787910341.184395,
+    "domain": "security.zijieapi.com",
+    "type": "65"
+  },
+  {
+    "ts": 1787910341.1848,
+    "domain": "security.zijieapi.com",
+    "type": "1"
+  },
+  {
+    "ts": 1787910341.897363,
+    "domain": "mon.zijieapi.com",
+    "type": "65"
+  },
+  {
+    "ts": 1787910341.897717,
+    "domain": "mon.zijieapi.com",
+    "type": "1"
+  },
+  {
+    "ts": 1787910342.051214,
+    "domain": "imc.ugsdk.cn",
+    "type": "65"
+  },
+  {
+    "ts": 1787910342.051627,
+    "domain": "imc.ugsdk.cn",
+    "type": "1"
+  },
+  {
+    "ts": 1787910342.199147,
+    "domain": "security.zijieapi.com",
+    "type": "1"
+  },
+  {
+    "ts": 1787910342.231067,
+    "domain": "p9-novel-sign.byteimg.com",
+    "type": "65"
+  },
+  {
+    "ts": 1787910342.231538,
+    "domain": "p9-novel-sign.byteimg.com",
+    "type": "1"
+  },
+  {
+    "ts": 1787910342.23356,
+    "domain": "p6-novel-sign.byteimg.com",
+    "type": "65"
+  },
+  {
+    "ts": 1787910342.233982,
+    "domain": "p6-novel-sign.byteimg.com",
+    "type": "1"
+  },
+  {
+    "ts": 1787910342.236665,
+    "domain": "p3-novel-sign.byteimg.com",
+    "type": "65"
+  },
+  {
+    "ts": 1787910342.23715,
+    "domain": "p3-novel-sign.byteimg.com",
+    "type": "1"
+  },
+  {
+    "ts": 1787910342.302702,
+    "domain": "abtestvm.bytedance.com",
+    "type": "65"
+  },
+  {
+    "ts": 1787910342.303117,
+    "domain": "abtestvm.bytedance.com",
+    "type": "1"
+  },
+  {
+    "ts": 1787910342.345939,
+    "domain": "content-autofill.googleapis.com",
+    "type": "65"
+  },
+  {
+    "ts": 1787910342.346353,
+    "domain": "content-autofill.googleapis.com",
+    "type": "1"
+  },
+  {
+    "ts": 1787910342.369095,
+    "domain": "p3-reading-sign.fqnovelpic.com",
+    "type": "65"
+  },
+  {
+    "ts": 1787910342.369492,
+    "domain": "p3-reading-sign.fqnovelpic.com",
+    "type": "1"
+  },
+  {
+    "ts": 1787910342.6859,
+    "domain": "ttwid.bytedance.com",
+    "type": "65"
+  },
+  {
+    "ts": 1787910342.686296,
+    "domain": "ttwid.bytedance.com",
+    "type": "1"
+  },
+  {
+    "ts": 1787910342.875076,
+    "domain": "p9-reading-sign.fqnovelpic.com",
+    "type": "65"
+  },
+  {
+    "ts": 1787910342.875497,
+    "domain": "p9-reading-sign.fqnovelpic.com",
+    "type": "1"
+  },
+  {
+    "ts": 1787910343.731118,
+    "domain": "update.googleapis.com",
+    "type": "65"
+  },
+  {
+    "ts": 1787910343.731524,
+    "domain": "update.googleapis.com",
+    "type": "1"
+  },
+  {
+    "ts": 1787910344.157913,
+    "domain": "lf6-awef.bytetos.com",
+    "type": "65"
+  },
+  {
+    "ts": 1787910344.158351,
+    "domain": "lf6-awef.bytetos.com",
+    "type": "1"
+  },
+  {
+    "ts": 1787910344.195586,
+    "domain": "mssdk.bytedance.com",
+    "type": "65"
+  },
+  {
+    "ts": 1787910344.196029,
+    "domain": "mssdk.bytedance.com",
+    "type": "1"
+  },
+  {
+    "ts": 1787910344.399223,
+    "domain": "msdl.microsoft.com",
+    "type": "28"
+  },
+  {
+    "ts": 1787910347.041046,
+    "domain": "p3-reading.byteimg.com",
+    "type": "65"
+  },
+  {
+    "ts": 1787910347.041345,
+    "domain": "p3-reading.byteimg.com",
+    "type": "1"
+  },
+  {
+    "ts": 1787910348.051859,
+    "domain": "p3-reading.byteimg.com",
+    "type": "65"
+  },
+  {
+    "ts": 1787910348.052098,
+    "domain": "p3-reading.byteimg.com",
+    "type": "1"
+  },
+  {
+    "ts": 1787910349.207719,
+    "domain": "safe.usergrowth.com.cn",
+    "type": "65"
+  },
+  {
+    "ts": 1787910349.208093,
+    "domain": "safe.usergrowth.com.cn",
+    "type": "1"
+  },
+  {
+    "ts": 1787910349.690434,
+    "domain": "lf3-short.ibytedapm.com",
+    "type": "65"
+  },
+  {
+    "ts": 1787910349.690853,
+    "domain": "lf3-short.ibytedapm.com",
+    "type": "1"
+  },
+  {
+    "ts": 1787910388.089869,
+    "domain": "p9-reading.byteimg.com",
+    "type": "65"
+  },
+  {
+    "ts": 1787910388.090173,
+    "domain": "p9-reading.byteimg.com",
+    "type": "1"
+  },
+  {
+    "ts": 1787910389.489288,
+    "domain": "yybadaccessuse.3g.qq.com",
+    "type": "1"
+  },
+  {
+    "ts": 1787910391.836555,
+    "domain": "claude.com",
+    "type": "65"
+  },
+  {
+    "ts": 1787910391.836941,
+    "domain": "claude.com",
+    "type": "1"
+  },
+  {
+    "ts": 1787910399.736368,
+    "domain": "lb._dns-sd._udp.h�N\\\\001P�P\\\\001",
+    "type": "12"
+  },
+  {
+    "ts": 1787910402.301283,
+    "domain": "skydrive.wns.windows.com",
+    "type": "1"
+  },
+  {
+    "ts": 1787910404.481273,
+    "domain": "msdl.microsoft.com",
+    "type": "28"
+  },
+  {
+    "ts": 1787910430.533829,
+    "domain": "gitee.com",
+    "type": "1"
+  },
+  {
+    "ts": 1787910430.534051,
+    "domain": "gitee.com",
+    "type": "28"
+  },
+  {
+    "ts": 1787910440.720877,
+    "domain": "login.wpscdn.cn",
+    "type": "1"
+  },
+  {
+    "ts": 1787910440.768524,
+    "domain": "logintcp.wps.cn",
+    "type": "1"
+  },
+  {
+    "ts": 1787910441.551351,
+    "domain": "clouddoc.wps.cn",
+    "type": "1"
+  },
+  {
+    "ts": 1787910443.031014,
+    "domain": "beacons.gcp.gvt2.com",
+    "type": "65"
+  },
+  {
+    "ts": 1787910443.031398,
+    "domain": "beacons.gcp.gvt2.com",
+    "type": "1"
+  },
+  {
+    "ts": 1787910462.881111,
+    "domain": "my.microsoftpersonalcontent.com",
+    "type": "1"
+  },
+  {
+    "ts": 1787910464.550511,
+    "domain": "msdl.microsoft.com",
+    "type": "28"
+  },
+  {
+    "ts": 1787910466.896134,
+    "domain": "beacons.gcp.gvt2.com",
+    "type": "65"
+  },
+  {
+    "ts": 1787910466.896842,
+    "domain": "beacons.gcp.gvt2.com",
+    "type": "1"
+  },
+  {
+    "ts": 1787910516.436679,
+    "domain": "api.deepseek.com",
+    "type": "1"
+  }
+]

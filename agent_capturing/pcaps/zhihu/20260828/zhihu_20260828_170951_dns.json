@@ -1,0 +1,267 @@
+[
+  {
+    "ts": 1787908208.340215,
+    "domain": "lb._dns-sd._udp.h�N\\\\001P�P\\\\001",
+    "type": "12"
+  },
+  {
+    "ts": 1787908229.093179,
+    "domain": "zz.bdstatic.com",
+    "type": "65"
+  },
+  {
+    "ts": 1787908229.093585,
+    "domain": "zz.bdstatic.com",
+    "type": "1"
+  },
+  {
+    "ts": 1787908229.92186,
+    "domain": "api.zhihu.com",
+    "type": "65"
+  },
+  {
+    "ts": 1787908229.922272,
+    "domain": "api.zhihu.com",
+    "type": "1"
+  },
+  {
+    "ts": 1787908230.528877,
+    "domain": "crash2.zhihu.com",
+    "type": "65"
+  },
+  {
+    "ts": 1787908230.52925,
+    "domain": "crash2.zhihu.com",
+    "type": "1"
+  },
+  {
+    "ts": 1787908233.728417,
+    "domain": "sp0.baidu.com",
+    "type": "65"
+  },
+  {
+    "ts": 1787908233.728583,
+    "domain": "sp0.baidu.com",
+    "type": "1"
+  },
+  {
+    "ts": 1787908234.042014,
+    "domain": "vdn6.vzuu.com",
+    "type": "65"
+  },
+  {
+    "ts": 1787908234.042176,
+    "domain": "vdn6.vzuu.com",
+    "type": "1"
+  },
+  {
+    "ts": 1787908234.043339,
+    "domain": "zhstatic.zhihu.com",
+    "type": "65"
+  },
+  {
+    "ts": 1787908234.043477,
+    "domain": "zhstatic.zhihu.com",
+    "type": "1"
+  },
+  {
+    "ts": 1787908234.045125,
+    "domain": "vdn3.vzuu.com",
+    "type": "65"
+  },
+  {
+    "ts": 1787908234.045332,
+    "domain": "vdn3.vzuu.com",
+    "type": "1"
+  },
+  {
+    "ts": 1787908241.994113,
+    "domain": "msdl.microsoft.com",
+    "type": "28"
+  },
+  {
+    "ts": 1787908247.307076,
+    "domain": "osfsr.lenovomm.com",
+    "type": "1"
+  },
+  {
+    "ts": 1787908289.99368,
+    "domain": "lb._dns-sd._udp.0.48.171.172.in-addr.arpa",
+    "type": "12"
+  },
+  {
+    "ts": 1787908302.061321,
+    "domain": "msdl.microsoft.com",
+    "type": "28"
+  },
+  {
+    "ts": 1787908319.504816,
+    "domain": "gitee.com",
+    "type": "1"
+  },
+  {
+    "ts": 1787908319.504816,
+    "domain": "gitee.com",
+    "type": "28"
+  },
+  {
+    "ts": 1787908321.715095,
+    "domain": "zhuanlan.zhihu.com",
+    "type": "65"
+  },
+  {
+    "ts": 1787908321.71546,
+    "domain": "zhuanlan.zhihu.com",
+    "type": "1"
+  },
+  {
+    "ts": 1787908324.770326,
+    "domain": "mcs.volceapplog.com",
+    "type": "65"
+  },
+  {
+    "ts": 1787908324.770793,
+    "domain": "mcs.volceapplog.com",
+    "type": "1"
+  },
+  {
+    "ts": 1787908337.631608,
+    "domain": "_14019._https.localhost.weixin.qq.com",
+    "type": "65"
+  },
+  {
+    "ts": 1787908337.632053,
+    "domain": "localhost.weixin.qq.com",
+    "type": "1"
+  },
+  {
+    "ts": 1787908337.633016,
+    "domain": "_14020._https.localhost.weixin.qq.com",
+    "type": "65"
+  },
+  {
+    "ts": 1787908337.633471,
+    "domain": "localhost.weixin.qq.com",
+    "type": "1"
+  },
+  {
+    "ts": 1787908337.634464,
+    "domain": "_14021._https.localhost.weixin.qq.com",
+    "type": "65"
+  },
+  {
+    "ts": 1787908337.634944,
+    "domain": "localhost.weixin.qq.com",
+    "type": "1"
+  },
+  {
+    "ts": 1787908339.678052,
+    "domain": "_14016._https.localhost.weixin.qq.com",
+    "type": "65"
+  },
+  {
+    "ts": 1787908339.678208,
+    "domain": "localhost.weixin.qq.com",
+    "type": "1"
+  },
+  {
+    "ts": 1787908339.678536,
+    "domain": "_14017._https.localhost.weixin.qq.com",
+    "type": "65"
+  },
+  {
+    "ts": 1787908339.678663,
+    "domain": "localhost.weixin.qq.com",
+    "type": "1"
+  },
+  {
+    "ts": 1787908339.678966,
+    "domain": "_14018._https.localhost.weixin.qq.com",
+    "type": "65"
+  },
+  {
+    "ts": 1787908339.679076,
+    "domain": "localhost.weixin.qq.com",
+    "type": "1"
+  },
+  {
+    "ts": 1787908339.679545,
+    "domain": "_13016._https.localhost.weixin.qq.com",
+    "type": "65"
+  },
+  {
+    "ts": 1787908339.680047,
+    "domain": "localhost.weixin.qq.com",
+    "type": "1"
+  },
+  {
+    "ts": 1787908339.680841,
+    "domain": "_13017._https.localhost.weixin.qq.com",
+    "type": "65"
+  },
+  {
+    "ts": 1787908339.681074,
+    "domain": "localhost.weixin.qq.com",
+    "type": "1"
+  },
+  {
+    "ts": 1787908339.681771,
+    "domain": "_13018._https.localhost.weixin.qq.com",
+    "type": "65"
+  },
+  {
+    "ts": 1787908339.681905,
+    "domain": "localhost.weixin.qq.com",
+    "type": "1"
+  },
+  {
+    "ts": 1787908343.043685,
+    "domain": "cloud-cdn.lenovomm.com",
+    "type": "1"
+  },
+  {
+    "ts": 1787908353.58183,
+    "domain": "browser-intake-us5-datadoghq.com",
+    "type": "65"
+  },
+  {
+    "ts": 1787908353.581955,
+    "domain": "browser-intake-us5-datadoghq.com",
+    "type": "1"
+  },
+  {
+    "ts": 1787908356.892427,
+    "domain": "sentry-lb.lenovo.com.cn",
+    "type": "1"
+  },
+  {
+    "ts": 1787908357.644092,
+    "domain": "claude.com",
+    "type": "65"
+  },
+  {
+    "ts": 1787908357.644233,
+    "domain": "claude.com",
+    "type": "1"
+  },
+  {
+    "ts": 1787908362.115619,
+    "domain": "msdl.microsoft.com",
+    "type": "28"
+  },
+  {
+    "ts": 1787908394.128847,
+    "domain": "api.anthropic.com",
+    "type": "1"
+  },
+  {
+    "ts": 1787908415.648977,
+    "domain": "api.deepseek.com",
+    "type": "1"
+  },
+  {
+    "ts": 1787908422.176606,
+    "domain": "msdl.microsoft.com",
+    "type": "28"
+  }
+]

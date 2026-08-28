@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<fanqie>
+    <!--
+    番茄小说网页版流量识别规则 (2026-08-28 实测生成)
+    匹配方式: TLS/QUIC SNI / DNS 中的父域精确匹配 (域名 == 父域 或 endswith "."+父域)
+    实测依据: 60.9MiB 整网卡抓包样本 (整机 60MiB 阈值触发, 3m4s), target 流 42.58MB (73.4%)
+    target 父域分布: byteimg.com 51.0% (p*-novel/p*-tt.byteimg.com 小说图片CDN)
+      | fqnovelstatic.com 18.0% (lf-fe) | fanqienovel.com 11.6% | fqnovelpic.com 10.5%
+      (p*-reading-sign 阅读图片CDN) | zijieapi.com 5.9% (埋点/隐私/安全/风控) | 其余 ~2.5%
+    规则覆盖 (字节加权): F1=96.3% 精确率=93.4% 召回率=99.3% (TP=42.27MB FP=2.97MB FN=0.30MB)
+      误报全部为"语义确属番茄 CDN 但归因层 pid=0/短连接标 background"的边界流;
+      漏报为页面嵌入第三方 (hm.baidu.com 埋点 + chrome 连通性探测 google/fb, 规则正确地不声明)
+    type1 品牌域: 仅番茄小说使用, 高精度; type2 ByteDance 共享基础设施: 番茄重度使用,
+      但其他字节系应用 (抖音/头条网页版) 也可能命中, 跨应用时精确率会下降.
+    -->
+    <!-- 规则1: 番茄品牌域 (fanqienovel.com 主站/API/页; fqnovelstatic 静态; fqnovelpic 阅读图片) -->
+    <type value="1">
+        <priority>1</priority>
+        <min_plen>61</min_plen>
+        <max_plen>1460</max_plen>
+        <ssl_server>
+            <content>fanqienovel.com</content>
+            <offset>2000</offset>
+        </ssl_server>
+        <ssl_server>
+            <content>fqnovelstatic.com</content>
+            <offset>2000</offset>
+        </ssl_server>
+        <ssl_server>
+            <content>fqnovelpic.com</content>
+            <offset>2000</offset>
+            <noletter>both</noletter>
+        </ssl_server>
+    </type>
+    <!-- 规则2: ByteDance 共享基础设施 (实测命中 target, 高召回; 跨字节系应用可能误配) -->
+    <type value="2">
+        <priority>2</priority>
+        <min_plen>61</min_plen>
+        <max_plen>1460</max_plen>
+        <ssl_server>
+            <content>byteimg.com</content>
+            <offset>2000</offset>
+            <noletter>both</noletter>
+        </ssl_server>
+        <ssl_server>
+            <content>zijieapi.com</content>
+            <offset>2000</offset>
+            <noletter>both</noletter>
+        </ssl_server>
+        <ssl_server>
+            <content>bytetos.com</content>
+            <offset>2000</offset>
+            <noletter>both</noletter>
+        </ssl_server>
+        <ssl_server>
+            <content>bytedance.com</content>
+            <offset>2000</offset>
+            <noletter>both</noletter>
+        </ssl_server>
+        <ssl_server>
+            <content>bytegoofy.com</content>
+            <offset>2000</offset>
+            <noletter>both</noletter>
+        </ssl_server>
+        <ssl_server>
+            <content>yhgfb-cn-static.com</content>
+            <offset>2000</offset>
+            <noletter>both</noletter>
+        </ssl_server>
+        <ssl_server>
+            <content>ibytedapm.com</content>
+            <offset>2000</offset>
+            <noletter>both</noletter>
+        </ssl_server>
+        <ssl_server>
+            <content>ugsdk.cn</content>
+            <offset>2000</offset>
+            <noletter>both</noletter>
+        </ssl_server>
+        <ssl_server>
+            <content>usergrowth.com.cn</content>
+            <offset>2000</offset>
+            <noletter>both</noletter>
+        </ssl_server>
+    </type>
+</fanqie>

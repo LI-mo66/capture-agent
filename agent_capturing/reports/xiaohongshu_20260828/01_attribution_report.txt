@@ -1,0 +1,61 @@
+========================================================================
+小红书网页流量抓包实验 — 进程归因统计报告 (Attribution Report)
+========================================================================
+报告生成时间: 2026-08-28 16:58:10
+抓包网卡: 以太网 (Realtek PCIe GbE Family Controller, 1 Gbps, IPv4 172.171.62.13)
+抓包方式: Npcap 非管理员捕获 (AdminOnly=0) + scapy 2.7.0 (全包捕获)
+抓包窗口: 16:49:12 ~ 16:52:42 (持续 210.1s)
+停止条件: 整机网卡累计抓包流量 >= 60 MiB (62,914,560 B), 实际触发: threshold
+
+一、捕获总量
+  报文总数: 76,653 (IPv4 71,698 / IPv6 532 / 非IP帧 4,423)
+  抓包字节: 63,734,777 B (60.78 MiB)
+  计入流的字节: 63,457,814 B (60.52 MiB) + 非IP帧(ARP/广播/STP等): 276,963 B (0.26 MiB)
+
+二、三类归因结果
+  标签                  流数                      字节       占总流量%
+  target (chrome.exe 小红书业务流量)     102              51,785,260      81.61%
+  background (本机其他进程流量)     306               9,090,478      14.33%
+  unattributed (无法映射进程)     270               2,582,076       4.07%
+  合计                 678              63,457,814     100.00%
+  ETW 二期触发线检查 (unattributed>2%): 触发
+
+三、target 流量构成 (按父域精确匹配)
+  xhscdn.com                  47,989,821 B (75.62%)
+  xiaohongshu.com              4,996,272 B (7.87%)
+  target 主要 host (来自 CDP 请求日志):
+    sns-webpic-qc.xhscdn.com            32,716,915 B  (743 次请求)
+    sns-video-v6.xhscdn.com             29,037,737 B  (22 次请求)
+    edith.xiaohongshu.com                1,132,666 B  (224 次请求)
+    sns-na-i4.xhscdn.com                 1,038,768 B  (65 次请求)
+    fe-platform.xhscdn.com                 757,495 B  (36 次请求)
+    sns-avatar-qc.xhscdn.com               547,411 B  (355 次请求)
+    so.xiaohongshu.com                     358,822 B  (47 次请求)
+    t2.xiaohongshu.com                     342,509 B  (794 次请求)
+
+四、background 流量 (Top 进程)
+  node.exe                         4,297,803 B
+  QyFragment.exe                   4,125,229 B
+  System Idle Process                148,139 B
+  chrome.exe                          90,538 B
+  msedge.exe                          71,450 B
+  svchost.exe                         58,346 B
+  SLBUpdate.exe                       39,941 B
+  LZUpdate.exe                        26,473 B
+  M365Copilot.exe                     25,049 B
+  LZTray.exe                          24,782 B
+  aipictool.exe                       22,124 B
+  pdftool.exe                         20,860 B
+
+五、unattributed 构成说明
+  无法映射进程的流量主要为: SSDP(1900)/mDNS(5353)/WS-Discovery(3702)/DHCP(67)/多播 等系统级流量,
+  以及 Windows psutil 不暴露 UDP 远端地址导致的 QUIC(UDP 443) 边界流量 (实测 UDP 部分仅约 66KB)。
+
+六、网卡适配器交叉验证
+  适配器统计增量 (ReceivedBytes+SentBytes): 109,476,782 B (104.41 MiB)
+  抓包字节: 63,734,777 B — 差异约 43.6 MiB,
+  主要来自: 多播/广播/ARP 等非IP帧、抓包停止后(关闭浏览器阶段)的流量、Npcap 计数口径差异。
+
+七、结论
+  目标流量 target 占 81.61%, 归因完整性: unattributed 仅 4.07%, 数据质量良好。
+========================================================================

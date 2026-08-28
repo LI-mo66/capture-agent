@@ -1,0 +1,44 @@
+
+╔══════════════════════════════════════════════════════════════╗
+║              自动化抓包工具 v1.0                              ║
+╠══════════════════════════════════════════════════════════════╣
+║  目标应用:  chrome_sem                                      ║
+║  网    卡:  \Device\NPF_{6629F427-2BAB-43CA-B8F1-33BE7F1022DB} (172.171.62.13                          ║
+║  输出目录:  E:\clone_capture_process\capture-agent\pcaps\chrome_sem\20260828 ║
+║  文件大小:  每个 100MB, 最多 10 个文件                              ║
+║  总    量:  不限                                         ║
+║  过滤规则:  (无)                                             ║
+╠══════════════════════════════════════════════════════════════╣
+║  ⚠  抓包需要管理员权限(Npcap/管理员运行)                        ║
+║  ⚠  请在抓包期间使用目标应用产生流量                            ║
+║  ⚠  按 Ctrl+C 停止抓包                                       ║
+╚══════════════════════════════════════════════════════════════╝
+
+  📡 进程监控已启动 (每 3s 采集 + 归属时间线 → chrome_sem_20260828_154338_proc_ownership.jsonl)
+  📡 DNS 监控已启动 (udp port 53)
+  已生成 0 个文件, 累计 0.0 B  📡 连接时间线录制中 (psutil 0.5s) → chrome_sem_20260828_154338_conns_timeline.jsonl
+     目标 PID: [6084, 15740, 18288, 30956, 34100, 34780, 36124, 38556] / 目标名: ['chrome.exe'] / 树根: [6084, 15740, 18288, 30956, 34100, 34780, 36124, 38556]
+  已生成 2 个文件, 累计 87.8 KB  已生成 2 个文件, 累计 136.3 KB  已生成 2 个文件, 累计 1.6 MB  已生成 2 个文件, 累计 2.8 MB  已生成 2 个文件, 累计 3.0 MB  已生成 2 个文件, 累计 3.2 MB  已生成 2 个文件, 累计 3.5 MB  已生成 2 个文件, 累计 5.9 MB  已生成 2 个文件, 累计 7.0 MB  已生成 2 个文件, 累计 7.2 MB  已生成 2 个文件, 累计 7.7 MB  已生成 2 个文件, 累计 7.8 MB  已生成 2 个文件, 累计 9.4 MB  已生成 2 个文件, 累计 9.5 MB  已生成 2 个文件, 累计 9.6 MB  已生成 2 个文件, 累计 9.8 MB  已生成 2 个文件, 累计 9.9 MB  已生成 2 个文件, 累计 11.0 MB  已生成 2 个文件, 累计 14.7 MB  已生成 2 个文件, 累计 16.1 MB  已生成 2 个文件, 累计 17.6 MB  已生成 2 个文件, 累计 18.1 MB  已生成 2 个文件, 累计 19.7 MB  已生成 2 个文件, 累计 20.3 MB  已生成 2 个文件, 累计 20.4 MB  已生成 2 个文件, 累计 20.6 MB  已生成 2 个文件, 累计 20.7 MB  已生成 2 个文件, 累计 20.8 MB  已生成 2 个文件, 累计 20.9 MB  已生成 2 个文件, 累计 21.3 MB  已生成 2 个文件, 累计 21.7 MB  已生成 2 个文件, 累计 21.9 MB  已生成 2 个文件, 累计 22.0 MB  已生成 2 个文件, 累计 22.1 MB  已生成 2 个文件, 累计 22.2 MB  已生成 2 个文件, 累计 22.3 MB  已生成 2 个文件, 累计 22.4 MB  已生成 2 个文件, 累计 22.5 MB  已生成 2 个文件, 累计 22.8 MB  完成! 共 2 个文件, 累计 22.8 MB          
+  📡 时间线已停止 (2516 事件)
+  📡 DNS 查询: 139 条
+  📡 进程快照: 16 次, 54 个进程
+
+┌──────────────────────────────────────────────────────────────┐
+│                      抓包结果总结                              │
+├──────────────────────────────────────────────────────────────┤
+│  状    态:  completed                                          │
+│  持    续:  1m 35s                                             │
+│  抓包文件:  2 个, 22.8 MB                                            │
+│  进程快照:  16 次, 54 个进程                                     │
+│  DNS 查询:  139 条                                                   │
+│  元 信 息:  E:\clone_capture_process\capture-agent\pcaps\chrome_sem\20260828\chrome_sem_20260828_154338_metadata.json │
+└──────────────────────────────────────────────────────────────┘
+
+
+  ⏭  下一步 — 进程归因 (只取 target 流做规则):
+  python -m tools.etljoin join "E:\clone_capture_process\capture-agent\pcaps\chrome_sem\20260828\chrome_sem_20260828_154338_00001_20260828154342.pcap" \
+      --timeline "E:\clone_capture_process\capture-agent\pcaps\chrome_sem\20260828\chrome_sem_20260828_154338_conns_timeline.jsonl" --name chrome.exe --pid 6084 --pid 15740 --pid 18288 --pid 30956 --pid 34100 --pid 34780 --pid 36124 --pid 38556 --ownership "E:\clone_capture_process\capture-agent\pcaps\chrome_sem\20260828\chrome_sem_20260828_154338_proc_ownership.jsonl" \
+      -o "E:\clone_capture_process\capture-agent\pcaps\chrome_sem\20260828\chrome_sem_20260828_154338_flows_labeled.json"
+  注意: 若 tshark 被 terminate 截断尾包 (tshark 报 cut short), 先用 editcap 修复:
+  editcap "E:\clone_capture_process\capture-agent\pcaps\chrome_sem\20260828\chrome_sem_20260828_154338_00001_20260828154342.pcap" "E:\clone_capture_process\capture-agent\pcaps\chrome_sem\20260828\chrome_sem_20260828_154338_fixed.pcap"
+

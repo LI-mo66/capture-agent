@@ -1,0 +1,133 @@
+16:49:31 [driver] === driver v3 starting ===
+16:49:34 [driver] waiting for manual login if needed (cookies) ...
+16:49:34 [driver] login detected via cookie:web_session
+16:49:41 [driver] STATE post-login pages=1 {"url": "https://www.xiaohongshu.com/explore", "title": "小红书 - 你的生活兴趣社区", "noteItems": 30, "anchors": 90, "videos": 0, "imgs": 69, "textLen": 1605, "loggedDom": true, "hasLoginWall": false}
+16:49:41 [driver] action: scroll_explore
+16:49:41 [driver] closed ad elements: 1
+16:49:46 [driver] action done: scroll_explore ok= True
+16:49:46 [driver] captured 6186786 B / 7675 pkts
+16:49:47 [driver] action: search:数码好物
+16:49:47 [driver] closed ad elements: 1
+16:49:52 [driver] search url: https://www.xiaohongshu.com/search_result?keyword=%E6%95%B0%E7%A0%81%E5%A5%BD%E7%89%A9 -> https://www.xiaohongshu.com/search_result?keyword=%E6%95%B0%E7%A0%81%E5%A5%BD%E7%89%A9&type=51 items= 22 imgs= 52
+16:49:52 [driver] closed ad elements: 2
+16:49:53 [driver] STATE search-results pages=1 {"url": "https://www.xiaohongshu.com/search_result?keyword=%E6%95%B0%E7%A0%81%E5%A5%BD%E7%89%A9&type=51", "title": "数码好物 - 小红书搜索", "noteItems": 22, "anchors": 20, "videos": 0, "imgs": 52, "textLen": 1694, "loggedDom": true, "hasLoginWall": false}
+16:49:53 [driver] pick_note[search-video] attempt=0 cards=42
+16:49:53 [driver]   card sample: /explore/6a1078d40000000036030589 video= False
+16:49:53 [driver]   card sample: /explore/6a531a45000000000c033c00 video= False
+16:49:53 [driver]   card sample: /explore/6a676c5a000000001101bb33 video= False
+16:49:53 [driver] open_note idx= 33 href=  isVideo= True
+16:49:53 [driver] scrolled-to: {'x': 1132, 'y': 360, 'w': 249, 'h': 416}
+16:49:54 [driver] trusted mouse click done
+16:49:55 [driver] urls-seen: ['https://www.xiaohongshu.com/explore/69fa0890000000003700e81b?xsec_token=ABXF0n-lfv_kB4WQA-6tUeaa3IW2z43pqZjUBdzrsjKQs=&xsec_source=pc_search']
+16:49:56 [driver] STATE after-open-search-note pages=1 {"url": "https://www.xiaohongshu.com/explore/69fa0890000000003700e81b?xsec_token=ABXF0n-lfv_kB4WQA-6tUeaa3IW2z43pqZjUBdzrsjKQs=&xsec_source=pc_search", "title": "挖到宝了！强烈安利这几个数码好物 - 小红书", "noteItems": 30, "anchors": 27, "videos": 0, "imgs": 88, "textLen": 2301, "loggedDom": true, "hasLoginWall": false}
+16:50:10 [driver] video wall=12.4s played~11.4s
+16:50:13 [driver] action done: search:数码好物 ok= True
+16:50:13 [driver] captured 16031838 B / 19262 pkts
+16:50:14 [driver] action: open_video
+16:50:14 [driver] closed ad elements: 1
+16:50:14 [driver] pick_note[feed-video] attempt=0 cards=57
+16:50:14 [driver]   card sample: /explore/6917473f0000000005000f65 video= False
+16:50:14 [driver]   card sample: /explore/6a86f3860000000023011971 video= False
+16:50:14 [driver]   card sample: /explore/6a327bdd000000001602417e video= False
+16:50:14 [driver] open_note idx= 35 href=  isVideo= True
+16:50:14 [driver] scrolled-to: {'x': 1132, 'y': 360, 'w': 249, 'h': 416}
+16:50:15 [driver] trusted mouse click done
+16:50:16 [driver] urls-seen: ['https://www.xiaohongshu.com/explore/69fa0890000000003700e81b?xsec_token=ABXF0n-lfv_kB4WQA-6tUeaa3IW2z43pqZjUBdzrsjKQs=&xsec_source=pc_search']
+16:50:18 [driver] STATE after-open-video pages=1 {"url": "https://www.xiaohongshu.com/explore/69fa0890000000003700e81b?xsec_token=ABXF0n-lfv_kB4WQA-6tUeaa3IW2z43pqZjUBdzrsjKQs=&xsec_source=pc_search", "title": "挖到宝了！强烈安利这几个数码好物 - 小红书", "noteItems": 30, "anchors": 27, "videos": 1, "imgs": 88, "textLen": 2325, "loggedDom": true, "hasLoginWall": false}
+16:50:19 [driver] js-play fallback used
+16:50:31 [driver] video wall=12.1s played~11.1s
+16:50:33 [driver] action done: open_video ok= True
+16:50:33 [driver] captured 22340973 B / 26422 pkts
+16:50:34 [driver] action: search:美食探店
+16:50:34 [driver] closed ad elements: 1
+16:50:40 [driver] search url: https://www.xiaohongshu.com/search_result?keyword=%E7%BE%8E%E9%A3%9F%E6%8E%A2%E5%BA%97 -> https://www.xiaohongshu.com/search_result?keyword=%E7%BE%8E%E9%A3%9F%E6%8E%A2%E5%BA%97&type=51 items= 22 imgs= 52
+16:50:41 [driver] closed ad elements: 2
+16:50:41 [driver] STATE search-results pages=1 {"url": "https://www.xiaohongshu.com/search_result?keyword=%E7%BE%8E%E9%A3%9F%E6%8E%A2%E5%BA%97&type=51", "title": "美食探店 - 小红书搜索", "noteItems": 22, "anchors": 20, "videos": 0, "imgs": 52, "textLen": 1736, "loggedDom": true, "hasLoginWall": false}
+16:50:41 [driver] pick_note[search-video] attempt=0 cards=42
+16:50:41 [driver]   card sample: /explore/6a7dbf6e00000000330116aa video= False
+16:50:41 [driver]   card sample: /explore/6a90fb54000000000a008d6d video= False
+16:50:41 [driver]   card sample: /explore/69fc4526000000003700d104 video= False
+16:50:41 [driver] open_note idx= 24 href=  isVideo= True
+16:50:41 [driver] scrolled-to: {'x': 586, 'y': 360, 'w': 249, 'h': 388}
+16:50:43 [driver] trusted mouse click done
+16:50:51 [driver] urls-seen: ['https://www.xiaohongshu.com/search_result?keyword=%25E7%25BE%258E%25E9%25A3%259F%25E6%258E%25A2%25E5%25BA%2597%25E8%25B7%25AF%25E8%25BE%25B9%25E6%2591%258A&source=web_search_result_notes', 'https://www.xiaohongshu.com/search_result?keyword=%25E7%25BE%258E%25E9%25A3%259F%25E6%258E%25A2%25E5%25BA%2597%25E8%25B7%25AF%25E8%25BE%25B9%25E6%2591%258A&source=web_search_result_notes', 'https://www.xiaohongshu.com/search_result?keyword=%25E7%25BE%258E%25E9%25A3%259F%25E6%258E%25A2%25E5%25BA%2597%25E8%25B7%25AF%25E8%25BE%25B9%25E6%2591%258A&source=web_search_result_notes', 'https://www.xiaohongshu.com/search_result?keyword=%25E7%25BE%258E%25E9%25A3%259F%25E6%258E%25A2%25E5%25BA%2597%25E8%25B7%25AF%25E8%25BE%25B9%25E6%2591%258A&source=web_search_result_notes', 'https://www.xiaohongshu.com/search_result?keyword=%25E7%25BE%258E%25E9%25A3%259F%25E6%258E%25A2%25E5%25BA%2597%25E8%25B7%25AF%25E8%25BE%25B9%25E6%2591%258A&source=web_search_result_notes']
+16:50:53 [driver] STATE after-open-search-note pages=1 {"url": "https://www.xiaohongshu.com/search_result?keyword=%25E7%25BE%258E%25E9%25A3%259F%25E6%258E%25A2%25E5%25BA%2597%25E8%25B7%25AF%25E8%25BE%25B9%25E6%2591%258A&source=web_search_result_notes", "title": "美食探店路边摊 - 小红书搜索", "noteItems": 30, "anchors": 27, "videos": 0, "imgs": 66, "textLen": 1861, "loggedDom": true, "hasLoginWall": false}
+16:50:59 [driver] no video element
+16:51:01 [driver] action done: search:美食探店 ok= False
+16:51:01 [driver] captured 27980949 B / 34164 pkts
+16:51:02 [driver] action: video_channel
+16:51:02 [driver] closed ad elements: 2
+16:51:09 [driver] STATE video-channel pages=1 {"url": "https://www.xiaohongshu.com/explore?channel_id=homefeed_video", "title": "小红书 - 你的生活兴趣社区", "noteItems": 30, "anchors": 90, "videos": 0, "imgs": 67, "textLen": 1715, "loggedDom": true, "hasLoginWall": false}
+16:51:09 [driver] closed ad elements: 1
+16:51:09 [driver] pick_note[video-channel] attempt=0 cards=60
+16:51:09 [driver]   card sample: /explore/6a8c02180000000033023020 video= False
+16:51:09 [driver]   card sample: /explore/6a8662ec000000001d00496d video= False
+16:51:09 [driver]   card sample: /explore/6a88695c000000003400c6d4 video= False
+16:51:09 [driver] open_note idx= 90 href=  isVideo= True
+16:51:09 [driver] scrolled-to: {'x': 313, 'y': 360, 'w': 249, 'h': 423}
+16:51:10 [driver] trusted mouse click done
+16:51:11 [driver] urls-seen: ['https://www.xiaohongshu.com/explore/6a8c02180000000033023020?xsec_token=ABxMan-6cp6wHS2PYG1kCd3fdV2eyE3z4mkUEFzBQYQIU=&xsec_source=pc_cfeed']
+16:51:12 [driver] STATE after-open-vchannel pages=1 {"url": "https://www.xiaohongshu.com/explore/6a8c02180000000033023020?xsec_token=ABxMan-6cp6wHS2PYG1kCd3fdV2eyE3z4mkUEFzBQYQIU=&xsec_source=pc_cfeed", "title": "DeepSeek Harness还能直接装到桌面？这个功能很多人没发现 #DeepSeek - 小红书", "noteItems": 30, "anchors": 90, "videos": 1, "imgs": 71, "textLen": 1837, "loggedDom": true, "hasLoginWall": false}
+16:51:13 [driver] js-play fallback used
+16:51:26 [driver] video wall=12.4s played~11.4s
+16:51:28 [driver] action done: video_channel ok= True
+16:51:28 [driver] captured 39025092 B / 46476 pkts
+16:51:29 [driver] action: search:科普知识
+16:51:29 [driver] closed ad elements: 1
+16:51:35 [driver] search url: https://www.xiaohongshu.com/search_result?keyword=%E7%A7%91%E6%99%AE%E7%9F%A5%E8%AF%86 -> https://www.xiaohongshu.com/search_result?keyword=%E7%A7%91%E6%99%AE%E7%9F%A5%E8%AF%86&type=51 items= 22 imgs= 44
+16:51:35 [driver] closed ad elements: 2
+16:51:36 [driver] STATE search-results pages=1 {"url": "https://www.xiaohongshu.com/search_result?keyword=%E7%A7%91%E6%99%AE%E7%9F%A5%E8%AF%86&type=51", "title": "科普知识 - 小红书搜索", "noteItems": 22, "anchors": 20, "videos": 0, "imgs": 44, "textLen": 1726, "loggedDom": true, "hasLoginWall": false}
+16:51:36 [driver] pick_note[search-video] attempt=0 cards=42
+16:51:36 [driver]   card sample: /explore/69304126000000001e0142ba video= False
+16:51:36 [driver]   card sample: /explore/69ea2b6a0000000020000800 video= False
+16:51:36 [driver]   card sample: /explore/6804c313000000001d002769 video= False
+16:51:38 [driver] pick_note[search-video] attempt=1 cards=57
+16:51:38 [driver]   card sample: /explore/680cf3db000000001c036aa6 video= False
+16:51:38 [driver]   card sample: /explore/69c10b0c000000002300560e video= False
+16:51:38 [driver]   card sample: /explore/69689f610000000022021ca8 video= False
+16:51:38 [driver] open_note idx= 43 href=  isVideo= True
+16:51:38 [driver] scrolled-to: {'x': 586, 'y': 360, 'w': 249, 'h': 435}
+16:51:39 [driver] trusted mouse click done
+16:51:47 [driver] urls-seen: ['https://www.xiaohongshu.com/search_result?keyword=%25E7%25A7%2591%25E6%2599%25AE%25E7%259F%25A5%25E8%25AF%2586%25E9%25A2%2591%25E9%2581%2593&source=web_search_result_notes', 'https://www.xiaohongshu.com/search_result?keyword=%25E7%25A7%2591%25E6%2599%25AE%25E7%259F%25A5%25E8%25AF%2586%25E9%25A2%2591%25E9%2581%2593&source=web_search_result_notes', 'https://www.xiaohongshu.com/search_result?keyword=%25E7%25A7%2591%25E6%2599%25AE%25E7%259F%25A5%25E8%25AF%2586%25E9%25A2%2591%25E9%2581%2593&source=web_search_result_notes', 'https://www.xiaohongshu.com/search_result?keyword=%25E7%25A7%2591%25E6%2599%25AE%25E7%259F%25A5%25E8%25AF%2586%25E9%25A2%2591%25E9%2581%2593&source=web_search_result_notes', 'https://www.xiaohongshu.com/search_result?keyword=%25E7%25A7%2591%25E6%2599%25AE%25E7%259F%25A5%25E8%25AF%2586%25E9%25A2%2591%25E9%2581%2593&source=web_search_result_notes']
+16:51:49 [driver] STATE after-open-search-note pages=1 {"url": "https://www.xiaohongshu.com/search_result?keyword=%25E7%25A7%2591%25E6%2599%25AE%25E7%259F%25A5%25E8%25AF%2586%25E9%25A2%2591%25E9%2581%2593&source=web_search_result_notes", "title": "科普知识频道 - 小红书搜索", "noteItems": 22, "anchors": 20, "videos": 0, "imgs": 45, "textLen": 1550, "loggedDom": true, "hasLoginWall": false}
+16:51:55 [driver] no video element
+16:51:57 [driver] action done: search:科普知识 ok= False
+16:51:57 [driver] captured 45176097 B / 54841 pkts
+16:51:58 [driver] action: open_image
+16:51:58 [driver] closed ad elements: 2
+16:51:58 [driver] pick_note[feed-image] attempt=0 cards=42
+16:51:58 [driver]   card sample: /explore/6a8ebc83000000002a03b664 video= False
+16:51:58 [driver]   card sample: /explore/6960f250000000000c0347a4 video= False
+16:51:58 [driver]   card sample: /explore/6a8d80ba000000001f003c1d video= False
+16:51:58 [driver] open_note idx= 20 href=  isVideo= True
+16:51:58 [driver] scrolled-to: {'x': 313, 'y': 360, 'w': 249, 'h': 435}
+16:51:59 [driver] trusted mouse click done
+16:52:00 [driver] urls-seen: ['https://www.xiaohongshu.com/explore/6a8ebc83000000002a03b664?xsec_token=ABhg7VQgOGKUj_FAeAtsdbC4_FThG73H1FFwg7KfSdy4Q=&xsec_source=pc_search']
+16:52:02 [driver] STATE after-open-image pages=1 {"url": "https://www.xiaohongshu.com/explore/6a8ebc83000000002a03b664?xsec_token=ABhg7VQgOGKUj_FAeAtsdbC4_FThG73H1FFwg7KfSdy4Q=&xsec_source=pc_search", "title": "绞盘蓄力的中世纪巨弩，是城堡最强防御利器 - 小红书", "noteItems": 30, "anchors": 27, "videos": 1, "imgs": 63, "textLen": 1939, "loggedDom": true, "hasLoginWall": false}
+16:52:12 [driver] action done: open_image ok= True
+16:52:12 [driver] captured 52401951 B / 62833 pkts
+16:52:13 [driver] action: search:生活日常
+16:52:13 [driver] closed ad elements: 1
+16:52:19 [driver] search url: https://www.xiaohongshu.com/search_result?keyword=%E7%94%9F%E6%B4%BB%E6%97%A5%E5%B8%B8 -> https://www.xiaohongshu.com/search_result?keyword=%E7%94%9F%E6%B4%BB%E6%97%A5%E5%B8%B8&type=51 items= 22 imgs= 52
+16:52:19 [driver] closed ad elements: 2
+16:52:20 [driver] STATE search-results pages=1 {"url": "https://www.xiaohongshu.com/search_result?keyword=%E7%94%9F%E6%B4%BB%E6%97%A5%E5%B8%B8&type=51", "title": "生活日常 - 小红书搜索", "noteItems": 22, "anchors": 20, "videos": 0, "imgs": 52, "textLen": 1673, "loggedDom": true, "hasLoginWall": false}
+16:52:20 [driver] pick_note[search-video] attempt=0 cards=42
+16:52:20 [driver]   card sample: /explore/69a6f339000000001d026535 video= False
+16:52:20 [driver]   card sample: /explore/69a1764f000000001a02a592 video= False
+16:52:20 [driver]   card sample: /explore/6a488b53000000000f01d910 video= False
+16:52:20 [driver] open_note idx= 27 href=  isVideo= True
+16:52:20 [driver] scrolled-to: {'x': 586, 'y': 360, 'w': 249, 'h': 416}
+16:52:21 [driver] trusted mouse click done
+16:52:29 [driver] urls-seen: ['https://www.xiaohongshu.com/search_result?keyword=%25E7%2594%259F%25E6%25B4%25BB%25E6%2597%25A5%25E5%25B8%25B8%25E7%2585%25A7%25E7%2589%2587%25E7%259C%259F%25E5%25AE%259E&source=web_search_result_notes', 'https://www.xiaohongshu.com/search_result?keyword=%25E7%2594%259F%25E6%25B4%25BB%25E6%2597%25A5%25E5%25B8%25B8%25E7%2585%25A7%25E7%2589%2587%25E7%259C%259F%25E5%25AE%259E&source=web_search_result_notes', 'https://www.xiaohongshu.com/search_result?keyword=%25E7%2594%259F%25E6%25B4%25BB%25E6%2597%25A5%25E5%25B8%25B8%25E7%2585%25A7%25E7%2589%2587%25E7%259C%259F%25E5%25AE%259E&source=web_search_result_notes', 'https://www.xiaohongshu.com/search_result?keyword=%25E7%2594%259F%25E6%25B4%25BB%25E6%2597%25A5%25E5%25B8%25B8%25E7%2585%25A7%25E7%2589%2587%25E7%259C%259F%25E5%25AE%259E&source=web_search_result_notes', 'https://www.xiaohongshu.com/search_result?keyword=%25E7%2594%259F%25E6%25B4%25BB%25E6%2597%25A5%25E5%25B8%25B8%25E7%2585%25A7%25E7%2589%2587%25E7%259C%259F%25E5%25AE%259E&source=web_search_result_notes']
+16:52:30 [driver] STATE after-open-search-note pages=1 {"url": "https://www.xiaohongshu.com/search_result?keyword=%25E7%2594%259F%25E6%25B4%25BB%25E6%2597%25A5%25E5%25B8%25B8%25E7%2585%25A7%25E7%2589%2587%25E7%259C%259F%25E5%25AE%259E&source=web_search_result_notes", "title": "生活日常照片真实 - 小红书搜索", "noteItems": 22, "anchors": 20, "videos": 0, "imgs": 52, "textLen": 1539, "loggedDom": true, "hasLoginWall": false}
+16:52:36 [driver] no video element
+16:52:38 [driver] action done: search:生活日常 ok= False
+16:52:38 [driver] captured 61287733 B / 73790 pkts
+16:52:39 [driver] action: scroll_explore
+16:52:40 [driver] closed ad elements: 2
+16:52:43 [driver] action done: scroll_explore ok= True
+16:52:43 [driver] captured 63734777 B / 76653 pkts
+16:52:44 [driver] stop flag seen; closing browser
+16:52:44 [driver] closed ad elements: 1
+16:52:46 [driver] browser closed
+16:52:46 [driver] driver done

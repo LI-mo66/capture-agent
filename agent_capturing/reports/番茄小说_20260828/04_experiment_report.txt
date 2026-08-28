@@ -1,0 +1,63 @@
+========================================================================
+番茄小说网页流量抓包实验报告 (纯文本)
+========================================================================
+
+一、环境
+  主机: Windows 11 (交互会话), 以太网 Realtek PCIe GbE (1 Gbps)
+        IPv4 172.171.62.13; 网关 172.171.48.1
+  管理员权限: 否 (Npcap AdminOnly=0 允许非管理员抓包, 实测可用)
+  Npcap: 已安装 (服务 RUNNING); tshark 4.6.x (C:\Program Files\Wireshark)
+  浏览器: 真实 Google Chrome (可见窗口, Playwright channel=chrome 驱动, 无
+        user-data-dir, 登录态在内存); 页面自适应窗口 (no_viewport=True)
+  归因: psutil 连接时间线 (0.5s) × pcap 五元组 join (容差 2s, 最长交叠胜出)
+        + 进程树归属时间线 (3s, 目标根 = chrome.exe 启动 PID + 驱动脚本 PID)
+
+二、配置
+  停止条件: 整机网卡累计抓包流量 >= 60 MiB (62,914,560 B), 达到即停抓包关浏览器
+  抓包窗口: 184.2s (17:45:35 ~ 17:48:39), 实际捕获 63,887,404 B (60.9 MiB), 107,852 报文
+  浏览方式: 自动驱动 (首页 → 书库 → 排行榜 轮流取书, 详情页进"第1章"阅读器,
+      滚到底点"下一章", 每本读 1~8 章, 自动换书; 全程自动关闭广告/登录弹窗)
+  登录: 未要求登录; 无广告强制弹窗干扰 (阅读器"我知道了"年龄确认自动点掉)
+
+三、流程
+  1. 前置校验: Npcap 驱动(OK)、默认网卡(以太网 OK)、chrome/playwright(OK)
+  2. 拉起可见 Chrome → 启动 capture_controller (--target-name chrome.exe
+     --target-root <驱动pid> --total-size 60 --stall-timeout 40)
+  3. 等 tshark 就绪 → 交互浏览番茄小说 (读取 5+ 本不同小说, 章节累计推进)
+  4. 整机网卡累计达 60MiB → 抓包自停 (exit_status=completed) → 关浏览器
+  5. 归因: etljoin join (550 流) → 三值标签 → 按父域聚合 target → 规则生成
+  6. 覆盖测试: 每流域名 (SNI/DNS) vs 12 父域规则 → F1/精确率/召回率/漏报误报
+
+四、流量结论
+  计入流 58,034,489 B (55.35 MiB):
+  target      : 42,575,718 B  (73.36%) — chrome.exe 番茄小说浏览
+  background  : 14,937,850 B  (25.74%) — 本机其他进程 (cc-switch 10.6MB 为主)
+  unattributed:    520,921 B  (0.90%)  — 无法映射进程 (<2%, 质量良好)
+  番茄流量特征: 四大父域占 target 91.2% —
+    byteimg.com (小说图片 CDN) 51.1% / fqnovelstatic.com (静态 CDN) 18.0% /
+    fanqienovel.com (主站) 11.6% / fqnovelpic.com (阅读图片 CDN) 10.5% /
+    zijieapi.com (埋点/隐私/风控) 5.9%
+  背景噪音: cc-switch.exe 10.6MB (本机后台同步, 最大来源), claude.exe ~1.25MB
+  (本会话 API), wps/OneDrive/msedge 各 <40KB
+
+五、规则效果
+  规则文件: agent_capturing/rules/番茄小说_20260828_AI.xml (12 父域精确匹配)
+  字节加权: F1=0.9628, 精确率=0.9344, 召回率=0.9929
+  流粒度  : F1=0.4579 (大流全命中, 召回率低仅因大量极小连通性短连接无域名)
+  漏报 185 条 / 0.30MB (百度埋点 + chrome 连通性探测, 均非番茄自有域)
+  误报 21 条 / 2.97MB (番茄 CDN 流被归因层 pid=0/None 标为 background, 内容层无误伤)
+
+六、实验局限
+  1. 非管理员环境: Npcap AdminOnly=0 非管理员抓包可用, 属正常路径
+  2. 整机阈值含后台流量: cc-switch 10.6MB 占用预算, target 占 73% 已属良好
+  3. 番茄为字节系应用, 共享 CDN/埋点父域多 (byteimg/zijieapi/bytedance 等);
+     规则 type2 声明这些共享域提升召回, 但本机同时运行其他字节系应用时会误配
+  4. QUIC/UDP: psutil 不暴露 UDP 远端地址, 本轮 UDP 几乎无 QUIC 流量 (unattributed 0.9%)
+  5. 阅读器"下一章"偶发点击不导航 (约 2 次/本), 已自动换书兜底; 每本读章数受此影响
+  6. pid=0 TIME_WAIT 残留 / 轮询间隙短连接无法归因, 是误报清单 (内容层无误伤)
+    与 unattributed 的共同来源
+
+========================================================================
+* 由 Claude Code 抓包 Agent 生成 | 2026-08-28 17:55 | 数据目录: pcaps/番茄小说/20260828/
+* 报告目录: agent_capturing/reports/番茄小说_20260828/
+========================================================================

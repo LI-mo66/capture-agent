@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xiaohongshu>
+    <!-- 
+    小红书网页版流量识别规则 (2026-08-28 实测生成)
+    匹配方式: SSL/TLS SNI 中的父域精确匹配 (子域合并) — 命中 target 小红书流量
+    实测依据: 60.7MiB 抓包样本, CDP 请求日志 3,472 条 / 17 个 host, 全部归属以下两个父域;
+    target 流量 54,967,277 B (86.8%), 规则覆盖率 R=100%, 精确率 P=92.98% (字节加权 99.68%)
+    -->
+    <!-- 规则1: xiaohongshu.com — 小红书主站/API 父域 (实测 host: edith/as/so/t2/www/apm-fe/picasso-static/pages, 8,758,766 B) -->
+    <type value="1">
+        <priority>1</priority>
+        <min_plen>61</min_plen>
+        <max_plen>1460</max_plen>
+        <ssl_server>
+            <content>xiaohongshu.com</content>
+            <offset>2000</offset>
+        </ssl_server>
+    </type>
+    <!-- 规则2: xhscdn.com — 小红书专属 CDN 父域 (实测 host: sns-webpic-qc 图片/封面 36.5MB, sns-video-v6 视频流 12.4MB, sns-avatar-qc, fe-platform, sns-search-i2, fe-video-qc, fe-static; 共 47,137,669 B) -->
+    <type value="2">
+        <priority>2</priority>
+        <min_plen>61</min_plen>
+        <max_plen>1460</max_plen>
+        <ssl_server>
+            <content>xhscdn.com</content>
+            <offset>2000</offset>
+            <noletter>both</noletter>
+        </ssl_server>
+    </type>
+</xiaohongshu>

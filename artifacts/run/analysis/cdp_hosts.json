@@ -1,0 +1,87 @@
+{
+ "sns-webpic-qc.xhscdn.com": {
+  "bytes": 32716915,
+  "count": 743,
+  "parent": "xhscdn.com"
+ },
+ "sns-video-v6.xhscdn.com": {
+  "bytes": 29037737,
+  "count": 22,
+  "parent": "xhscdn.com"
+ },
+ "edith.xiaohongshu.com": {
+  "bytes": 1132666,
+  "count": 224,
+  "parent": "xiaohongshu.com"
+ },
+ "sns-na-i4.xhscdn.com": {
+  "bytes": 1038768,
+  "count": 65,
+  "parent": "xhscdn.com"
+ },
+ "fe-platform.xhscdn.com": {
+  "bytes": 757495,
+  "count": 36,
+  "parent": "xhscdn.com"
+ },
+ "sns-avatar-qc.xhscdn.com": {
+  "bytes": 547411,
+  "count": 355,
+  "parent": "xhscdn.com"
+ },
+ "so.xiaohongshu.com": {
+  "bytes": 358822,
+  "count": 47,
+  "parent": "xiaohongshu.com"
+ },
+ "t2.xiaohongshu.com": {
+  "bytes": 342509,
+  "count": 794,
+  "parent": "xiaohongshu.com"
+ },
+ "as.xiaohongshu.com": {
+  "bytes": 325584,
+  "count": 50,
+  "parent": "xiaohongshu.com"
+ },
+ "www.xiaohongshu.com": {
+  "bytes": 267602,
+  "count": 14,
+  "parent": "xiaohongshu.com"
+ },
+ "apm-fe.xiaohongshu.com": {
+  "bytes": 52552,
+  "count": 156,
+  "parent": "xiaohongshu.com"
+ },
+ "sns-search-i2.xhscdn.com": {
+  "bytes": 26524,
+  "count": 2,
+  "parent": "xhscdn.com"
+ },
+ "picasso-static.xiaohongshu.com": {
+  "bytes": 18324,
+  "count": 13,
+  "parent": "xiaohongshu.com"
+ },
+ "pages.xiaohongshu.com": {
+  "bytes": 5107,
+  "count": 17,
+  "parent": "xiaohongshu.com"
+ },
+ "fe-video-qc.xhscdn.com": {
+  "bytes": 4255,
+  "count": 18,
+  "parent": "xhscdn.com"
+ },
+ "fe-static.xhscdn.com": {
+  "bytes": 1359,
+  "count": 327,
+  "parent": "xhscdn.com"
+ },
+ "invalid": {
+  "bytes": 0,
+  "count": 48,
+  "parent": "invalid"
+ }
+}

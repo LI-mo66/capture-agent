@@ -11,7 +11,10 @@ python -m tools.etljoin record --out x.conns.jsonl --duration N
 
 # 归因
 python -m tools.etljoin join x.pcapng --timeline x.conns.jsonl --pid <P> [-o out.json]
-# --name 按进程名解析当前 PID — 进程已退场时不准 (e2e 实测踩坑), 优先 --pid
+# --name 按进程名判定 target: 名字即归属 (任何 chrome.exe 都算 target, 早/晚出现都收编)
+# --ownership <proc_ownership.jsonl>: 树成员兜底收编 + PID 复用降级 (capture_controller 产物)
+# --instance-precise: 实例精度模式 — 仅目标树成员 target, 非目标树同名进程排除
+# --pid 按 PID 解析 — 进程已退场时不准 (e2e 实测踩坑), 优先 --name
 
 # 自测 (金标准, 6 断言)
 python -m tools.etljoin selftest

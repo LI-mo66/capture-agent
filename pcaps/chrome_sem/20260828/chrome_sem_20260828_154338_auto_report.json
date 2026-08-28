@@ -1,0 +1,97 @@
+{
+  "ok": true,
+  "steps": {
+    "tab1": {
+      "url": "https://example.com/",
+      "page": "https://example.com/"
+    },
+    "tshark_ready": true,
+    "tab2": {
+      "url": "https://www.iana.org/",
+      "page": "https://www.iana.org/"
+    },
+    "instance_b": {
+      "url": "https://example.org/",
+      "pid": 31152
+    },
+    "capture_exit": 0
+  },
+  "metadata": {
+    "file_prefix": "chrome_sem_20260828_154338",
+    "target_names": [
+      "chrome.exe"
+    ],
+    "target_pids": [
+      6084,
+      15740,
+      18288,
+      30956,
+      34100,
+      34780,
+      36124,
+      38556
+    ],
+    "target_roots": [
+      6084,
+      15740,
+      18288,
+      30956,
+      34100,
+      34780,
+      36124,
+      38556
+    ],
+    "proc_ownership": "E:\\clone_capture_process\\capture-agent\\pcaps\\chrome_sem\\20260828\\chrome_sem_20260828_154338_proc_ownership.jsonl",
+    "conn_timeline": "E:\\clone_capture_process\\capture-agent\\pcaps\\chrome_sem\\20260828\\chrome_sem_20260828_154338_conns_timeline.jsonl",
+    "exit_status": "completed"
+  },
+  "summary": {
+    "bytes_by_label": {
+      "unattributed": 232432,
+      "background": 20598828,
+      "target": 1867847
+    },
+    "top_processes": [
+      [
+        "msedge.exe(5600)",
+        12424663
+      ],
+      [
+        "node.exe(34856)",
+        7078045
+      ],
+      [
+        "chrome.exe(30956)",
+        1692250
+      ],
+      [
+        "?(0)",
+        556135
+      ],
+      [
+        "claude.exe(19608)",
+        365783
+      ]
+    ],
+    "flows_total": 409,
+    "target_flows": 74,
+    "collected_new_procs": 44,
+    "ownership": {
+      "roots": [
+        6084,
+        15740,
+        18288,
+        30956,
+        34100,
+        34780,
+        36124,
+        38556
+      ],
+      "member_chrome_pids": 9,
+      "nonmember_chrome_pids": 9
+    },
+    "mode": "name-based",
+    "all_chrome_target": 74,
+    "chrome_flows": 74
+  }
+}

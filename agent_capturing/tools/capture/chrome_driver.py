@@ -109,6 +109,7 @@ def server(ctx) -> None:
 
     def handle(conn):
         # Playwright sync API 只能主线程用: 读完连接全部命令后逐条处理
+        nonlocal closing
         buf = b""
         while True:
             data = conn.recv(4096)
@@ -172,7 +173,7 @@ def main() -> None:
         headless=False,
         args=["--start-maximized", "--disable-blink-features=AutomationControlled"],
     )
-    ctx = browser.contexts[0] if browser.contexts else browser.new_context()
+    ctx = browser.new_context(no_viewport=True)  # 页面自适应真实窗口, 避免固定 1280 视口白屏
 
     # request 清单聚合 — {"op":"manifest"} 导出, 供 etljoin 双验证交叉比对
     ctx._manifest = {}

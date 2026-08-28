@@ -1,0 +1,177 @@
+[
+  {
+    "ts": 1787901634.958595,
+    "domain": "msdl.microsoft.com",
+    "type": "28"
+  },
+  {
+    "ts": 1787901635.72631,
+    "domain": "www.iana.org",
+    "type": "65"
+  },
+  {
+    "ts": 1787901635.726472,
+    "domain": "www.iana.org",
+    "type": "1"
+  },
+  {
+    "ts": 1787901637.581493,
+    "domain": "cse.google.com",
+    "type": "65"
+  },
+  {
+    "ts": 1787901637.581638,
+    "domain": "cse.google.com",
+    "type": "1"
+  },
+  {
+    "ts": 1787901641.507905,
+    "domain": "clients2.google.com",
+    "type": "65"
+  },
+  {
+    "ts": 1787901641.508065,
+    "domain": "clients2.google.com",
+    "type": "1"
+  },
+  {
+    "ts": 1787901641.508711,
+    "domain": "clientservices.googleapis.com",
+    "type": "65"
+  },
+  {
+    "ts": 1787901641.508815,
+    "domain": "clientservices.googleapis.com",
+    "type": "1"
+  },
+  {
+    "ts": 1787901641.512596,
+    "domain": "www.gstatic.com",
+    "type": "65"
+  },
+  {
+    "ts": 1787901641.512738,
+    "domain": "www.gstatic.com",
+    "type": "1"
+  },
+  {
+    "ts": 1787901641.515795,
+    "domain": "clients2.google.com",
+    "type": "65"
+  },
+  {
+    "ts": 1787901641.515919,
+    "domain": "clients2.google.com",
+    "type": "1"
+  },
+  {
+    "ts": 1787901641.524804,
+    "domain": "clients2.google.com",
+    "type": "65"
+  },
+  {
+    "ts": 1787901641.524924,
+    "domain": "clients2.google.com",
+    "type": "1"
+  },
+  {
+    "ts": 1787901641.525561,
+    "domain": "redirector.gvt1.com",
+    "type": "65"
+  },
+  {
+    "ts": 1787901641.525682,
+    "domain": "redirector.gvt1.com",
+    "type": "1"
+  },
+  {
+    "ts": 1787901641.539583,
+    "domain": "accounts.google.com",
+    "type": "65"
+  },
+  {
+    "ts": 1787901641.539741,
+    "domain": "accounts.google.com",
+    "type": "1"
+  },
+  {
+    "ts": 1787901641.540208,
+    "domain": "www.google.com",
+    "type": "65"
+  },
+  {
+    "ts": 1787901641.540341,
+    "domain": "www.google.com",
+    "type": "1"
+  },
+  {
+    "ts": 1787901641.661555,
+    "domain": "r2---sn-ni57rn7d.gvt1-cn.com",
+    "type": "65"
+  },
+  {
+    "ts": 1787901641.661701,
+    "domain": "r2---sn-ni57rn7d.gvt1-cn.com",
+    "type": "1"
+  },
+  {
+    "ts": 1787901641.664135,
+    "domain": "r2---sn-ni57rn7k.gvt1-cn.com",
+    "type": "65"
+  },
+  {
+    "ts": 1787901641.664307,
+    "domain": "r2---sn-ni57rn7k.gvt1-cn.com",
+    "type": "1"
+  },
+  {
+    "ts": 1787901641.752816,
+    "domain": "dl.google.com",
+    "type": "65"
+  },
+  {
+    "ts": 1787901641.752937,
+    "domain": "dl.google.com",
+    "type": "1"
+  },
+  {
+    "ts": 1787901644.776008,
+    "domain": "android.clients.google.com",
+    "type": "65"
+  },
+  {
+    "ts": 1787901644.776135,
+    "domain": "android.clients.google.com",
+    "type": "1"
+  },
+  {
+    "ts": 1787901647.098367,
+    "domain": "appcfg.v.qq.com",
+    "type": "1"
+  },
+  {
+    "ts": 1787901647.288134,
+    "domain": "tab.video.qq.com",
+    "type": "1"
+  },
+  {
+    "ts": 1787901651.217797,
+    "domain": "optimizationguide-pa.googleapis.com",
+    "type": "65"
+  },
+  {
+    "ts": 1787901651.218282,
+    "domain": "optimizationguide-pa.googleapis.com",
+    "type": "1"
+  },
+  {
+    "ts": 1787901686.565264,
+    "domain": "a-api.anthropic.com",
+    "type": "65"
+  },
+  {
+    "ts": 1787901686.56552,
+    "domain": "a-api.anthropic.com",
+    "type": "1"
+  }
+]

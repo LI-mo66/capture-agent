@@ -1,0 +1,697 @@
+[
+  {
+    "ts": 1787903024.259831,
+    "domain": "www.iana.org",
+    "type": "65"
+  },
+  {
+    "ts": 1787903024.259988,
+    "domain": "www.iana.org",
+    "type": "1"
+  },
+  {
+    "ts": 1787903025.618832,
+    "domain": "cse.google.com",
+    "type": "65"
+  },
+  {
+    "ts": 1787903025.61896,
+    "domain": "cse.google.com",
+    "type": "1"
+  },
+  {
+    "ts": 1787903026.640824,
+    "domain": "cse.google.com",
+    "type": "65"
+  },
+  {
+    "ts": 1787903026.640995,
+    "domain": "cse.google.com",
+    "type": "1"
+  },
+  {
+    "ts": 1787903030.57513,
+    "domain": "clients2.google.com",
+    "type": "65"
+  },
+  {
+    "ts": 1787903030.575307,
+    "domain": "clients2.google.com",
+    "type": "1"
+  },
+  {
+    "ts": 1787903030.57928,
+    "domain": "clientservices.googleapis.com",
+    "type": "65"
+  },
+  {
+    "ts": 1787903030.579496,
+    "domain": "clientservices.googleapis.com",
+    "type": "1"
+  },
+  {
+    "ts": 1787903030.580169,
+    "domain": "www.gstatic.com",
+    "type": "65"
+  },
+  {
+    "ts": 1787903030.5803,
+    "domain": "www.gstatic.com",
+    "type": "1"
+  },
+  {
+    "ts": 1787903030.593089,
+    "domain": "clients2.google.com",
+    "type": "65"
+  },
+  {
+    "ts": 1787903030.593225,
+    "domain": "clients2.google.com",
+    "type": "1"
+  },
+  {
+    "ts": 1787903030.593449,
+    "domain": "redirector.gvt1.com",
+    "type": "65"
+  },
+  {
+    "ts": 1787903030.593554,
+    "domain": "redirector.gvt1.com",
+    "type": "1"
+  },
+  {
+    "ts": 1787903030.604714,
+    "domain": "accounts.google.com",
+    "type": "65"
+  },
+  {
+    "ts": 1787903030.604861,
+    "domain": "accounts.google.com",
+    "type": "1"
+  },
+  {
+    "ts": 1787903030.605321,
+    "domain": "www.google.com",
+    "type": "65"
+  },
+  {
+    "ts": 1787903030.605467,
+    "domain": "www.google.com",
+    "type": "1"
+  },
+  {
+    "ts": 1787903030.717782,
+    "domain": "r2---sn-ni57rn7d.gvt1-cn.com",
+    "type": "65"
+  },
+  {
+    "ts": 1787903030.71797,
+    "domain": "r2---sn-ni57rn7d.gvt1-cn.com",
+    "type": "1"
+  },
+  {
+    "ts": 1787903030.719004,
+    "domain": "r2---sn-ni57rn7k.gvt1-cn.com",
+    "type": "65"
+  },
+  {
+    "ts": 1787903030.719127,
+    "domain": "r2---sn-ni57rn7k.gvt1-cn.com",
+    "type": "1"
+  },
+  {
+    "ts": 1787903031.027841,
+    "domain": "dl.google.com",
+    "type": "65"
+  },
+  {
+    "ts": 1787903031.027992,
+    "domain": "dl.google.com",
+    "type": "1"
+  },
+  {
+    "ts": 1787903032.696209,
+    "domain": "update.googleapis.com",
+    "type": "65"
+  },
+  {
+    "ts": 1787903032.696574,
+    "domain": "update.googleapis.com",
+    "type": "1"
+  },
+  {
+    "ts": 1787903033.594054,
+    "domain": "mobile.events.data.microsoft.com",
+    "type": "65"
+  },
+  {
+    "ts": 1787903033.594448,
+    "domain": "mobile.events.data.microsoft.com",
+    "type": "1"
+  },
+  {
+    "ts": 1787903034.080816,
+    "domain": "android.clients.google.com",
+    "type": "65"
+  },
+  {
+    "ts": 1787903034.081245,
+    "domain": "android.clients.google.com",
+    "type": "1"
+  },
+  {
+    "ts": 1787903040.27423,
+    "domain": "optimizationguide-pa.googleapis.com",
+    "type": "65"
+  },
+  {
+    "ts": 1787903040.274607,
+    "domain": "optimizationguide-pa.googleapis.com",
+    "type": "1"
+  },
+  {
+    "ts": 1787903046.416749,
+    "domain": "gitee.com",
+    "type": "28"
+  },
+  {
+    "ts": 1787903046.416759,
+    "domain": "gitee.com",
+    "type": "1"
+  },
+  {
+    "ts": 1787903050.989702,
+    "domain": "honeycomb.wpscdn.cn",
+    "type": "1"
+  },
+  {
+    "ts": 1787903053.284658,
+    "domain": "a-api.anthropic.com",
+    "type": "65"
+  },
+  {
+    "ts": 1787903053.285023,
+    "domain": "a-api.anthropic.com",
+    "type": "1"
+  },
+  {
+    "ts": 1787903054.547329,
+    "domain": "cn.bing.com",
+    "type": "1"
+  },
+  {
+    "ts": 1787903054.547546,
+    "domain": "cn.bing.com",
+    "type": "1"
+  },
+  {
+    "ts": 1787903055.040202,
+    "domain": "ts4.tc.mm.bing.net",
+    "type": "65"
+  },
+  {
+    "ts": 1787903055.040335,
+    "domain": "ts4.tc.mm.bing.net",
+    "type": "1"
+  },
+  {
+    "ts": 1787903055.041692,
+    "domain": "ts2.tc.mm.bing.net",
+    "type": "65"
+  },
+  {
+    "ts": 1787903055.041812,
+    "domain": "ts2.tc.mm.bing.net",
+    "type": "1"
+  },
+  {
+    "ts": 1787903055.041974,
+    "domain": "ts1.tc.mm.bing.net",
+    "type": "65"
+  },
+  {
+    "ts": 1787903055.042074,
+    "domain": "ts1.tc.mm.bing.net",
+    "type": "1"
+  },
+  {
+    "ts": 1787903055.04232,
+    "domain": "ts3.tc.mm.bing.net",
+    "type": "65"
+  },
+  {
+    "ts": 1787903055.04242,
+    "domain": "ts3.tc.mm.bing.net",
+    "type": "1"
+  },
+  {
+    "ts": 1787903055.109712,
+    "domain": "vcf.bing.com",
+    "type": "65"
+  },
+  {
+    "ts": 1787903055.109848,
+    "domain": "vcf.bing.com",
+    "type": "1"
+  },
+  {
+    "ts": 1787903056.509358,
+    "domain": "www.doubao.com",
+    "type": "1"
+  },
+  {
+    "ts": 1787903056.509503,
+    "domain": "cn.bing.com",
+    "type": "1"
+  },
+  {
+    "ts": 1787903056.518075,
+    "domain": "www.doubao.com",
+    "type": "65"
+  },
+  {
+    "ts": 1787903056.518215,
+    "domain": "www.doubao.com",
+    "type": "1"
+  },
+  {
+    "ts": 1787903056.518369,
+    "domain": "lf-flow-web-cdn.doubao.com",
+    "type": "65"
+  },
+  {
+    "ts": 1787903056.518458,
+    "domain": "lf-flow-web-cdn.doubao.com",
+    "type": "1"
+  },
+  {
+    "ts": 1787903056.524025,
+    "domain": "nav-edge.smartscreen.microsoft.com",
+    "type": "65"
+  },
+  {
+    "ts": 1787903056.524176,
+    "domain": "nav-edge.smartscreen.microsoft.com",
+    "type": "1"
+  },
+  {
+    "ts": 1787903057.411343,
+    "domain": "lf3-short.ibytedapm.com",
+    "type": "65"
+  },
+  {
+    "ts": 1787903057.411493,
+    "domain": "lf3-short.ibytedapm.com",
+    "type": "1"
+  },
+  {
+    "ts": 1787903057.585766,
+    "domain": "opt.doubao.com",
+    "type": "65"
+  },
+  {
+    "ts": 1787903057.585893,
+    "domain": "opt.doubao.com",
+    "type": "1"
+  },
+  {
+    "ts": 1787903057.731526,
+    "domain": "mcs.doubao.com",
+    "type": "65"
+  },
+  {
+    "ts": 1787903057.731662,
+    "domain": "mcs.doubao.com",
+    "type": "1"
+  },
+  {
+    "ts": 1787903057.919729,
+    "domain": "p3-flow-imagex-sign.byteimg.com",
+    "type": "65"
+  },
+  {
+    "ts": 1787903057.919862,
+    "domain": "p3-flow-imagex-sign.byteimg.com",
+    "type": "1"
+  },
+  {
+    "ts": 1787903058.066767,
+    "domain": "p11-flow-imagex-sign.byteimg.com",
+    "type": "65"
+  },
+  {
+    "ts": 1787903058.066913,
+    "domain": "p11-flow-imagex-sign.byteimg.com",
+    "type": "1"
+  },
+  {
+    "ts": 1787903058.0716,
+    "domain": "p26-flow-imagex-sign.byteimg.com",
+    "type": "65"
+  },
+  {
+    "ts": 1787903058.071718,
+    "domain": "p26-flow-imagex-sign.byteimg.com",
+    "type": "1"
+  },
+  {
+    "ts": 1787903058.07583,
+    "domain": "p6-flow-imagex-sign.byteimg.com",
+    "type": "65"
+  },
+  {
+    "ts": 1787903058.075973,
+    "domain": "p6-flow-imagex-sign.byteimg.com",
+    "type": "1"
+  },
+  {
+    "ts": 1787903058.350655,
+    "domain": "lf3-config.bytetcc.com",
+    "type": "65"
+  },
+  {
+    "ts": 1787903058.350779,
+    "domain": "lf3-config.bytetcc.com",
+    "type": "1"
+  },
+  {
+    "ts": 1787903058.36212,
+    "domain": "lf3-config.bytetcc.com",
+    "type": "1"
+  },
+  {
+    "ts": 1787903058.683062,
+    "domain": "gitee.com",
+    "type": "65"
+  },
+  {
+    "ts": 1787903058.683193,
+    "domain": "gitee.com",
+    "type": "1"
+  },
+  {
+    "ts": 1787903058.844025,
+    "domain": "mon.zijieapi.com",
+    "type": "65"
+  },
+  {
+    "ts": 1787903058.844145,
+    "domain": "mon.zijieapi.com",
+    "type": "1"
+  },
+  {
+    "ts": 1787903058.856396,
+    "domain": "mssdk.bytedance.com",
+    "type": "65"
+  },
+  {
+    "ts": 1787903058.856534,
+    "domain": "mssdk.bytedance.com",
+    "type": "1"
+  },
+  {
+    "ts": 1787903058.903503,
+    "domain": "moark.com",
+    "type": "65"
+  },
+  {
+    "ts": 1787903058.903641,
+    "domain": "moark.com",
+    "type": "1"
+  },
+  {
+    "ts": 1787903058.919998,
+    "domain": "moark.com",
+    "type": "1"
+  },
+  {
+    "ts": 1787903058.925287,
+    "domain": "gitee.cn",
+    "type": "65"
+  },
+  {
+    "ts": 1787903058.925526,
+    "domain": "gitee.cn",
+    "type": "1"
+  },
+  {
+    "ts": 1787903059.02566,
+    "domain": "vcs.zijieapi.com",
+    "type": "65"
+  },
+  {
+    "ts": 1787903059.025787,
+    "domain": "vcs.zijieapi.com",
+    "type": "1"
+  },
+  {
+    "ts": 1787903059.666636,
+    "domain": "wss100-normal.doubao.com",
+    "type": "65"
+  },
+  {
+    "ts": 1787903059.666791,
+    "domain": "wss100-normal.doubao.com",
+    "type": "1"
+  },
+  {
+    "ts": 1787903059.822141,
+    "domain": "gitee.com",
+    "type": "1"
+  },
+  {
+    "ts": 1787903059.822356,
+    "domain": "gitee.com",
+    "type": "1"
+  },
+  {
+    "ts": 1787903059.824402,
+    "domain": "cn-assets.gitee.com",
+    "type": "65"
+  },
+  {
+    "ts": 1787903059.824531,
+    "domain": "cn-assets.gitee.com",
+    "type": "1"
+  },
+  {
+    "ts": 1787903059.824662,
+    "domain": "res.wx.qq.com",
+    "type": "65"
+  },
+  {
+    "ts": 1787903059.824744,
+    "domain": "res.wx.qq.com",
+    "type": "1"
+  },
+  {
+    "ts": 1787903059.830823,
+    "domain": "hmcdn.baidu.com",
+    "type": "65"
+  },
+  {
+    "ts": 1787903059.831009,
+    "domain": "hmcdn.baidu.com",
+    "type": "1"
+  },
+  {
+    "ts": 1787903060.408499,
+    "domain": "99uri.com",
+    "type": "65"
+  },
+  {
+    "ts": 1787903060.408612,
+    "domain": "99uri.com",
+    "type": "1"
+  },
+  {
+    "ts": 1787903060.569335,
+    "domain": "lf-rc1.yhgfb-cn-static.com",
+    "type": "65"
+  },
+  {
+    "ts": 1787903060.569615,
+    "domain": "lf-rc1.yhgfb-cn-static.com",
+    "type": "1"
+  },
+  {
+    "ts": 1787903060.588272,
+    "domain": "lf-package-cn.feishucdn.com",
+    "type": "65"
+  },
+  {
+    "ts": 1787903060.588412,
+    "domain": "lf-package-cn.feishucdn.com",
+    "type": "1"
+  },
+  {
+    "ts": 1787903060.597788,
+    "domain": "www.doubao.com",
+    "type": "1"
+  },
+  {
+    "ts": 1787903060.59838,
+    "domain": "www.doubao.com",
+    "type": "1"
+  },
+  {
+    "ts": 1787903060.810279,
+    "domain": "hm.baidu.com",
+    "type": "65"
+  },
+  {
+    "ts": 1787903060.81041,
+    "domain": "hm.baidu.com",
+    "type": "1"
+  },
+  {
+    "ts": 1787903060.890772,
+    "domain": "e.gitee.com",
+    "type": "65"
+  },
+  {
+    "ts": 1787903060.890933,
+    "domain": "e.gitee.com",
+    "type": "1"
+  },
+  {
+    "ts": 1787903060.891086,
+    "domain": "files.gitee.com",
+    "type": "65"
+  },
+  {
+    "ts": 1787903060.891169,
+    "domain": "files.gitee.com",
+    "type": "1"
+  },
+  {
+    "ts": 1787903060.891277,
+    "domain": "toscode.gitee.com",
+    "type": "65"
+  },
+  {
+    "ts": 1787903060.891358,
+    "domain": "toscode.gitee.com",
+    "type": "1"
+  },
+  {
+    "ts": 1787903061.024662,
+    "domain": "config.immersivetranslate.com",
+    "type": "65"
+  },
+  {
+    "ts": 1787903061.024979,
+    "domain": "config.immersivetranslate.com",
+    "type": "1"
+  },
+  {
+    "ts": 1787903061.16279,
+    "domain": "lf-headquarters-speed.yhgfb-cn-static.com",
+    "type": "65"
+  },
+  {
+    "ts": 1787903061.162928,
+    "domain": "lf-headquarters-speed.yhgfb-cn-static.com",
+    "type": "1"
+  },
+  {
+    "ts": 1787903061.163783,
+    "domain": "abtestvm.bytedance.com",
+    "type": "65"
+  },
+  {
+    "ts": 1787903061.163876,
+    "domain": "abtestvm.bytedance.com",
+    "type": "1"
+  },
+  {
+    "ts": 1787903061.164297,
+    "domain": "mcs.zijieapi.com",
+    "type": "65"
+  },
+  {
+    "ts": 1787903061.164415,
+    "domain": "mcs.zijieapi.com",
+    "type": "1"
+  },
+  {
+    "ts": 1787903061.351067,
+    "domain": "scan-api.gitee.com",
+    "type": "65"
+  },
+  {
+    "ts": 1787903061.351244,
+    "domain": "scan-api.gitee.com",
+    "type": "1"
+  },
+  {
+    "ts": 1787903062.665553,
+    "domain": "accounts.feishu.cn",
+    "type": "65"
+  },
+  {
+    "ts": 1787903062.665699,
+    "domain": "accounts.feishu.cn",
+    "type": "1"
+  },
+  {
+    "ts": 1787903063.60505,
+    "domain": "ai.immersivetranslate.com",
+    "type": "65"
+  },
+  {
+    "ts": 1787903063.605191,
+    "domain": "ai.immersivetranslate.com",
+    "type": "1"
+  },
+  {
+    "ts": 1787903064.46762,
+    "domain": "stun.l.google.com",
+    "type": "1"
+  },
+  {
+    "ts": 1787903076.446005,
+    "domain": "msdl.microsoft.com",
+    "type": "28"
+  },
+  {
+    "ts": 1787903076.976716,
+    "domain": "aefd.nelreports.net",
+    "type": "65"
+  },
+  {
+    "ts": 1787903076.976839,
+    "domain": "aefd.nelreports.net",
+    "type": "1"
+  },
+  {
+    "ts": 1787903089.288501,
+    "domain": "claude.com",
+    "type": "65"
+  },
+  {
+    "ts": 1787903089.288906,
+    "domain": "claude.com",
+    "type": "1"
+  },
+  {
+    "ts": 1787903090.369148,
+    "domain": "update.googleapis.com",
+    "type": "65"
+  },
+  {
+    "ts": 1787903090.36952,
+    "domain": "update.googleapis.com",
+    "type": "1"
+  },
+  {
+    "ts": 1787903096.032708,
+    "domain": "beacons.gcp.gvt2.com",
+    "type": "65"
+  },
+  {
+    "ts": 1787903096.033077,
+    "domain": "beacons.gcp.gvt2.com",
+    "type": "1"
+  }
+]

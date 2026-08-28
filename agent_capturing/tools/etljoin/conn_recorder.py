@@ -79,7 +79,7 @@ class ConnRecorder:
         self._fh = None
         self._lock = threading.Lock()       # 保护 _live / _events_written / _fh
         self._live = {}                      # key → 最后一次记录的字段
-        self._proc_names = {}                # pid → 进程名缓存
+        self._proc_names = {}                # pid → (进程名, create_time) 缓存
         self._events_written = 0
         self._t_start = 0.0
 
@@ -127,12 +127,30 @@ class ConnRecorder:
     # ── 内部 ────────────────────────────────────────────────
 
     def _proc_name(self, pid: int) -> str:
-        if pid not in self._proc_names:
-            try:
-                self._proc_names[pid] = psutil.Process(pid).name()
-            except (psutil.NoSuchProcess, psutil.AccessDenied):
-                self._proc_names[pid] = ""
-        return self._proc_names[pid]
+        """pid → 进程名 (带 create_time 的 PID 复用失效检测)
+
+        缓存 (name, create_time); 再次见到同一 pid 时比对 create_time:
+        变了 = 系统已把该 PID 复用给新进程 → 必须重新解析, 否则时间线里
+        记录的 proc 是陈旧名字, join 的时感知标签会跟着错。
+        """
+        cached = self._proc_names.get(pid)
+        if cached is not None:
+            name, ctime = cached
+            if ctime is not None:
+                try:
+                    if psutil.Process(pid).create_time() == ctime:
+                        return name
+                except (psutil.NoSuchProcess, psutil.AccessDenied,
+                        psutil.ZombieProcess):
+                    pass  # 进程已退/无权: 落重新解析分支, 失败则置空
+        try:
+            p = psutil.Process(pid)
+            self._proc_names[pid] = (p.name(), p.create_time())
+            return p.name()
+        except (psutil.NoSuchProcess, psutil.AccessDenied,
+                psutil.ZombieProcess):
+            self._proc_names[pid] = ("", None)
+            return ""
 
     def _emit(self, rec: dict) -> None:
         self._fh.write(json.dumps(rec, ensure_ascii=False) + "\n")

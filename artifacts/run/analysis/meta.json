@@ -1,0 +1,19 @@
+{
+ "pcap": "E:\\clone_capture_process\\capture-agent\\artifacts\\run\\capture.pcap",
+ "timeline": "E:\\clone_capture_process\\capture-agent\\artifacts\\run\\conns_timeline.jsonl",
+ "local_ips": [
+  "172.171.62.13",
+  "fe80::4144:a9d4:9318:267"
+ ],
+ "tol_s": 2.0,
+ "total_bytes": 63734777,
+ "total_pkts": 76653,
+ "other": {
+  "bytes": 276963,
+  "pkts": 4534
+ },
+ "cdp_requests": 2948,
+ "cdp_hosts": 17,
+ "timeline_intervals": 1701,
+ "flows": 678
+}

@@ -1,0 +1,106 @@
+{
+ "total_bytes": 63457814,
+ "total_pkts": 76653,
+ "other": {
+  "bytes": 276963,
+  "pkts": 4534
+ },
+ "bytes_by_label": {
+  "target": 51785260,
+  "background": 9090478,
+  "unattributed": 2582076
+ },
+ "flows_by_label": {
+  "target": 102,
+  "background": 306,
+  "unattributed": 270
+ },
+ "unattributed_ratio": 0.040689646195502416,
+ "top_background_processes": [
+  [
+   "node.exe",
+   4297803
+  ],
+  [
+   "QyFragment.exe",
+   4125229
+  ],
+  [
+   "System Idle Process",
+   148139
+  ],
+  [
+   "chrome.exe",
+   90538
+  ],
+  [
+   "msedge.exe",
+   71450
+  ],
+  [
+   "svchost.exe",
+   58346
+  ],
+  [
+   "SLBUpdate.exe",
+   39941
+  ],
+  [
+   "LZUpdate.exe",
+   26473
+  ],
+  [
+   "M365Copilot.exe",
+   25049
+  ],
+  [
+   "LZTray.exe",
+   24782
+  ],
+  [
+   "aipictool.exe",
+   22124
+  ],
+  [
+   "pdftool.exe",
+   20860
+  ]
+ ],
+ "parent_domains_bytes": {
+  "xhscdn.com": 47989821,
+  "xiaohongshu.com": 4996272
+ },
+ "etw_phase2_trigger": true,
+ "metrics_flows": {
+  "f1": 0.8793103448275863,
+  "precision": 0.7846153846153846,
+  "recall": 1.0,
+  "tp": 102,
+  "fp": 28,
+  "fn": 0,
+  "tn": 548
+ },
+ "metrics_bytes": {
+  "f1": 0.9777529791673105,
+  "precision": 0.956474276022702,
+  "recall": 1.0,
+  "tp": 51785260,
+  "fp": 2356562,
+  "fn": 0
+ },
+ "rule_parents": [
+  "xhscdn.com",
+  "xiaohongshu.com"
+ ],
+ "owned_parents": [
+  "xhscdn.cn",
+  "xhscdn.com",
+  "xhscdn.com.cn",
+  "xhscdn.net",
+  "xhscdn.net.cn",
+  "xhslib.com",
+  "xhsstatic.com",
+  "xiaohongshu.cn",
+  "xiaohongshu.com"
+ ]
+}

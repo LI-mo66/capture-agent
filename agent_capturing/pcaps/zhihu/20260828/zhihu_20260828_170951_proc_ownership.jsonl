@@ -1,0 +1,754 @@
+{"ev": "start", "ts": 1787908191.2782276, "interval": 3, "roots": [8172, 10412, 10820, 11100, 12352, 26532, 29212, 33940, 37180, 37220, 38920]}
+{"ev": "seen", "ts": 1787908197.7876077, "pid": 0, "ppid": 0, "name": "System Idle Process", "ctime": 0.0, "member": false}
+{"ev": "seen", "ts": 1787908197.7876077, "pid": 4, "ppid": 0, "name": "System", "ctime": 0.0, "member": false}
+{"ev": "seen", "ts": 1787908197.7876077, "pid": 332, "ppid": 4, "name": "", "ctime": 1787878312.6612527, "member": false}
+{"ev": "seen", "ts": 1787908197.7876077, "pid": 376, "ppid": 4, "name": "Registry", "ctime": 1787878312.6822608, "member": false}
+{"ev": "seen", "ts": 1787908197.7876077, "pid": 1128, "ppid": 4, "name": "smss.exe", "ctime": 1787878314.9595778, "member": false}
+{"ev": "seen", "ts": 1787908197.7876077, "pid": 1368, "ppid": 1936, "name": "fontdrvhost.exe", "ctime": 1787878323.0453289, "member": false}
+{"ev": "seen", "ts": 1787908197.7876077, "pid": 1728, "ppid": 1984, "name": "svchost.exe", "ctime": 1787878323.2671604, "member": false}
+{"ev": "seen", "ts": 1787908197.7876077, "pid": 1740, "ppid": 1484, "name": "csrss.exe", "ctime": 1787878320.301682, "member": false}
+{"ev": "seen", "ts": 1787908197.7876077, "pid": 1820, "ppid": 1828, "name": "fontdrvhost.exe", "ctime": 1787878323.0453224, "member": false}
+{"ev": "seen", "ts": 1787908197.7876077, "pid": 1828, "ppid": 1484, "name": "wininit.exe", "ctime": 1787878321.64111, "member": false}
+{"ev": "seen", "ts": 1787908197.7876077, "pid": 1836, "ppid": 1820, "name": "csrss.exe", "ctime": 1787878321.6412723, "member": false}
+{"ev": "seen", "ts": 1787908197.7876077, "pid": 1936, "ppid": 1820, "name": "winlogon.exe", "ctime": 1787878322.8295002, "member": false}
+{"ev": "seen", "ts": 1787908197.7876077, "pid": 1944, "ppid": 1984, "name": "svchost.exe", "ctime": 1787878323.0418794, "member": false}
+{"ev": "seen", "ts": 1787908197.7876077, "pid": 1984, "ppid": 1828, "name": "services.exe", "ctime": 1787878322.8515997, "member": false}
+{"ev": "seen", "ts": 1787908197.7876077, "pid": 1992, "ppid": 1828, "name": "LsaIso.exe", "ctime": 1787878322.8785625, "member": false}
+{"ev": "seen", "ts": 1787908197.7876077, "pid": 2012, "ppid": 1828, "name": "lsass.exe", "ctime": 1787878322.880984, "member": false}
+{"ev": "seen", "ts": 1787908197.7876077, "pid": 2060, "ppid": 1984, "name": "WUDFHost.exe", "ctime": 1787878323.0565932, "member": false}
+{"ev": "seen", "ts": 1787908197.7876077, "pid": 2148, "ppid": 1984, "name": "svchost.exe", "ctime": 1787878323.0982323, "member": false}
+{"ev": "seen", "ts": 1787908197.7876077, "pid": 2192, "ppid": 1984, "name": "svchost.exe", "ctime": 1787878323.1194332, "member": false}
+{"ev": "seen", "ts": 1787908197.7876077, "pid": 2284, "ppid": 1984, "name": "WUDFHost.exe", "ctime": 1787878323.1509027, "member": false}
+{"ev": "seen", "ts": 1787908197.7876077, "pid": 2360, "ppid": 1936, "name": "dwm.exe", "ctime": 1787878323.1812575, "member": false}
+{"ev": "seen", "ts": 1787908197.7876077, "pid": 2384, "ppid": 27128, "name": "claude.exe", "ctime": 1787878862.839026, "member": false}
+{"ev": "seen", "ts": 1787908197.7876077, "pid": 2404, "ppid": 1984, "name": "svchost.exe", "ctime": 1787878323.1963277, "member": false}
+{"ev": "seen", "ts": 1787908197.7876077, "pid": 2412, "ppid": 8436, "name": "msedgewebview2.exe", "ctime": 1787878834.8211849, "member": false}
+{"ev": "seen", "ts": 1787908197.7876077, "pid": 2448, "ppid": 1984, "name": "svchost.exe", "ctime": 1787878323.200416, "member": false}
+{"ev": "seen", "ts": 1787908197.7876077, "pid": 2492, "ppid": 1944, "name": "RuntimeBroker.exe", "ctime": 1787878329.1685276, "member": false}
+{"ev": "seen", "ts": 1787908197.7876077, "pid": 2500, "ppid": 1984, "name": "svchost.exe", "ctime": 1787878328.8090663, "member": false}
+{"ev": "seen", "ts": 1787908197.7876077, "pid": 2580, "ppid": 1984, "name": "svchost.exe", "ctime": 1787878323.222042, "member": false}
+{"ev": "seen", "ts": 1787908197.7876077, "pid": 2620, "ppid": 1984, "name": "svchost.exe", "ctime": 1787878323.2290404, "member": false}
+{"ev": "seen", "ts": 1787908197.7876077, "pid": 2628, "ppid": 1984, "name": "svchost.exe", "ctime": 1787878323.2293532, "member": false}
+{"ev": "seen", "ts": 1787908197.7876077, "pid": 2636, "ppid": 1984, "name": "svchost.exe", "ctime": 1787878323.2295513, "member": false}
+{"ev": "seen", "ts": 1787908197.7876077, "pid": 2724, "ppid": 1984, "name": "svchost.exe", "ctime": 1787878323.2370503, "member": false}
+{"ev": "seen", "ts": 1787908197.7876077, "pid": 2732, "ppid": 1944, "name": "RuntimeBroker.exe", "ctime": 1787880688.9137013, "member": false}
+{"ev": "seen", "ts": 1787908197.7876077, "pid": 2744, "ppid": 1984, "name": "WUDFHost.exe", "ctime": 1787878323.2387621, "member": false}
+{"ev": "seen", "ts": 1787908197.7876077, "pid": 2824, "ppid": 1984, "name": "svchost.exe", "ctime": 1787878323.2452023, "member": false}
+{"ev": "seen", "ts": 1787908197.7876077, "pid": 2848, "ppid": 1984, "name": "svchost.exe", "ctime": 1787878323.2468777, "member": false}
+{"ev": "seen", "ts": 1787908197.7876077, "pid": 2864, "ppid": 1984, "name": "svchost.exe", "ctime": 1787878323.2479472, "member": false}
+{"ev": "seen", "ts": 1787908197.7876077, "pid": 2916, "ppid": 1944, "name": "RuntimeBroker.exe", "ctime": 1787878394.2149804, "member": false}
+{"ev": "seen", "ts": 1787908197.7876077, "pid": 2944, "ppid": 1984, "name": "svchost.exe", "ctime": 1787878323.254246, "member": false}
+{"ev": "seen", "ts": 1787908197.7876077, "pid": 2956, "ppid": 1984, "name": "svchost.exe", "ctime": 1787878323.4863403, "member": false}
+{"ev": "seen", "ts": 1787908197.7876077, "pid": 3000, "ppid": 1984, "name": "svchost.exe", "ctime": 1787878323.2607572, "member": false}
+{"ev": "seen", "ts": 1787908197.7876077, "pid": 3092, "ppid": 1984, "name": "svchost.exe", "ctime": 1787878447.4154062, "member": false}
+{"ev": "seen", "ts": 1787908197.7876077, "pid": 3284, "ppid": 27128, "name": "claude.exe", "ctime": 1787907753.5463517, "member": false}
+{"ev": "seen", "ts": 1787908197.7876077, "pid": 3320, "ppid": 1984, "name": "WUDFHost.exe", "ctime": 1787878323.319454, "member": false}
+{"ev": "seen", "ts": 1787908197.7876077, "pid": 3400, "ppid": 1984, "name": "svchost.exe", "ctime": 1787878323.3338823, "member": false}
+{"ev": "seen", "ts": 1787908197.7876077, "pid": 3436, "ppid": 1984, "name": "NVDisplay.Container.exe", "ctime": 1787878323.3567383, "member": false}
+{"ev": "seen", "ts": 1787908197.7876077, "pid": 3560, "ppid": 1984, "name": "svchost.exe", "ctime": 1787878323.3754067, "member": false}
+{"ev": "seen", "ts": 1787908197.7876077, "pid": 3580, "ppid": 1984, "name": "svchost.exe", "ctime": 1787878323.7895737, "member": false}
+{"ev": "seen", "ts": 1787908197.7876077, "pid": 3592, "ppid": 1984, "name": "svchost.exe", "ctime": 1787878323.3799324, "member": false}
+{"ev": "seen", "ts": 1787908197.7876077, "pid": 3688, "ppid": 1984, "name": "svchost.exe", "ctime": 1787878323.3948767, "member": false}
+{"ev": "seen", "ts": 1787908197.7876077, "pid": 3696, "ppid": 1984, "name": "svchost.exe", "ctime": 1787878323.3952668, "member": false}
+{"ev": "seen", "ts": 1787908197.7876077, "pid": 3708, "ppid": 1984, "name": "svchost.exe", "ctime": 1787878323.395936, "member": false}
+{"ev": "seen", "ts": 1787908197.7876077, "pid": 3752, "ppid": 1984, "name": "svchost.exe", "ctime": 1787878325.7372878, "member": false}
+{"ev": "seen", "ts": 1787908197.7876077, "pid": 3764, "ppid": 1984, "name": "svchost.exe", "ctime": 1787878323.4041364, "member": false}
+{"ev": "seen", "ts": 1787908197.7876077, "pid": 3776, "ppid": 27128, "name": "claude.exe", "ctime": 1787878862.8700757, "member": false}
+{"ev": "seen", "ts": 1787908197.7876077, "pid": 3832, "ppid": 1984, "name": "svchost.exe", "ctime": 1787878323.420845, "member": false}
+{"ev": "seen", "ts": 1787908197.7876077, "pid": 3876, "ppid": 4, "name": "MemCompression", "ctime": 1787878323.4293208, "member": false}
+{"ev": "seen", "ts": 1787908197.7876077, "pid": 3940, "ppid": 1984, "name": "svchost.exe", "ctime": 1787878323.4360654, "member": false}
+{"ev": "seen", "ts": 1787908197.7876077, "pid": 4020, "ppid": 1984, "name": "svchost.exe", "ctime": 1787878323.453245, "member": false}
+{"ev": "seen", "ts": 1787908197.7876077, "pid": 4028, "ppid": 1984, "name": "svchost.exe", "ctime": 1787878323.4537704, "member": false}
+{"ev": "seen", "ts": 1787908197.7876077, "pid": 4036, "ppid": 1984, "name": "svchost.exe", "ctime": 1787878323.4540179, "member": false}
+{"ev": "seen", "ts": 1787908197.7876077, "pid": 4052, "ppid": 1984, "name": "svchost.exe", "ctime": 1787878323.7947924, "member": false}
+{"ev": "seen", "ts": 1787908197.7876077, "pid": 4124, "ppid": 3436, "name": "NVDisplay.Container.exe", "ctime": 1787878323.7825713, "member": false}
+{"ev": "seen", "ts": 1787908197.7876077, "pid": 4156, "ppid": 1984, "name": "svchost.exe", "ctime": 1787878323.5000484, "member": false}
+{"ev": "seen", "ts": 1787908197.7876077, "pid": 4172, "ppid": 1984, "name": "WUDFHost.exe", "ctime": 1787878323.502364, "member": false}
+{"ev": "seen", "ts": 1787908197.7876077, "pid": 4408, "ppid": 1984, "name": "svchost.exe", "ctime": 1787878323.5468104, "member": false}
+{"ev": "seen", "ts": 1787908197.7876077, "pid": 4452, "ppid": 1984, "name": "cowork-svc.exe", "ctime": 1787878325.7956696, "member": false}
+{"ev": "seen", "ts": 1787908197.7876077, "pid": 4588, "ppid": 1984, "name": "svchost.exe", "ctime": 1787878323.585192, "member": false}
+{"ev": "seen", "ts": 1787908197.7876077, "pid": 4604, "ppid": 1984, "name": "svchost.exe", "ctime": 1787878323.5875237, "member": false}
+{"ev": "seen", "ts": 1787908197.7876077, "pid": 4712, "ppid": 30684, "name": "conhost.exe", "ctime": 1787907753.8739755, "member": false}
+{"ev": "seen", "ts": 1787908197.7876077, "pid": 4784, "ppid": 1944, "name": "dllhost.exe", "ctime": 1787880982.835631, "member": false}
+{"ev": "seen", "ts": 1787908197.7876077, "pid": 4792, "ppid": 37288, "name": "msedge.exe", "ctime": 1787908090.0318117, "member": false}
+{"ev": "seen", "ts": 1787908197.7876077, "pid": 4836, "ppid": 1984, "name": "svchost.exe", "ctime": 1787878323.7107053, "member": false}
+{"ev": "seen", "ts": 1787908197.7876077, "pid": 4876, "ppid": 1984, "name": "svchost.exe", "ctime": 1787878323.7291684, "member": false}
+{"ev": "seen", "ts": 1787908197.7876077, "pid": 4976, "ppid": 1984, "name": "svchost.exe", "ctime": 1787878323.8178744, "member": false}
+{"ev": "seen", "ts": 1787908197.7876077, "pid": 5016, "ppid": 1984, "name": "svchost.exe", "ctime": 1787878323.7624543, "member": false}
+{"ev": "seen", "ts": 1787908197.7876077, "pid": 5068, "ppid": 1984, "name": "spoolsv.exe", "ctime": 1787878323.76903, "member": false}
+{"ev": "seen", "ts": 1787908197.7876077, "pid": 5384, "ppid": 5584, "name": "LenovoTray.exe", "ctime": 1787878328.9322808, "member": false}
+{"ev": "seen", "ts": 1787908197.7876077, "pid": 5388, "ppid": 1984, "name": "AISControlService.exe", "ctime": 1787878323.8710363, "member": false}
+{"ev": "seen", "ts": 1787908197.7876077, "pid": 5396, "ppid": 1944, "name": "UserOOBEBroker.exe", "ctime": 1787878328.9511263, "member": false}
+{"ev": "seen", "ts": 1787908197.7876077, "pid": 5476, "ppid": 1984, "name": "AGMService.exe", "ctime": 1787878323.873463, "member": false}
+{"ev": "seen", "ts": 1787908197.7876077, "pid": 5484, "ppid": 1984, "name": "AppleMobileDeviceService.exe", "ctime": 1787878323.8735423, "member": false}
+{"ev": "seen", "ts": 1787908197.7876077, "pid": 5496, "ppid": 1984, "name": "clash-verge-service.exe", "ctime": 1787878323.873978, "member": false}
+{"ev": "seen", "ts": 1787908197.7876077, "pid": 5504, "ppid": 1984, "name": "FNPLicensingService64.exe", "ctime": 1787878323.874255, "member": false}
+{"ev": "seen", "ts": 1787908197.7876077, "pid": 5512, "ppid": 1984, "name": "svchost.exe", "ctime": 1787878323.875461, "member": false}
+{"ev": "seen", "ts": 1787908197.7876077, "pid": 5520, "ppid": 1984, "name": "svchost.exe", "ctime": 1787878323.876612, "member": false}
+{"ev": "seen", "ts": 1787908197.7876077, "pid": 5532, "ppid": 1984, "name": "AdskLicensingService.exe", "ctime": 1787878323.8786547, "member": false}
+{"ev": "seen", "ts": 1787908197.7876077, "pid": 5544, "ppid": 1984, "name": "IntelAudioService.exe", "ctime": 1787878323.8810956, "member": false}
+{"ev": "seen", "ts": 1787908197.7876077, "pid": 5552, "ppid": 1984, "name": "ipf_uf.exe", "ctime": 1787878323.8812144, "member": false}
+{"ev": "seen", "ts": 1787908197.7876077, "pid": 5560, "ppid": 1984, "name": "LeCloudService.exe", "ctime": 1787878323.8815355, "member": false}
+{"ev": "seen", "ts": 1787908197.7876077, "pid": 5576, "ppid": 1984, "name": "SmartServer.exe", "ctime": 1787878323.8821304, "member": false}
+{"ev": "seen", "ts": 1787908197.7876077, "pid": 5584, "ppid": 1984, "name": "LenovoPcManagerService.exe", "ctime": 1787878323.8823335, "member": false}
+{"ev": "seen", "ts": 1787908197.7876077, "pid": 5592, "ppid": 1984, "name": "LenovoSmartService.exe", "ctime": 1787878323.8825269, "member": false}
+{"ev": "seen", "ts": 1787908197.7876077, "pid": 5608, "ppid": 1984, "name": "LenovoUtilityService.exe", "ctime": 1787878323.8830652, "member": false}
+{"ev": "seen", "ts": 1787908197.7876077, "pid": 5616, "ppid": 1984, "name": "ipfsvc.exe", "ctime": 1787878323.8831604, "member": false}
+{"ev": "seen", "ts": 1787908197.7876077, "pid": 5624, "ppid": 1984, "name": "LenovoServiceAS.exe", "ctime": 1787878323.8835273, "member": false}
+{"ev": "seen", "ts": 1787908197.7876077, "pid": 5640, "ppid": 1984, "name": "FNPLicensingService.exe", "ctime": 1787878323.8838017, "member": false}
+{"ev": "seen", "ts": 1787908197.7876077, "pid": 5648, "ppid": 1984, "name": "svchost.exe", "ctime": 1787878323.8841765, "member": false}
+{"ev": "seen", "ts": 1787908197.7876077, "pid": 5664, "ppid": 1984, "name": "cer_service.exe", "ctime": 1787878323.885958, "member": false}
+{"ev": "seen", "ts": 1787908197.7876077, "pid": 5672, "ppid": 1984, "name": "LZService.exe", "ctime": 1787878323.8876312, "member": false}
+{"ev": "seen", "ts": 1787908197.7876077, "pid": 5700, "ppid": 1984, "name": "OfficeClickToRun.exe", "ctime": 1787878323.8894873, "member": false}
+{"ev": "seen", "ts": 1787908197.7876077, "pid": 5712, "ppid": 1984, "name": "jhi_service.exe", "ctime": 1787878323.8902545, "member": false}
+{"ev": "seen", "ts": 1787908197.7876077, "pid": 5748, "ppid": 1984, "name": "svchost.exe", "ctime": 1787878323.8935897, "member": false}
+{"ev": "seen", "ts": 1787908197.7876077, "pid": 5768, "ppid": 26948, "name": "LeFile.exe", "ctime": 1787878413.1944869, "member": false}
+{"ev": "seen", "ts": 1787908197.7876077, "pid": 5784, "ppid": 1984, "name": "niauth_daemon.exe", "ctime": 1787878323.8984883, "member": false}
+{"ev": "seen", "ts": 1787908197.7876077, "pid": 5808, "ppid": 1984, "name": "LISFService.exe", "ctime": 1787878323.9000547, "member": false}
+{"ev": "seen", "ts": 1787908197.7876077, "pid": 5836, "ppid": 1984, "name": "QiyiService.exe", "ctime": 1787878323.9022949, "member": false}
+{"ev": "seen", "ts": 1787908197.7876077, "pid": 5844, "ppid": 1984, "name": "lkads.exe", "ctime": 1787878323.90231, "member": false}
+{"ev": "seen", "ts": 1787908197.7876077, "pid": 5860, "ppid": 1984, "name": "s7oiehsx64.exe", "ctime": 1787878323.903616, "member": false}
+{"ev": "seen", "ts": 1787908197.7876077, "pid": 5868, "ppid": 1984, "name": "MSOfficePLUSService.exe", "ctime": 1787878323.903793, "member": false}
+{"ev": "seen", "ts": 1787908197.7876077, "pid": 5888, "ppid": 1984, "name": "SangforPromoteService.exe", "ctime": 1787878323.904382, "member": false}
+{"ev": "seen", "ts": 1787908197.7876077, "pid": 5904, "ppid": 1984, "name": "SangforPWEx.exe", "ctime": 1787878323.9049895, "member": false}
+{"ev": "seen", "ts": 1787908197.7876077, "pid": 5912, "ppid": 1984, "name": "RtkBtManServ.exe", "ctime": 1787878323.9053736, "member": false}
+{"ev": "seen", "ts": 1787908197.7876077, "pid": 5920, "ppid": 1984, "name": "RtkAudUService64.exe", "ctime": 1787878323.905414, "member": false}
+{"ev": "seen", "ts": 1787908197.7876077, "pid": 5928, "ppid": 1984, "name": "svchost.exe", "ctime": 1787878323.906293, "member": false}
+{"ev": "seen", "ts": 1787908197.7876077, "pid": 5936, "ppid": 1984, "name": "S7TraceService64x.exe", "ctime": 1787878323.9064643, "member": false}
+{"ev": "seen", "ts": 1787908197.7876077, "pid": 5968, "ppid": 1984, "name": "NahimicService.exe", "ctime": 1787878323.9186196, "member": false}
+{"ev": "seen", "ts": 1787908197.7876077, "pid": 5980, "ppid": 1984, "name": "svchost.exe", "ctime": 1787878635.2132485, "member": false}
+{"ev": "seen", "ts": 1787908197.7876077, "pid": 5984, "ppid": 1984, "name": "svchost.exe", "ctime": 1787878323.9194503, "member": false}
+{"ev": "seen", "ts": 1787908197.7876077, "pid": 5992, "ppid": 1984, "name": "VirtualCamera_Installer.exe", "ctime": 1787878323.9195046, "member": false}
+{"ev": "seen", "ts": 1787908197.7876077, "pid": 6000, "ppid": 1984, "name": "GAService.exe", "ctime": 1787878323.9196205, "member": false}
+{"ev": "seen", "ts": 1787908197.7876077, "pid": 6008, "ppid": 1984, "name": "Siemens.Automation.Tracing.ETW.EventCollector.ServiceHost.exe", "ctime": 1787878323.9208376, "member": false}
+{"ev": "seen", "ts": 1787908197.7876077, "pid": 6024, "ppid": 1984, "name": "Siemens.Telemetry.Connector.Windows.Service.exe", "ctime": 1787878323.920927, "member": false}
+{"ev": "seen", "ts": 1787908197.7876077, "pid": 6040, "ppid": 1984, "name": "MpDefenderCoreService.exe", "ctime": 1787878323.9219153, "member": false}
+{"ev": "seen", "ts": 1787908197.7876077, "pid": 6052, "ppid": 1984, "name": "svchost.exe", "ctime": 1787878323.9249437, "member": false}
+{"ev": "seen", "ts": 1787908197.7876077, "pid": 6140, "ppid": 5768, "name": "LeFile.exe", "ctime": 1787878414.2188158, "member": false}
+{"ev": "seen", "ts": 1787908197.7876077, "pid": 6232, "ppid": 5768, "name": "LeFile.exe", "ctime": 1787878414.337346, "member": false}
+{"ev": "seen", "ts": 1787908197.7876077, "pid": 6380, "ppid": 1944, "name": "ShellExperienceHost.exe", "ctime": 1787878396.385443, "member": false}
+{"ev": "seen", "ts": 1787908197.7876077, "pid": 6444, "ppid": 1984, "name": "svchost.exe", "ctime": 1787878480.416741, "member": false}
+{"ev": "seen", "ts": 1787908197.7876077, "pid": 6512, "ppid": 1984, "name": "svchost.exe", "ctime": 1787878324.0119314, "member": false}
+{"ev": "seen", "ts": 1787908197.7876077, "pid": 6728, "ppid": 5560, "name": "LeSearch.exe", "ctime": 1787878414.3702574, "member": false}
+{"ev": "seen", "ts": 1787908197.7876077, "pid": 6864, "ppid": 38900, "name": "msedgewebview2.exe", "ctime": 1787885380.31414, "member": false}
+{"ev": "seen", "ts": 1787908197.7876077, "pid": 6876, "ppid": 5768, "name": "LeFile.exe", "ctime": 1787878414.406099, "member": false}
+{"ev": "seen", "ts": 1787908197.7876077, "pid": 6884, "ppid": 1944, "name": "WmiPrvSE.exe", "ctime": 1787878324.1214433, "member": false}
+{"ev": "seen", "ts": 1787908197.7876077, "pid": 6900, "ppid": 12760, "name": "cc-switch.exe", "ctime": 1787878834.4315825, "member": false}
+{"ev": "seen", "ts": 1787908197.7876077, "pid": 6924, "ppid": 5768, "name": "LeFile.exe", "ctime": 1787878414.3964703, "member": false}
+{"ev": "seen", "ts": 1787908197.7876077, "pid": 6956, "ppid": 1944, "name": "WmiPrvSE.exe", "ctime": 1787878324.1345775, "member": false}
+{"ev": "seen", "ts": 1787908197.7876077, "pid": 7384, "ppid": 35272, "name": "codex.exe", "ctime": 1787884341.49717, "member": false}
+{"ev": "seen", "ts": 1787908197.7876077, "pid": 7452, "ppid": 1984, "name": "svchost.exe", "ctime": 1787878447.0194032, "member": false}
+{"ev": "seen", "ts": 1787908197.7876077, "pid": 7636, "ppid": 1944, "name": "ApplicationFrameHost.exe", "ctime": 1787878634.015002, "member": false}
+{"ev": "seen", "ts": 1787908197.7876077, "pid": 7680, "ppid": 1984, "name": "WMIRegistrationService.exe", "ctime": 1787878325.949529, "member": false}
+{"ev": "seen", "ts": 1787908197.7876077, "pid": 7896, "ppid": 1984, "name": "lkcitdl.exe", "ctime": 1787878324.2860615, "member": false}
+{"ev": "seen", "ts": 1787908197.7876077, "pid": 7904, "ppid": 1984, "name": "nidmsrv.exe", "ctime": 1787878324.2865684, "member": false}
+{"ev": "seen", "ts": 1787908197.7876077, "pid": 7924, "ppid": 1984, "name": "lktsrv.exe", "ctime": 1787878324.2904632, "member": false}
+{"ev": "seen", "ts": 1787908197.7876077, "pid": 7960, "ppid": 1984, "name": "svchost.exe", "ctime": 1787878324.2957327, "member": false}
+{"ev": "seen", "ts": 1787908197.7876077, "pid": 7968, "ppid": 1984, "name": "Locator.exe", "ctime": 1787878324.2965927, "member": false}
+{"ev": "seen", "ts": 1787908197.7876077, "pid": 8040, "ppid": 1984, "name": "WmiApSrv.exe", "ctime": 1787878324.3174996, "member": false}
+{"ev": "seen", "ts": 1787908197.7876077, "pid": 8064, "ppid": 1984, "name": "Siemens.Automation.Help.Viewer.Web.Service.exe", "ctime": 1787878325.9498315, "member": false}
+{"ev": "seen", "ts": 1787908197.7876077, "pid": 8104, "ppid": 1984, "name": "svchost.exe", "ctime": 1787878324.3253324, "member": false}
+{"ev": "seen", "ts": 1787908197.7876077, "pid": 8128, "ppid": 8436, "name": "msedgewebview2.exe", "ctime": 1787878834.824084, "member": false}
+{"ev": "seen", "ts": 1787908197.7876077, "pid": 8148, "ppid": 14812, "name": "crashpad_handler.exe", "ctime": 1787878414.4506772, "member": false}
+{"ev": "seen", "ts": 1787908197.7876077, "pid": 8172, "ppid": 10820, "name": "chrome.exe", "ctime": 1787907915.997684, "member": true}
+{"ev": "seen", "ts": 1787908197.7876077, "pid": 8436, "ppid": 6900, "name": "msedgewebview2.exe", "ctime": 1787878834.6363573, "member": false}
+{"ev": "seen", "ts": 1787908197.7876077, "pid": 8456, "ppid": 27128, "name": "claude.exe", "ctime": 1787878860.2063437, "member": false}
+{"ev": "seen", "ts": 1787908197.7876077, "pid": 8516, "ppid": 23248, "name": "QQLiveLCService.exe", "ctime": 1787878512.8267028, "member": false}
+{"ev": "seen", "ts": 1787908197.7876077, "pid": 8732, "ppid": 1984, "name": "svchost.exe", "ctime": 1787878329.1882985, "member": false}
+{"ev": "seen", "ts": 1787908197.7876077, "pid": 9144, "ppid": 1984, "name": "svchost.exe", "ctime": 1787878324.6386979, "member": false}
+{"ev": "seen", "ts": 1787908197.7876077, "pid": 9384, "ppid": 1984, "name": "IPCSecCom.exe", "ctime": 1787878325.948599, "member": false}
+{"ev": "seen", "ts": 1787908197.7876077, "pid": 9412, "ppid": 5992, "name": "VirtualCameraService.exe", "ctime": 1787878324.759726, "member": false}
+{"ev": "seen", "ts": 1787908197.7876077, "pid": 9420, "ppid": 5904, "name": "SangforUDProtectEx.exe", "ctime": 1787878324.7618492, "member": false}
+{"ev": "seen", "ts": 1787908197.7876077, "pid": 9448, "ppid": 1984, "name": "UDClientService.exe", "ctime": 1787878325.948684, "member": false}
+{"ev": "seen", "ts": 1787908197.7876077, "pid": 9456, "ppid": 6728, "name": "crashpad_handler.exe", "ctime": 1787878414.9533195, "member": false}
+{"ev": "seen", "ts": 1787908197.7876077, "pid": 9476, "ppid": 1984, "name": "svchost.exe", "ctime": 1787878325.945273, "member": false}
+{"ev": "seen", "ts": 1787908197.7876077, "pid": 9480, "ppid": 1984, "name": "SLBService.exe", "ctime": 1787878325.9493997, "member": false}
+{"ev": "seen", "ts": 1787908197.7876077, "pid": 9552, "ppid": 1984, "name": "svchost.exe", "ctime": 1787906060.9788496, "member": false}
+{"ev": "seen", "ts": 1787908197.7876077, "pid": 9780, "ppid": 1944, "name": "dllhost.exe", "ctime": 1787878324.8816469, "member": false}
+{"ev": "seen", "ts": 1787908197.7876077, "pid": 9860, "ppid": 5552, "name": "ipf_helper.exe", "ctime": 1787878324.9321373, "member": false}
+{"ev": "seen", "ts": 1787908197.7876077, "pid": 10252, "ppid": 20736, "name": "Code.exe", "ctime": 1787884249.8668125, "member": false}
+{"ev": "seen", "ts": 1787908197.7876077, "pid": 10360, "ppid": 1984, "name": "svchost.exe", "ctime": 1787878325.8039176, "member": false}
+{"ev": "seen", "ts": 1787908197.7876077, "pid": 10372, "ppid": 5860, "name": "s7epasrv64x.exe", "ctime": 1787878325.8040905, "member": false}
+{"ev": "seen", "ts": 1787908197.7876077, "pid": 10404, "ppid": 2848, "name": "sihost.exe", "ctime": 1787878325.8086147, "member": false}
+{"ev": "seen", "ts": 1787908197.7876077, "pid": 10412, "ppid": 10820, "name": "chrome.exe", "ctime": 1787907916.3165865, "member": true}
+{"ev": "seen", "ts": 1787908197.7876077, "pid": 10432, "ppid": 13224, "name": "lxwp.exe", "ctime": 1787878327.821634, "member": false}
+{"ev": "seen", "ts": 1787908197.7876077, "pid": 10440, "ppid": 1984, "name": "sync_service.exe", "ctime": 1787878325.9519355, "member": false}
+{"ev": "seen", "ts": 1787908197.7876077, "pid": 10452, "ppid": 1984, "name": "svchost.exe", "ctime": 1787878327.0007696, "member": false}
+{"ev": "seen", "ts": 1787908197.7876077, "pid": 10492, "ppid": 1984, "name": "svchost.exe", "ctime": 1787878325.9484155, "member": false}
+{"ev": "seen", "ts": 1787908197.7876077, "pid": 10508, "ppid": 1984, "name": "svchost.exe", "ctime": 1787878325.9498928, "member": false}
+{"ev": "seen", "ts": 1787908197.7876077, "pid": 10544, "ppid": 1984, "name": "svchost.exe", "ctime": 1787878325.8262892, "member": false}
+{"ev": "seen", "ts": 1787908197.7876077, "pid": 10556, "ppid": 10404, "name": "CrossDeviceResume.exe", "ctime": 1787878326.735803, "member": false}
+{"ev": "seen", "ts": 1787908197.7876077, "pid": 10640, "ppid": 30684, "name": "conhost.exe", "ctime": 1787878882.9955516, "member": false}
+{"ev": "seen", "ts": 1787908197.7876077, "pid": 10668, "ppid": 1984, "name": "svchost.exe", "ctime": 1787878325.8478637, "member": false}
+{"ev": "seen", "ts": 1787908197.7876077, "pid": 10684, "ppid": 9448, "name": "MessagingPlugin.exe", "ctime": 1787878399.8884835, "member": false}
+{"ev": "seen", "ts": 1787908197.7876077, "pid": 10732, "ppid": 1984, "name": "LnvSvcFdn.exe", "ctime": 1787878325.8590374, "member": false}
+{"ev": "seen", "ts": 1787908197.7876077, "pid": 10744, "ppid": 1984, "name": "TraceConceptX.exe", "ctime": 1787878325.9528775, "member": false}
+{"ev": "seen", "ts": 1787908197.7876077, "pid": 10800, "ppid": 1984, "name": "svchost.exe", "ctime": 1787878325.8675845, "member": false}
+{"ev": "seen", "ts": 1787908197.7876077, "pid": 10820, "ppid": 39432, "name": "chrome.exe", "ctime": 1787907915.9107375, "member": true}
+{"ev": "seen", "ts": 1787908197.7876077, "pid": 10996, "ppid": 1984, "name": "svchost.exe", "ctime": 1787878327.9189913, "member": false}
+{"ev": "seen", "ts": 1787908197.7876077, "pid": 11032, "ppid": 1984, "name": "svchost.exe", "ctime": 1787878325.9030616, "member": false}
+{"ev": "seen", "ts": 1787908197.7876077, "pid": 11044, "ppid": 1984, "name": "SearchIndexer.exe", "ctime": 1787878325.9041548, "member": false}
+{"ev": "seen", "ts": 1787908197.7876077, "pid": 11100, "ppid": 10820, "name": "chrome.exe", "ctime": 1787908171.9173045, "member": true}
+{"ev": "seen", "ts": 1787908197.7876077, "pid": 11120, "ppid": 1984, "name": "opcualds.exe", "ctime": 1787878325.9553852, "member": false}
+{"ev": "seen", "ts": 1787908197.7876077, "pid": 11124, "ppid": 1984, "name": "MsMpEng.exe", "ctime": 1787878325.956695, "member": false}
+{"ev": "seen", "ts": 1787908197.7876077, "pid": 11128, "ppid": 1984, "name": "svchost.exe", "ctime": 1787878325.9295049, "member": false}
+{"ev": "seen", "ts": 1787908197.7876077, "pid": 11140, "ppid": 37288, "name": "msedge.exe", "ctime": 1787908131.6103754, "member": false}
+{"ev": "seen", "ts": 1787908197.7876077, "pid": 11232, "ppid": 1984, "name": "XtuService.exe", "ctime": 1787878325.9426236, "member": false}
+{"ev": "seen", "ts": 1787908197.7876077, "pid": 11240, "ppid": 1984, "name": "s7oPNDiscoveryx64.exe", "ctime": 1787878325.9431117, "member": false}
+{"ev": "seen", "ts": 1787908197.7876077, "pid": 11248, "ppid": 1984, "name": "svchost.exe", "ctime": 1787878325.944065, "member": false}
+{"ev": "seen", "ts": 1787908197.7876077, "pid": 11420, "ppid": 34776, "name": "Code.exe", "ctime": 1787884255.1619115, "member": false}
+{"ev": "seen", "ts": 1787908197.7876077, "pid": 11520, "ppid": 9384, "name": "um.Ris.exe", "ctime": 1787878326.219951, "member": false}
+{"ev": "seen", "ts": 1787908197.7876077, "pid": 11588, "ppid": 2580, "name": "taskhostw.exe", "ctime": 1787878326.22996, "member": false}
+{"ev": "seen", "ts": 1787908197.7876077, "pid": 11604, "ppid": 1944, "name": "dllhost.exe", "ctime": 1787879064.3043501, "member": false}
+{"ev": "seen", "ts": 1787908197.7876077, "pid": 11648, "ppid": 5384, "name": "crashpad_handler.exe", "ctime": 1787878329.1477642, "member": false}
+{"ev": "seen", "ts": 1787908197.7876077, "pid": 11696, "ppid": 31392, "name": "promecefpluginhost.exe", "ctime": 1787879061.9028392, "member": false}
+{"ev": "seen", "ts": 1787908197.7876077, "pid": 11744, "ppid": 1984, "name": "mDNSResponder.exe", "ctime": 1787878326.0685964, "member": false}
+{"ev": "seen", "ts": 1787908197.7876077, "pid": 11816, "ppid": 1944, "name": "dllhost.exe", "ctime": 1787880982.3339093, "member": false}
+{"ev": "seen", "ts": 1787908197.7876077, "pid": 11896, "ppid": 1944, "name": "unsecapp.exe", "ctime": 1787878326.115369, "member": false}
+{"ev": "seen", "ts": 1787908197.7876077, "pid": 11936, "ppid": 9384, "name": "um.sso.exe", "ctime": 1787878326.2406151, "member": false}
+{"ev": "seen", "ts": 1787908197.7876077, "pid": 11960, "ppid": 5512, "name": "AggregatorHost.exe", "ctime": 1787878326.129844, "member": false}
+{"ev": "seen", "ts": 1787908197.7876077, "pid": 12008, "ppid": 20692, "name": "OneDrive.Sync.Service.exe", "ctime": 1787878569.7965074, "member": false}
+{"ev": "seen", "ts": 1787908197.7876077, "pid": 12068, "ppid": 14812, "name": "LeFileVector.exe", "ctime": 1787878414.6462436, "member": false}
+{"ev": "seen", "ts": 1787908197.7876077, "pid": 12116, "ppid": 20736, "name": "Code.exe", "ctime": 1787884249.9293425, "member": false}
+{"ev": "seen", "ts": 1787908197.7876077, "pid": 12168, "ppid": 1944, "name": "dllhost.exe", "ctime": 1787880983.084678, "member": false}
+{"ev": "seen", "ts": 1787908197.7876077, "pid": 12296, "ppid": 11936, "name": "conhost.exe", "ctime": 1787878326.2543013, "member": false}
+{"ev": "seen", "ts": 1787908197.7876077, "pid": 12352, "ppid": 10820, "name": "chrome.exe", "ctime": 1787907916.4059858, "member": true}
+{"ev": "seen", "ts": 1787908197.7876077, "pid": 12616, "ppid": 13880, "name": "python.exe", "ctime": 1787907909.7473657, "member": false}
+{"ev": "seen", "ts": 1787908197.7876077, "pid": 12648, "ppid": 1984, "name": "svchost.exe", "ctime": 1787878326.3746624, "member": false}
+{"ev": "seen", "ts": 1787908197.7876077, "pid": 12760, "ppid": 12564, "name": "explorer.exe", "ctime": 1787878326.4215171, "member": false}
+{"ev": "seen", "ts": 1787908197.7876077, "pid": 13156, "ppid": 20736, "name": "Code.exe", "ctime": 1787907780.293431, "member": false}
+{"ev": "seen", "ts": 1787908197.7876077, "pid": 13164, "ppid": 2580, "name": "NahimicSvc64.exe", "ctime": 1787878330.7485976, "member": false}
+{"ev": "seen", "ts": 1787908197.7876077, "pid": 13244, "ppid": 2956, "name": "audiodg.exe", "ctime": 1787907925.10049, "member": false}
+{"ev": "seen", "ts": 1787908197.7876077, "pid": 13256, "ppid": 5592, "name": "SmartEngineHost64.exe", "ctime": 1787878333.4621024, "member": false}
+{"ev": "seen", "ts": 1787908197.7876077, "pid": 13284, "ppid": 13224, "name": "LeASWpTip.exe", "ctime": 1787878328.78741, "member": false}
+{"ev": "seen", "ts": 1787908197.7876077, "pid": 13288, "ppid": 2580, "name": "NahimicSvc32.exe", "ctime": 1787878330.7678275, "member": false}
+{"ev": "seen", "ts": 1787908197.7876077, "pid": 13424, "ppid": 1984, "name": "vmcompute.exe", "ctime": 1787878327.073828, "member": false}
+{"ev": "seen", "ts": 1787908197.7876077, "pid": 13608, "ppid": 9480, "name": "SLBSafe.exe", "ctime": 1787878327.220337, "member": false}
+{"ev": "seen", "ts": 1787908197.7876077, "pid": 13880, "ppid": 39496, "name": "python.exe", "ctime": 1787907909.7241535, "member": false}
+{"ev": "seen", "ts": 1787908197.7876077, "pid": 14500, "ppid": 1984, "name": "svchost.exe", "ctime": 1787878329.0047135, "member": false}
+{"ev": "seen", "ts": 1787908197.7876077, "pid": 14644, "ppid": 8064, "name": "Siemens.Automation.Help.Viewer.WebApi.SelfHost.exe", "ctime": 1787878328.4535785, "member": false}
+{"ev": "seen", "ts": 1787908197.7876077, "pid": 14668, "ppid": 14644, "name": "conhost.exe", "ctime": 1787878328.4609716, "member": false}
+{"ev": "seen", "ts": 1787908197.7876077, "pid": 14812, "ppid": 5768, "name": "LeFileTray.exe", "ctime": 1787878414.1545455, "member": false}
+{"ev": "seen", "ts": 1787908197.7876077, "pid": 14824, "ppid": 1944, "name": "Widgets.exe", "ctime": 1787878329.0650344, "member": false}
+{"ev": "seen", "ts": 1787908197.7876077, "pid": 14864, "ppid": 1984, "name": "svchost.exe", "ctime": 1787878329.0788598, "member": false}
+{"ev": "seen", "ts": 1787908197.7876077, "pid": 15020, "ppid": 4156, "name": "ctfmon.exe", "ctime": 1787878334.5942438, "member": false}
+{"ev": "seen", "ts": 1787908197.7876077, "pid": 15108, "ppid": 1944, "name": "RuntimeBroker.exe", "ctime": 1787878595.34765, "member": false}
+{"ev": "seen", "ts": 1787908197.7876077, "pid": 15156, "ppid": 1944, "name": "SearchHost.exe", "ctime": 1787878328.6476917, "member": false}
+{"ev": "seen", "ts": 1787908197.7876077, "pid": 15168, "ppid": 1944, "name": "StartMenuExperienceHost.exe", "ctime": 1787878328.6540797, "member": false}
+{"ev": "seen", "ts": 1787908197.7876077, "pid": 15428, "ppid": 27608, "name": "nahimicNotifSys.exe", "ctime": 1787878356.3137112, "member": false}
+{"ev": "seen", "ts": 1787908197.7876077, "pid": 15492, "ppid": 1944, "name": "WidgetService.exe", "ctime": 1787878329.251604, "member": false}
+{"ev": "seen", "ts": 1787908197.7876077, "pid": 15504, "ppid": 1984, "name": "svchost.exe", "ctime": 1787879064.052425, "member": false}
+{"ev": "seen", "ts": 1787908197.7876077, "pid": 15704, "ppid": 1984, "name": "LAVService.exe", "ctime": 1787878329.3538666, "member": false}
+{"ev": "seen", "ts": 1787908197.7876077, "pid": 15796, "ppid": 39784, "name": "LenovoAppStore.exe", "ctime": 1787887217.954072, "member": false}
+{"ev": "seen", "ts": 1787908197.7876077, "pid": 15836, "ppid": 1984, "name": "svchost.exe", "ctime": 1787878577.3626065, "member": false}
+{"ev": "seen", "ts": 1787908197.7876077, "pid": 15864, "ppid": 40704, "name": "python.exe", "ctime": 1787908188.4041772, "member": false}
+{"ev": "seen", "ts": 1787908197.7876077, "pid": 15924, "ppid": 5592, "name": "SmartEngineHostN64.exe", "ctime": 1787878329.5375383, "member": false}
+{"ev": "seen", "ts": 1787908197.7876077, "pid": 16040, "ppid": 15704, "name": "crashpad_handler.exe", "ctime": 1787878329.5991771, "member": false}
+{"ev": "seen", "ts": 1787908197.7876077, "pid": 16148, "ppid": 5808, "name": "LenovoInternetSoftwareFramework.exe", "ctime": 1787878329.6810527, "member": false}
+{"ev": "seen", "ts": 1787908197.7876077, "pid": 16164, "ppid": 1984, "name": "wsctrl11.exe", "ctime": 1787878329.6937523, "member": false}
+{"ev": "seen", "ts": 1787908197.7876077, "pid": 16252, "ppid": 15704, "name": "usysdiag.exe", "ctime": 1787878329.744404, "member": false}
+{"ev": "seen", "ts": 1787908197.7876077, "pid": 16396, "ppid": 1984, "name": "svchost.exe", "ctime": 1787878477.319594, "member": false}
+{"ev": "seen", "ts": 1787908197.7876077, "pid": 16436, "ppid": 5592, "name": "SmartEngineHostN64.exe", "ctime": 1787878329.7930515, "member": false}
+{"ev": "seen", "ts": 1787908197.7876077, "pid": 16472, "ppid": 23248, "name": "crashpad_handler.exe", "ctime": 1787878503.974138, "member": false}
+{"ev": "seen", "ts": 1787908197.7876077, "pid": 16568, "ppid": 1944, "name": "explorer.exe", "ctime": 1787890586.8427203, "member": false}
+{"ev": "seen", "ts": 1787908197.7876077, "pid": 16732, "ppid": 10684, "name": "conhost.exe", "ctime": 1787878399.9002564, "member": false}
+{"ev": "seen", "ts": 1787908197.7876077, "pid": 16740, "ppid": 5888, "name": "ECAgent.exe", "ctime": 1787878330.0176444, "member": false}
+{"ev": "seen", "ts": 1787908197.7876077, "pid": 16764, "ppid": 5592, "name": "SmartEngineHost.exe", "ctime": 1787878330.053274, "member": false}
+{"ev": "seen", "ts": 1787908197.7876077, "pid": 16796, "ppid": 16148, "name": "Lsf.exe", "ctime": 1787878330.0661292, "member": false}
+{"ev": "seen", "ts": 1787908197.7876077, "pid": 16880, "ppid": 29080, "name": "LenovoPcManager.exe", "ctime": 1787908094.556011, "member": false}
+{"ev": "seen", "ts": 1787908197.7876077, "pid": 16924, "ppid": 26844, "name": "conhost.exe", "ctime": 1787878400.025294, "member": false}
+{"ev": "seen", "ts": 1787908197.7876077, "pid": 16936, "ppid": 17852, "name": "cfpixeleditor.exe", "ctime": 1787878413.8137085, "member": false}
+{"ev": "seen", "ts": 1787908197.7876077, "pid": 16968, "ppid": 1944, "name": "dllhost.exe", "ctime": 1787880981.1898184, "member": false}
+{"ev": "seen", "ts": 1787908197.7876077, "pid": 17292, "ppid": 5384, "name": "ResScheduler.exe", "ctime": 1787878330.3893085, "member": false}
+{"ev": "seen", "ts": 1787908197.7876077, "pid": 17300, "ppid": 5592, "name": "SmartEngineHostN64.exe", "ctime": 1787878330.3893664, "member": false}
+{"ev": "seen", "ts": 1787908197.7876077, "pid": 17392, "ppid": 5384, "name": "WSPluginHost.exe", "ctime": 1787878330.4263725, "member": false}
+{"ev": "seen", "ts": 1787908197.7876077, "pid": 17512, "ppid": 5968, "name": "NahimicAPO4Volume.exe", "ctime": 1787878330.7896893, "member": false}
+{"ev": "seen", "ts": 1787908197.7876077, "pid": 17552, "ppid": 1984, "name": "svchost.exe", "ctime": 1787878331.550518, "member": false}
+{"ev": "seen", "ts": 1787908197.7876077, "pid": 17844, "ppid": 33700, "name": "LeAppOM.exe", "ctime": 1787879235.4384725, "member": false}
+{"ev": "seen", "ts": 1787908197.7876077, "pid": 17920, "ppid": 15156, "name": "msedgewebview2.exe", "ctime": 1787878330.8980973, "member": false}
+{"ev": "seen", "ts": 1787908197.7876077, "pid": 17932, "ppid": 4728, "name": "wpscloudsvr.exe", "ctime": 1787879050.0729482, "member": false}
+{"ev": "seen", "ts": 1787908197.7876077, "pid": 18052, "ppid": 1984, "name": "svchost.exe", "ctime": 1787878385.1038387, "member": false}
+{"ev": "seen", "ts": 1787908197.7876077, "pid": 18100, "ppid": 23884, "name": "msedgewebview2.exe", "ctime": 1787885195.719916, "member": false}
+{"ev": "seen", "ts": 1787908197.7876077, "pid": 18304, "ppid": 17920, "name": "msedgewebview2.exe", "ctime": 1787878330.953406, "member": false}
+{"ev": "seen", "ts": 1787908197.7876077, "pid": 18320, "ppid": 1944, "name": "unsecapp.exe", "ctime": 1787878333.4262557, "member": false}
+{"ev": "seen", "ts": 1787908197.7876077, "pid": 18336, "ppid": 1984, "name": "svchost.exe", "ctime": 1787878636.108312, "member": false}
+{"ev": "seen", "ts": 1787908197.7876077, "pid": 18384, "ppid": 12760, "name": "RtkAudUService64.exe", "ctime": 1787878343.155116, "member": false}
+{"ev": "seen", "ts": 1787908197.7876077, "pid": 18736, "ppid": 12760, "name": "OneDrive.exe", "ctime": 1787878343.4871871, "member": false}
+{"ev": "seen", "ts": 1787908197.7876077, "pid": 18772, "ppid": 16936, "name": "webpiclaunch.exe", "ctime": 1787878415.6424067, "member": false}
+{"ev": "seen", "ts": 1787908197.7876077, "pid": 18940, "ppid": 5592, "name": "SmartEngineHost64.exe", "ctime": 1787878332.9247012, "member": false}
+{"ev": "seen", "ts": 1787908197.7876077, "pid": 19084, "ppid": 1984, "name": "svchost.exe", "ctime": 1787884455.982626, "member": false}
+{"ev": "seen", "ts": 1787908197.7876077, "pid": 19120, "ppid": 37288, "name": "msedge.exe", "ctime": 1787908090.168826, "member": false}
+{"ev": "seen", "ts": 1787908197.7876077, "pid": 19376, "ppid": 22612, "name": "LegionZone.exe", "ctime": 1787878336.622722, "member": false}
+{"ev": "seen", "ts": 1787908197.7876077, "pid": 19572, "ppid": 5608, "name": "FnHotkeyUtility.exe", "ctime": 1787878333.1856115, "member": false}
+{"ev": "seen", "ts": 1787908197.7876077, "pid": 19608, "ppid": 27128, "name": "claude.exe", "ctime": 1787878860.565134, "member": false}
+{"ev": "seen", "ts": 1787908197.7876077, "pid": 19612, "ppid": 1984, "name": "svchost.exe", "ctime": 1787878635.185776, "member": false}
+{"ev": "seen", "ts": 1787908197.7876077, "pid": 19704, "ppid": 17920, "name": "msedgewebview2.exe", "ctime": 1787878332.963134, "member": false}
+{"ev": "seen", "ts": 1787908197.7876077, "pid": 20068, "ppid": 13224, "name": "LeAppStoreTray.exe", "ctime": 1787878332.478821, "member": false}
+{"ev": "seen", "ts": 1787908197.7876077, "pid": 20100, "ppid": 17920, "name": "msedgewebview2.exe", "ctime": 1787878332.4941173, "member": false}
+{"ev": "seen", "ts": 1787908197.7876077, "pid": 20124, "ppid": 17920, "name": "msedgewebview2.exe", "ctime": 1787878332.4953122, "member": false}
+{"ev": "seen", "ts": 1787908197.7876077, "pid": 20344, "ppid": 17920, "name": "msedgewebview2.exe", "ctime": 1787878332.5996416, "member": false}
+{"ev": "seen", "ts": 1787908197.7876077, "pid": 20368, "ppid": 5608, "name": "FnHotkeyCapsLKNumLK.exe", "ctime": 1787878333.0865066, "member": false}
+{"ev": "seen", "ts": 1787908197.7876077, "pid": 20476, "ppid": 5592, "name": "SmartEngineHostN64.exe", "ctime": 1787878333.148025, "member": false}
+{"ev": "seen", "ts": 1787908197.7876077, "pid": 20692, "ppid": 1984, "name": "svchost.exe", "ctime": 1787903564.4494123, "member": false}
+{"ev": "seen", "ts": 1787908197.7876077, "pid": 20736, "ppid": 12760, "name": "Code.exe", "ctime": 1787884249.5313208, "member": false}
+{"ev": "seen", "ts": 1787908197.7876077, "pid": 20872, "ppid": 22344, "name": "NgcIso.exe", "ctime": 1787907916.6052303, "member": false}
+{"ev": "seen", "ts": 1787908197.7876077, "pid": 21272, "ppid": 10404, "name": "ShellHost.exe", "ctime": 1787890491.2130997, "member": false}
+{"ev": "seen", "ts": 1787908197.7876077, "pid": 21532, "ppid": 5672, "name": "LZTray.exe", "ctime": 1787878334.7203808, "member": false}
+{"ev": "seen", "ts": 1787908197.7876077, "pid": 21752, "ppid": 21532, "name": "crashpad_handler.exe", "ctime": 1787878335.3173957, "member": false}
+{"ev": "seen", "ts": 1787908197.7876077, "pid": 21776, "ppid": 30684, "name": "powershell.exe", "ctime": 1787896189.1144576, "member": false}
+{"ev": "seen", "ts": 1787908197.7876077, "pid": 21948, "ppid": 1944, "name": "LockApp.exe", "ctime": 1787878334.8624651, "member": false}
+{"ev": "seen", "ts": 1787908197.7876077, "pid": 22152, "ppid": 1944, "name": "RuntimeBroker.exe", "ctime": 1787878335.3740003, "member": false}
+{"ev": "seen", "ts": 1787908197.7876077, "pid": 22344, "ppid": 1984, "name": "svchost.exe", "ctime": 1787907916.559652, "member": false}
+{"ev": "seen", "ts": 1787908197.7876077, "pid": 22612, "ppid": 21532, "name": "LegionZone.exe", "ctime": 1787878335.5413911, "member": false}
+{"ev": "seen", "ts": 1787908197.7876077, "pid": 22696, "ppid": 1984, "name": "svchost.exe", "ctime": 1787878335.5803635, "member": false}
+{"ev": "seen", "ts": 1787908197.7876077, "pid": 22784, "ppid": 22612, "name": "LegionZone.exe", "ctime": 1787878336.6279335, "member": false}
+{"ev": "seen", "ts": 1787908197.7876077, "pid": 22788, "ppid": 1944, "name": "unsecapp.exe", "ctime": 1787878335.649961, "member": false}
+{"ev": "seen", "ts": 1787908197.7876077, "pid": 22840, "ppid": 1944, "name": "ChsIME.exe", "ctime": 1787878335.6808383, "member": false}
+{"ev": "seen", "ts": 1787908197.7876077, "pid": 22920, "ppid": 6000, "name": "GAController.exe", "ctime": 1787878335.8292212, "member": false}
+{"ev": "seen", "ts": 1787908197.7876077, "pid": 23128, "ppid": 12760, "name": "nierserver.exe", "ctime": 1787878344.9559672, "member": false}
+{"ev": "seen", "ts": 1787908197.7876077, "pid": 23144, "ppid": 1984, "name": "FileSyncHelper.exe", "ctime": 1787878344.5046847, "member": false}
+{"ev": "seen", "ts": 1787908197.7876077, "pid": 23172, "ppid": 9512, "name": "SmartEngineTray.exe", "ctime": 1787878344.0680375, "member": false}
+{"ev": "seen", "ts": 1787908197.7876077, "pid": 23228, "ppid": 6864, "name": "msedgewebview2.exe", "ctime": 1787885380.5199883, "member": false}
+{"ev": "seen", "ts": 1787908197.7876077, "pid": 23240, "ppid": 22920, "name": "GAHighlight.exe", "ctime": 1787878336.208062, "member": false}
+{"ev": "seen", "ts": 1787908197.7876077, "pid": 23248, "ppid": 5896, "name": "QQLiveService.exe", "ctime": 1787878503.0982404, "member": false}
+{"ev": "seen", "ts": 1787908197.7876077, "pid": 23308, "ppid": 22612, "name": "crashpad_handler.exe", "ctime": 1787878336.3528707, "member": false}
+{"ev": "seen", "ts": 1787908197.7876077, "pid": 23324, "ppid": 1984, "name": "svchost.exe", "ctime": 1787878413.0228486, "member": false}
+{"ev": "seen", "ts": 1787908197.7876077, "pid": 23452, "ppid": 22612, "name": "LegionZone.exe", "ctime": 1787878336.5155373, "member": false}
+{"ev": "seen", "ts": 1787908197.7876077, "pid": 23468, "ppid": 11044, "name": "SearchFilterHost.exe", "ctime": 1787908170.2481225, "member": false}
+{"ev": "seen", "ts": 1787908197.7876077, "pid": 23584, "ppid": 22612, "name": "LegionZone.exe", "ctime": 1787878336.7560866, "member": false}
+{"ev": "seen", "ts": 1787908197.7876077, "pid": 23592, "ppid": 22612, "name": "LegionZone.exe", "ctime": 1787878336.7599378, "member": false}
+{"ev": "seen", "ts": 1787908197.7876077, "pid": 23600, "ppid": 1984, "name": "svchost.exe", "ctime": 1787906411.4806695, "member": false}
+{"ev": "seen", "ts": 1787908197.7876077, "pid": 23812, "ppid": 37288, "name": "msedge.exe", "ctime": 1787908090.169448, "member": false}
+{"ev": "seen", "ts": 1787908197.7876077, "pid": 23884, "ppid": 14824, "name": "msedgewebview2.exe", "ctime": 1787885195.348035, "member": false}
+{"ev": "seen", "ts": 1787908197.7876077, "pid": 23920, "ppid": 35272, "name": "Code.exe", "ctime": 1787895057.8155825, "member": false}
+{"ev": "seen", "ts": 1787908197.7876077, "pid": 24024, "ppid": 18772, "name": "splwow64.exe", "ctime": 1787878415.99585, "member": false}
+{"ev": "seen", "ts": 1787908197.7876077, "pid": 24348, "ppid": 8436, "name": "msedgewebview2.exe", "ctime": 1787878834.8475463, "member": false}
+{"ev": "seen", "ts": 1787908197.7876077, "pid": 24624, "ppid": 5768, "name": "crashpad_handler.exe", "ctime": 1787878414.217832, "member": false}
+{"ev": "seen", "ts": 1787908197.7876077, "pid": 24716, "ppid": 10992, "name": "fastpdf.exe", "ctime": 1787878415.4985912, "member": false}
+{"ev": "seen", "ts": 1787908197.7876077, "pid": 24860, "ppid": 1984, "name": "svchost.exe", "ctime": 1787878635.078493, "member": false}
+{"ev": "seen", "ts": 1787908197.7876077, "pid": 24936, "ppid": 12760, "name": "QyKernel.exe", "ctime": 1787878343.3515673, "member": false}
+{"ev": "seen", "ts": 1787908197.7876077, "pid": 25020, "ppid": 1944, "name": "TextInputHost.exe", "ctime": 1787878338.536246, "member": false}
+{"ev": "seen", "ts": 1787908197.7876077, "pid": 25612, "ppid": 37288, "name": "msedge.exe", "ctime": 1787908090.1034822, "member": false}
+{"ev": "seen", "ts": 1787908197.7876077, "pid": 25832, "ppid": 1984, "name": "NisSrv.exe", "ctime": 1787878341.32901, "member": false}
+{"ev": "seen", "ts": 1787908197.7876077, "pid": 25876, "ppid": 5768, "name": "LeFile.exe", "ctime": 1787878414.3280008, "member": false}
+{"ev": "seen", "ts": 1787908197.7876077, "pid": 25944, "ppid": 3284, "name": "bash.exe", "ctime": 1787907909.4808493, "member": false}
+{"ev": "seen", "ts": 1787908197.7876077, "pid": 25972, "ppid": 29288, "name": "bash.exe", "ctime": 1787908188.3581543, "member": false}
+{"ev": "seen", "ts": 1787908197.7876077, "pid": 26104, "ppid": 1944, "name": "AppActions.exe", "ctime": 1787878926.6286144, "member": false}
+{"ev": "seen", "ts": 1787908197.7876077, "pid": 26112, "ppid": 1944, "name": "dllhost.exe", "ctime": 1787880982.0839915, "member": false}
+{"ev": "seen", "ts": 1787908197.7876077, "pid": 26120, "ppid": 12760, "name": "SecurityHealthSystray.exe", "ctime": 1787878342.6248524, "member": false}
+{"ev": "seen", "ts": 1787908197.7876077, "pid": 26160, "ppid": 1984, "name": "SecurityHealthService.exe", "ctime": 1787878342.6417613, "member": false}
+{"ev": "seen", "ts": 1787908197.7876077, "pid": 26252, "ppid": 29080, "name": "LenovoPcManager.exe", "ctime": 1787908094.1183968, "member": false}
+{"ev": "seen", "ts": 1787908197.7876077, "pid": 26484, "ppid": 1944, "name": "Nahimic3.exe", "ctime": 1787878393.9397328, "member": false}
+{"ev": "seen", "ts": 1787908197.7876077, "pid": 26532, "ppid": 10820, "name": "chrome.exe", "ctime": 1787907916.4318385, "member": true}
+{"ev": "seen", "ts": 1787908197.7876077, "pid": 26636, "ppid": 1944, "name": "dllhost.exe", "ctime": 1787880983.2505915, "member": false}
+{"ev": "seen", "ts": 1787908197.7876077, "pid": 26764, "ppid": 1984, "name": "svchost.exe", "ctime": 1787878480.2410443, "member": false}
+{"ev": "seen", "ts": 1787908197.7876077, "pid": 26844, "ppid": 9448, "name": "AppProvisioningPlugin.exe", "ctime": 1787878400.0141003, "member": false}
+{"ev": "seen", "ts": 1787908197.7876077, "pid": 26928, "ppid": 29032, "name": "conhost.exe", "ctime": 1787907707.728533, "member": false}
+{"ev": "seen", "ts": 1787908197.7876077, "pid": 27128, "ppid": 12760, "name": "claude.exe", "ctime": 1787878859.3900068, "member": false}
+{"ev": "seen", "ts": 1787908197.7876077, "pid": 27160, "ppid": 27128, "name": "claude.exe", "ctime": 1787878860.8065145, "member": false}
+{"ev": "seen", "ts": 1787908197.7876077, "pid": 27168, "ppid": 26948, "name": "LeFileTrace.exe", "ctime": 1787878352.9916005, "member": false}
+{"ev": "seen", "ts": 1787908197.7876077, "pid": 27260, "ppid": 27168, "name": "crashpad_handler.exe", "ctime": 1787878353.0882556, "member": false}
+{"ev": "seen", "ts": 1787908197.7876077, "pid": 27268, "ppid": 1944, "name": "RuntimeBroker.exe", "ctime": 1787878396.7198713, "member": false}
+{"ev": "seen", "ts": 1787908197.7876077, "pid": 27400, "ppid": 1944, "name": "dllhost.exe", "ctime": 1787880982.2583592, "member": false}
+{"ev": "seen", "ts": 1787908197.7876077, "pid": 27564, "ppid": 1984, "name": "svchost.exe", "ctime": 1787878385.66033, "member": false}
+{"ev": "seen", "ts": 1787908197.7876077, "pid": 27660, "ppid": 1944, "name": "dllhost.exe", "ctime": 1787880983.368307, "member": false}
+{"ev": "seen", "ts": 1787908197.7876077, "pid": 27680, "ppid": 39784, "name": "LenovoAppStore.exe", "ctime": 1787887217.8462205, "member": false}
+{"ev": "seen", "ts": 1787908197.7876077, "pid": 27760, "ppid": 8436, "name": "msedgewebview2.exe", "ctime": 1787878834.9046588, "member": false}
+{"ev": "seen", "ts": 1787908197.7876077, "pid": 27788, "ppid": 20736, "name": "Code.exe", "ctime": 1787884249.7495043, "member": false}
+{"ev": "seen", "ts": 1787908197.7876077, "pid": 27804, "ppid": 1944, "name": "dllhost.exe", "ctime": 1787880982.496729, "member": false}
+{"ev": "seen", "ts": 1787908197.7876077, "pid": 28012, "ppid": 1944, "name": "SystemSettings.exe", "ctime": 1787878634.0287225, "member": false}
+{"ev": "seen", "ts": 1787908197.7876077, "pid": 28280, "ppid": 1984, "name": "svchost.exe", "ctime": 1787879019.2996771, "member": false}
+{"ev": "seen", "ts": 1787908197.7876077, "pid": 28404, "ppid": 29080, "name": "LenovoPcManager.exe", "ctime": 1787908094.4428408, "member": false}
+{"ev": "seen", "ts": 1787908197.7876077, "pid": 28544, "ppid": 27128, "name": "claude.exe", "ctime": 1787878860.7989786, "member": false}
+{"ev": "seen", "ts": 1787908197.7876077, "pid": 28972, "ppid": 37288, "name": "msedge.exe", "ctime": 1787908090.033497, "member": false}
+{"ev": "seen", "ts": 1787908197.7876077, "pid": 29016, "ppid": 1944, "name": "backgroundTaskHost.exe", "ctime": 1787880688.7691913, "member": false}
+{"ev": "seen", "ts": 1787908197.7876077, "pid": 29032, "ppid": 27128, "name": "claude.exe", "ctime": 1787907707.707922, "member": false}
+{"ev": "seen", "ts": 1787908197.7876077, "pid": 29080, "ppid": 5384, "name": "LenovoPcManager.exe", "ctime": 1787908093.2514524, "member": false}
+{"ev": "seen", "ts": 1787908197.7876077, "pid": 29092, "ppid": 39784, "name": "LenovoAppStore.exe", "ctime": 1787887218.0600948, "member": false}
+{"ev": "seen", "ts": 1787908197.7876077, "pid": 29212, "ppid": 10820, "name": "chrome.exe", "ctime": 1787908148.7001698, "member": true}
+{"ev": "seen", "ts": 1787908197.7876077, "pid": 29256, "ppid": 3284, "name": "bash.exe", "ctime": 1787908188.204194, "member": false}
+{"ev": "seen", "ts": 1787908197.7876077, "pid": 29288, "ppid": 29256, "name": "bash.exe", "ctime": 1787908188.2388732, "member": false}
+{"ev": "seen", "ts": 1787908197.7876077, "pid": 29328, "ppid": 1984, "name": "svchost.exe", "ctime": 1787884455.9119473, "member": false}
+{"ev": "seen", "ts": 1787908197.7876077, "pid": 29456, "ppid": 8436, "name": "msedgewebview2.exe", "ctime": 1787878834.6904707, "member": false}
+{"ev": "seen", "ts": 1787908197.7876077, "pid": 29656, "ppid": 31392, "name": "promecefpluginhost.exe", "ctime": 1787879060.623911, "member": false}
+{"ev": "seen", "ts": 1787908197.7876077, "pid": 29668, "ppid": 27128, "name": "claude.exe", "ctime": 1787878860.488409, "member": false}
+{"ev": "seen", "ts": 1787908197.7876077, "pid": 29836, "ppid": 29080, "name": "crashpad_handler.exe", "ctime": 1787908094.327274, "member": false}
+{"ev": "seen", "ts": 1787908197.7876077, "pid": 30028, "ppid": 38248, "name": "conhost.exe", "ctime": 1787892306.2267745, "member": false}
+{"ev": "seen", "ts": 1787908197.7876077, "pid": 30100, "ppid": 30684, "name": "conhost.exe", "ctime": 1787896188.99888, "member": false}
+{"ev": "seen", "ts": 1787908197.7876077, "pid": 30108, "ppid": 37288, "name": "msedge.exe", "ctime": 1787908090.418658, "member": false}
+{"ev": "seen", "ts": 1787908197.7876077, "pid": 30228, "ppid": 1944, "name": "dllhost.exe", "ctime": 1787880982.4178665, "member": false}
+{"ev": "seen", "ts": 1787908197.7876077, "pid": 30344, "ppid": 1944, "name": "dllhost.exe", "ctime": 1787880981.3014133, "member": false}
+{"ev": "seen", "ts": 1787908197.7876077, "pid": 30552, "ppid": 30684, "name": "powershell.exe", "ctime": 1787878883.0480695, "member": false}
+{"ev": "seen", "ts": 1787908197.7876077, "pid": 30684, "ppid": 27128, "name": "claude.exe", "ctime": 1787878882.7134228, "member": false}
+{"ev": "seen", "ts": 1787908197.7876077, "pid": 30752, "ppid": 29080, "name": "WSPluginHost64.exe", "ctime": 1787908101.6849675, "member": false}
+{"ev": "seen", "ts": 1787908197.7876077, "pid": 30832, "ppid": 37288, "name": "msedge.exe", "ctime": 1787908150.0354657, "member": false}
+{"ev": "seen", "ts": 1787908197.7876077, "pid": 31004, "ppid": 17932, "name": "wps.exe", "ctime": 1787879069.0626197, "member": false}
+{"ev": "seen", "ts": 1787908197.7876077, "pid": 31144, "ppid": 1944, "name": "WmiPrvSE.exe", "ctime": 1787878954.7286525, "member": false}
+{"ev": "seen", "ts": 1787908197.7876077, "pid": 31228, "ppid": 1984, "name": "svchost.exe", "ctime": 1787878954.9228773, "member": false}
+{"ev": "seen", "ts": 1787908197.7876077, "pid": 31392, "ppid": 17932, "name": "wps.exe", "ctime": 1787879058.3157961, "member": false}
+{"ev": "seen", "ts": 1787908197.7876077, "pid": 31416, "ppid": 20736, "name": "Code.exe", "ctime": 1787884250.5693927, "member": false}
+{"ev": "seen", "ts": 1787908197.7876077, "pid": 31508, "ppid": 1944, "name": "OpenConsole.exe", "ctime": 1787892306.2553244, "member": false}
+{"ev": "seen", "ts": 1787908197.7876077, "pid": 31896, "ppid": 1944, "name": "SDXHelper.exe", "ctime": 1787879227.8655446, "member": false}
+{"ev": "seen", "ts": 1787908197.7876077, "pid": 31992, "ppid": 1944, "name": "WindowsTerminal.exe", "ctime": 1787892306.3579028, "member": false}
+{"ev": "seen", "ts": 1787908197.7876077, "pid": 32428, "ppid": 29080, "name": "LenovoPcManager.exe", "ctime": 1787908094.4349425, "member": false}
+{"ev": "seen", "ts": 1787908197.7876077, "pid": 32780, "ppid": 38088, "name": "conhost.exe", "ctime": 1787907909.5478148, "member": false}
+{"ev": "seen", "ts": 1787908197.7876077, "pid": 32800, "ppid": 7384, "name": "conhost.exe", "ctime": 1787884341.5269597, "member": false}
+{"ev": "seen", "ts": 1787908197.7876077, "pid": 32920, "ppid": 1944, "name": "RuntimeBroker.exe", "ctime": 1787885195.5966098, "member": false}
+{"ev": "seen", "ts": 1787908197.7876077, "pid": 33016, "ppid": 39784, "name": "WSPluginHost.exe", "ctime": 1787887217.733853, "member": false}
+{"ev": "seen", "ts": 1787908197.7876077, "pid": 33240, "ppid": 1944, "name": "RuntimeBroker.exe", "ctime": 1787885380.252905, "member": false}
+{"ev": "seen", "ts": 1787908197.7876077, "pid": 33312, "ppid": 35148, "name": "OpenConsole.exe", "ctime": 1787887105.682354, "member": false}
+{"ev": "seen", "ts": 1787908197.7876077, "pid": 33484, "ppid": 37288, "name": "msedge.exe", "ctime": 1787908131.5906894, "member": false}
+{"ev": "seen", "ts": 1787908197.7876077, "pid": 33532, "ppid": 35272, "name": "Code.exe", "ctime": 1787884357.0616033, "member": false}
+{"ev": "seen", "ts": 1787908197.7876077, "pid": 33872, "ppid": 39784, "name": "crashpad_handler.exe", "ctime": 1787887217.0664215, "member": false}
+{"ev": "seen", "ts": 1787908197.7876077, "pid": 33940, "ppid": 10820, "name": "chrome.exe", "ctime": 1787907946.3048036, "member": true}
+{"ev": "seen", "ts": 1787908197.7876077, "pid": 34144, "ppid": 35148, "name": "powershell.exe", "ctime": 1787887105.816198, "member": false}
+{"ev": "seen", "ts": 1787908197.7876077, "pid": 34236, "ppid": 1944, "name": "smartscreen.exe", "ctime": 1787896130.519862, "member": false}
+{"ev": "seen", "ts": 1787908197.7876077, "pid": 34348, "ppid": 1944, "name": "dllhost.exe", "ctime": 1787880982.5782528, "member": false}
+{"ev": "seen", "ts": 1787908197.7876077, "pid": 34440, "ppid": 30684, "name": "powershell.exe", "ctime": 1787898343.5969067, "member": false}
+{"ev": "seen", "ts": 1787908197.7876077, "pid": 34592, "ppid": 1944, "name": "dllhost.exe", "ctime": 1787880981.9978373, "member": false}
+{"ev": "seen", "ts": 1787908197.7876077, "pid": 34768, "ppid": 34072, "name": "EMDriverAssist.exe", "ctime": 1787879543.392648, "member": false}
+{"ev": "seen", "ts": 1787908197.7876077, "pid": 34776, "ppid": 20736, "name": "Code.exe", "ctime": 1787884250.4878662, "member": false}
+{"ev": "seen", "ts": 1787908197.7876077, "pid": 34792, "ppid": 6864, "name": "msedgewebview2.exe", "ctime": 1787885380.5226593, "member": false}
+{"ev": "seen", "ts": 1787908197.7876077, "pid": 34856, "ppid": 38248, "name": "node.exe", "ctime": 1787892313.9921095, "member": false}
+{"ev": "seen", "ts": 1787908197.7876077, "pid": 34860, "ppid": 1984, "name": "svchost.exe", "ctime": 1787881513.2196164, "member": false}
+{"ev": "seen", "ts": 1787908197.7876077, "pid": 34924, "ppid": 1944, "name": "dllhost.exe", "ctime": 1787880981.1027951, "member": false}
+{"ev": "seen", "ts": 1787908197.7876077, "pid": 35120, "ppid": 1984, "name": "elevation_service.exe", "ctime": 1787908090.55561, "member": false}
+{"ev": "seen", "ts": 1787908197.7876077, "pid": 35148, "ppid": 20736, "name": "Code.exe", "ctime": 1787887104.7673128, "member": false}
+{"ev": "seen", "ts": 1787908197.7876077, "pid": 35272, "ppid": 20736, "name": "Code.exe", "ctime": 1787884339.5435352, "member": false}
+{"ev": "seen", "ts": 1787908197.7876077, "pid": 35304, "ppid": 1944, "name": "dllhost.exe", "ctime": 1787880982.9683883, "member": false}
+{"ev": "seen", "ts": 1787908197.7876077, "pid": 35312, "ppid": 11044, "name": "SearchProtocolHost.exe", "ctime": 1787908170.1674104, "member": false}
+{"ev": "seen", "ts": 1787908197.7876077, "pid": 35748, "ppid": 23884, "name": "msedgewebview2.exe", "ctime": 1787885195.5819647, "member": false}
+{"ev": "seen", "ts": 1787908197.7876077, "pid": 35768, "ppid": 1944, "name": "dllhost.exe", "ctime": 1787880982.7095559, "member": false}
+{"ev": "seen", "ts": 1787908197.7876077, "pid": 35796, "ppid": 30684, "name": "powershell.exe", "ctime": 1787907753.9346893, "member": false}
+{"ev": "seen", "ts": 1787908197.7876077, "pid": 35812, "ppid": 23884, "name": "msedgewebview2.exe", "ctime": 1787885195.5839107, "member": false}
+{"ev": "seen", "ts": 1787908197.7876077, "pid": 35848, "ppid": 30684, "name": "conhost.exe", "ctime": 1787898343.5467832, "member": false}
+{"ev": "seen", "ts": 1787908197.7876077, "pid": 36064, "ppid": 2580, "name": "taskhostw.exe", "ctime": 1787884405.1964283, "member": false}
+{"ev": "seen", "ts": 1787908197.7876077, "pid": 36348, "ppid": 37288, "name": "msedge.exe", "ctime": 1787908090.6116328, "member": false}
+{"ev": "seen", "ts": 1787908197.7876077, "pid": 36400, "ppid": 20736, "name": "Code.exe", "ctime": 1787884339.37857, "member": false}
+{"ev": "seen", "ts": 1787908197.7876077, "pid": 36408, "ppid": 23884, "name": "msedgewebview2.exe", "ctime": 1787885195.3814528, "member": false}
+{"ev": "seen", "ts": 1787908197.7876077, "pid": 36860, "ppid": 1984, "name": "svchost.exe", "ctime": 1787908091.3586183, "member": false}
+{"ev": "seen", "ts": 1787908197.7876077, "pid": 36964, "ppid": 20736, "name": "Code.exe", "ctime": 1787884250.0802276, "member": false}
+{"ev": "seen", "ts": 1787908197.7876077, "pid": 37180, "ppid": 10820, "name": "chrome.exe", "ctime": 1787907946.292449, "member": true}
+{"ev": "seen", "ts": 1787908197.7876077, "pid": 37200, "ppid": 37288, "name": "identity_helper.exe", "ctime": 1787908090.3912845, "member": false}
+{"ev": "seen", "ts": 1787908197.7876077, "pid": 37220, "ppid": 10820, "name": "chrome.exe", "ctime": 1787907925.0306432, "member": true}
+{"ev": "seen", "ts": 1787908197.7876077, "pid": 37288, "ppid": 17940, "name": "msedge.exe", "ctime": 1787908089.8321323, "member": false}
+{"ev": "seen", "ts": 1787908197.7876077, "pid": 37380, "ppid": 23884, "name": "msedgewebview2.exe", "ctime": 1787885195.6371896, "member": false}
+{"ev": "seen", "ts": 1787908197.7876077, "pid": 37432, "ppid": 6864, "name": "msedgewebview2.exe", "ctime": 1787885380.554034, "member": false}
+{"ev": "seen", "ts": 1787908197.7876077, "pid": 37484, "ppid": 6864, "name": "msedgewebview2.exe", "ctime": 1787885380.6132593, "member": false}
+{"ev": "seen", "ts": 1787908197.7876077, "pid": 37884, "ppid": 3284, "name": "conhost.exe", "ctime": 1787907753.556883, "member": false}
+{"ev": "seen", "ts": 1787908197.7876077, "pid": 38016, "ppid": 6864, "name": "msedgewebview2.exe", "ctime": 1787885380.3419375, "member": false}
+{"ev": "seen", "ts": 1787908197.7876077, "pid": 38088, "ppid": 25944, "name": "bash.exe", "ctime": 1787907909.5174706, "member": false}
+{"ev": "seen", "ts": 1787908197.7876077, "pid": 38248, "ppid": 12760, "name": "powershell.exe", "ctime": 1787892306.2085595, "member": false}
+{"ev": "seen", "ts": 1787908197.7876077, "pid": 38576, "ppid": 37288, "name": "msedge.exe", "ctime": 1787908089.9226775, "member": false}
+{"ev": "seen", "ts": 1787908197.7876077, "pid": 38688, "ppid": 1944, "name": "PhoneExperienceHost.exe", "ctime": 1787887322.634218, "member": false}
+{"ev": "seen", "ts": 1787908197.7876077, "pid": 38900, "ppid": 10404, "name": "M365Copilot.exe", "ctime": 1787885379.5366726, "member": false}
+{"ev": "seen", "ts": 1787908197.7876077, "pid": 38920, "ppid": 10820, "name": "chrome.exe", "ctime": 1787908148.6759884, "member": true}
+{"ev": "seen", "ts": 1787908197.7876077, "pid": 39432, "ppid": 12616, "name": "node.exe", "ctime": 1787907913.2586627, "member": false}
+{"ev": "seen", "ts": 1787908197.7876077, "pid": 39496, "ppid": 38088, "name": "bash.exe", "ctime": 1787907909.6909888, "member": false}
+{"ev": "seen", "ts": 1787908197.7876077, "pid": 39784, "ppid": 20068, "name": "LenovoAppStore.exe", "ctime": 1787887216.869522, "member": false}
+{"ev": "seen", "ts": 1787908197.7876077, "pid": 40028, "ppid": 29288, "name": "conhost.exe", "ctime": 1787908188.257908, "member": false}
+{"ev": "seen", "ts": 1787908197.7876077, "pid": 40360, "ppid": 1984, "name": "svchost.exe", "ctime": 1787908090.31775, "member": false}
+{"ev": "seen", "ts": 1787908197.7876077, "pid": 40532, "ppid": 39784, "name": "LenovoAppStore.exe", "ctime": 1787887217.9761095, "member": false}
+{"ev": "seen", "ts": 1787908197.7876077, "pid": 40704, "ppid": 25972, "name": "python.exe", "ctime": 1787908188.3812456, "member": false}
+{"ev": "seen", "ts": 1787908198.0057015, "pid": 3144, "ppid": 28888, "name": "bash.exe", "ctime": 1787908193.1443474, "member": false}
+{"ev": "seen", "ts": 1787908198.0057015, "pid": 5196, "ppid": 15264, "name": "dumpcap.exe", "ctime": 1787908192.4645073, "member": false}
+{"ev": "seen", "ts": 1787908198.0057015, "pid": 7852, "ppid": 35496, "name": "dumpcap.exe", "ctime": 1787908192.466072, "member": false}
+{"ev": "seen", "ts": 1787908198.0057015, "pid": 11796, "ppid": 7852, "name": "conhost.exe", "ctime": 1787908192.4786413, "member": false}
+{"ev": "seen", "ts": 1787908198.0057015, "pid": 13848, "ppid": 40408, "name": "sleep.exe", "ctime": 1787908193.2923317, "member": false}
+{"ev": "seen", "ts": 1787908198.0057015, "pid": 15264, "ppid": 15864, "name": "tshark.exe", "ctime": 1787908191.3454688, "member": false}
+{"ev": "seen", "ts": 1787908198.0057015, "pid": 15776, "ppid": 5196, "name": "conhost.exe", "ctime": 1787908192.4763331, "member": false}
+{"ev": "seen", "ts": 1787908198.0057015, "pid": 28888, "ppid": 3284, "name": "bash.exe", "ctime": 1787908193.0950172, "member": false}
+{"ev": "seen", "ts": 1787908198.0057015, "pid": 33656, "ppid": 3144, "name": "conhost.exe", "ctime": 1787908193.1643364, "member": false}
+{"ev": "seen", "ts": 1787908198.0057015, "pid": 35496, "ppid": 15864, "name": "tshark.exe", "ctime": 1787908191.3079586, "member": false}
+{"ev": "seen", "ts": 1787908200.845573, "pid": 21252, "ppid": 15864, "name": "tasklist.exe", "ctime": 1787908200.190977, "member": false}
+{"ev": "gone", "ts": 1787908203.835331, "pid": 3144}
+{"ev": "gone", "ts": 1787908203.835331, "pid": 13848}
+{"ev": "gone", "ts": 1787908203.835331, "pid": 28888}
+{"ev": "gone", "ts": 1787908203.835331, "pid": 33656}
+{"ev": "gone", "ts": 1787908203.835331, "pid": 21252}
+{"ev": "seen", "ts": 1787908209.9382615, "pid": 6480, "ppid": 27856, "name": "bash.exe", "ctime": 1787908207.1079268, "member": false}
+{"ev": "seen", "ts": 1787908209.9382615, "pid": 18752, "ppid": 6480, "name": "conhost.exe", "ctime": 1787908207.1265633, "member": false}
+{"ev": "seen", "ts": 1787908209.9382615, "pid": 27856, "ppid": 3284, "name": "bash.exe", "ctime": 1787908207.0849576, "member": false}
+{"ev": "seen", "ts": 1787908209.9382615, "pid": 33568, "ppid": 30724, "name": "sleep.exe", "ctime": 1787908209.790388, "member": false}
+{"ev": "seen", "ts": 1787908212.852218, "pid": 6016, "ppid": 15864, "name": "tasklist.exe", "ctime": 1787908212.2302153, "member": false}
+{"ev": "gone", "ts": 1787908215.8296838, "pid": 6480}
+{"ev": "gone", "ts": 1787908215.8296838, "pid": 18752}
+{"ev": "gone", "ts": 1787908215.8296838, "pid": 27856}
+{"ev": "gone", "ts": 1787908215.8296838, "pid": 33568}
+{"ev": "gone", "ts": 1787908215.8296838, "pid": 6016}
+{"ev": "seen", "ts": 1787908224.8439045, "pid": 31636, "ppid": 15864, "name": "tasklist.exe", "ctime": 1787908223.9692917, "member": false}
+{"ev": "seen", "ts": 1787908227.9378862, "pid": 3176, "ppid": 27128, "name": "git.exe", "ctime": 1787908227.784536, "member": false}
+{"ev": "seen", "ts": 1787908227.9378862, "pid": 7416, "ppid": 16428, "name": "python.exe", "ctime": 1787908226.9626398, "member": false}
+{"ev": "seen", "ts": 1787908227.9378862, "pid": 12180, "ppid": 36936, "name": "bash.exe", "ctime": 1787908226.9061396, "member": false}
+{"ev": "seen", "ts": 1787908227.9378862, "pid": 14556, "ppid": 20936, "name": "conhost.exe", "ctime": 1787908227.7856042, "member": false}
+{"ev": "seen", "ts": 1787908227.9378862, "pid": 16428, "ppid": 12180, "name": "python.exe", "ctime": 1787908226.9342053, "member": false}
+{"ev": "seen", "ts": 1787908227.9378862, "pid": 16956, "ppid": 36936, "name": "conhost.exe", "ctime": 1787908226.7934773, "member": false}
+{"ev": "seen", "ts": 1787908227.9378862, "pid": 20936, "ppid": 27128, "name": "git.exe", "ctime": 1787908227.7788243, "member": false}
+{"ev": "seen", "ts": 1787908227.9378862, "pid": 22744, "ppid": 3284, "name": "bash.exe", "ctime": 1787908226.7196465, "member": false}
+{"ev": "seen", "ts": 1787908227.9378862, "pid": 36936, "ppid": 22744, "name": "bash.exe", "ctime": 1787908226.76017, "member": false}
+{"ev": "gone", "ts": 1787908227.9378862, "pid": 31636}
+{"ev": "seen", "ts": 1787908230.856092, "pid": 26452, "ppid": 8948, "name": "sleep.exe", "ctime": 1787908230.3711083, "member": false}
+{"ev": "gone", "ts": 1787908230.856092, "pid": 3176}
+{"ev": "gone", "ts": 1787908230.856092, "pid": 7416}
+{"ev": "gone", "ts": 1787908230.856092, "pid": 12180}
+{"ev": "gone", "ts": 1787908230.856092, "pid": 14556}
+{"ev": "gone", "ts": 1787908230.856092, "pid": 16428}
+{"ev": "gone", "ts": 1787908230.856092, "pid": 20936}
+{"ev": "seen", "ts": 1787908236.8516836, "pid": 3048, "ppid": 15864, "name": "tasklist.exe", "ctime": 1787908236.0043669, "member": false}
+{"ev": "gone", "ts": 1787908236.8516836, "pid": 16956}
+{"ev": "gone", "ts": 1787908236.8516836, "pid": 22744}
+{"ev": "gone", "ts": 1787908236.8516836, "pid": 36936}
+{"ev": "gone", "ts": 1787908236.8516836, "pid": 26452}
+{"ev": "gone", "ts": 1787908239.8400605, "pid": 29212}
+{"ev": "gone", "ts": 1787908239.8400605, "pid": 3048}
+{"ev": "seen", "ts": 1787908242.895652, "pid": 12164, "ppid": 18764, "name": "bash.exe", "ctime": 1787908239.8987994, "member": false}
+{"ev": "seen", "ts": 1787908242.895652, "pid": 15416, "ppid": 12164, "name": "conhost.exe", "ctime": 1787908239.915701, "member": false}
+{"ev": "seen", "ts": 1787908242.895652, "pid": 18764, "ppid": 3284, "name": "bash.exe", "ctime": 1787908239.8770378, "member": false}
+{"ev": "seen", "ts": 1787908242.895652, "pid": 30756, "ppid": 33344, "name": "sleep.exe", "ctime": 1787908242.5518339, "member": false}
+{"ev": "seen", "ts": 1787908245.853017, "pid": 22504, "ppid": 2156, "name": "sleep.exe", "ctime": 1787908244.79906, "member": false}
+{"ev": "gone", "ts": 1787908245.853017, "pid": 30756}
+{"ev": "seen", "ts": 1787908248.8433883, "pid": 32748, "ppid": 15864, "name": "tasklist.exe", "ctime": 1787908248.0613348, "member": false}
+{"ev": "gone", "ts": 1787908248.8433883, "pid": 12164}
+{"ev": "gone", "ts": 1787908248.8433883, "pid": 15416}
+{"ev": "gone", "ts": 1787908248.8433883, "pid": 18764}
+{"ev": "gone", "ts": 1787908248.8433883, "pid": 22504}
+{"ev": "gone", "ts": 1787908251.8464983, "pid": 32748}
+{"ev": "seen", "ts": 1787908254.8932378, "pid": 16612, "ppid": 26300, "name": "bash.exe", "ctime": 1787908254.7748954, "member": false}
+{"ev": "seen", "ts": 1787908254.8932378, "pid": 26300, "ppid": 35856, "name": "bash.exe", "ctime": 1787908252.3658543, "member": false}
+{"ev": "seen", "ts": 1787908254.8932378, "pid": 30536, "ppid": 26300, "name": "conhost.exe", "ctime": 1787908252.3837528, "member": false}
+{"ev": "seen", "ts": 1787908254.8932378, "pid": 35856, "ppid": 3284, "name": "bash.exe", "ctime": 1787908252.3323052, "member": false}
+{"ev": "seen", "ts": 1787908254.8932378, "pid": 37688, "ppid": 16612, "name": "python.exe", "ctime": 1787908254.8002987, "member": false}
+{"ev": "gone", "ts": 1787908257.835818, "pid": 16612}
+{"ev": "gone", "ts": 1787908257.835818, "pid": 26300}
+{"ev": "gone", "ts": 1787908257.835818, "pid": 30536}
+{"ev": "gone", "ts": 1787908257.835818, "pid": 35856}
+{"ev": "gone", "ts": 1787908257.835818, "pid": 37688}
+{"ev": "seen", "ts": 1787908260.8444977, "pid": 33204, "ppid": 15864, "name": "tasklist.exe", "ctime": 1787908259.9888108, "member": false}
+{"ev": "seen", "ts": 1787908263.9241142, "pid": 228, "ppid": 16980, "name": "python.exe", "ctime": 1787908262.496792, "member": false}
+{"ev": "seen", "ts": 1787908263.9241142, "pid": 12104, "ppid": 40192, "name": "bash.exe", "ctime": 1787908262.328232, "member": false}
+{"ev": "seen", "ts": 1787908263.9241142, "pid": 16980, "ppid": 28664, "name": "python.exe", "ctime": 1787908262.4754565, "member": false}
+{"ev": "seen", "ts": 1787908263.9241142, "pid": 28664, "ppid": 12104, "name": "bash.exe", "ctime": 1787908262.4532647, "member": false}
+{"ev": "seen", "ts": 1787908263.9241142, "pid": 36596, "ppid": 12104, "name": "conhost.exe", "ctime": 1787908262.3526652, "member": false}
+{"ev": "seen", "ts": 1787908263.9241142, "pid": 40192, "ppid": 3284, "name": "bash.exe", "ctime": 1787908262.295975, "member": false}
+{"ev": "gone", "ts": 1787908263.9241142, "pid": 33204}
+{"ev": "seen", "ts": 1787908266.8477786, "pid": 39756, "ppid": 34056, "name": "sleep.exe", "ctime": 1787908264.642754, "member": false}
+{"ev": "gone", "ts": 1787908266.8477786, "pid": 228}
+{"ev": "gone", "ts": 1787908266.8477786, "pid": 16980}
+{"ev": "gone", "ts": 1787908266.8477786, "pid": 28664}
+{"ev": "seen", "ts": 1787908269.8724277, "pid": 13260, "ppid": 28908, "name": "python.exe", "ctime": 1787908269.713884, "member": false}
+{"ev": "seen", "ts": 1787908269.8724277, "pid": 16808, "ppid": 12104, "name": "bash.exe", "ctime": 1787908269.6682088, "member": false}
+{"ev": "gone", "ts": 1787908269.8724277, "pid": 39756}
+{"ev": "seen", "ts": 1787908272.8466206, "pid": 16956, "ppid": 15864, "name": "tasklist.exe", "ctime": 1787908271.9802823, "member": false}
+{"ev": "gone", "ts": 1787908272.8466206, "pid": 12104}
+{"ev": "gone", "ts": 1787908272.8466206, "pid": 36596}
+{"ev": "gone", "ts": 1787908272.8466206, "pid": 40192}
+{"ev": "gone", "ts": 1787908272.8466206, "pid": 13260}
+{"ev": "gone", "ts": 1787908272.8466206, "pid": 16808}
+{"ev": "seen", "ts": 1787908275.8789985, "pid": 23140, "ppid": 3284, "name": "bash.exe", "ctime": 1787908274.9994702, "member": false}
+{"ev": "seen", "ts": 1787908275.8789985, "pid": 27932, "ppid": 40556, "name": "conhost.exe", "ctime": 1787908275.0454705, "member": false}
+{"ev": "seen", "ts": 1787908275.8789985, "pid": 28988, "ppid": 2576, "name": "sleep.exe", "ctime": 1787908275.3561723, "member": false}
+{"ev": "seen", "ts": 1787908275.8789985, "pid": 40556, "ppid": 23140, "name": "bash.exe", "ctime": 1787908275.0281863, "member": false}
+{"ev": "gone", "ts": 1787908275.8789985, "pid": 16956}
+{"ev": "seen", "ts": 1787908278.8729537, "pid": 15732, "ppid": 30892, "name": "sleep.exe", "ctime": 1787908277.610122, "member": false}
+{"ev": "gone", "ts": 1787908278.8729537, "pid": 28988}
+{"ev": "gone", "ts": 1787908281.8316252, "pid": 23140}
+{"ev": "gone", "ts": 1787908281.8316252, "pid": 27932}
+{"ev": "gone", "ts": 1787908281.8316252, "pid": 40556}
+{"ev": "gone", "ts": 1787908281.8316252, "pid": 15732}
+{"ev": "seen", "ts": 1787908287.8635926, "pid": 22504, "ppid": 15864, "name": "tasklist.exe", "ctime": 1787908287.6725595, "member": false}
+{"ev": "seen", "ts": 1787908287.8635926, "pid": 30884, "ppid": 5888, "name": "ECAgent.exe", "ctime": 1787908287.7722633, "member": false}
+{"ev": "seen", "ts": 1787908290.8756495, "pid": 12672, "ppid": 26284, "name": "sleep.exe", "ctime": 1787908288.2581413, "member": false}
+{"ev": "seen", "ts": 1787908290.8756495, "pid": 30076, "ppid": 39652, "name": "bash.exe", "ctime": 1787908287.977172, "member": false}
+{"ev": "seen", "ts": 1787908290.8756495, "pid": 39168, "ppid": 30076, "name": "conhost.exe", "ctime": 1787908287.996519, "member": false}
+{"ev": "seen", "ts": 1787908290.8756495, "pid": 39652, "ppid": 3284, "name": "bash.exe", "ctime": 1787908287.954042, "member": false}
+{"ev": "gone", "ts": 1787908290.8756495, "pid": 22504}
+{"ev": "gone", "ts": 1787908290.8756495, "pid": 30884}
+{"ev": "gone", "ts": 1787908293.8423905, "pid": 35120}
+{"ev": "gone", "ts": 1787908293.8423905, "pid": 12672}
+{"ev": "gone", "ts": 1787908293.8423905, "pid": 30076}
+{"ev": "gone", "ts": 1787908293.8423905, "pid": 39168}
+{"ev": "gone", "ts": 1787908293.8423905, "pid": 39652}
+{"ev": "seen", "ts": 1787908296.925856, "pid": 4404, "ppid": 6936, "name": "conhost.exe", "ctime": 1787908296.49851, "member": false}
+{"ev": "seen", "ts": 1787908296.925856, "pid": 6936, "ppid": 9124, "name": "bash.exe", "ctime": 1787908296.4727602, "member": false}
+{"ev": "seen", "ts": 1787908296.925856, "pid": 9124, "ppid": 3284, "name": "bash.exe", "ctime": 1787908296.4340887, "member": false}
+{"ev": "seen", "ts": 1787908296.925856, "pid": 12748, "ppid": 34568, "name": "python.exe", "ctime": 1787908296.6458988, "member": false}
+{"ev": "seen", "ts": 1787908296.925856, "pid": 34568, "ppid": 36256, "name": "python.exe", "ctime": 1787908296.6233997, "member": false}
+{"ev": "seen", "ts": 1787908296.925856, "pid": 36256, "ppid": 6936, "name": "bash.exe", "ctime": 1787908296.6012464, "member": false}
+{"ev": "seen", "ts": 1787908299.859456, "pid": 19444, "ppid": 20660, "name": "sleep.exe", "ctime": 1787908297.941203, "member": false}
+{"ev": "seen", "ts": 1787908299.859456, "pid": 21380, "ppid": 15864, "name": "tasklist.exe", "ctime": 1787908299.394539, "member": false}
+{"ev": "gone", "ts": 1787908299.859456, "pid": 12748}
+{"ev": "gone", "ts": 1787908299.859456, "pid": 34568}
+{"ev": "gone", "ts": 1787908299.859456, "pid": 36256}
+{"ev": "seen", "ts": 1787908302.8472815, "pid": 20924, "ppid": 10820, "name": "chrome.exe", "ctime": 1787908300.4442112, "member": true}
+{"ev": "gone", "ts": 1787908302.8472815, "pid": 21380}
+{"ev": "seen", "ts": 1787908305.8838558, "pid": 29220, "ppid": 31096, "name": "python.exe", "ctime": 1787908305.3969107, "member": false}
+{"ev": "seen", "ts": 1787908305.8838558, "pid": 31096, "ppid": 40648, "name": "python.exe", "ctime": 1787908305.3734584, "member": false}
+{"ev": "seen", "ts": 1787908305.8838558, "pid": 40648, "ppid": 6936, "name": "bash.exe", "ctime": 1787908305.2962618, "member": false}
+{"ev": "gone", "ts": 1787908305.8838558, "pid": 19444}
+{"ev": "seen", "ts": 1787908308.8457687, "pid": 22268, "ppid": 30900, "name": "sleep.exe", "ctime": 1787908306.0069377, "member": false}
+{"ev": "gone", "ts": 1787908308.8457687, "pid": 29220}
+{"ev": "gone", "ts": 1787908308.8457687, "pid": 31096}
+{"ev": "gone", "ts": 1787908308.8457687, "pid": 40648}
+{"ev": "seen", "ts": 1787908311.846552, "pid": 40240, "ppid": 15864, "name": "tasklist.exe", "ctime": 1787908311.118405, "member": false}
+{"ev": "gone", "ts": 1787908311.846552, "pid": 4404}
+{"ev": "gone", "ts": 1787908311.846552, "pid": 6936}
+{"ev": "gone", "ts": 1787908311.846552, "pid": 9124}
+{"ev": "gone", "ts": 1787908311.846552, "pid": 22268}
+{"ev": "seen", "ts": 1787908314.892113, "pid": 6600, "ppid": 17724, "name": "sleep.exe", "ctime": 1787908313.0692534, "member": false}
+{"ev": "seen", "ts": 1787908314.892113, "pid": 16808, "ppid": 29332, "name": "conhost.exe", "ctime": 1787908312.802939, "member": false}
+{"ev": "seen", "ts": 1787908314.892113, "pid": 29332, "ppid": 39700, "name": "bash.exe", "ctime": 1787908312.7823317, "member": false}
+{"ev": "seen", "ts": 1787908314.892113, "pid": 39700, "ppid": 3284, "name": "bash.exe", "ctime": 1787908312.753817, "member": false}
+{"ev": "gone", "ts": 1787908314.892113, "pid": 40240}
+{"ev": "seen", "ts": 1787908317.849197, "pid": 36576, "ppid": 39212, "name": "sleep.exe", "ctime": 1787908315.4904509, "member": false}
+{"ev": "gone", "ts": 1787908317.849197, "pid": 6600}
+{"ev": "seen", "ts": 1787908320.8719935, "pid": 532, "ppid": 27128, "name": "git.exe", "ctime": 1787908319.3133595, "member": false}
+{"ev": "seen", "ts": 1787908320.8719935, "pid": 9764, "ppid": 532, "name": "git.exe", "ctime": 1787908319.347892, "member": false}
+{"ev": "seen", "ts": 1787908320.8719935, "pid": 37352, "ppid": 532, "name": "conhost.exe", "ctime": 1787908319.3202543, "member": false}
+{"ev": "gone", "ts": 1787908320.8719935, "pid": 16808}
+{"ev": "gone", "ts": 1787908320.8719935, "pid": 29332}
+{"ev": "gone", "ts": 1787908320.8719935, "pid": 39700}
+{"ev": "gone", "ts": 1787908320.8719935, "pid": 36576}
+{"ev": "seen", "ts": 1787908323.9043212, "pid": 3112, "ppid": 22940, "name": "bash.exe", "ctime": 1787908321.4056196, "member": false}
+{"ev": "seen", "ts": 1787908323.9043212, "pid": 13092, "ppid": 26492, "name": "python.exe", "ctime": 1787908321.5596175, "member": false}
+{"ev": "seen", "ts": 1787908323.9043212, "pid": 22196, "ppid": 13092, "name": "python.exe", "ctime": 1787908321.5902102, "member": false}
+{"ev": "seen", "ts": 1787908323.9043212, "pid": 22940, "ppid": 3284, "name": "bash.exe", "ctime": 1787908321.379244, "member": false}
+{"ev": "seen", "ts": 1787908323.9043212, "pid": 26492, "ppid": 3112, "name": "bash.exe", "ctime": 1787908321.52737, "member": false}
+{"ev": "seen", "ts": 1787908323.9043212, "pid": 33300, "ppid": 3112, "name": "conhost.exe", "ctime": 1787908321.4256008, "member": false}
+{"ev": "gone", "ts": 1787908323.9043212, "pid": 532}
+{"ev": "gone", "ts": 1787908323.9043212, "pid": 9764}
+{"ev": "gone", "ts": 1787908323.9043212, "pid": 37352}
+{"ev": "seen", "ts": 1787908326.8582928, "pid": 3292, "ppid": 15384, "name": "sleep.exe", "ctime": 1787908325.322009, "member": false}
+{"ev": "seen", "ts": 1787908326.8582928, "pid": 17260, "ppid": 15864, "name": "tasklist.exe", "ctime": 1787908326.7897005, "member": false}
+{"ev": "gone", "ts": 1787908326.8582928, "pid": 23468}
+{"ev": "gone", "ts": 1787908326.8582928, "pid": 13092}
+{"ev": "gone", "ts": 1787908326.8582928, "pid": 22196}
+{"ev": "gone", "ts": 1787908326.8582928, "pid": 26492}
+{"ev": "gone", "ts": 1787908329.8307424, "pid": 17260}
+{"ev": "gone", "ts": 1787908332.8389595, "pid": 3112}
+{"ev": "gone", "ts": 1787908332.8389595, "pid": 22940}
+{"ev": "gone", "ts": 1787908332.8389595, "pid": 33300}
+{"ev": "gone", "ts": 1787908332.8389595, "pid": 3292}
+{"ev": "seen", "ts": 1787908335.8893895, "pid": 3024, "ppid": 29568, "name": "conhost.exe", "ctime": 1787908334.9039624, "member": false}
+{"ev": "seen", "ts": 1787908335.8893895, "pid": 28804, "ppid": 3284, "name": "bash.exe", "ctime": 1787908334.8602333, "member": false}
+{"ev": "seen", "ts": 1787908335.8893895, "pid": 29568, "ppid": 28804, "name": "bash.exe", "ctime": 1787908334.8861763, "member": false}
+{"ev": "seen", "ts": 1787908335.8893895, "pid": 34476, "ppid": 6128, "name": "sleep.exe", "ctime": 1787908335.1768332, "member": false}
+{"ev": "gone", "ts": 1787908335.8893895, "pid": 11100}
+{"ev": "gone", "ts": 1787908335.8893895, "pid": 35312}
+{"ev": "seen", "ts": 1787908338.872242, "pid": 33160, "ppid": 15864, "name": "tasklist.exe", "ctime": 1787908338.5457075, "member": false}
+{"ev": "seen", "ts": 1787908338.872242, "pid": 34152, "ppid": 27756, "name": "sleep.exe", "ctime": 1787908337.507564, "member": false}
+{"ev": "seen", "ts": 1787908338.872242, "pid": 40684, "ppid": 10820, "name": "chrome.exe", "ctime": 1787908335.9672296, "member": true}
+{"ev": "gone", "ts": 1787908338.872242, "pid": 34476}
+{"ev": "seen", "ts": 1787908341.8900597, "pid": 13436, "ppid": 5584, "name": "Appvant.exe", "ctime": 1787908340.454232, "member": false}
+{"ev": "seen", "ts": 1787908341.8900597, "pid": 20612, "ppid": 29568, "name": "bash.exe", "ctime": 1787908341.76765, "member": false}
+{"ev": "seen", "ts": 1787908341.8900597, "pid": 36296, "ppid": 20612, "name": "python.exe", "ctime": 1787908341.7996724, "member": false}
+{"ev": "gone", "ts": 1787908341.8900597, "pid": 33160}
+{"ev": "gone", "ts": 1787908341.8900597, "pid": 34152}
+{"ev": "gone", "ts": 1787908344.8377676, "pid": 3024}
+{"ev": "gone", "ts": 1787908344.8377676, "pid": 28804}
+{"ev": "gone", "ts": 1787908344.8377676, "pid": 29568}
+{"ev": "gone", "ts": 1787908344.8377676, "pid": 20612}
+{"ev": "gone", "ts": 1787908344.8377676, "pid": 36296}
+{"ev": "gone", "ts": 1787908347.8384004, "pid": 20872}
+{"ev": "gone", "ts": 1787908347.8384004, "pid": 22344}
+{"ev": "gone", "ts": 1787908347.8384004, "pid": 13436}
+{"ev": "seen", "ts": 1787908350.8862798, "pid": 6152, "ppid": 35040, "name": "conhost.exe", "ctime": 1787908350.184922, "member": false}
+{"ev": "seen", "ts": 1787908350.8862798, "pid": 31380, "ppid": 15864, "name": "tasklist.exe", "ctime": 1787908350.5039604, "member": false}
+{"ev": "seen", "ts": 1787908350.8862798, "pid": 35040, "ppid": 35136, "name": "bash.exe", "ctime": 1787908350.1601572, "member": false}
+{"ev": "seen", "ts": 1787908350.8862798, "pid": 35136, "ppid": 3284, "name": "bash.exe", "ctime": 1787908350.1361291, "member": false}
+{"ev": "seen", "ts": 1787908353.840464, "pid": 38080, "ppid": 33672, "name": "sleep.exe", "ctime": 1787908350.8222177, "member": false}
+{"ev": "gone", "ts": 1787908353.840464, "pid": 31380}
+{"ev": "seen", "ts": 1787908356.8427892, "pid": 36840, "ppid": 5560, "name": "LeFileTask.exe", "ctime": 1787908356.6738951, "member": false}
+{"ev": "gone", "ts": 1787908356.8427892, "pid": 6152}
+{"ev": "gone", "ts": 1787908356.8427892, "pid": 35040}
+{"ev": "gone", "ts": 1787908356.8427892, "pid": 35136}
+{"ev": "gone", "ts": 1787908356.8427892, "pid": 38080}
+{"ev": "seen", "ts": 1787908359.8799677, "pid": 8552, "ppid": 10420, "name": "sleep.exe", "ctime": 1787908357.8107681, "member": false}
+{"ev": "seen", "ts": 1787908359.8799677, "pid": 29008, "ppid": 3284, "name": "bash.exe", "ctime": 1787908357.3531868, "member": false}
+{"ev": "seen", "ts": 1787908359.8799677, "pid": 32280, "ppid": 29008, "name": "bash.exe", "ctime": 1787908357.3764875, "member": false}
+{"ev": "seen", "ts": 1787908359.8799677, "pid": 35596, "ppid": 32280, "name": "conhost.exe", "ctime": 1787908357.394519, "member": false}
+{"ev": "gone", "ts": 1787908359.8799677, "pid": 36840}
+{"ev": "seen", "ts": 1787908362.8589404, "pid": 28800, "ppid": 15864, "name": "tasklist.exe", "ctime": 1787908362.2933865, "member": false}
+{"ev": "gone", "ts": 1787908362.8589404, "pid": 40360}
+{"ev": "gone", "ts": 1787908362.8589404, "pid": 8552}
+{"ev": "gone", "ts": 1787908362.8589404, "pid": 29008}
+{"ev": "gone", "ts": 1787908362.8589404, "pid": 32280}
+{"ev": "gone", "ts": 1787908362.8589404, "pid": 35596}
+{"ev": "gone", "ts": 1787908365.8369033, "pid": 28800}
+{"ev": "seen", "ts": 1787908368.8897114, "pid": 4108, "ppid": 19880, "name": "bash.exe", "ctime": 1787908365.994824, "member": false}
+{"ev": "seen", "ts": 1787908368.8897114, "pid": 4292, "ppid": 34864, "name": "sleep.exe", "ctime": 1787908367.3723016, "member": false}
+{"ev": "seen", "ts": 1787908368.8897114, "pid": 19880, "ppid": 3284, "name": "bash.exe", "ctime": 1787908365.9644077, "member": false}
+{"ev": "seen", "ts": 1787908368.8897114, "pid": 34488, "ppid": 4108, "name": "conhost.exe", "ctime": 1787908366.0203962, "member": false}
+{"ev": "seen", "ts": 1787908371.8631978, "pid": 25512, "ppid": 4108, "name": "bash.exe", "ctime": 1787908371.8000996, "member": false}
+{"ev": "gone", "ts": 1787908371.8631978, "pid": 4292}
+{"ev": "seen", "ts": 1787908374.8545933, "pid": 11596, "ppid": 32340, "name": "sleep.exe", "ctime": 1787908374.4281533, "member": false}
+{"ev": "seen", "ts": 1787908374.8545933, "pid": 13708, "ppid": 15864, "name": "tasklist.exe", "ctime": 1787908374.1330307, "member": false}
+{"ev": "gone", "ts": 1787908374.8545933, "pid": 25512}
+{"ev": "seen", "ts": 1787908377.848737, "pid": 28064, "ppid": 36412, "name": "sleep.exe", "ctime": 1787908376.6926136, "member": false}
+{"ev": "gone", "ts": 1787908377.848737, "pid": 11596}
+{"ev": "gone", "ts": 1787908377.848737, "pid": 13708}
+{"ev": "seen", "ts": 1787908380.8601508, "pid": 28212, "ppid": 15244, "name": "sleep.exe", "ctime": 1787908378.8859656, "member": false}
+{"ev": "gone", "ts": 1787908380.8601508, "pid": 28064}
+{"ev": "gone", "ts": 1787908383.8343742, "pid": 4108}
+{"ev": "gone", "ts": 1787908383.8343742, "pid": 19880}
+{"ev": "gone", "ts": 1787908383.8343742, "pid": 34488}
+{"ev": "gone", "ts": 1787908383.8343742, "pid": 28212}
+{"ev": "seen", "ts": 1787908386.9137394, "pid": 6160, "ppid": 9772, "name": "python.exe", "ctime": 1787908386.3083737, "member": false}
+{"ev": "seen", "ts": 1787908386.9137394, "pid": 9772, "ppid": 17008, "name": "bash.exe", "ctime": 1787908386.2823155, "member": false}
+{"ev": "seen", "ts": 1787908386.9137394, "pid": 17008, "ppid": 37972, "name": "bash.exe", "ctime": 1787908386.157981, "member": false}
+{"ev": "seen", "ts": 1787908386.9137394, "pid": 18536, "ppid": 17008, "name": "conhost.exe", "ctime": 1787908386.1840055, "member": false}
+{"ev": "seen", "ts": 1787908386.9137394, "pid": 21724, "ppid": 6160, "name": "python.exe", "ctime": 1787908386.3309653, "member": false}
+{"ev": "seen", "ts": 1787908386.9137394, "pid": 37972, "ppid": 3284, "name": "bash.exe", "ctime": 1787908386.118424, "member": false}
+{"ev": "seen", "ts": 1787908389.8493476, "pid": 9928, "ppid": 18976, "name": "sleep.exe", "ctime": 1787908389.2513547, "member": false}
+{"ev": "gone", "ts": 1787908389.8493476, "pid": 6160}
+{"ev": "gone", "ts": 1787908389.8493476, "pid": 9772}
+{"ev": "gone", "ts": 1787908389.8493476, "pid": 21724}
+{"ev": "seen", "ts": 1787908395.8448722, "pid": 36908, "ppid": 27964, "name": "sleep.exe", "ctime": 1787908394.4936857, "member": false}
+{"ev": "gone", "ts": 1787908395.8448722, "pid": 9928}
+{"ev": "gone", "ts": 1787908398.8382616, "pid": 20924}
+{"ev": "gone", "ts": 1787908398.8382616, "pid": 17008}
+{"ev": "gone", "ts": 1787908398.8382616, "pid": 18536}
+{"ev": "gone", "ts": 1787908398.8382616, "pid": 37972}
+{"ev": "gone", "ts": 1787908398.8382616, "pid": 36908}
+{"ev": "seen", "ts": 1787908401.8518794, "pid": 2156, "ppid": 15864, "name": "tasklist.exe", "ctime": 1787908401.788386, "member": false}
+{"ev": "seen", "ts": 1787908404.9023263, "pid": 3352, "ppid": 23968, "name": "python.exe", "ctime": 1787908403.6163237, "member": false}
+{"ev": "seen", "ts": 1787908404.9023263, "pid": 18568, "ppid": 3284, "name": "bash.exe", "ctime": 1787908403.2185366, "member": false}
+{"ev": "seen", "ts": 1787908404.9023263, "pid": 23968, "ppid": 32916, "name": "python.exe", "ctime": 1787908403.5948017, "member": false}
+{"ev": "seen", "ts": 1787908404.9023263, "pid": 25568, "ppid": 18568, "name": "bash.exe", "ctime": 1787908403.245268, "member": false}
+{"ev": "seen", "ts": 1787908404.9023263, "pid": 32916, "ppid": 25568, "name": "bash.exe", "ctime": 1787908403.5722337, "member": false}
+{"ev": "seen", "ts": 1787908404.9023263, "pid": 34564, "ppid": 25568, "name": "conhost.exe", "ctime": 1787908403.2616868, "member": false}
+{"ev": "gone", "ts": 1787908404.9023263, "pid": 2156}
+{"ev": "seen", "ts": 1787908407.8563046, "pid": 21644, "ppid": 32292, "name": "sleep.exe", "ctime": 1787908407.0621183, "member": false}
+{"ev": "gone", "ts": 1787908407.8563046, "pid": 3352}
+{"ev": "gone", "ts": 1787908407.8563046, "pid": 23968}
+{"ev": "gone", "ts": 1787908407.8563046, "pid": 32916}
+{"ev": "seen", "ts": 1787908413.8545222, "pid": 24440, "ppid": 10532, "name": "sleep.exe", "ctime": 1787908412.3461308, "member": false}
+{"ev": "gone", "ts": 1787908413.8545222, "pid": 21644}
+{"ev": "gone", "ts": 1787908416.8451118, "pid": 18568}
+{"ev": "gone", "ts": 1787908416.8451118, "pid": 25568}
+{"ev": "gone", "ts": 1787908416.8451118, "pid": 34564}
+{"ev": "gone", "ts": 1787908416.8451118, "pid": 24440}
+{"ev": "seen", "ts": 1787908419.9036782, "pid": 28832, "ppid": 35012, "name": "bash.exe", "ctime": 1787908419.386188, "member": false}
+{"ev": "seen", "ts": 1787908419.9036782, "pid": 31516, "ppid": 37404, "name": "sleep.exe", "ctime": 1787908419.7576473, "member": false}
+{"ev": "seen", "ts": 1787908419.9036782, "pid": 35012, "ppid": 3284, "name": "bash.exe", "ctime": 1787908419.3572612, "member": false}
+{"ev": "seen", "ts": 1787908419.9036782, "pid": 35100, "ppid": 28832, "name": "conhost.exe", "ctime": 1787908419.4045804, "member": false}
+{"ev": "seen", "ts": 1787908419.9036782, "pid": 35964, "ppid": 10820, "name": "chrome.exe", "ctime": 1787908418.1344533, "member": true}
+{"ev": "seen", "ts": 1787908422.8572874, "pid": 17640, "ppid": 27916, "name": "sleep.exe", "ctime": 1787908422.129896, "member": false}
+{"ev": "gone", "ts": 1787908422.8572874, "pid": 31516}
+{"ev": "seen", "ts": 1787908425.8458354, "pid": 29244, "ppid": 15864, "name": "NETSTAT.EXE", "ctime": 1787908425.7785316, "member": false}
+{"ev": "gone", "ts": 1787908425.8458354, "pid": 28832}
+{"ev": "gone", "ts": 1787908425.8458354, "pid": 35012}
+{"ev": "gone", "ts": 1787908425.8458354, "pid": 35100}
+{"ev": "gone", "ts": 1787908425.8458354, "pid": 17640}
+{"ev": "gone", "ts": 1787908428.8370953, "pid": 29244}
+{"ev": "seen", "ts": 1787908431.8736384, "pid": 3140, "ppid": 3284, "name": "bash.exe", "ctime": 1787908429.6331632, "member": false}
+{"ev": "seen", "ts": 1787908431.8736384, "pid": 21264, "ppid": 3140, "name": "bash.exe", "ctime": 1787908429.6617227, "member": false}
+{"ev": "seen", "ts": 1787908431.8736384, "pid": 37652, "ppid": 21264, "name": "conhost.exe", "ctime": 1787908429.6765716, "member": false}
+{"ev": "seen", "ts": 1787908431.8736384, "pid": 37812, "ppid": 21972, "name": "sleep.exe", "ctime": 1787908429.9611156, "member": false}
+{"ev": "seen", "ts": 1787908434.8478584, "pid": 35856, "ppid": 36752, "name": "sleep.exe", "ctime": 1787908432.2036948, "member": false}
+{"ev": "gone", "ts": 1787908434.8478584, "pid": 37812}
+{"ev": "seen", "ts": 1787908437.8568256, "pid": 6952, "ppid": 15864, "name": "tasklist.exe", "ctime": 1787908437.6718235, "member": false}
+{"ev": "gone", "ts": 1787908437.8568256, "pid": 3140}
+{"ev": "gone", "ts": 1787908437.8568256, "pid": 21264}
+{"ev": "gone", "ts": 1787908437.8568256, "pid": 37652}
+{"ev": "gone", "ts": 1787908437.8568256, "pid": 35856}
+{"ev": "stop", "ts": 1787908438.1749923}

@@ -1,0 +1,10 @@
+[capture] E:\anaconda\python.exe E:\clone_capture_process\capture-agent\agent_capturing\tools\capture\capture_controller.py --app 番茄小说 --output E:\clone_capture_process\capture-agent\pcaps\番茄小说\20260828 --duration 900 --stall-timeout 40 --total-size 60 --target-name chrome.exe --target-root 35120
+[capture] tshark ready=True
+Traceback (most recent call last):
+  File "E:\clone_capture_process\capture-agent\agent_capturing\tools\capture\fanqie_drive.py", line 395, in <module>
+    sys.exit(main())
+             ~~~~^^
+  File "E:\clone_capture_process\capture-agent\agent_capturing\tools\capture\fanqie_drive.py", line 366, in main
+    f"搜索 {stats['searches']} 次 / 关弹窗 {stats['popups']} 次", flush=True)
+            ~~~~~^^^^^^^^^^^^
+KeyError: 'searches'

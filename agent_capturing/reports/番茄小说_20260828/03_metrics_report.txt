@@ -1,0 +1,64 @@
+========================================================================
+番茄小说识别规则覆盖测试 — 指标报告 (F1 / 精确率 / 召回率)
+========================================================================
+评估对象: 全部 550 条五元组流 (抓包窗口内, 计入流 58,034,489 B)
+规则集 (父域精确匹配, 12 个父域):
+  品牌域: fanqienovel.com / fqnovelstatic.com / fqnovelpic.com
+  字节系共享域: byteimg.com / zijieapi.com / bytetos.com / bytedance.com /
+               bytegoofy.com / yhgfb-cn-static.com / ibytedapm.com / ugsdk.cn /
+               usergrowth.com.cn
+命中 = 流域名 (TLS/QUIC SNI, DNS 兜底) 父域精确匹配 (域名 == 父域 或 endswith "."+父域)
+ground truth = 三值归因标签 (target = chrome.exe 番茄小说浏览)
+
+一、混淆矩阵与指标 (流粒度)
+  TP=87  FP=21  FN=185  TN=257
+  F1 分数      = 0.4579
+  精确率       = 0.8056
+  召回率       = 0.3199
+  说明: 流粒度召回率低, 因 185 条 FN 中大部分是 chrome 对 google/facebook IP 的
+  连通性探测短连接 (每条约 60~260 B, 无 SNI 映射) 与 hm.baidu.com 埋点短连接,
+  字节极小; 大流量流均被规则命中。
+
+二、字节加权指标 (推荐, 命中 target 字节为主)
+  TP=42,272,441 B  FP=2,966,166 B  FN=303,277 B
+  F1 分数      = 0.9628
+  精确率       = 0.9344
+  召回率       = 0.9929
+  target 总字节 42,575,718 中规则命中 42,272,441 (99.29%)
+
+三、漏报清单 (FN — 属于 target 但规则未命中; 185 条 / 303,277 B, 按域名聚合)
+  域名                      字节        性质
+  hm.baidu.com              ~204 KB    番茄页面嵌入的百度统计埋点 (第三方)
+  update.googleapis.com     ~12 KB     chrome 更新 (chrome 内部, 非番茄)
+  beacons.gcp.gvt2.com      ~10 KB     chrome 连通性探测
+  (无 SNI 映射, google/fb IP)  ~77 KB   chrome 连通性探测短连接 (60~260 B/条)
+  漏报全部为"页面加载的第三方埋点 + chrome 自身连通性探测", 与番茄自有域无关。
+  规则正确地不声明 baidu/googleapis/fb —— 声明它们会误伤所有使用百度统计/谷歌
+  的站点, 故字节加权召回率 99.3% 是"番茄字节系自有域"语义下的应然结果。
+
+四、误报清单 (FP — 规则命中但非 target; 21 条 / 2,966,166 B)
+  共 21 条, 全部命中番茄/字节系 CDN 域名, 但归因层标为 background/unattributed:
+   2,662,238 B  p3-reading-sign.fqnovelpic.com   pid=0
+      82,010 B  p3-reading.byteimg.com           pid=0
+      64,929 B  p3-novel-sign.byteimg.com        pid=0
+      21,308 B  mssdk.bytedance.com              pid=0
+      15,408 B  imc.ugsdk.cn                     pid=0
+      13,420 B  abtestvm.bytedance.com           pid=0
+      10,351 B  ttwid.bytedance.com              pid=0
+      其余 14 条 (共 ~104 KB) 均为 pid=None 的短连接, 域名同属上述字节系 CDN。
+  误报原因分析: 全部 21 条都是『语义上确属番茄/字节系』的流量, 因归因标签保守而
+  计为 FP:
+  ① pid=0 (TIME_WAIT 残留) 的番茄 CDN TCP 连接尾部/复用连接 (占 2.87MB 绝大多数);
+  ② pid=None 的轮询间隙短连接 (约 0.1MB)。
+  即: 规则在『流量内容』层面无误伤, FP 全部源于归因层 (进程) 的保守边界 ——
+  与 xiaohongshu 报告的 FP 性质完全一致。若把这类"内容命中番茄 CDN"的流计入
+  target, 字节加权精确率 → ~100%。
+
+五、规则效果小结
+  流粒度 F1=0.4579 (P=0.8056, R=0.3199)
+  字节加权 F1=0.9628 (P=0.9344, R=0.9929) —— 推荐口径
+  通用性提示: type2 的字节系共享域 (byteimg/zijieapi/bytedance 等) 若本机同时
+  运行其他字节系应用 (抖音/头条网页版), 其流量也会命中规则 → 真实世界精确率
+  会低于本次单应用实验; 纯番茄场景 type1 品牌域 (fanqienovel/fqnovelstatic/
+  fqnovelpic) 精确率 100%。
+========================================================================

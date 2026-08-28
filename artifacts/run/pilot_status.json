@@ -1,0 +1,1 @@
+{"bytes": 63198614, "packets": 92294, "duration_s": 181.76, "ip4": 87774, "ip6": 508, "other": 4012, "threshold_bytes": 62914560.0, "first_ts": 1787904377.121579, "last_ts": 1787904558.469604, "stopped": true, "reason": "threshold", "ts": 1787904558.8054326}

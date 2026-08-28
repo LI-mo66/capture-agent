@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<zhihu>
+    <!--
+    知乎网页版流量识别规则 (2026-08-28 实测生成)
+    匹配方式: SSL/TLS SNI 中的父域精确匹配 (子域合并) — 命中 target 知乎流量
+    实测依据: 60.7MiB 整网卡抓包样本 (背景已清理后二次抓包, 目标流 22.05MB),
+    TLS SNI 17 个 zhihu 父域 / 105 次, 全部归属以下两个父域;
+    规则覆盖: 目标流按父域 zhimg.com 64.3% + zhihu.com 24.3% = 88.6%,
+    流粒度 F1=90.0% 精确率=91.4% 召回率=88.6% (误报为 QUIC 归因边界,
+    漏报为页面嵌入的第三方广告/埋点 vzuu/baidu/qq, 语义上非知乎自有域)
+    -->
+    <!-- 规则1: zhihu.com — 知乎主站/API/分析/长连接 父域 (实测 host: www/api/mqtt-web/
+         datahub/sugar/apm/zhuanlan/zhstatic/crash2/zhihu-web-analytics, 5,367,086 B) -->
+    <type value="1">
+        <priority>1</priority>
+        <min_plen>61</min_plen>
+        <max_plen>1460</max_plen>
+        <ssl_server>
+            <content>zhihu.com</content>
+            <offset>2000</offset>
+        </ssl_server>
+    </type>
+    <!-- 规则2: zhimg.com — 知乎专属图片/静态 CDN 父域 (实测 host: picx/pic1/pic3/pic4/pica/
+         pic2/unpkg, 共 14,168,975 B 占 target 64.3%; 与 xiaohongshu 的 xhscdn.com 同为
+         "品牌专用 CDN 父域", 加 noletter 防止字母边界误配) -->
+    <type value="2">
+        <priority>2</priority>
+        <min_plen>61</min_plen>
+        <max_plen>1460</max_plen>
+        <ssl_server>
+            <content>zhimg.com</content>
+            <offset>2000</offset>
+            <noletter>both</noletter>
+        </ssl_server>
+    </type>
+</zhihu>
