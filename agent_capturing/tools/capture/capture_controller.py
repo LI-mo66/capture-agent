@@ -61,6 +61,37 @@ def format_duration(seconds: float) -> str:
         return f"{hours}h {minutes}m"
 
 
+def _disp_width(s: str) -> int:
+    """估算终端显示宽度: CJK 全角字符按 2 列计算 (用于自适应对齐, 防止内容截断)"""
+    w = 0
+    for ch in s:
+        o = ord(ch)
+        if (0x1100 <= o <= 0x115F or 0x2E80 <= o <= 0xA4CF or 0xAC00 <= o <= 0xD7A3
+                or 0xF900 <= o <= 0xFAFF or 0xFE30 <= o <= 0xFE4F
+                or 0xFF00 <= o <= 0xFF60 or 0xFFE0 <= o <= 0xFFE6):
+            w += 2
+        else:
+            w += 1
+    return w
+
+
+def box_print(lines: list[str], title: str = "", pad: int = 2) -> None:
+    """自适应宽度框线输出: 宽度按内容显示宽度动态计算, 内容完整展示不被截断
+
+    title 非空时首行作标题, 标题下画分隔线。内容为多行 list, 每行按显示宽度
+    右补空格到同宽 (CJK 感知), 长内容自动撑宽而非截断。
+    """
+    content = ([title] if title else []) + lines
+    cw = max(_disp_width(l) for l in content)
+    W = cw + pad * 2
+    print("┌" + "─" * W + "┐")
+    for i, l in enumerate(content):
+        print("│" + " " * pad + l + " " * max(0, cw - _disp_width(l)) + " " * pad + "│")
+        if i == 0 and title:
+            print("├" + "─" * W + "┤")
+    print("└" + "─" * W + "┘")
+
+
 # ─── 进度监控 ───────────────────────────────────────────────
 
 class CaptureMonitor:
@@ -338,22 +369,20 @@ def run_capture(
         "error_message": None,
     }
 
-    print(f"""
-╔══════════════════════════════════════════════════════════════╗
-║              自动化抓包工具 v1.0                              ║
-╠══════════════════════════════════════════════════════════════╣
-║  目标应用:  {app_name:<47s} ║
-║  网    卡:  {iface} ({metadata['interface_ip']:<38s} ║
-║  输出目录:  {str(output_path):<47s} ║
-║  文件大小:  每个 {max_size_mb}MB, 最多 {file_count} 个文件{'':<29s} ║
-║  总    量:  {'达到 '+str(total_size_mb)+'MB 自动停止' if total_size_mb else '不限'}{'':<40s} ║
-║  过滤规则:  {capture_filter or '(无)':<47s} ║
-╠══════════════════════════════════════════════════════════════╣
-║  ⚠  抓包需要管理员权限(Npcap/管理员运行)                        ║
-║  ⚠  请在抓包期间使用目标应用产生流量                            ║
-║  ⚠  按 Ctrl+C 停止抓包                                       ║
-╚══════════════════════════════════════════════════════════════╝
-""")
+    box_print(
+        [
+            f"  目标应用:  {app_name}",
+            f"  网    卡:  {iface} ({metadata['interface_ip']})",
+            f"  输出目录:  {str(output_path)}",
+            f"  文件大小:  每个 {max_size_mb}MB, 最多 {file_count} 个文件",
+            f"  总    量:  {'达到 '+str(total_size_mb)+'MB 自动停止' if total_size_mb else '不限'}",
+            f"  过滤规则:  {capture_filter or '(无)'}",
+            f"  ⚠  抓包需要管理员权限(Npcap/管理员运行)",
+            f"  ⚠  请在抓包期间使用目标应用产生流量",
+            f"  ⚠  按 Ctrl+C 停止抓包",
+        ],
+        title="自动化抓包工具 v1.0",
+    )
 
     start_time = time.time()
 
@@ -385,21 +414,10 @@ def run_capture(
             text=True,
         )
 
-        # tshark 就绪判定: pcap 文件有数据才算真正开抓 (Npcap 打开接口 1-3s 延迟,
-        # 进程启动 ≠ 在抓 — 早于此发流量会漏)
-        t_ready = time.time()
-        ready = False
-        while time.time() - t_ready < 20:
-            if any(p.stat().st_size > 0 for p in output_path.glob(f"{file_prefix}*.pcap")):
-                ready = True
-                break
-            time.sleep(0.2)
-        if not ready:
-            print("  [!] 警告: tshark 20s 未产出数据, 继续但可能漏包")
-
-        # 连接时间线: tshark 就绪后再启动 (保证 pcap 窗 ⊆ 时间线窗需先停 tshark
-        # 后停 recorder, 见 finally)。20ms 为二期实测最优 (4 平台对比: unattributed
-        # TCP 流 5~21 条 → 0~2 条); 500ms 档保留给低配采集机。
+        # ── 抓包(tshark) 与 psutil(时间线/注册表) 并行启动 ──
+        # (2026-09-01 要求: 抓包/psutil/ETW 同时启动, 不做先后区分 — psutil 不再等
+        # tshark 就绪。停止顺序铁律不受影响: 仍是先停 tshark 后停 recorder, 保证
+        # pcap 窗 ⊆ 时间线窗; psutil 提前起只是让时间线窗更宽, 无副作用。)
         if resolved_pids:
             from tools.etljoin.conn_recorder import ConnRecorder, ProcWatcher
             recorder = ConnRecorder(str(conn_timeline_path),
@@ -410,6 +428,18 @@ def run_capture(
             watcher.start()
             print(f"  📡 连接时间线录制中 (psutil {timeline_interval * 1000:.0f}ms) → {conn_timeline_path.name}")
             print(f"     目标 PID: {sorted(resolved_pids)}")
+
+        # tshark 就绪判定: pcap 文件有数据才算真正开抓 (Npcap 打开接口 1-3s 延迟,
+        # 进程启动 ≠ 在抓 — 早于此发流量会漏; 仅告警, 不 gate psutil)
+        t_ready = time.time()
+        ready = False
+        while time.time() - t_ready < 20:
+            if any(p.stat().st_size > 0 for p in output_path.glob(f"{file_prefix}*.pcap")):
+                ready = True
+                break
+            time.sleep(0.2)
+        if not ready:
+            print("  [!] 警告: tshark 20s 未产出数据, 继续但可能漏包")
 
         # 轮询等待: tshark 自然退出 / 累计达到 total_size_mb / 流量停滞 (stall_timeout)
         while True:
@@ -537,18 +567,17 @@ def run_capture(
         json.dump(dns_queries, f, ensure_ascii=False, indent=2)
 
     # 打印总结
-    print(f"""
-┌──────────────────────────────────────────────────────────────┐
-│                      抓包结果总结                              │
-├──────────────────────────────────────────────────────────────┤
-│  状    态:  {metadata['exit_status']:<50s} │
-│  持    续:  {format_duration(elapsed):<50s} │
-│  抓包文件:  {len(output_files)} 个, {format_size(metadata['total_bytes']):<50s} │
-│  进程快照:  {len(proc_snapshots)} 次, {len(unique_procs)} 个进程{'':<36s} │
-│  DNS 查询:  {len(dns_queries)} 条{'':<50s} │
-│  元 信 息:  {meta_path} │
-└──────────────────────────────────────────────────────────────┘
-""")
+    box_print(
+        [
+            f"  状    态:  {metadata['exit_status']}",
+            f"  持    续:  {format_duration(elapsed)}",
+            f"  抓包文件:  {len(output_files)} 个, {format_size(metadata['total_bytes'])}",
+            f"  进程快照:  {len(proc_snapshots)} 次, {len(unique_procs)} 个进程",
+            f"  DNS 查询:  {len(dns_queries)} 条",
+            f"  元 信 息:  {meta_path}",
+        ],
+        title="抓包结果总结",
+    )
     if resolved_pids:
         # hint 用主抓包文件 (按 file_prefix 过滤, 排除 dns_queries.pcap 等副产物)
         main_pcaps = [f for f in output_files if f.name.startswith(file_prefix)]

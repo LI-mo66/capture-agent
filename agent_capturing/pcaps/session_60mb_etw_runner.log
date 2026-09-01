@@ -1,0 +1,35 @@
+[runner] 起 ETW trace … (如弹 UAC 请点确认)
+[runner] ETW trace 已启动
+[runner] driver chrome pids: [14612, 15508, 15848, 36540, 36732, 39348, 40384, 40700]
+[runner] 已导航 https://v.qq.com/channel/tv
+[runner] 点击: CLICKED; 花开锦绣
+[runner] 播放: paused=false t=4.560644
+[runner] [!] ETW 停止/解析失败 (数据仍在 etl): ETW stop 等待超时 150s (UAC 未确认或 netsh 失败; flag=C:\Users\li\AppData\Local\Temp\etw_work\session_34724_1788248256.etl.flag)
+[runner] join: target=58.8% background=8.2% unattr=33.1% etw_rescued=0
+target 远端 IP: 59 | 域名证据: 58 (QUIC 10) | background 域名: 16
+target 字节的域名映射率: 100.0%
+
+=== target 域名 top 20 ===
+  vm.gtimg.cn                                      证据 13 次 [QUIC]
+  vfiles.gtimg.cn                                  证据 11 次 [QUIC]
+  community.image.video.qpic.cn                    证据 9 次
+  www.google.com                                   证据 8 次 [QUIC]
+  wfiles.gtimg.cn                                  证据 7 次
+  tv.puui.qpic.cn                                  证据 6 次 [QUIC]
+  vcover-hz-pic.puui.qpic.cn                       证据 6 次
+  media-img.puui.qpic.cn                           证据 6 次 [QUIC]
+  otheve.beacon.qq.com                             证据 6 次 [QUIC]
+  vip.video.qq.com                                 证据 6 次
+  galileotelemetry.tencent.com                     证据 5 次
+  pgdt.gtimg.cn                                    证据 5 次
+  iwan-s.video.qq.com                              证据 5 次
+  staticfile.qq.com                                证据 5 次
+  vr.gdt.qq.com                                    证据 5 次
+  tytx.m.cn.miaozhen.com                           证据 5 次
+  vc.qpic.cn                                       证据 5 次 [QUIC]
+  pbaccess.video.qq.com                            证据 4 次 [QUIC]
+  active.v.qq.com                                  证据 4 次
+  aegis.qq.com                                     证据 4 次
+→ pcaps\腾讯视频\20260901\电视剧_etw轮\腾讯视频_20260901_153753_00001_20260901153754.target_domains.json
+
+[runner] 完成. 产物目录: pcaps/腾讯视频/20260901/电视剧_etw轮 (session_summary.json 记录全部路径)

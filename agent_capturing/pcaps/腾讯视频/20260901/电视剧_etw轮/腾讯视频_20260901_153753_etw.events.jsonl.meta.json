@@ -1,0 +1,19 @@
+{
+  "events": 106410,
+  "dropped": {
+    "kn": 106410,
+    "non_kn": 94,
+    "v6": 408,
+    "bad_fields": 0,
+    "bad_ts": 0
+  },
+  "kinds": {
+    "send": 70451,
+    "recv": 31117,
+    "?": 4387,
+    "connect": 455
+  },
+  "first_ts": 1788248260.501545,
+  "last_ts": 1788248382.106521,
+  "xml": "C:\\Users\\li\\AppData\\Local\\Temp\\etw_work\\tmpivyf4xd4.xml"
+}

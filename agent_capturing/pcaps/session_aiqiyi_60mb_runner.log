@@ -1,0 +1,34 @@
+[runner] driver chrome pids: [3124, 18200, 23212, 26148, 36692, 38040, 40876, 41528]
+[runner] 已导航 https://www.iqiyi.com
+[runner] 点击: CLICKED; 
+[runner] 播放: paused=false t=14.015524
+editcap: The file "pcaps\爱奇艺\20260901\60MB\爱奇艺_20260901_163112_00001_20260901163113.pcap" appears to have been cut short in the middle of a packet.
+[runner] pcap 截断已 editcap 修复
+[runner] join: target=85.1% background=5.7% unattr=9.2% etw_rescued=0
+target 远端 IP: 52 | 域名证据: 72 (QUIC 16) | background 域名: 22
+target 字节的域名映射率: 100.0%
+
+=== target 域名 top 20 ===
+  otheve.beacon.qq.com                             证据 7 次 [QUIC]
+  pic0.iqiyipic.com                                证据 6 次 [QUIC]
+  tyaqy.m.cn.miaozhen.com                          证据 5 次
+  rtbasia.iqiyi.com                                证据 5 次
+  www.iqiyi.com                                    证据 4 次 [QUIC]
+  qmsg.qy.net                                      证据 4 次
+  static-d.iqiyi.com                               证据 4 次 [QUIC]
+  www.iqiyipic.com                                 证据 4 次 [QUIC]
+  pic9.iqiyipic.com                                证据 4 次 [QUIC]
+  rumt-zh.com                                      证据 4 次
+  pic5.iqiyipic.com                                证据 4 次 [QUIC]
+  pic2.iqiyipic.com                                证据 4 次 [QUIC]
+  pic6.iqiyipic.com                                证据 4 次 [QUIC]
+  static.iqiyi.com                                 证据 3 次
+  mesh.if.iqiyi.com                                证据 3 次
+  static-s.iqiyi.com                               证据 3 次 [QUIC]
+  content-autofill.googleapis.com                  证据 3 次
+  msg.qy.net                                       证据 3 次
+  pic4.iqiyipic.com                                证据 3 次 [QUIC]
+  pic8.iqiyipic.com                                证据 3 次 [QUIC]
+→ pcaps\爱奇艺\20260901\60MB\fixed.target_domains.json
+
+[runner] 完成. 产物目录: pcaps/爱奇艺/20260901/60MB (session_summary.json 记录全部路径)

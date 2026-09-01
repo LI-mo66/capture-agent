@@ -1,0 +1,422 @@
+[
+  {
+    "ts": 1788252620.329368,
+    "domain": "www.bilibili.com",
+    "type": "65"
+  },
+  {
+    "ts": 1788252620.329523,
+    "domain": "www.bilibili.com",
+    "type": "1"
+  },
+  {
+    "ts": 1788252620.481574,
+    "domain": "s1.hdslb.com",
+    "type": "65"
+  },
+  {
+    "ts": 1788252620.481875,
+    "domain": "s1.hdslb.com",
+    "type": "1"
+  },
+  {
+    "ts": 1788252620.483171,
+    "domain": "i0.hdslb.com",
+    "type": "65"
+  },
+  {
+    "ts": 1788252620.483354,
+    "domain": "i0.hdslb.com",
+    "type": "1"
+  },
+  {
+    "ts": 1788252620.538754,
+    "domain": "i1.hdslb.com",
+    "type": "65"
+  },
+  {
+    "ts": 1788252620.538881,
+    "domain": "i1.hdslb.com",
+    "type": "1"
+  },
+  {
+    "ts": 1788252620.629358,
+    "domain": "i2.hdslb.com",
+    "type": "65"
+  },
+  {
+    "ts": 1788252620.629547,
+    "domain": "i2.hdslb.com",
+    "type": "1"
+  },
+  {
+    "ts": 1788252621.223994,
+    "domain": "api.bilibili.com",
+    "type": "65"
+  },
+  {
+    "ts": 1788252621.224144,
+    "domain": "api.bilibili.com",
+    "type": "1"
+  },
+  {
+    "ts": 1788252621.230242,
+    "domain": "s1.hdslb.com",
+    "type": "65"
+  },
+  {
+    "ts": 1788252621.230377,
+    "domain": "s1.hdslb.com",
+    "type": "1"
+  },
+  {
+    "ts": 1788252621.296319,
+    "domain": "cm.bilibili.com",
+    "type": "65"
+  },
+  {
+    "ts": 1788252621.296475,
+    "domain": "cm.bilibili.com",
+    "type": "1"
+  },
+  {
+    "ts": 1788252621.323018,
+    "domain": "content-autofill.googleapis.com",
+    "type": "65"
+  },
+  {
+    "ts": 1788252621.323158,
+    "domain": "content-autofill.googleapis.com",
+    "type": "1"
+  },
+  {
+    "ts": 1788252621.337748,
+    "domain": "data.bilibili.com",
+    "type": "65"
+  },
+  {
+    "ts": 1788252621.337892,
+    "domain": "data.bilibili.com",
+    "type": "1"
+  },
+  {
+    "ts": 1788252621.450152,
+    "domain": "api.live.bilibili.com",
+    "type": "65"
+  },
+  {
+    "ts": 1788252621.4503,
+    "domain": "api.live.bilibili.com",
+    "type": "1"
+  },
+  {
+    "ts": 1788252626.245297,
+    "domain": "dns.msftncsi.com",
+    "type": "1"
+  },
+  {
+    "ts": 1788252631.120581,
+    "domain": "archive.biliimg.com",
+    "type": "65"
+  },
+  {
+    "ts": 1788252631.120728,
+    "domain": "archive.biliimg.com",
+    "type": "1"
+  },
+  {
+    "ts": 1788252631.460318,
+    "domain": "_4483._https.b-baaa1g33as50r13vbgs9iegnai99b.edge.mountaintoys.cn",
+    "type": "65"
+  },
+  {
+    "ts": 1788252631.460466,
+    "domain": "b-baaa1g33as50r13vbgs9iegnai99b.edge.mountaintoys.cn",
+    "type": "1"
+  },
+  {
+    "ts": 1788252631.460806,
+    "domain": "_4483._https.b-baaa46elt218bbm4cgw1bs90enbts.edge.mountaintoys.cn",
+    "type": "65"
+  },
+  {
+    "ts": 1788252631.460927,
+    "domain": "b-baaa46elt218bbm4cgw1bs90enbts.edge.mountaintoys.cn",
+    "type": "1"
+  },
+  {
+    "ts": 1788252631.647284,
+    "domain": "_4483._https.b-baaa41ci4a114bbm4cgw1bs90e28ss.edge.mountaintoys.cn",
+    "type": "65"
+  },
+  {
+    "ts": 1788252631.647725,
+    "domain": "b-baaa41ci4a114bbm4cgw1bs90e28ss.edge.mountaintoys.cn",
+    "type": "1"
+  },
+  {
+    "ts": 1788252635.874965,
+    "domain": "bvc.bilivideo.com",
+    "type": "65"
+  },
+  {
+    "ts": 1788252635.875405,
+    "domain": "bvc.bilivideo.com",
+    "type": "1"
+  },
+  {
+    "ts": 1788252636.217868,
+    "domain": "interface.bilibili.com",
+    "type": "65"
+  },
+  {
+    "ts": 1788252636.218319,
+    "domain": "interface.bilibili.com",
+    "type": "1"
+  },
+  {
+    "ts": 1788252636.419724,
+    "domain": "_7826._https.broadcast.chat.bilibili.com",
+    "type": "65"
+  },
+  {
+    "ts": 1788252636.420184,
+    "domain": "broadcast.chat.bilibili.com",
+    "type": "1"
+  },
+  {
+    "ts": 1788252656.71378,
+    "domain": "update.googleapis.com",
+    "type": "65"
+  },
+  {
+    "ts": 1788252656.714185,
+    "domain": "update.googleapis.com",
+    "type": "1"
+  },
+  {
+    "ts": 1788252660.868521,
+    "domain": "msdl.microsoft.com",
+    "type": "28"
+  },
+  {
+    "ts": 1788252668.843653,
+    "domain": "galileotelemetry.tencent.com",
+    "type": "1"
+  },
+  {
+    "ts": 1788252668.843817,
+    "domain": "galileotelemetry.tencent.com",
+    "type": "65"
+  },
+  {
+    "ts": 1788252696.529035,
+    "domain": "passport.bilibili.com",
+    "type": "65"
+  },
+  {
+    "ts": 1788252696.529518,
+    "domain": "passport.bilibili.com",
+    "type": "1"
+  },
+  {
+    "ts": 1788252703.79308,
+    "domain": "lefile-api.lenovo.com",
+    "type": "1"
+  },
+  {
+    "ts": 1788252709.534337,
+    "domain": "beacons.gcp.gvt2.com",
+    "type": "65"
+  },
+  {
+    "ts": 1788252709.535063,
+    "domain": "beacons.gcp.gvt2.com",
+    "type": "1"
+  },
+  {
+    "ts": 1788252720.931126,
+    "domain": "msdl.microsoft.com",
+    "type": "28"
+  },
+  {
+    "ts": 1788252724.238585,
+    "domain": "h.trace.qq.com",
+    "type": "1"
+  },
+  {
+    "ts": 1788252724.690233,
+    "domain": "beacons.gcp.gvt2.com",
+    "type": "65"
+  },
+  {
+    "ts": 1788252724.690591,
+    "domain": "beacons.gcp.gvt2.com",
+    "type": "1"
+  },
+  {
+    "ts": 1788252771.332093,
+    "domain": "boss.hdslb.com",
+    "type": "65"
+  },
+  {
+    "ts": 1788252771.332244,
+    "domain": "boss.hdslb.com",
+    "type": "1"
+  },
+  {
+    "ts": 1788252771.44891,
+    "domain": "bimp.hdslb.com",
+    "type": "65"
+  },
+  {
+    "ts": 1788252771.449051,
+    "domain": "bimp.hdslb.com",
+    "type": "1"
+  },
+  {
+    "ts": 1788252780.991914,
+    "domain": "msdl.microsoft.com",
+    "type": "28"
+  },
+  {
+    "ts": 1788252783.839968,
+    "domain": "tpstelemetry.tencent.com",
+    "type": "1"
+  },
+  {
+    "ts": 1788252783.840117,
+    "domain": "tpstelemetry.tencent.com",
+    "type": "65"
+  },
+  {
+    "ts": 1788252789.678979,
+    "domain": "honeycomb.wpscdn.cn",
+    "type": "1"
+  },
+  {
+    "ts": 1788252808.694664,
+    "domain": "galileotelemetry.tencent.com",
+    "type": "1"
+  },
+  {
+    "ts": 1788252824.270943,
+    "domain": "ecs.office.com",
+    "type": "1"
+  },
+  {
+    "ts": 1788252841.060774,
+    "domain": "msdl.microsoft.com",
+    "type": "28"
+  },
+  {
+    "ts": 1788252878.460594,
+    "domain": "gitee.com",
+    "type": "28"
+  },
+  {
+    "ts": 1788252878.460784,
+    "domain": "gitee.com",
+    "type": "1"
+  },
+  {
+    "ts": 1788252878.49386,
+    "domain": "gitee.com",
+    "type": "1"
+  },
+  {
+    "ts": 1788252878.49386,
+    "domain": "gitee.com",
+    "type": "28"
+  },
+  {
+    "ts": 1788252879.509919,
+    "domain": "gitee.com",
+    "type": "28"
+  },
+  {
+    "ts": 1788252883.947663,
+    "domain": "login.wpscdn.cn",
+    "type": "1"
+  },
+  {
+    "ts": 1788252883.997728,
+    "domain": "logintcp.wps.cn",
+    "type": "1"
+  },
+  {
+    "ts": 1788252884.715409,
+    "domain": "clouddoc.wps.cn",
+    "type": "1"
+  },
+  {
+    "ts": 1788252901.113268,
+    "domain": "msdl.microsoft.com",
+    "type": "28"
+  },
+  {
+    "ts": 1788252910.497426,
+    "domain": "upos-sz-mirrorhwo1.bilivideo.com",
+    "type": "65"
+  },
+  {
+    "ts": 1788252910.49784,
+    "domain": "upos-sz-mirrorhwo1.bilivideo.com",
+    "type": "1"
+  },
+  {
+    "ts": 1788252934.643266,
+    "domain": "main.vscode-cdn.net",
+    "type": "65"
+  },
+  {
+    "ts": 1788252934.643748,
+    "domain": "main.vscode-cdn.net",
+    "type": "1"
+  },
+  {
+    "ts": 1788252945.843575,
+    "domain": "lb._dns-sd._udp.��",
+    "type": "12"
+  },
+  {
+    "ts": 1788252961.163597,
+    "domain": "msdl.microsoft.com",
+    "type": "28"
+  },
+  {
+    "ts": 1788253021.250597,
+    "domain": "msdl.microsoft.com",
+    "type": "28"
+  },
+  {
+    "ts": 1788253054.504867,
+    "domain": "upos-sz-estgoss.bilivideo.com",
+    "type": "65"
+  },
+  {
+    "ts": 1788253054.50538,
+    "domain": "upos-sz-estgoss.bilivideo.com",
+    "type": "1"
+  },
+  {
+    "ts": 1788253070.293597,
+    "domain": "docs.qq.com",
+    "type": "1"
+  },
+  {
+    "ts": 1788253070.293773,
+    "domain": "docs.qq.com",
+    "type": "65"
+  },
+  {
+    "ts": 1788253071.605554,
+    "domain": "flux.iqiyi.com",
+    "type": "1"
+  },
+  {
+    "ts": 1788253081.303501,
+    "domain": "msdl.microsoft.com",
+    "type": "28"
+  }
+]

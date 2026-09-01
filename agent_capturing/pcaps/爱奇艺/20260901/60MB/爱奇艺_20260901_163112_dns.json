@@ -1,0 +1,867 @@
+[
+  {
+    "ts": 1788251475.167797,
+    "domain": "www.iqiyi.com",
+    "type": "65"
+  },
+  {
+    "ts": 1788251475.167934,
+    "domain": "www.iqiyi.com",
+    "type": "1"
+  },
+  {
+    "ts": 1788251475.224755,
+    "domain": "static.iqiyi.com",
+    "type": "65"
+  },
+  {
+    "ts": 1788251475.225227,
+    "domain": "static.iqiyi.com",
+    "type": "1"
+  },
+  {
+    "ts": 1788251475.283806,
+    "domain": "qmsg.qy.net",
+    "type": "65"
+  },
+  {
+    "ts": 1788251475.283951,
+    "domain": "qmsg.qy.net",
+    "type": "1"
+  },
+  {
+    "ts": 1788251475.434548,
+    "domain": "opencdnh3.jomodns.com",
+    "type": "65"
+  },
+  {
+    "ts": 1788251475.434693,
+    "domain": "opencdnh3.jomodns.com",
+    "type": "1"
+  },
+  {
+    "ts": 1788251476.790636,
+    "domain": "mobile.events.data.microsoft.com",
+    "type": "1"
+  },
+  {
+    "ts": 1788251476.989069,
+    "domain": "security.iqiyi.com",
+    "type": "65"
+  },
+  {
+    "ts": 1788251476.989245,
+    "domain": "security.iqiyi.com",
+    "type": "1"
+  },
+  {
+    "ts": 1788251476.996144,
+    "domain": "stc.iqiyipic.com",
+    "type": "65"
+  },
+  {
+    "ts": 1788251476.996341,
+    "domain": "stc.iqiyipic.com",
+    "type": "1"
+  },
+  {
+    "ts": 1788251477.003766,
+    "domain": "static.pc.yyb.qq.com",
+    "type": "65"
+  },
+  {
+    "ts": 1788251477.003904,
+    "domain": "static.pc.yyb.qq.com",
+    "type": "1"
+  },
+  {
+    "ts": 1788251477.006662,
+    "domain": "t7z.cupid.iqiyi.com",
+    "type": "65"
+  },
+  {
+    "ts": 1788251477.007033,
+    "domain": "t7z.cupid.iqiyi.com",
+    "type": "1"
+  },
+  {
+    "ts": 1788251477.008289,
+    "domain": "mesh.if.iqiyi.com",
+    "type": "65"
+  },
+  {
+    "ts": 1788251477.008435,
+    "domain": "mesh.if.iqiyi.com",
+    "type": "1"
+  },
+  {
+    "ts": 1788251477.078149,
+    "domain": "pic0.iqiyipic.com",
+    "type": "65"
+  },
+  {
+    "ts": 1788251477.078303,
+    "domain": "pic0.iqiyipic.com",
+    "type": "1"
+  },
+  {
+    "ts": 1788251477.107981,
+    "domain": "static-s.iqiyi.com",
+    "type": "65"
+  },
+  {
+    "ts": 1788251477.108153,
+    "domain": "static-s.iqiyi.com",
+    "type": "1"
+  },
+  {
+    "ts": 1788251477.109718,
+    "domain": "static-d.iqiyi.com",
+    "type": "65"
+  },
+  {
+    "ts": 1788251477.109997,
+    "domain": "static-d.iqiyi.com",
+    "type": "1"
+  },
+  {
+    "ts": 1788251477.170295,
+    "domain": "content-autofill.googleapis.com",
+    "type": "65"
+  },
+  {
+    "ts": 1788251477.170426,
+    "domain": "content-autofill.googleapis.com",
+    "type": "1"
+  },
+  {
+    "ts": 1788251477.227341,
+    "domain": "zx.20130123.com",
+    "type": "65"
+  },
+  {
+    "ts": 1788251477.227476,
+    "domain": "zx.20130123.com",
+    "type": "1"
+  },
+  {
+    "ts": 1788251477.545016,
+    "domain": "msg.qy.net",
+    "type": "65"
+  },
+  {
+    "ts": 1788251477.545198,
+    "domain": "msg.qy.net",
+    "type": "1"
+  },
+  {
+    "ts": 1788251477.565253,
+    "domain": "sj.qq.com",
+    "type": "65"
+  },
+  {
+    "ts": 1788251477.565404,
+    "domain": "sj.qq.com",
+    "type": "1"
+  },
+  {
+    "ts": 1788251477.575845,
+    "domain": "pic4.iqiyipic.com",
+    "type": "65"
+  },
+  {
+    "ts": 1788251477.575985,
+    "domain": "pic4.iqiyipic.com",
+    "type": "1"
+  },
+  {
+    "ts": 1788251477.585965,
+    "domain": "pic8.iqiyipic.com",
+    "type": "65"
+  },
+  {
+    "ts": 1788251477.586116,
+    "domain": "pic8.iqiyipic.com",
+    "type": "1"
+  },
+  {
+    "ts": 1788251477.58635,
+    "domain": "www.iqiyipic.com",
+    "type": "65"
+  },
+  {
+    "ts": 1788251477.586461,
+    "domain": "www.iqiyipic.com",
+    "type": "1"
+  },
+  {
+    "ts": 1788251477.594758,
+    "domain": "pic9.iqiyipic.com",
+    "type": "65"
+  },
+  {
+    "ts": 1788251477.594883,
+    "domain": "pic9.iqiyipic.com",
+    "type": "1"
+  },
+  {
+    "ts": 1788251477.607348,
+    "domain": "pic7.iqiyipic.com",
+    "type": "65"
+  },
+  {
+    "ts": 1788251477.607635,
+    "domain": "pic7.iqiyipic.com",
+    "type": "1"
+  },
+  {
+    "ts": 1788251477.613897,
+    "domain": "pic1.iqiyipic.com",
+    "type": "65"
+  },
+  {
+    "ts": 1788251477.614036,
+    "domain": "pic1.iqiyipic.com",
+    "type": "1"
+  },
+  {
+    "ts": 1788251477.63084,
+    "domain": "rumt-zh.com",
+    "type": "65"
+  },
+  {
+    "ts": 1788251477.630986,
+    "domain": "rumt-zh.com",
+    "type": "1"
+  },
+  {
+    "ts": 1788251477.837017,
+    "domain": "dfp-business.iqiyi.com",
+    "type": "65"
+  },
+  {
+    "ts": 1788251477.837318,
+    "domain": "dfp-business.iqiyi.com",
+    "type": "1"
+  },
+  {
+    "ts": 1788251477.940756,
+    "domain": "pic3.iqiyipic.com",
+    "type": "65"
+  },
+  {
+    "ts": 1788251477.940913,
+    "domain": "pic3.iqiyipic.com",
+    "type": "1"
+  },
+  {
+    "ts": 1788251477.991432,
+    "domain": "amsg.qy.net",
+    "type": "65"
+  },
+  {
+    "ts": 1788251477.991566,
+    "domain": "amsg.qy.net",
+    "type": "1"
+  },
+  {
+    "ts": 1788251478.182818,
+    "domain": "m.iqiyipic.com",
+    "type": "65"
+  },
+  {
+    "ts": 1788251478.182941,
+    "domain": "m.iqiyipic.com",
+    "type": "1"
+  },
+  {
+    "ts": 1788251478.184084,
+    "domain": "pic5.iqiyipic.com",
+    "type": "65"
+  },
+  {
+    "ts": 1788251478.184228,
+    "domain": "pic5.iqiyipic.com",
+    "type": "1"
+  },
+  {
+    "ts": 1788251478.217987,
+    "domain": "pic6.iqiyipic.com",
+    "type": "65"
+  },
+  {
+    "ts": 1788251478.2181,
+    "domain": "pic6.iqiyipic.com",
+    "type": "1"
+  },
+  {
+    "ts": 1788251478.218295,
+    "domain": "pic2.iqiyipic.com",
+    "type": "65"
+  },
+  {
+    "ts": 1788251478.218437,
+    "domain": "pic2.iqiyipic.com",
+    "type": "1"
+  },
+  {
+    "ts": 1788251478.218839,
+    "domain": "static.g.iqiyi.com",
+    "type": "65"
+  },
+  {
+    "ts": 1788251478.219067,
+    "domain": "static.g.iqiyi.com",
+    "type": "1"
+  },
+  {
+    "ts": 1788251478.609731,
+    "domain": "otheve.beacon.qq.com",
+    "type": "65"
+  },
+  {
+    "ts": 1788251478.609913,
+    "domain": "otheve.beacon.qq.com",
+    "type": "1"
+  },
+  {
+    "ts": 1788251478.637907,
+    "domain": "cook.iqiyi.com",
+    "type": "65"
+  },
+  {
+    "ts": 1788251478.638058,
+    "domain": "cook.iqiyi.com",
+    "type": "1"
+  },
+  {
+    "ts": 1788251479.272816,
+    "domain": "cache.video.iqiyi.com",
+    "type": "65"
+  },
+  {
+    "ts": 1788251479.272988,
+    "domain": "cache.video.iqiyi.com",
+    "type": "1"
+  },
+  {
+    "ts": 1788251479.411656,
+    "domain": "pcw-data.video.iqiyi.com",
+    "type": "65"
+  },
+  {
+    "ts": 1788251479.411977,
+    "domain": "pcw-data.video.iqiyi.com",
+    "type": "1"
+  },
+  {
+    "ts": 1788251479.598439,
+    "domain": "n1cloudcdnct.inter.71edge.com",
+    "type": "65"
+  },
+  {
+    "ts": 1788251479.5986,
+    "domain": "n1cloudcdnct.inter.71edge.com",
+    "type": "1"
+  },
+  {
+    "ts": 1788251479.861079,
+    "domain": "pc-store.lenovomm.cn",
+    "type": "1"
+  },
+  {
+    "ts": 1788251480.075209,
+    "domain": "emsg.qy.net",
+    "type": "65"
+  },
+  {
+    "ts": 1788251480.075359,
+    "domain": "emsg.qy.net",
+    "type": "1"
+  },
+  {
+    "ts": 1788251480.075843,
+    "domain": "bmsg.qy.net",
+    "type": "65"
+  },
+  {
+    "ts": 1788251480.07597,
+    "domain": "bmsg.qy.net",
+    "type": "1"
+  },
+  {
+    "ts": 1788251480.301306,
+    "domain": "shuc-pc-hunt.ksord.com",
+    "type": "1"
+  },
+  {
+    "ts": 1788251480.499008,
+    "domain": "cloud-pclb.lenovomm.com",
+    "type": "1"
+  },
+  {
+    "ts": 1788251481.036793,
+    "domain": "xyp-n.kuiniuca.com",
+    "type": "28"
+  },
+  {
+    "ts": 1788251481.036793,
+    "domain": "natdetection.onethingpcs.com",
+    "type": "28"
+  },
+  {
+    "ts": 1788251481.036942,
+    "domain": "xyp-n.kuiniuca.com",
+    "type": "1"
+  },
+  {
+    "ts": 1788251481.579584,
+    "domain": "legionzone.lenovo.com",
+    "type": "1"
+  },
+  {
+    "ts": 1788251481.962543,
+    "domain": "lzupdate.lenovo.com.cn",
+    "type": "1"
+  },
+  {
+    "ts": 1788251482.998561,
+    "domain": "duosuna.lenovo.com",
+    "type": "1"
+  },
+  {
+    "ts": 1788251483.075166,
+    "domain": "sd-gl.xinqiucc.com",
+    "type": "1"
+  },
+  {
+    "ts": 1788251483.25801,
+    "domain": "rumt-zh.com",
+    "type": "65"
+  },
+  {
+    "ts": 1788251483.258446,
+    "domain": "rumt-zh.com",
+    "type": "1"
+  },
+  {
+    "ts": 1788251484.177119,
+    "domain": "sdk1xyajs.data.kuiniuca.com",
+    "type": "1"
+  },
+  {
+    "ts": 1788251484.177119,
+    "domain": "smartdl.lenovo.com.cn",
+    "type": "1"
+  },
+  {
+    "ts": 1788251485.248504,
+    "domain": "yybadaccess.3g.qq.com",
+    "type": "65"
+  },
+  {
+    "ts": 1788251485.248982,
+    "domain": "yybadaccess.3g.qq.com",
+    "type": "1"
+  },
+  {
+    "ts": 1788251485.401574,
+    "domain": "res.wx.qq.com",
+    "type": "65"
+  },
+  {
+    "ts": 1788251485.402638,
+    "domain": "res.wx.qq.com",
+    "type": "1"
+  },
+  {
+    "ts": 1788251485.465155,
+    "domain": "open.weixin.qq.com",
+    "type": "65"
+  },
+  {
+    "ts": 1788251485.465601,
+    "domain": "open.weixin.qq.com",
+    "type": "1"
+  },
+  {
+    "ts": 1788251486.396665,
+    "domain": "otheve.beacon.qq.com",
+    "type": "65"
+  },
+  {
+    "ts": 1788251486.397115,
+    "domain": "otheve.beacon.qq.com",
+    "type": "1"
+  },
+  {
+    "ts": 1788251487.008776,
+    "domain": "data.video.iqiyi.com",
+    "type": "65"
+  },
+  {
+    "ts": 1788251487.009326,
+    "domain": "data.video.iqiyi.com",
+    "type": "1"
+  },
+  {
+    "ts": 1788251487.191801,
+    "domain": "qzs.gdtimg.com",
+    "type": "65"
+  },
+  {
+    "ts": 1788251487.192268,
+    "domain": "qzs.gdtimg.com",
+    "type": "1"
+  },
+  {
+    "ts": 1788251487.966565,
+    "domain": "beacon.cdn.qq.com",
+    "type": "65"
+  },
+  {
+    "ts": 1788251487.967015,
+    "domain": "beacon.cdn.qq.com",
+    "type": "1"
+  },
+  {
+    "ts": 1788251488.066303,
+    "domain": "tyaqy.m.cn.miaozhen.com",
+    "type": "65"
+  },
+  {
+    "ts": 1788251488.066772,
+    "domain": "tyaqy.m.cn.miaozhen.com",
+    "type": "1"
+  },
+  {
+    "ts": 1788251488.069177,
+    "domain": "rtbasia.iqiyi.com",
+    "type": "65"
+  },
+  {
+    "ts": 1788251488.069592,
+    "domain": "rtbasia.iqiyi.com",
+    "type": "1"
+  },
+  {
+    "ts": 1788251488.070835,
+    "domain": "ckm.iqiyi.com",
+    "type": "65"
+  },
+  {
+    "ts": 1788251488.071147,
+    "domain": "ckm.iqiyi.com",
+    "type": "1"
+  },
+  {
+    "ts": 1788251488.231386,
+    "domain": "gatherer.m.qq.com",
+    "type": "65"
+  },
+  {
+    "ts": 1788251488.231827,
+    "domain": "gatherer.m.qq.com",
+    "type": "1"
+  },
+  {
+    "ts": 1788251488.248212,
+    "domain": "game.weixin.qq.com",
+    "type": "65"
+  },
+  {
+    "ts": 1788251488.249539,
+    "domain": "game.weixin.qq.com",
+    "type": "1"
+  },
+  {
+    "ts": 1788251488.263389,
+    "domain": "m.reachmax.cn",
+    "type": "65"
+  },
+  {
+    "ts": 1788251488.263823,
+    "domain": "m.reachmax.cn",
+    "type": "1"
+  },
+  {
+    "ts": 1788251488.274464,
+    "domain": "act.vip.iqiyi.com",
+    "type": "65"
+  },
+  {
+    "ts": 1788251488.275224,
+    "domain": "act.vip.iqiyi.com",
+    "type": "1"
+  },
+  {
+    "ts": 1788251488.728688,
+    "domain": "ldc.lenovomm.com",
+    "type": "1"
+  },
+  {
+    "ts": 1788251488.787098,
+    "domain": "cm.cn.miaozhen.com",
+    "type": "65"
+  },
+  {
+    "ts": 1788251488.787263,
+    "domain": "cm.cn.miaozhen.com",
+    "type": "1"
+  },
+  {
+    "ts": 1788251489.411843,
+    "domain": "bdcdnct.inter.71edge.com",
+    "type": "65"
+  },
+  {
+    "ts": 1788251489.412002,
+    "domain": "bdcdnct.inter.71edge.com",
+    "type": "1"
+  },
+  {
+    "ts": 1788251489.417281,
+    "domain": "oth.str.beacon.qq.com",
+    "type": "65"
+  },
+  {
+    "ts": 1788251489.417505,
+    "domain": "oth.str.beacon.qq.com",
+    "type": "1"
+  },
+  {
+    "ts": 1788251489.82898,
+    "domain": "mpaas.iqiyi.com",
+    "type": "65"
+  },
+  {
+    "ts": 1788251489.829126,
+    "domain": "mpaas.iqiyi.com",
+    "type": "1"
+  },
+  {
+    "ts": 1788251490.104449,
+    "domain": "pcw-api.iqiyi.com",
+    "type": "65"
+  },
+  {
+    "ts": 1788251490.104848,
+    "domain": "pcw-api.iqiyi.com",
+    "type": "1"
+  },
+  {
+    "ts": 1788251490.464888,
+    "domain": "sdk.e.qq.com",
+    "type": "65"
+  },
+  {
+    "ts": 1788251490.465266,
+    "domain": "sdk.e.qq.com",
+    "type": "1"
+  },
+  {
+    "ts": 1788251490.738278,
+    "domain": "iface2.iqiyi.com",
+    "type": "65"
+  },
+  {
+    "ts": 1788251490.738598,
+    "domain": "iface2.iqiyi.com",
+    "type": "1"
+  },
+  {
+    "ts": 1788251490.763892,
+    "domain": "iface2.iqiyi.com",
+    "type": "1"
+  },
+  {
+    "ts": 1788251490.856151,
+    "domain": "emoticon-sns.iqiyi.com",
+    "type": "65"
+  },
+  {
+    "ts": 1788251490.856544,
+    "domain": "emoticon-sns.iqiyi.com",
+    "type": "1"
+  },
+  {
+    "ts": 1788251491.980111,
+    "domain": "api.vip.iqiyi.com",
+    "type": "65"
+  },
+  {
+    "ts": 1788251491.980723,
+    "domain": "api.vip.iqiyi.com",
+    "type": "1"
+  },
+  {
+    "ts": 1788251492.341449,
+    "domain": "img7.iqiyipic.com",
+    "type": "65"
+  },
+  {
+    "ts": 1788251492.341869,
+    "domain": "img7.iqiyipic.com",
+    "type": "1"
+  },
+  {
+    "ts": 1788251492.659014,
+    "domain": "browsertdidticket.m.qq.com",
+    "type": "65"
+  },
+  {
+    "ts": 1788251492.65946,
+    "domain": "browsertdidticket.m.qq.com",
+    "type": "1"
+  },
+  {
+    "ts": 1788251492.904373,
+    "domain": "serv.vip.iqiyi.com",
+    "type": "65"
+  },
+  {
+    "ts": 1788251492.904738,
+    "domain": "serv.vip.iqiyi.com",
+    "type": "1"
+  },
+  {
+    "ts": 1788251493.019603,
+    "domain": "sns-comment.iqiyi.com",
+    "type": "65"
+  },
+  {
+    "ts": 1788251493.020034,
+    "domain": "sns-comment.iqiyi.com",
+    "type": "1"
+  },
+  {
+    "ts": 1788251493.959446,
+    "domain": "i.vip.iqiyi.com",
+    "type": "65"
+  },
+  {
+    "ts": 1788251493.959864,
+    "domain": "i.vip.iqiyi.com",
+    "type": "1"
+  },
+  {
+    "ts": 1788251494.247551,
+    "domain": "passport.iqiyi.com",
+    "type": "65"
+  },
+  {
+    "ts": 1788251494.24794,
+    "domain": "passport.iqiyi.com",
+    "type": "1"
+  },
+  {
+    "ts": 1788251494.254838,
+    "domain": "cm.mdfull.com",
+    "type": "65"
+  },
+  {
+    "ts": 1788251494.255227,
+    "domain": "cm.mdfull.com",
+    "type": "1"
+  },
+  {
+    "ts": 1788251494.26089,
+    "domain": "cm.mdfull.com",
+    "type": "1"
+  },
+  {
+    "ts": 1788251494.269438,
+    "domain": "cm.mdfull.com",
+    "type": "65"
+  },
+  {
+    "ts": 1788251494.270012,
+    "domain": "cm.mdfull.com",
+    "type": "1"
+  },
+  {
+    "ts": 1788251494.275697,
+    "domain": "passport.iqiyi.com",
+    "type": "1"
+  },
+  {
+    "ts": 1788251494.294471,
+    "domain": "cm.mdfull.com",
+    "type": "65"
+  },
+  {
+    "ts": 1788251494.294946,
+    "domain": "cm.mdfull.com",
+    "type": "1"
+  },
+  {
+    "ts": 1788251502.390708,
+    "domain": "hao.lenovo.com.cn",
+    "type": "1"
+  },
+  {
+    "ts": 1788251502.964198,
+    "domain": "cloud-cdn.lenovomm.com",
+    "type": "1"
+  },
+  {
+    "ts": 1788251509.159916,
+    "domain": "bar-i.iqiyi.com",
+    "type": "65"
+  },
+  {
+    "ts": 1788251509.160332,
+    "domain": "bar-i.iqiyi.com",
+    "type": "1"
+  },
+  {
+    "ts": 1788251509.168357,
+    "domain": "cmts.iqiyi.com",
+    "type": "65"
+  },
+  {
+    "ts": 1788251509.16875,
+    "domain": "cmts.iqiyi.com",
+    "type": "1"
+  },
+  {
+    "ts": 1788251509.205586,
+    "domain": "bscdnct.inter.71edge.com",
+    "type": "65"
+  },
+  {
+    "ts": 1788251509.205989,
+    "domain": "bscdnct.inter.71edge.com",
+    "type": "1"
+  },
+  {
+    "ts": 1788251509.256912,
+    "domain": "control-i.iqiyi.com",
+    "type": "65"
+  },
+  {
+    "ts": 1788251509.25733,
+    "domain": "control-i.iqiyi.com",
+    "type": "1"
+  },
+  {
+    "ts": 1788251509.313972,
+    "domain": "static-lvjing.iqiyi.com",
+    "type": "65"
+  },
+  {
+    "ts": 1788251509.314402,
+    "domain": "static-lvjing.iqiyi.com",
+    "type": "1"
+  },
+  {
+    "ts": 1788251509.470632,
+    "domain": "community.iqiyi.com",
+    "type": "65"
+  },
+  {
+    "ts": 1788251509.471015,
+    "domain": "community.iqiyi.com",
+    "type": "1"
+  }
+]

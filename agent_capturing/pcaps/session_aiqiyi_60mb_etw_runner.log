@@ -1,0 +1,6 @@
+[runner] 起 ETW trace … (如弹 UAC 请点确认)
+[runner] ETW trace 已启动
+[runner] driver chrome pids: [6764, 31584, 33192, 35444, 38356, 40928, 42312, 42996]
+[runner] 已导航 https://www.iqiyi.com
+[runner] 点击: CLICKED; 
+[runner] 播放: paused=false t=10.763473

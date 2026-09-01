@@ -1,0 +1,10 @@
+{
+  "app": "爱奇艺",
+  "channel": "60MB",
+  "entry_url": "https://www.iqiyi.com",
+  "card_selector": "a[href*='/v_']",
+  "card_filter_js": "r.width>50 && r.height>30",
+  "ensure_play_js": "v.muted=true; v.play();",
+  "total_mb": 60,
+  "stall_timeout": 90
+}

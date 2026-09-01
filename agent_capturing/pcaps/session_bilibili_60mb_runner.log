@@ -1,0 +1,6 @@
+[runner] 并行起 ETW trace … (如弹 UAC 请点确认)
+[runner] ETW trace 已启动 (与抓包/psutil 并行)
+[runner] driver chrome pids: [24732, 33020, 36200, 39368, 41008, 41652, 41760, 42892]
+[runner] 已导航 https://www.bilibili.com
+[runner] 点击: CLICKED; 50元一杯？史上首款“日本天价冷水泡面”！倒反天罡！
+[runner] 播放: paused=false t=10.240036

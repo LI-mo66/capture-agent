@@ -308,8 +308,6 @@ def join(pcap_path: str, timeline_path: str = None, legacy_path: str = None,
     etw_tol = max(5.0, tol)
 
     out_flows = []
-    by_label = defaultdict(int)
-    by_proc = defaultdict(int)
     pid_reuse_downgraded = 0
     etw_rescued = 0
     for f in flows:
@@ -337,15 +335,10 @@ def join(pcap_path: str, timeline_path: str = None, legacy_path: str = None,
                         pid_reuse_downgraded += 1
                     elif label == "target":
                         etw_rescued += 1
-                    rec = dict(f, pid=pid, proc=proc, label=label, via="etw")
-                    out_flows.append(rec)
-                    by_label[label] += f["bytes"]
-                    by_proc["%s(%d)" % (proc or "?", pid)] += f["bytes"]
+                    out_flows.append(dict(f, pid=pid, proc=proc, label=label, via="etw"))
                     break
             else:
-                rec = dict(f, pid=None, proc="", label="unattributed", via=via)
-                out_flows.append(rec)
-                by_label["unattributed"] += f["bytes"]
+                out_flows.append(dict(f, pid=None, proc="", label="unattributed", via=via))
             continue
         if iv is None:
             pid, proc, label = None, "", "unattributed"
@@ -364,12 +357,18 @@ def join(pcap_path: str, timeline_path: str = None, legacy_path: str = None,
                 pid_reuse_downgraded += 1
                 if reg_name and not proc:
                     proc = reg_name
-        rec = dict(f, pid=(iv[2] if iv else None), proc=proc, label=label, via=via)
-        out_flows.append(rec)
-        by_label[label] += f["bytes"]
-        if rec["pid"] is not None:
-            by_proc["%s(%d)" % (proc or "?", rec["pid"])] += f["bytes"]
+        out_flows.append(dict(f, pid=(iv[2] if iv else None), proc=proc,
+                              label=label, via=via))
 
+    # ── 汇总阶段 (2026-09-01 调整): 在整个管线合并完成后, 基于最终 flows
+    #    统一计算 target/background/unattributed 比例 — psutil(pass1) 与 ETW(pass2)
+    #    不再各自构成整体, 比例只取最终合并结果 (via 区分可信度, 标签口径不变)。
+    by_label = defaultdict(int)
+    by_proc = defaultdict(int)
+    for rec in out_flows:
+        by_label[rec["label"]] += rec["bytes"]
+        if rec["pid"] is not None:
+            by_proc["%s(%d)" % (rec["proc"] or "?", rec["pid"])] += rec["bytes"]
     total = sum(by_label.values()) or 1
     unattr_ratio = by_label["unattributed"] / total
     flows_sorted = sorted(out_flows, key=lambda x: -x["bytes"])
@@ -381,6 +380,7 @@ def join(pcap_path: str, timeline_path: str = None, legacy_path: str = None,
             "generated_at": time.strftime("%Y-%m-%d %H:%M:%S"),
             "pcap_stats": pcap_stats,
             "etw_pass2": bool(etw_events),
+            "ratio_computed_on": "final_merged_psutil_etw",
         },
         "flows": flows_sorted,
         "summary": {

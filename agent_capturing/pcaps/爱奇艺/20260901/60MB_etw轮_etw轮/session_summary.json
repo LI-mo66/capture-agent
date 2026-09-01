@@ -1,0 +1,18 @@
+{
+  "output_dir": "pcaps/爱奇艺/20260901/60MB_etw轮_etw轮",
+  "pcap": "pcaps/爱奇艺/20260901/60MB_etw轮_etw轮/fixed.pcap",
+  "flows_labeled": "pcaps/爱奇艺/20260901/60MB_etw轮_etw轮/爱奇艺_20260901_163503_flows_labeled.json",
+  "target_domains": "pcaps/爱奇艺/20260901/60MB_etw轮_etw轮/爱奇艺_20260901_163503_target_domains.json",
+  "driver_pids": [
+    6764,
+    31584,
+    33192,
+    35444,
+    38356,
+    40928,
+    42312,
+    42996
+  ],
+  "etw": true,
+  "note": "ETW 停止 UAC 超时, ETL 手动解析补齐三源 join"
+}

@@ -1,0 +1,10 @@
+{
+  "app": "哔哩哔哩",
+  "channel": "60MB",
+  "entry_url": "https://www.bilibili.com",
+  "card_selector": "a[href*='/video/']",
+  "card_filter_js": "r.width>150 && r.height>80 && r.y>100 && r.y<1200",
+  "ensure_play_js": "v.muted=true; v.play();",
+  "total_mb": 60,
+  "stall_timeout": 90
+}

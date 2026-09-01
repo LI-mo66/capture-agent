@@ -1,0 +1,973 @@
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 0, "name": "System Idle Process", "ppid": 0}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 4, "name": "System", "ppid": 0}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 332, "name": "", "ppid": 4}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 376, "name": "Registry", "ppid": 4}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 1108, "name": "fontdrvhost.exe", "ppid": 1840}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 1156, "name": "smss.exe", "ppid": 4}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 1304, "name": "fontdrvhost.exe", "ppid": 1948}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 1528, "name": "TencentDocs.exe", "ppid": 15472}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 1752, "name": "csrss.exe", "ppid": 1512}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 1840, "name": "wininit.exe", "ppid": 1512}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 1848, "name": "csrss.exe", "ppid": 1832}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 1852, "name": "svchost.exe", "ppid": 1996}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 1920, "name": "claude.exe", "ppid": 28960}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 1948, "name": "winlogon.exe", "ppid": 1832}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 1996, "name": "services.exe", "ppid": 1840}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 2004, "name": "LsaIso.exe", "ppid": 1840}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 2024, "name": "lsass.exe", "ppid": 1840}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 2044, "name": "msedgewebview2.exe", "ppid": 7748}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 2056, "name": "WUDFHost.exe", "ppid": 1996}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 2152, "name": "svchost.exe", "ppid": 1996}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 2196, "name": "svchost.exe", "ppid": 1996}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 2260, "name": "cfpixeleditor.exe", "ppid": 8740}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 2264, "name": "RuntimeBroker.exe", "ppid": 1852}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 2288, "name": "WUDFHost.exe", "ppid": 1996}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 2364, "name": "dwm.exe", "ppid": 1948}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 2384, "name": "msedgewebview2.exe", "ppid": 17796}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 2396, "name": "msedgewebview2.exe", "ppid": 17796}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 2416, "name": "svchost.exe", "ppid": 1996}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 2500, "name": "svchost.exe", "ppid": 1996}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 2520, "name": "AppActions.exe", "ppid": 1852}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 2548, "name": "svchost.exe", "ppid": 1996}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 2556, "name": "svchost.exe", "ppid": 1996}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 2636, "name": "svchost.exe", "ppid": 1996}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 2644, "name": "WUDFHost.exe", "ppid": 1996}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 2712, "name": "svchost.exe", "ppid": 1996}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 2740, "name": "svchost.exe", "ppid": 1996}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 2844, "name": "svchost.exe", "ppid": 1996}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 2872, "name": "svchost.exe", "ppid": 1996}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 3000, "name": "svchost.exe", "ppid": 1996}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 3044, "name": "svchost.exe", "ppid": 1996}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 3052, "name": "svchost.exe", "ppid": 1996}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 3168, "name": "ChsIME.exe", "ppid": 1852}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 3188, "name": "svchost.exe", "ppid": 1996}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 3212, "name": "WUDFHost.exe", "ppid": 1996}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 3316, "name": "SmartEngineHostN64.exe", "ppid": 5688}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 3376, "name": "svchost.exe", "ppid": 1996}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 3516, "name": "svchost.exe", "ppid": 1996}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 3540, "name": "svchost.exe", "ppid": 1996}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 3560, "name": "svchost.exe", "ppid": 1996}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 3572, "name": "NVDisplay.Container.exe", "ppid": 1996}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 3636, "name": "svchost.exe", "ppid": 1996}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 3708, "name": "svchost.exe", "ppid": 1996}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 3716, "name": "svchost.exe", "ppid": 1996}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 3724, "name": "svchost.exe", "ppid": 1996}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 3792, "name": "WUDFHost.exe", "ppid": 1996}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 3848, "name": "MemCompression", "ppid": 4}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 3904, "name": "svchost.exe", "ppid": 1996}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 3952, "name": "svchost.exe", "ppid": 1996}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 3964, "name": "svchost.exe", "ppid": 1996}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 4016, "name": "svchost.exe", "ppid": 1996}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 4080, "name": "svchost.exe", "ppid": 1996}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 4132, "name": "svchost.exe", "ppid": 1996}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 4276, "name": "svchost.exe", "ppid": 1996}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 4472, "name": "svchost.exe", "ppid": 1996}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 4488, "name": "svchost.exe", "ppid": 1996}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 4520, "name": "LeFile.exe", "ppid": 30592}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 4628, "name": "svchost.exe", "ppid": 1996}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 4656, "name": "FileCoAuth.exe", "ppid": 1852}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 4728, "name": "svchost.exe", "ppid": 1996}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 4784, "name": "WeChatAppEx.exe", "ppid": 7360}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 4820, "name": "msedge.exe", "ppid": 24872}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 4836, "name": "svchost.exe", "ppid": 1996}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 4916, "name": "svchost.exe", "ppid": 1996}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 4960, "name": "svchost.exe", "ppid": 1996}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 5116, "name": "spoolsv.exe", "ppid": 1996}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 5128, "name": "NVDisplay.Container.exe", "ppid": 3572}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 5152, "name": "svchost.exe", "ppid": 1996}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 5168, "name": "svchost.exe", "ppid": 1996}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 5240, "name": "Code.exe", "ppid": 12676}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 5248, "name": "niauth_daemon.exe", "ppid": 1996}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 5404, "name": "msedge.exe", "ppid": 24872}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 5412, "name": "svchost.exe", "ppid": 1996}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 5456, "name": "AISControlService.exe", "ppid": 1996}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 5484, "name": "LeASWpTip.exe", "ppid": 13084}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 5508, "name": "clash-verge-service.exe", "ppid": 1996}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 5520, "name": "AppleMobileDeviceService.exe", "ppid": 1996}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 5528, "name": "SmartServer.exe", "ppid": 1996}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 5536, "name": "AGMService.exe", "ppid": 1996}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 5544, "name": "AdskLicensingService.exe", "ppid": 1996}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 5552, "name": "svchost.exe", "ppid": 1996}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 5560, "name": "svchost.exe", "ppid": 1996}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 5568, "name": "OfficeClickToRun.exe", "ppid": 1996}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 5580, "name": "FNPLicensingService.exe", "ppid": 1996}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 5588, "name": "ipf_uf.exe", "ppid": 1996}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 5600, "name": "cer_service.exe", "ppid": 1996}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 5628, "name": "FNPLicensingService64.exe", "ppid": 1996}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 5636, "name": "jhi_service.exe", "ppid": 1996}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 5644, "name": "svchost.exe", "ppid": 1996}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 5652, "name": "LISFService.exe", "ppid": 1996}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 5660, "name": "ipfsvc.exe", "ppid": 1996}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 5676, "name": "IntelAudioService.exe", "ppid": 1996}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 5688, "name": "LenovoSmartService.exe", "ppid": 1996}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 5696, "name": "svchost.exe", "ppid": 1996}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 5704, "name": "LenovoUtilityService.exe", "ppid": 1996}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 5712, "name": "GAService.exe", "ppid": 1996}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 5724, "name": "LenovoPcManagerService.exe", "ppid": 1996}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 5732, "name": "lkads.exe", "ppid": 1996}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 5748, "name": "LeCloudService.exe", "ppid": 1996}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 5792, "name": "QiyiService.exe", "ppid": 1996}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 5800, "name": "LenovoServiceAS.exe", "ppid": 1996}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 5828, "name": "MSOfficePLUSService.exe", "ppid": 1996}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 5848, "name": "svchost.exe", "ppid": 1996}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 6012, "name": "LZService.exe", "ppid": 1996}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 6028, "name": "LeFile.exe", "ppid": 30592}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 6044, "name": "VirtualCamera_Installer.exe", "ppid": 1996}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 6052, "name": "s7oiehsx64.exe", "ppid": 1996}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 6068, "name": "RtkBtManServ.exe", "ppid": 1996}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 6076, "name": "RtkAudUService64.exe", "ppid": 1996}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 6084, "name": "S7TraceService64x.exe", "ppid": 1996}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 6092, "name": "svchost.exe", "ppid": 1996}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 6100, "name": "NahimicService.exe", "ppid": 1996}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 6108, "name": "SangforPWEx.exe", "ppid": 1996}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 6124, "name": "SangforPromoteService.exe", "ppid": 1996}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 6132, "name": "Siemens.Telemetry.Connector.Windows.Service.exe", "ppid": 1996}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 6140, "name": "Siemens.Automation.Tracing.ETW.EventCollector.ServiceHost.exe", "ppid": 1996}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 6152, "name": "MpDefenderCoreService.exe", "ppid": 1996}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 6228, "name": "svchost.exe", "ppid": 1996}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 6416, "name": "svchost.exe", "ppid": 1996}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 6464, "name": "msedgewebview2.exe", "ppid": 7748}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 6796, "name": "svchost.exe", "ppid": 1996}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 6968, "name": "svchost.exe", "ppid": 1996}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 7240, "name": "WmiApSrv.exe", "ppid": 1996}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 7308, "name": "svchost.exe", "ppid": 1996}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 7360, "name": "WeChatAppEx.exe", "ppid": 19880}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 7380, "name": "msedge.exe", "ppid": 24872}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 7404, "name": "claude.exe", "ppid": 28960}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 7748, "name": "msedgewebview2.exe", "ppid": 32212}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 7788, "name": "nidmsrv.exe", "ppid": 1996}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 7796, "name": "lktsrv.exe", "ppid": 1996}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 7816, "name": "lkcitdl.exe", "ppid": 1996}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 8044, "name": "WmiPrvSE.exe", "ppid": 1852}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 8108, "name": "svchost.exe", "ppid": 1996}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 8128, "name": "Locator.exe", "ppid": 1996}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 8156, "name": "WmiPrvSE.exe", "ppid": 1852}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 8476, "name": "node.exe", "ppid": 35888}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 8648, "name": "svchost.exe", "ppid": 1996}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 8724, "name": "RuntimeBroker.exe", "ppid": 1852}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 8820, "name": "SmartEngineTray.exe", "ppid": 19040}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 8880, "name": "msedge.exe", "ppid": 24872}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 9108, "name": "dllhost.exe", "ppid": 1852}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 9184, "name": "QQLiveLCService.exe", "ppid": 30432}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 9256, "name": "ipf_helper.exe", "ppid": 5588}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 9324, "name": "Weixin.exe", "ppid": 19880}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 9328, "name": "nierserver.exe", "ppid": 12676}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 9368, "name": "SangforUDProtectEx.exe", "ppid": 6108}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 9376, "name": "VirtualCameraService.exe", "ppid": 6044}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 9416, "name": "svchost.exe", "ppid": 1996}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 9432, "name": "svchost.exe", "ppid": 1996}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 9520, "name": "svchost.exe", "ppid": 1996}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 9692, "name": "dllhost.exe", "ppid": 1852}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 9840, "name": "ShellHost.exe", "ppid": 10780}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 10000, "name": "LenovoAppStore.exe", "ppid": 28196}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 10164, "name": "svchost.exe", "ppid": 1996}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 10204, "name": "WeChatAppEx.exe", "ppid": 7360}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 10264, "name": "cowork-svc.exe", "ppid": 1996}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 10376, "name": "TencentDocs.exe", "ppid": 15472}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 10404, "name": "TencentDocs.exe", "ppid": 15472}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 10412, "name": "svchost.exe", "ppid": 1996}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 10448, "name": "s7epasrv64x.exe", "ppid": 6052}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 10480, "name": "svchost.exe", "ppid": 1996}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 10548, "name": "svchost.exe", "ppid": 1996}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 10568, "name": "msedge.exe", "ppid": 24872}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 10572, "name": "FileSyncHelper.exe", "ppid": 1996}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 10588, "name": "LnvSvcFdn.exe", "ppid": 1996}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 10712, "name": "svchost.exe", "ppid": 1996}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 10780, "name": "sihost.exe", "ppid": 3188}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 10864, "name": "svchost.exe", "ppid": 1996}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 10896, "name": "EMDriverAssist.exe", "ppid": 6880}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 10928, "name": "svchost.exe", "ppid": 1996}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 10936, "name": "WeChatAppEx.exe", "ppid": 7360}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 10976, "name": "SearchIndexer.exe", "ppid": 1996}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 10996, "name": "svchost.exe", "ppid": 1996}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 11108, "name": "opcualds.exe", "ppid": 1996}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 11116, "name": "WMIRegistrationService.exe", "ppid": 1996}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 11128, "name": "svchost.exe", "ppid": 1996}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 11144, "name": "svchost.exe", "ppid": 1996}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 11156, "name": "sync_service.exe", "ppid": 1996}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 11164, "name": "XtuService.exe", "ppid": 1996}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 11172, "name": "IPCSecCom.exe", "ppid": 1996}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 11180, "name": "s7oPNDiscoveryx64.exe", "ppid": 1996}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 11188, "name": "SLBService.exe", "ppid": 1996}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 11196, "name": "Siemens.Automation.Help.Viewer.Web.Service.exe", "ppid": 1996}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 11208, "name": "MsMpEng.exe", "ppid": 1996}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 11224, "name": "TraceConceptX.exe", "ppid": 1996}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 11260, "name": "UDClientService.exe", "ppid": 1996}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 11324, "name": "taskhostw.exe", "ppid": 2872}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 11484, "name": "Code.exe", "ppid": 5240}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 11500, "name": "svchost.exe", "ppid": 1996}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 11644, "name": "mDNSResponder.exe", "ppid": 1996}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 11728, "name": "unsecapp.exe", "ppid": 1852}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 11812, "name": "svchost.exe", "ppid": 1996}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 11848, "name": "vmcompute.exe", "ppid": 1996}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 11860, "name": "SDXHelper.exe", "ppid": 1852}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 11912, "name": "msedge.exe", "ppid": 24872}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 11960, "name": "svchost.exe", "ppid": 1996}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 12016, "name": "AggregatorHost.exe", "ppid": 5560}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 12024, "name": "um.Ris.exe", "ppid": 11172}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 12064, "name": "um.sso.exe", "ppid": 11172}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 12104, "name": "conhost.exe", "ppid": 12064}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 12204, "name": "CrossDeviceResume.exe", "ppid": 10780}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 12240, "name": "svchost.exe", "ppid": 1996}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 12256, "name": "svchost.exe", "ppid": 1996}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 12284, "name": "UserOOBEBroker.exe", "ppid": 1852}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 12424, "name": "svchost.exe", "ppid": 1996}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 12676, "name": "explorer.exe", "ppid": 12484}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 12724, "name": "dllhost.exe", "ppid": 1852}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 12888, "name": "msedge.exe", "ppid": 24872}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 12996, "name": "crashpad_handler.exe", "ppid": 19824}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 13084, "name": "TencentDocs.exe", "ppid": 15472}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 13124, "name": "svchost.exe", "ppid": 1996}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 13168, "name": "RuntimeBroker.exe", "ppid": 1852}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 13232, "name": "WeChatAppEx.exe", "ppid": 7360}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 13380, "name": "SLBSafe.exe", "ppid": 11188}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 13564, "name": "svchost.exe", "ppid": 1996}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 13632, "name": "cmd.exe", "ppid": 12676}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 13956, "name": "lxwp.exe", "ppid": 13084}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 13964, "name": "WidgetService.exe", "ppid": 1852}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 14124, "name": "NahimicSvc64.exe", "ppid": 2872}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 14244, "name": "NahimicSvc32.exe", "ppid": 2872}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 14280, "name": "NahimicAPO4Volume.exe", "ppid": 6100}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 14480, "name": "Widgets.exe", "ppid": 1852}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 14732, "name": "svchost.exe", "ppid": 1996}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 14888, "name": "SearchHost.exe", "ppid": 1852}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 14896, "name": "StartMenuExperienceHost.exe", "ppid": 1852}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 14956, "name": "LenovoAppStore.exe", "ppid": 28196}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 15128, "name": "LenovoTray.exe", "ppid": 5724}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 15188, "name": "Siemens.Automation.Help.Viewer.WebApi.SelfHost.exe", "ppid": 11196}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 15200, "name": "conhost.exe", "ppid": 15188}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 15348, "name": "crashpad_handler.exe", "ppid": 15128}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 15472, "name": "TencentDocs.exe", "ppid": 12676}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 15668, "name": "msedge.exe", "ppid": 24872}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 15708, "name": "TencentDocs.exe", "ppid": 15472}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 15744, "name": "sleep.exe", "ppid": 3660}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 15900, "name": "SmartEngineHostN64.exe", "ppid": 5688}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 15920, "name": "NgcIso.exe", "ppid": 37032}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 15924, "name": "LAVService.exe", "ppid": 1996}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 16008, "name": "msedgewebview2.exe", "ppid": 7748}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 16164, "name": "svchost.exe", "ppid": 1996}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 16176, "name": "ECAgent.exe", "ppid": 6124}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 16264, "name": "LenovoInternetSoftwareFramework.exe", "ppid": 5652}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 16324, "name": "wsctrl11.exe", "ppid": 1996}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 16336, "name": "crashpad_handler.exe", "ppid": 15924}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 16424, "name": "usysdiag.exe", "ppid": 15924}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 16856, "name": "Weixin.exe", "ppid": 19880}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 16876, "name": "OneDrive.Sync.Service.exe", "ppid": 23428}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 16972, "name": "SmartEngineHost.exe", "ppid": 5688}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 17108, "name": "Lsf.exe", "ppid": 16264}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 17116, "name": "WmiPrvSE.exe", "ppid": 1852}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 17272, "name": "msedgewebview2.exe", "ppid": 38144}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 17632, "name": "ResScheduler.exe", "ppid": 15128}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 17668, "name": "WSPluginHost.exe", "ppid": 15128}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 17796, "name": "msedgewebview2.exe", "ppid": 14888}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 17840, "name": "msedgewebview2.exe", "ppid": 17796}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 17844, "name": "SmartEngineHostN64.exe", "ppid": 5688}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 17984, "name": "msedgewebview2.exe", "ppid": 17796}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 18128, "name": "conhost.exe", "ppid": 35960}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 18200, "name": "chrome.exe", "ppid": 39352}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 18248, "name": "svchost.exe", "ppid": 1996}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 18444, "name": "msedge.exe", "ppid": 24872}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 18552, "name": "dllhost.exe", "ppid": 1852}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 18556, "name": "FnHotkeyCapsLKNumLK.exe", "ppid": 5704}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 18696, "name": "RtkAudUService64.exe", "ppid": 12676}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 18824, "name": "dllhost.exe", "ppid": 1852}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 19000, "name": "QyKernel.exe", "ppid": 12676}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 19432, "name": "msedgewebview2.exe", "ppid": 17796}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 19608, "name": "LeAppStoreTray.exe", "ppid": 10144}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 19680, "name": "FnHotkeyUtility.exe", "ppid": 5704}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 19816, "name": "unsecapp.exe", "ppid": 1852}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 19824, "name": "LZTray.exe", "ppid": 6012}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 19864, "name": "LeAppOM.exe", "ppid": 15368}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 19880, "name": "Weixin.exe", "ppid": 12676}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 19996, "name": "dumpcap.exe", "ppid": 36308}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 20028, "name": "SmartEngineHost64.exe", "ppid": 5688}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 20036, "name": "ctfmon.exe", "ppid": 3516}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 20092, "name": "LenovoAppStore.exe", "ppid": 28196}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 20140, "name": "SmartEngineHost64.exe", "ppid": 5688}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 20360, "name": "SmartEngineHostN64.exe", "ppid": 5688}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 20420, "name": "SecurityHealthSystray.exe", "ppid": 12676}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 20428, "name": "svchost.exe", "ppid": 1996}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 20500, "name": "unsecapp.exe", "ppid": 1852}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 20552, "name": "LegionZone.exe", "ppid": 19824}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 20620, "name": "LegionZone.exe", "ppid": 20552}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 20640, "name": "TextInputHost.exe", "ppid": 1852}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 20696, "name": "GAController.exe", "ppid": 5712}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 20780, "name": "LegionZone.exe", "ppid": 20552}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 21056, "name": "RuntimeBroker.exe", "ppid": 1852}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 21072, "name": "msedgewebview2.exe", "ppid": 25244}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 21120, "name": "GAHighlight.exe", "ppid": 20696}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 21160, "name": "backgroundTaskHost.exe", "ppid": 1852}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 21172, "name": "crashpad_handler.exe", "ppid": 20552}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 21304, "name": "LegionZone.exe", "ppid": 20552}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 21348, "name": "dllhost.exe", "ppid": 1852}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 21372, "name": "LegionZone.exe", "ppid": 20552}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 21384, "name": "LegionZone.exe", "ppid": 20552}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 21680, "name": "nahimicNotifSys.exe", "ppid": 23268}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 21780, "name": "LeSearch.exe", "ppid": 5748}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 21916, "name": "LeFileTrace.exe", "ppid": 24508}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 22068, "name": "powershell.exe", "ppid": 34604}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 22236, "name": "crashpad_handler.exe", "ppid": 21916}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 22500, "name": "NisSrv.exe", "ppid": 1996}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 22588, "name": "msedge.exe", "ppid": 24872}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 22936, "name": "WeChatAppEx.exe", "ppid": 7360}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 22948, "name": "SecurityHealthService.exe", "ppid": 1996}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 23020, "name": "OneDrive.exe", "ppid": 12676}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 23084, "name": "svchost.exe", "ppid": 1996}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 23152, "name": "claude.exe", "ppid": 28960}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 23236, "name": "msedgewebview2.exe", "ppid": 38144}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 23312, "name": "svchost.exe", "ppid": 1996}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 23336, "name": "claude.exe", "ppid": 28960}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 23500, "name": "msedge.exe", "ppid": 24872}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 23508, "name": "msedge.exe", "ppid": 24872}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 23756, "name": "claude.exe", "ppid": 28960}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 23784, "name": "TencentDocs.exe", "ppid": 15472}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 23788, "name": "svchost.exe", "ppid": 1996}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 24024, "name": "ApplicationFrameHost.exe", "ppid": 1852}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 24056, "name": "Nahimic3.exe", "ppid": 1852}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 24104, "name": "svchost.exe", "ppid": 1996}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 24176, "name": "Code.exe", "ppid": 35456}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 24224, "name": "RuntimeBroker.exe", "ppid": 1852}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 24428, "name": "WeChatAppEx.exe", "ppid": 7360}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 24512, "name": "LeFile.exe", "ppid": 30592}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 24672, "name": "TencentDocs.exe", "ppid": 15472}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 24748, "name": "msedge.exe", "ppid": 24872}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 24828, "name": "WindowsTerminal.exe", "ppid": 1852}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 24872, "name": "msedge.exe", "ppid": 5396}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 24980, "name": "msedge.exe", "ppid": 24872}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 25032, "name": "msedge.exe", "ppid": 24872}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 25056, "name": "msedge.exe", "ppid": 24872}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 25096, "name": "identity_helper.exe", "ppid": 24872}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 25104, "name": "claude.exe", "ppid": 28960}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 25192, "name": "msedge.exe", "ppid": 24872}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 25232, "name": "wpscloudsvr.exe", "ppid": 26924}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 25244, "name": "msedgewebview2.exe", "ppid": 14480}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 25292, "name": "msedgewebview2.exe", "ppid": 25244}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 25344, "name": "wps.exe", "ppid": 25232}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 25428, "name": "msedge.exe", "ppid": 24872}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 25504, "name": "msedge.exe", "ppid": 24872}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 25532, "name": "msedge.exe", "ppid": 24872}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 25624, "name": "svchost.exe", "ppid": 1996}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 25732, "name": "msedge.exe", "ppid": 24872}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 25800, "name": "msedgewebview2.exe", "ppid": 25244}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 25912, "name": "conhost.exe", "ppid": 13632}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 25972, "name": "svchost.exe", "ppid": 1996}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 26040, "name": "svchost.exe", "ppid": 1996}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 26160, "name": "svchost.exe", "ppid": 1996}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 26172, "name": "Weixin.exe", "ppid": 19880}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 26336, "name": "RuntimeBroker.exe", "ppid": 1852}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 26384, "name": "msedgewebview2.exe", "ppid": 25244}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 26516, "name": "msedgewebview2.exe", "ppid": 25244}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 26616, "name": "crashpad_handler.exe", "ppid": 30540}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 26692, "name": "svchost.exe", "ppid": 1996}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 26892, "name": "cc-switch.exe", "ppid": 12676}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 27044, "name": "DataExchangeHost.exe", "ppid": 1852}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 27312, "name": "crashpad_handler.exe", "ppid": 30432}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 27336, "name": "crashpad_handler.exe", "ppid": 19880}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 27384, "name": "OpenConsole.exe", "ppid": 1852}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 27460, "name": "msedgewebview2.exe", "ppid": 7748}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 27524, "name": "Code.exe", "ppid": 5240}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 27548, "name": "python.exe", "ppid": 39116}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 27736, "name": "MessagingPlugin.exe", "ppid": 11260}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 27816, "name": "conhost.exe", "ppid": 27736}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 27976, "name": "TencentDocs.exe", "ppid": 15472}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 27996, "name": "tshark.exe", "ppid": 39896}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 28012, "name": "AppProvisioningPlugin.exe", "ppid": 11260}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 28036, "name": "conhost.exe", "ppid": 28012}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 28196, "name": "LenovoAppStore.exe", "ppid": 19608}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 28364, "name": "WeChatAppEx.exe", "ppid": 7360}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 28908, "name": "Weixin.exe", "ppid": 19880}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 28936, "name": "powershell.exe", "ppid": 25104}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 28960, "name": "claude.exe", "ppid": 12676}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 28984, "name": "msedgewebview2.exe", "ppid": 38144}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 29128, "name": "WSPluginHost.exe", "ppid": 28196}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 29368, "name": "LenovoAppStore.exe", "ppid": 28196}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 29872, "name": "bash.exe", "ppid": 39072}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 29928, "name": "chrome.exe", "ppid": 39352}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 29980, "name": "Code.exe", "ppid": 33820}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 30144, "name": "LeFile.exe", "ppid": 30592}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 30180, "name": "WeChatAppEx.exe", "ppid": 7360}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 30228, "name": "Weixin.exe", "ppid": 19880}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 30232, "name": "wps.exe", "ppid": 9888}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 30432, "name": "QQLiveService.exe", "ppid": 5756}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 30496, "name": "Code.exe", "ppid": 5240}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 30508, "name": "svchost.exe", "ppid": 1996}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 30540, "name": "LeFileTray.exe", "ppid": 30592}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 30592, "name": "LeFile.exe", "ppid": 24508}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 30620, "name": "LeFile.exe", "ppid": 30592}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 30660, "name": "crashpad_handler.exe", "ppid": 30592}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 30668, "name": "node.exe", "ppid": 13632}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 30772, "name": "LeFileVector.exe", "ppid": 30540}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 31248, "name": "splwow64.exe", "ppid": 32416}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 31308, "name": "conhost.exe", "ppid": 1920}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 31352, "name": "crashpad_handler.exe", "ppid": 21780}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 31620, "name": "svchost.exe", "ppid": 1996}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 31824, "name": "Code.exe", "ppid": 5240}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 31888, "name": "svchost.exe", "ppid": 1996}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 32212, "name": "M365Copilot.exe", "ppid": 19032}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 32400, "name": "ShellExperienceHost.exe", "ppid": 1852}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 32416, "name": "webpiclaunch.exe", "ppid": 2260}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 32668, "name": "chrome.exe", "ppid": 39352}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 32732, "name": "fastpdf.exe", "ppid": 31256}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 33144, "name": "svchost.exe", "ppid": 1996}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 33192, "name": "SearchFilterHost.exe", "ppid": 10976}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 33332, "name": "claude.exe", "ppid": 28960}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 33428, "name": "TencentDocs.exe", "ppid": 15472}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 33820, "name": "Code.exe", "ppid": 5240}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 33940, "name": "promecefpluginhost.exe", "ppid": 25344}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 33956, "name": "conhost.exe", "ppid": 19996}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 34528, "name": "promecefpluginhost.exe", "ppid": 25344}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 34604, "name": "Code.exe", "ppid": 5240}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 34800, "name": "dllhost.exe", "ppid": 1852}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 34948, "name": "dllhost.exe", "ppid": 1852}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 35036, "name": "dllhost.exe", "ppid": 1852}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 35064, "name": "msedgewebview2.exe", "ppid": 7748}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 35212, "name": "RuntimeBroker.exe", "ppid": 1852}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 35400, "name": "Code.exe", "ppid": 33820}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 35456, "name": "Code.exe", "ppid": 5240}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 35624, "name": "Code.exe", "ppid": 5240}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 35712, "name": "msedgewebview2.exe", "ppid": 38144}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 35848, "name": "Code.exe", "ppid": 5240}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 35880, "name": "conhost.exe", "ppid": 29872}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 35888, "name": "python.exe", "ppid": 27548}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 35944, "name": "claude.exe", "ppid": 28960}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 35960, "name": "codex.exe", "ppid": 33820}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 36132, "name": "SearchProtocolHost.exe", "ppid": 10976}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 36272, "name": "dllhost.exe", "ppid": 1852}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 36308, "name": "tshark.exe", "ppid": 39896}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 36340, "name": "WeChatAppEx.exe", "ppid": 7360}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 36540, "name": "conhost.exe", "ppid": 38776}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 36712, "name": "msedge.exe", "ppid": 24872}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 36824, "name": "dllhost.exe", "ppid": 1852}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 36828, "name": "Code.exe", "ppid": 5240}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 36892, "name": "SystemSettings.exe", "ppid": 1852}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 36908, "name": "dllhost.exe", "ppid": 1852}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 36952, "name": "dllhost.exe", "ppid": 1852}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 36996, "name": "dllhost.exe", "ppid": 1852}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 37032, "name": "svchost.exe", "ppid": 1996}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 37056, "name": "dllhost.exe", "ppid": 1852}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 37136, "name": "dllhost.exe", "ppid": 1852}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 37200, "name": "dllhost.exe", "ppid": 1852}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 37252, "name": "dllhost.exe", "ppid": 1852}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 37272, "name": "conhost.exe", "ppid": 25104}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 37460, "name": "OpenConsole.exe", "ppid": 34604}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 37472, "name": "msedge.exe", "ppid": 24872}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 37784, "name": "claude.exe", "ppid": 28960}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 38076, "name": "conhost.exe", "ppid": 40436}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 38144, "name": "msedgewebview2.exe", "ppid": 26892}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 38280, "name": "chrome.exe", "ppid": 39352}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 38440, "name": "claude.exe", "ppid": 28960}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 38500, "name": "msedgewebview2.exe", "ppid": 38144}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 38776, "name": "dumpcap.exe", "ppid": 27996}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 38788, "name": "SearchProtocolHost.exe", "ppid": 10976}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 38792, "name": "msedge.exe", "ppid": 24872}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 38972, "name": "chrome.exe", "ppid": 39352}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 39052, "name": "svchost.exe", "ppid": 1996}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 39072, "name": "bash.exe", "ppid": 1920}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 39104, "name": "chrome.exe", "ppid": 39352}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 39116, "name": "bash.exe", "ppid": 29872}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 39352, "name": "chrome.exe", "ppid": 8476}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 39416, "name": "crashpad_handler.exe", "ppid": 28196}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 39812, "name": "sppsvc.exe", "ppid": 1996}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 39896, "name": "python.exe", "ppid": 27548}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 39948, "name": "bash.exe", "ppid": 1920}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 40436, "name": "bash.exe", "ppid": 39948}
+{"ev": "pstart", "ts": 1788246883.4917932, "pid": 40908, "name": "RuntimeBroker.exe", "ppid": 1852}
+{"ev": "pstart", "ts": 1788246892.0546916, "pid": 29380, "name": "chrome.exe", "ppid": 39352}
+{"ev": "pstart", "ts": 1788246892.0546916, "pid": 34464, "name": "chrome.exe", "ppid": 39352}
+{"ev": "pstart", "ts": 1788246892.0546916, "pid": 37604, "name": "wps.exe", "ppid": 25232}
+{"ev": "pend", "ts": 1788246894.1870735, "pid": 37604, "name": "wps.exe"}
+{"ev": "pstart", "ts": 1788246898.9133728, "pid": 29576, "name": "audiodg.exe", "ppid": 4080}
+{"ev": "pstart", "ts": 1788246898.9133728, "pid": 40012, "name": "chrome.exe", "ppid": 39352}
+{"ev": "pend", "ts": 1788246901.2482247, "pid": 15744, "name": "sleep.exe"}
+{"ev": "pend", "ts": 1788246901.2482247, "pid": 38076, "name": "conhost.exe"}
+{"ev": "pend", "ts": 1788246901.2482247, "pid": 39948, "name": "bash.exe"}
+{"ev": "pend", "ts": 1788246901.2482247, "pid": 40436, "name": "bash.exe"}
+{"ev": "pend", "ts": 1788246903.5318036, "pid": 39812, "name": "sppsvc.exe"}
+{"ev": "pstart", "ts": 1788246907.8651125, "pid": 14844, "name": "conhost.exe", "ppid": 39788}
+{"ev": "pstart", "ts": 1788246907.8651125, "pid": 35356, "name": "bash.exe", "ppid": 1920}
+{"ev": "pstart", "ts": 1788246907.8651125, "pid": 36460, "name": "sleep.exe", "ppid": 11588}
+{"ev": "pstart", "ts": 1788246907.8651125, "pid": 39788, "name": "bash.exe", "ppid": 35356}
+{"ev": "pend", "ts": 1788246907.8651125, "pid": 40908, "name": "RuntimeBroker.exe"}
+{"ev": "pstart", "ts": 1788246936.7508962, "pid": 23268, "name": "backgroundTaskHost.exe", "ppid": 1852}
+{"ev": "pstart", "ts": 1788246938.3511012, "pid": 3208, "name": "backgroundTaskHost.exe", "ppid": 1852}
+{"ev": "pstart", "ts": 1788246938.3511012, "pid": 36084, "name": "RuntimeBroker.exe", "ppid": 1852}
+{"ev": "pend", "ts": 1788246944.453338, "pid": 19996, "name": "dumpcap.exe"}
+{"ev": "pend", "ts": 1788246944.453338, "pid": 33956, "name": "conhost.exe"}
+{"ev": "pend", "ts": 1788246944.453338, "pid": 36308, "name": "tshark.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 0, "name": "System Idle Process"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 4, "name": "System"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 332, "name": ""}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 376, "name": "Registry"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 1108, "name": "fontdrvhost.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 1156, "name": "smss.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 1304, "name": "fontdrvhost.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 1528, "name": "TencentDocs.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 1752, "name": "csrss.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 1840, "name": "wininit.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 1848, "name": "csrss.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 1852, "name": "svchost.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 1920, "name": "claude.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 1948, "name": "winlogon.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 1996, "name": "services.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 2004, "name": "LsaIso.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 2024, "name": "lsass.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 2044, "name": "msedgewebview2.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 2056, "name": "WUDFHost.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 2152, "name": "svchost.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 2196, "name": "svchost.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 2260, "name": "cfpixeleditor.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 2264, "name": "RuntimeBroker.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 2288, "name": "WUDFHost.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 2364, "name": "dwm.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 2384, "name": "msedgewebview2.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 2396, "name": "msedgewebview2.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 2416, "name": "svchost.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 2500, "name": "svchost.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 2520, "name": "AppActions.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 2548, "name": "svchost.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 2556, "name": "svchost.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 2636, "name": "svchost.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 2644, "name": "WUDFHost.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 2712, "name": "svchost.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 2740, "name": "svchost.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 2844, "name": "svchost.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 2872, "name": "svchost.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 3000, "name": "svchost.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 3044, "name": "svchost.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 3052, "name": "svchost.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 3168, "name": "ChsIME.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 3188, "name": "svchost.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 3208, "name": "backgroundTaskHost.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 3212, "name": "WUDFHost.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 3316, "name": "SmartEngineHostN64.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 3376, "name": "svchost.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 3516, "name": "svchost.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 3540, "name": "svchost.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 3560, "name": "svchost.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 3572, "name": "NVDisplay.Container.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 3636, "name": "svchost.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 3708, "name": "svchost.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 3716, "name": "svchost.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 3724, "name": "svchost.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 3792, "name": "WUDFHost.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 3848, "name": "MemCompression"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 3904, "name": "svchost.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 3952, "name": "svchost.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 3964, "name": "svchost.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 4016, "name": "svchost.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 4080, "name": "svchost.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 4132, "name": "svchost.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 4276, "name": "svchost.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 4472, "name": "svchost.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 4488, "name": "svchost.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 4520, "name": "LeFile.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 4628, "name": "svchost.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 4656, "name": "FileCoAuth.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 4728, "name": "svchost.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 4784, "name": "WeChatAppEx.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 4820, "name": "msedge.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 4836, "name": "svchost.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 4916, "name": "svchost.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 4960, "name": "svchost.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 5116, "name": "spoolsv.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 5128, "name": "NVDisplay.Container.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 5152, "name": "svchost.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 5168, "name": "svchost.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 5240, "name": "Code.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 5248, "name": "niauth_daemon.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 5404, "name": "msedge.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 5412, "name": "svchost.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 5456, "name": "AISControlService.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 5484, "name": "LeASWpTip.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 5508, "name": "clash-verge-service.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 5520, "name": "AppleMobileDeviceService.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 5528, "name": "SmartServer.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 5536, "name": "AGMService.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 5544, "name": "AdskLicensingService.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 5552, "name": "svchost.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 5560, "name": "svchost.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 5568, "name": "OfficeClickToRun.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 5580, "name": "FNPLicensingService.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 5588, "name": "ipf_uf.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 5600, "name": "cer_service.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 5628, "name": "FNPLicensingService64.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 5636, "name": "jhi_service.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 5644, "name": "svchost.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 5652, "name": "LISFService.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 5660, "name": "ipfsvc.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 5676, "name": "IntelAudioService.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 5688, "name": "LenovoSmartService.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 5696, "name": "svchost.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 5704, "name": "LenovoUtilityService.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 5712, "name": "GAService.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 5724, "name": "LenovoPcManagerService.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 5732, "name": "lkads.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 5748, "name": "LeCloudService.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 5792, "name": "QiyiService.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 5800, "name": "LenovoServiceAS.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 5828, "name": "MSOfficePLUSService.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 5848, "name": "svchost.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 6012, "name": "LZService.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 6028, "name": "LeFile.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 6044, "name": "VirtualCamera_Installer.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 6052, "name": "s7oiehsx64.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 6068, "name": "RtkBtManServ.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 6076, "name": "RtkAudUService64.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 6084, "name": "S7TraceService64x.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 6092, "name": "svchost.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 6100, "name": "NahimicService.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 6108, "name": "SangforPWEx.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 6124, "name": "SangforPromoteService.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 6132, "name": "Siemens.Telemetry.Connector.Windows.Service.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 6140, "name": "Siemens.Automation.Tracing.ETW.EventCollector.ServiceHost.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 6152, "name": "MpDefenderCoreService.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 6228, "name": "svchost.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 6416, "name": "svchost.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 6464, "name": "msedgewebview2.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 6796, "name": "svchost.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 6968, "name": "svchost.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 7240, "name": "WmiApSrv.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 7308, "name": "svchost.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 7360, "name": "WeChatAppEx.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 7380, "name": "msedge.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 7404, "name": "claude.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 7748, "name": "msedgewebview2.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 7788, "name": "nidmsrv.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 7796, "name": "lktsrv.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 7816, "name": "lkcitdl.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 8044, "name": "WmiPrvSE.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 8108, "name": "svchost.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 8128, "name": "Locator.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 8156, "name": "WmiPrvSE.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 8476, "name": "node.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 8648, "name": "svchost.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 8724, "name": "RuntimeBroker.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 8820, "name": "SmartEngineTray.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 8880, "name": "msedge.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 9108, "name": "dllhost.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 9184, "name": "QQLiveLCService.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 9256, "name": "ipf_helper.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 9324, "name": "Weixin.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 9328, "name": "nierserver.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 9368, "name": "SangforUDProtectEx.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 9376, "name": "VirtualCameraService.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 9416, "name": "svchost.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 9432, "name": "svchost.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 9520, "name": "svchost.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 9692, "name": "dllhost.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 9840, "name": "ShellHost.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 10000, "name": "LenovoAppStore.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 10164, "name": "svchost.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 10204, "name": "WeChatAppEx.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 10264, "name": "cowork-svc.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 10376, "name": "TencentDocs.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 10404, "name": "TencentDocs.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 10412, "name": "svchost.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 10448, "name": "s7epasrv64x.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 10480, "name": "svchost.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 10548, "name": "svchost.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 10568, "name": "msedge.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 10572, "name": "FileSyncHelper.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 10588, "name": "LnvSvcFdn.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 10712, "name": "svchost.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 10780, "name": "sihost.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 10864, "name": "svchost.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 10896, "name": "EMDriverAssist.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 10928, "name": "svchost.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 10936, "name": "WeChatAppEx.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 10976, "name": "SearchIndexer.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 10996, "name": "svchost.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 11108, "name": "opcualds.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 11116, "name": "WMIRegistrationService.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 11128, "name": "svchost.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 11144, "name": "svchost.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 11156, "name": "sync_service.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 11164, "name": "XtuService.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 11172, "name": "IPCSecCom.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 11180, "name": "s7oPNDiscoveryx64.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 11188, "name": "SLBService.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 11196, "name": "Siemens.Automation.Help.Viewer.Web.Service.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 11208, "name": "MsMpEng.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 11224, "name": "TraceConceptX.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 11260, "name": "UDClientService.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 11324, "name": "taskhostw.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 11484, "name": "Code.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 11500, "name": "svchost.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 11644, "name": "mDNSResponder.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 11728, "name": "unsecapp.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 11812, "name": "svchost.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 11848, "name": "vmcompute.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 11860, "name": "SDXHelper.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 11912, "name": "msedge.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 11960, "name": "svchost.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 12016, "name": "AggregatorHost.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 12024, "name": "um.Ris.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 12064, "name": "um.sso.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 12104, "name": "conhost.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 12204, "name": "CrossDeviceResume.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 12240, "name": "svchost.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 12256, "name": "svchost.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 12284, "name": "UserOOBEBroker.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 12424, "name": "svchost.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 12676, "name": "explorer.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 12724, "name": "dllhost.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 12888, "name": "msedge.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 12996, "name": "crashpad_handler.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 13084, "name": "TencentDocs.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 13124, "name": "svchost.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 13168, "name": "RuntimeBroker.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 13232, "name": "WeChatAppEx.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 13380, "name": "SLBSafe.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 13564, "name": "svchost.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 13632, "name": "cmd.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 13956, "name": "lxwp.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 13964, "name": "WidgetService.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 14124, "name": "NahimicSvc64.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 14244, "name": "NahimicSvc32.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 14280, "name": "NahimicAPO4Volume.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 14480, "name": "Widgets.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 14732, "name": "svchost.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 14844, "name": "conhost.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 14888, "name": "SearchHost.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 14896, "name": "StartMenuExperienceHost.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 14956, "name": "LenovoAppStore.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 15128, "name": "LenovoTray.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 15188, "name": "Siemens.Automation.Help.Viewer.WebApi.SelfHost.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 15200, "name": "conhost.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 15348, "name": "crashpad_handler.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 15472, "name": "TencentDocs.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 15668, "name": "msedge.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 15708, "name": "TencentDocs.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 15900, "name": "SmartEngineHostN64.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 15920, "name": "NgcIso.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 15924, "name": "LAVService.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 16008, "name": "msedgewebview2.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 16164, "name": "svchost.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 16176, "name": "ECAgent.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 16264, "name": "LenovoInternetSoftwareFramework.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 16324, "name": "wsctrl11.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 16336, "name": "crashpad_handler.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 16424, "name": "usysdiag.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 16856, "name": "Weixin.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 16876, "name": "OneDrive.Sync.Service.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 16972, "name": "SmartEngineHost.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 17108, "name": "Lsf.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 17116, "name": "WmiPrvSE.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 17272, "name": "msedgewebview2.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 17632, "name": "ResScheduler.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 17668, "name": "WSPluginHost.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 17796, "name": "msedgewebview2.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 17840, "name": "msedgewebview2.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 17844, "name": "SmartEngineHostN64.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 17984, "name": "msedgewebview2.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 18128, "name": "conhost.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 18200, "name": "chrome.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 18248, "name": "svchost.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 18444, "name": "msedge.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 18552, "name": "dllhost.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 18556, "name": "FnHotkeyCapsLKNumLK.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 18696, "name": "RtkAudUService64.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 18824, "name": "dllhost.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 19000, "name": "QyKernel.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 19432, "name": "msedgewebview2.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 19608, "name": "LeAppStoreTray.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 19680, "name": "FnHotkeyUtility.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 19816, "name": "unsecapp.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 19824, "name": "LZTray.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 19864, "name": "LeAppOM.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 19880, "name": "Weixin.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 20028, "name": "SmartEngineHost64.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 20036, "name": "ctfmon.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 20092, "name": "LenovoAppStore.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 20140, "name": "SmartEngineHost64.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 20360, "name": "SmartEngineHostN64.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 20420, "name": "SecurityHealthSystray.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 20428, "name": "svchost.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 20500, "name": "unsecapp.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 20552, "name": "LegionZone.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 20620, "name": "LegionZone.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 20640, "name": "TextInputHost.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 20696, "name": "GAController.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 20780, "name": "LegionZone.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 21056, "name": "RuntimeBroker.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 21072, "name": "msedgewebview2.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 21120, "name": "GAHighlight.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 21160, "name": "backgroundTaskHost.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 21172, "name": "crashpad_handler.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 21304, "name": "LegionZone.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 21348, "name": "dllhost.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 21372, "name": "LegionZone.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 21384, "name": "LegionZone.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 21680, "name": "nahimicNotifSys.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 21780, "name": "LeSearch.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 21916, "name": "LeFileTrace.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 22068, "name": "powershell.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 22236, "name": "crashpad_handler.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 22500, "name": "NisSrv.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 22588, "name": "msedge.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 22936, "name": "WeChatAppEx.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 22948, "name": "SecurityHealthService.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 23020, "name": "OneDrive.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 23084, "name": "svchost.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 23152, "name": "claude.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 23236, "name": "msedgewebview2.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 23268, "name": "backgroundTaskHost.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 23312, "name": "svchost.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 23336, "name": "claude.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 23500, "name": "msedge.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 23508, "name": "msedge.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 23756, "name": "claude.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 23784, "name": "TencentDocs.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 23788, "name": "svchost.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 24024, "name": "ApplicationFrameHost.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 24056, "name": "Nahimic3.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 24104, "name": "svchost.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 24176, "name": "Code.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 24224, "name": "RuntimeBroker.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 24428, "name": "WeChatAppEx.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 24512, "name": "LeFile.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 24672, "name": "TencentDocs.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 24748, "name": "msedge.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 24828, "name": "WindowsTerminal.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 24872, "name": "msedge.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 24980, "name": "msedge.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 25032, "name": "msedge.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 25056, "name": "msedge.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 25096, "name": "identity_helper.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 25104, "name": "claude.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 25192, "name": "msedge.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 25232, "name": "wpscloudsvr.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 25244, "name": "msedgewebview2.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 25292, "name": "msedgewebview2.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 25344, "name": "wps.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 25428, "name": "msedge.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 25504, "name": "msedge.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 25532, "name": "msedge.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 25624, "name": "svchost.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 25732, "name": "msedge.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 25800, "name": "msedgewebview2.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 25912, "name": "conhost.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 25972, "name": "svchost.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 26040, "name": "svchost.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 26160, "name": "svchost.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 26172, "name": "Weixin.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 26336, "name": "RuntimeBroker.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 26384, "name": "msedgewebview2.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 26516, "name": "msedgewebview2.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 26616, "name": "crashpad_handler.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 26692, "name": "svchost.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 26892, "name": "cc-switch.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 27044, "name": "DataExchangeHost.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 27312, "name": "crashpad_handler.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 27336, "name": "crashpad_handler.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 27384, "name": "OpenConsole.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 27460, "name": "msedgewebview2.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 27524, "name": "Code.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 27548, "name": "python.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 27736, "name": "MessagingPlugin.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 27816, "name": "conhost.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 27976, "name": "TencentDocs.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 27996, "name": "tshark.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 28012, "name": "AppProvisioningPlugin.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 28036, "name": "conhost.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 28196, "name": "LenovoAppStore.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 28364, "name": "WeChatAppEx.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 28908, "name": "Weixin.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 28936, "name": "powershell.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 28960, "name": "claude.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 28984, "name": "msedgewebview2.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 29128, "name": "WSPluginHost.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 29368, "name": "LenovoAppStore.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 29380, "name": "chrome.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 29576, "name": "audiodg.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 29872, "name": "bash.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 29928, "name": "chrome.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 29980, "name": "Code.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 30144, "name": "LeFile.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 30180, "name": "WeChatAppEx.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 30228, "name": "Weixin.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 30232, "name": "wps.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 30432, "name": "QQLiveService.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 30496, "name": "Code.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 30508, "name": "svchost.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 30540, "name": "LeFileTray.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 30592, "name": "LeFile.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 30620, "name": "LeFile.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 30660, "name": "crashpad_handler.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 30668, "name": "node.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 30772, "name": "LeFileVector.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 31248, "name": "splwow64.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 31308, "name": "conhost.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 31352, "name": "crashpad_handler.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 31620, "name": "svchost.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 31824, "name": "Code.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 31888, "name": "svchost.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 32212, "name": "M365Copilot.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 32400, "name": "ShellExperienceHost.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 32416, "name": "webpiclaunch.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 32668, "name": "chrome.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 32732, "name": "fastpdf.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 33144, "name": "svchost.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 33192, "name": "SearchFilterHost.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 33332, "name": "claude.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 33428, "name": "TencentDocs.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 33820, "name": "Code.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 33940, "name": "promecefpluginhost.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 34464, "name": "chrome.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 34528, "name": "promecefpluginhost.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 34604, "name": "Code.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 34800, "name": "dllhost.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 34948, "name": "dllhost.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 35036, "name": "dllhost.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 35064, "name": "msedgewebview2.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 35212, "name": "RuntimeBroker.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 35356, "name": "bash.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 35400, "name": "Code.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 35456, "name": "Code.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 35624, "name": "Code.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 35712, "name": "msedgewebview2.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 35848, "name": "Code.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 35880, "name": "conhost.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 35888, "name": "python.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 35944, "name": "claude.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 35960, "name": "codex.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 36084, "name": "RuntimeBroker.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 36132, "name": "SearchProtocolHost.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 36272, "name": "dllhost.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 36340, "name": "WeChatAppEx.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 36460, "name": "sleep.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 36540, "name": "conhost.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 36712, "name": "msedge.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 36824, "name": "dllhost.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 36828, "name": "Code.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 36892, "name": "SystemSettings.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 36908, "name": "dllhost.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 36952, "name": "dllhost.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 36996, "name": "dllhost.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 37032, "name": "svchost.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 37056, "name": "dllhost.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 37136, "name": "dllhost.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 37200, "name": "dllhost.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 37252, "name": "dllhost.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 37272, "name": "conhost.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 37460, "name": "OpenConsole.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 37472, "name": "msedge.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 37784, "name": "claude.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 38144, "name": "msedgewebview2.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 38280, "name": "chrome.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 38440, "name": "claude.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 38500, "name": "msedgewebview2.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 38776, "name": "dumpcap.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 38788, "name": "SearchProtocolHost.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 38792, "name": "msedge.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 38972, "name": "chrome.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 39052, "name": "svchost.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 39072, "name": "bash.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 39104, "name": "chrome.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 39116, "name": "bash.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 39352, "name": "chrome.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 39416, "name": "crashpad_handler.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 39788, "name": "bash.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 39896, "name": "python.exe"}
+{"ev": "pend", "ts": 1788246945.9934282, "pid": 40012, "name": "chrome.exe"}
+{"ev": "pstop", "ts": 1788246945.9934282, "events": 972, "pmissed": 0}

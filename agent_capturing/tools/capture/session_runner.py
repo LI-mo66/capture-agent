@@ -24,8 +24,9 @@
   }
 
 用法:
-  python tools/capture/session_runner.py --recipe recipes/腾讯视频.json [--etw]
+  python tools/capture/session_runner.py --recipe recipes/腾讯视频.json   # ETW 默认开启 (三项并行)
   python tools/capture/session_runner.py --app X --entry-url URL --total-mb 60
+  python tools/capture/session_runner.py --recipe recipes/腾讯视频.json --no-etw   # 显式关闭 ETW
 """
 
 import argparse
@@ -33,18 +34,21 @@ import json
 import socket
 import subprocess
 import sys
+import threading
 import time
 from pathlib import Path
 
 import psutil
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[2]))
+from tools.platform_compat import find_tshark  # noqa: E402
 if sys.stdout and hasattr(sys.stdout, "reconfigure"):
     sys.stdout.reconfigure(encoding="utf-8", errors="replace")
     sys.stderr.reconfigure(encoding="utf-8", errors="replace")
 
 DRIVER = ("127.0.0.1", 9322)
-EDITCAP = r"E:\internet_tools\运维工具\wireshark\editcap.exe"
+# editcap 与 tshark 同目录 (旧硬编码 E:\internet_tools\... 是本机无关路径, 2026-09-01 修复)
+EDITCAP = str(Path(find_tshark()).parent / "editcap.exe")
 DEFAULT_FILTER = "r.width>50 && r.height>50 && r.y>60 && r.y<900"
 
 
@@ -170,9 +174,10 @@ def drive_site(recipe: dict):
         }
       }
       if (!usable.length) return 'NO-CARD; total=' + items.length;
-      usable[0].scrollIntoView({block: 'center'});
-      var img = usable[0].querySelector('img');
-      usable[0].click();
+      var pick = usable[Math.floor(Math.random() * usable.length)];
+      pick.scrollIntoView({block: 'center'});
+      var img = pick.querySelector('img');
+      pick.click();
       return 'CLICKED; ' + ((img && img.alt) || '').slice(0, 30);
     })()
     """ % (json.dumps(sel), recipe.get("card_filter_js", DEFAULT_FILTER))
@@ -184,15 +189,19 @@ def drive_site(recipe: dict):
     log("点击: %s" % r)
     if not str(r).startswith("CLICKED"):
         return False
-    time.sleep(8)
     play_js = recipe.get("ensure_play_js", "v.muted=true; v.play();")
-    try:
-        r2 = driver_cmd({"op": "eval", "js":
-            "(function(){var v=document.querySelector('video'); if(!v) return 'no-video'; "
-            + play_js + " return 'paused='+v.paused+' t='+v.currentTime})()"}, timeout=30)
-    except Exception as exc:
-        log("[!] 播放 eval 异常: %s" % exc)
-        return False
+    r2 = {"result": "no-video"}
+    for attempt in range(4):   # 播放器挂载有延迟, 轮询等待 video 元素 (2026-09-01 上一轮 no-video 根因)
+        try:
+            r2 = driver_cmd({"op": "eval", "js":
+                "(function(){var v=document.querySelector('video'); if(!v) return 'no-video'; "
+                + play_js + " return 'paused='+v.paused+' t='+v.currentTime})()"}, timeout=30)
+        except Exception as exc:
+            log("[!] 播放 eval 异常(第%d次): %s" % (attempt + 1, exc))
+            r2 = {"result": "no-video"}
+        if "no-video" not in str(r2.get("result")):
+            break
+        time.sleep(6)
     log("播放: %s" % r2.get("result"))
     return "paused=false" in str(r2.get("result"))
 
@@ -200,19 +209,35 @@ def drive_site(recipe: dict):
 def run(recipe: dict, use_etw: bool) -> dict:
     _kill_stale_driver()
 
-    # ETW 先起 (trace 窗口要覆盖抓包窗)
+    # ── 三项采集器并行启动 (2026-09-01 要求: 抓包/psutil/ETW 同时启动, 不做先后区分) ──
+    # ETW 用后台线程启动 (不阻塞浏览器与抓包); 抓包与 psutil 在 capture_controller 内
+    # 并行启动 (tshark 就绪不再 gate psutil)。停止顺序铁律不受影响 (仍先停 tshark
+    # 后停 recorder), 保证 pcap 窗 ⊆ 时间线窗。
     etw = None
+    etw_ok = [False]
+    etw_ready = threading.Event()
     if use_etw:
         try:
             from tools.etljoin.etw_session import EtwSession
             etw = EtwSession("pcaps/%s/etw/etw.etl" % recipe["app"],
                              max_size_mb=256)
-            log("起 ETW trace … (如弹 UAC 请点确认)")
-            etw.start(timeout=150)
-            log("ETW trace 已启动")
         except Exception as exc:
-            log("[!] ETW 起不来, 降级双源继续: %s" % exc)
+            log("[!] ETW 初始化失败, 降级双源继续: %s" % exc)
             etw = None
+    if etw is not None:
+        def _start_etw():
+            try:
+                log("并行起 ETW trace … (如弹 UAC 请点确认)")
+                etw.start(timeout=150)
+                etw_ok[0] = True
+                log("ETW trace 已启动 (与抓包/psutil 并行)")
+            except Exception as exc:
+                log("[!] ETW 起不来, 降级双源继续: %s" % exc)
+            finally:
+                etw_ready.set()
+        threading.Thread(target=_start_etw, daemon=True).start()
+    else:
+        etw_ready.set()
 
     drv, pids = start_browser()
     log("driver chrome pids: %s" % pids)
@@ -233,14 +258,16 @@ def run(recipe: dict, use_etw: bool) -> dict:
         stderr=subprocess.STDOUT)
 
     try:
-        t0 = time.time()                          # 等抓包就绪 (时间线启动行)
+        t0 = time.time()                          # 等抓包就绪 (时间线启动行) + ETW 就绪
         while time.time() - t0 < 60:
             try:
                 log_txt = open("pcaps/runner_ctl.log", encoding="utf-8",
                                errors="replace").read()
             except FileNotFoundError:
                 log_txt = ""
-            if "时间线" in log_txt:
+            cap_ready = "时间线" in log_txt
+            etw_ready_now = etw_ready.is_set()    # ETW 启动完成(含失败降级)即算就绪
+            if cap_ready and etw_ready_now:
                 break
             time.sleep(1)
         ok_play = drive_site(recipe)
@@ -266,9 +293,9 @@ def run(recipe: dict, use_etw: bool) -> dict:
         pass
     drv.kill()
 
-    # ETW 停止 + 解析
+    # ETW 停止 + 解析 (只在 trace 真正启动过时执行, 避免停一个未启动的会话)
     etw_events = None
-    if etw:
+    if etw and etw_ok[0]:
         try:
             etw.stop(timeout=150)
             log("ETW 已停止, 解析中 …")
@@ -335,7 +362,8 @@ def main(argv=None) -> int:
     ap.add_argument("--card-selector", default="div.focus-list__item")
     ap.add_argument("--channel", default="default")
     ap.add_argument("--total-mb", type=int, default=60)
-    ap.add_argument("--etw", action="store_true", help="ETW 三源增强 (需一次 UAC)")
+    ap.add_argument("--no-etw", action="store_true",
+                    help="关闭 ETW (默认开启 — 抓包/psutil/ETW 三项并行启动, 需 UAC)")
     args = ap.parse_args(argv)
 
     if args.recipe:
@@ -348,7 +376,7 @@ def main(argv=None) -> int:
         print("需要 --recipe 或 --app + --entry-url", file=sys.stderr)
         return 2
     recipe.setdefault("total_mb", args.total_mb)
-    run(recipe, use_etw=args.etw)
+    run(recipe, use_etw=not args.no_etw)
     return 0
 
 

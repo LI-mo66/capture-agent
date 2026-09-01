@@ -25,6 +25,16 @@ import threading
 SERVER = ("127.0.0.1", 9322)
 
 
+def _screen_size() -> tuple | None:
+    """检测真实屏幕分辨率 (逻辑像素). 返回 (width, height) 或 None (非 Windows/失败)"""
+    try:
+        import ctypes
+        u = ctypes.windll.user32
+        return u.GetSystemMetrics(0), u.GetSystemMetrics(1)  # SM_CXSCREEN / SM_CYSCREEN
+    except Exception:
+        return None
+
+
 def _process_cmd(cmd, ctx):
     op = cmd.get("op")
     resp = {"ok": True, "op": op}
@@ -197,7 +207,15 @@ def main() -> None:
         headless=False,
         args=["--start-maximized", "--disable-blink-features=AutomationControlled"],
     )
-    ctx = browser.contexts[0] if browser.contexts else browser.new_context()
+    # 视口跟随真实屏幕分辨率 — 替代 Playwright 默认写死的 1280x720, 保证页面完整显示
+    # (窗口 --start-maximized 但默认 context 视口仍是 1280x720; 新建带屏幕尺寸视口的
+    # context, 使所有标签页(含新开 tab)都按真实分辨率渲染, 不被右侧截断)
+    _scr = _screen_size()
+    if _scr:
+        ctx = browser.new_context(viewport={"width": _scr[0], "height": _scr[1]})
+        print(f"[chrome_driver] 视口已对齐屏幕分辨率 {_scr[0]}x{_scr[1]}", flush=True)
+    else:
+        ctx = browser.contexts[0] if browser.contexts else browser.new_context()
 
     # request 清单聚合 — {"op":"manifest"} 导出, 供 etljoin 双验证交叉比对
     ctx._manifest = {}

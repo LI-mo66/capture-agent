@@ -1,0 +1,19 @@
+{
+  "events": 68386,
+  "dropped": {
+    "kn": 68386,
+    "non_kn": 95,
+    "v6": 321,
+    "bad_fields": 0,
+    "bad_ts": 0
+  },
+  "kinds": {
+    "send": 58485,
+    "?": 3085,
+    "connect": 291,
+    "recv": 6525
+  },
+  "first_ts": 1788251687.167061,
+  "last_ts": 1788251761.100193,
+  "xml": "C:\\Users\\li\\AppData\\Local\\Temp\\etw_work\\tmpozozwhpq.xml"
+}

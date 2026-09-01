@@ -1,0 +1,1707 @@
+[
+  {
+    "ts": 1788248275.4083,
+    "domain": "msdl.microsoft.com",
+    "type": "28"
+  },
+  {
+    "ts": 1788248275.897893,
+    "domain": "v.qq.com",
+    "type": "65"
+  },
+  {
+    "ts": 1788248275.898043,
+    "domain": "v.qq.com",
+    "type": "1"
+  },
+  {
+    "ts": 1788248276.03941,
+    "domain": "tv.puui.qpic.cn",
+    "type": "65"
+  },
+  {
+    "ts": 1788248276.039574,
+    "domain": "tv.puui.qpic.cn",
+    "type": "1"
+  },
+  {
+    "ts": 1788248276.043201,
+    "domain": "vfiles.gtimg.cn",
+    "type": "65"
+  },
+  {
+    "ts": 1788248276.043355,
+    "domain": "vfiles.gtimg.cn",
+    "type": "1"
+  },
+  {
+    "ts": 1788248276.046741,
+    "domain": "pbaccess.video.qq.com",
+    "type": "65"
+  },
+  {
+    "ts": 1788248276.046924,
+    "domain": "pbaccess.video.qq.com",
+    "type": "1"
+  },
+  {
+    "ts": 1788248276.067487,
+    "domain": "puui.qpic.cn",
+    "type": "65"
+  },
+  {
+    "ts": 1788248276.067709,
+    "domain": "puui.qpic.cn",
+    "type": "1"
+  },
+  {
+    "ts": 1788248276.349609,
+    "domain": "galileotelemetry.tencent.com",
+    "type": "65"
+  },
+  {
+    "ts": 1788248276.349795,
+    "domain": "galileotelemetry.tencent.com",
+    "type": "1"
+  },
+  {
+    "ts": 1788248276.406171,
+    "domain": "snowflake.qq.com",
+    "type": "65"
+  },
+  {
+    "ts": 1788248276.406303,
+    "domain": "snowflake.qq.com",
+    "type": "1"
+  },
+  {
+    "ts": 1788248276.577258,
+    "domain": "vm.gtimg.cn",
+    "type": "65"
+  },
+  {
+    "ts": 1788248276.577516,
+    "domain": "vm.gtimg.cn",
+    "type": "1"
+  },
+  {
+    "ts": 1788248276.585269,
+    "domain": "pgdt.gtimg.cn",
+    "type": "65"
+  },
+  {
+    "ts": 1788248276.585391,
+    "domain": "pgdt.gtimg.cn",
+    "type": "1"
+  },
+  {
+    "ts": 1788248276.585709,
+    "domain": "vcover-hz-pic.puui.qpic.cn",
+    "type": "65"
+  },
+  {
+    "ts": 1788248276.585875,
+    "domain": "vcover-hz-pic.puui.qpic.cn",
+    "type": "1"
+  },
+  {
+    "ts": 1788248276.601888,
+    "domain": "active.v.qq.com",
+    "type": "65"
+  },
+  {
+    "ts": 1788248276.602036,
+    "domain": "active.v.qq.com",
+    "type": "1"
+  },
+  {
+    "ts": 1788248276.612309,
+    "domain": "wfiles.gtimg.cn",
+    "type": "65"
+  },
+  {
+    "ts": 1788248276.612449,
+    "domain": "wfiles.gtimg.cn",
+    "type": "1"
+  },
+  {
+    "ts": 1788248276.616028,
+    "domain": "vip.image.video.qpic.cn",
+    "type": "65"
+  },
+  {
+    "ts": 1788248276.616172,
+    "domain": "vip.image.video.qpic.cn",
+    "type": "1"
+  },
+  {
+    "ts": 1788248276.628718,
+    "domain": "_5283._https.ql.njmapp.com",
+    "type": "65"
+  },
+  {
+    "ts": 1788248276.62885,
+    "domain": "ql.njmapp.com",
+    "type": "1"
+  },
+  {
+    "ts": 1788248276.636245,
+    "domain": "media-img.puui.qpic.cn",
+    "type": "65"
+  },
+  {
+    "ts": 1788248276.636388,
+    "domain": "media-img.puui.qpic.cn",
+    "type": "1"
+  },
+  {
+    "ts": 1788248276.752305,
+    "domain": "aegis.qq.com",
+    "type": "65"
+  },
+  {
+    "ts": 1788248276.752441,
+    "domain": "aegis.qq.com",
+    "type": "1"
+  },
+  {
+    "ts": 1788248276.775351,
+    "domain": "_11180._https.localhost.v.qq.com",
+    "type": "65"
+  },
+  {
+    "ts": 1788248276.775478,
+    "domain": "localhost.v.qq.com",
+    "type": "1"
+  },
+  {
+    "ts": 1788248276.77581,
+    "domain": "_11181._https.localhost.v.qq.com",
+    "type": "65"
+  },
+  {
+    "ts": 1788248276.77592,
+    "domain": "localhost.v.qq.com",
+    "type": "1"
+  },
+  {
+    "ts": 1788248276.776178,
+    "domain": "_11182._https.localhost.v.qq.com",
+    "type": "65"
+  },
+  {
+    "ts": 1788248276.776294,
+    "domain": "localhost.v.qq.com",
+    "type": "1"
+  },
+  {
+    "ts": 1788248276.776616,
+    "domain": "_11183._https.localhost.v.qq.com",
+    "type": "65"
+  },
+  {
+    "ts": 1788248276.776731,
+    "domain": "localhost.v.qq.com",
+    "type": "1"
+  },
+  {
+    "ts": 1788248276.777014,
+    "domain": "_11184._https.localhost.v.qq.com",
+    "type": "65"
+  },
+  {
+    "ts": 1788248276.777118,
+    "domain": "localhost.v.qq.com",
+    "type": "1"
+  },
+  {
+    "ts": 1788248276.777367,
+    "domain": "_11185._https.localhost.v.qq.com",
+    "type": "65"
+  },
+  {
+    "ts": 1788248276.777575,
+    "domain": "localhost.v.qq.com",
+    "type": "1"
+  },
+  {
+    "ts": 1788248276.777885,
+    "domain": "config.ab.qq.com",
+    "type": "65"
+  },
+  {
+    "ts": 1788248276.77801,
+    "domain": "config.ab.qq.com",
+    "type": "1"
+  },
+  {
+    "ts": 1788248276.790536,
+    "domain": "cacerts.digicert.cn",
+    "type": "65"
+  },
+  {
+    "ts": 1788248276.790705,
+    "domain": "cacerts.digicert.cn",
+    "type": "1"
+  },
+  {
+    "ts": 1788248276.820454,
+    "domain": "cache.wuji.qq.com",
+    "type": "65"
+  },
+  {
+    "ts": 1788248276.820603,
+    "domain": "cache.wuji.qq.com",
+    "type": "1"
+  },
+  {
+    "ts": 1788248276.861386,
+    "domain": "game.weixin.qq.com",
+    "type": "65"
+  },
+  {
+    "ts": 1788248276.861549,
+    "domain": "game.weixin.qq.com",
+    "type": "1"
+  },
+  {
+    "ts": 1788248277.41419,
+    "domain": "video.qq.com",
+    "type": "65"
+  },
+  {
+    "ts": 1788248277.414322,
+    "domain": "video.qq.com",
+    "type": "1"
+  },
+  {
+    "ts": 1788248277.42633,
+    "domain": "otheve.beacon.qq.com",
+    "type": "65"
+  },
+  {
+    "ts": 1788248277.42647,
+    "domain": "otheve.beacon.qq.com",
+    "type": "1"
+  },
+  {
+    "ts": 1788248277.462144,
+    "domain": "beacon.cdn.qq.com",
+    "type": "65"
+  },
+  {
+    "ts": 1788248277.462305,
+    "domain": "beacon.cdn.qq.com",
+    "type": "1"
+  },
+  {
+    "ts": 1788248277.533752,
+    "domain": "access.video.qq.com",
+    "type": "65"
+  },
+  {
+    "ts": 1788248277.5339,
+    "domain": "access.video.qq.com",
+    "type": "1"
+  },
+  {
+    "ts": 1788248277.53465,
+    "domain": "h.trace.qq.com",
+    "type": "65"
+  },
+  {
+    "ts": 1788248277.534786,
+    "domain": "h.trace.qq.com",
+    "type": "1"
+  },
+  {
+    "ts": 1788248277.548131,
+    "domain": "content-autofill.googleapis.com",
+    "type": "65"
+  },
+  {
+    "ts": 1788248277.548262,
+    "domain": "content-autofill.googleapis.com",
+    "type": "1"
+  },
+  {
+    "ts": 1788248277.773727,
+    "domain": "iwan-s.video.qq.com",
+    "type": "65"
+  },
+  {
+    "ts": 1788248277.773897,
+    "domain": "iwan-s.video.qq.com",
+    "type": "1"
+  },
+  {
+    "ts": 1788248277.786435,
+    "domain": "localhost.v.qq.com",
+    "type": "1"
+  },
+  {
+    "ts": 1788248277.806562,
+    "domain": "cacerts.digicert.cn",
+    "type": "1"
+  },
+  {
+    "ts": 1788248277.958605,
+    "domain": "xs.gdt.qq.com",
+    "type": "65"
+  },
+  {
+    "ts": 1788248277.958752,
+    "domain": "xs.gdt.qq.com",
+    "type": "1"
+  },
+  {
+    "ts": 1788248278.022798,
+    "domain": "_14019._https.localhost.weixin.qq.com",
+    "type": "65"
+  },
+  {
+    "ts": 1788248278.022967,
+    "domain": "localhost.weixin.qq.com",
+    "type": "1"
+  },
+  {
+    "ts": 1788248278.023343,
+    "domain": "_14020._https.localhost.weixin.qq.com",
+    "type": "65"
+  },
+  {
+    "ts": 1788248278.023473,
+    "domain": "localhost.weixin.qq.com",
+    "type": "1"
+  },
+  {
+    "ts": 1788248278.023766,
+    "domain": "_14021._https.localhost.weixin.qq.com",
+    "type": "65"
+  },
+  {
+    "ts": 1788248278.023884,
+    "domain": "localhost.weixin.qq.com",
+    "type": "1"
+  },
+  {
+    "ts": 1788248278.549817,
+    "domain": "staticfile.qq.com",
+    "type": "65"
+  },
+  {
+    "ts": 1788248278.55,
+    "domain": "staticfile.qq.com",
+    "type": "1"
+  },
+  {
+    "ts": 1788248278.552026,
+    "domain": "vd6.l.qq.com",
+    "type": "65"
+  },
+  {
+    "ts": 1788248278.552186,
+    "domain": "vd6.l.qq.com",
+    "type": "1"
+  },
+  {
+    "ts": 1788248278.77457,
+    "domain": "vm.gtimg.cn",
+    "type": "65"
+  },
+  {
+    "ts": 1788248278.774708,
+    "domain": "vm.gtimg.cn",
+    "type": "1"
+  },
+  {
+    "ts": 1788248278.782098,
+    "domain": "appcfg.v.qq.com",
+    "type": "65"
+  },
+  {
+    "ts": 1788248278.782266,
+    "domain": "appcfg.v.qq.com",
+    "type": "1"
+  },
+  {
+    "ts": 1788248280.471857,
+    "domain": "_14016._https.localhost.weixin.qq.com",
+    "type": "65"
+  },
+  {
+    "ts": 1788248280.471986,
+    "domain": "localhost.weixin.qq.com",
+    "type": "1"
+  },
+  {
+    "ts": 1788248280.472301,
+    "domain": "_14017._https.localhost.weixin.qq.com",
+    "type": "65"
+  },
+  {
+    "ts": 1788248280.472403,
+    "domain": "localhost.weixin.qq.com",
+    "type": "1"
+  },
+  {
+    "ts": 1788248280.472867,
+    "domain": "_14018._https.localhost.weixin.qq.com",
+    "type": "65"
+  },
+  {
+    "ts": 1788248280.473016,
+    "domain": "localhost.weixin.qq.com",
+    "type": "1"
+  },
+  {
+    "ts": 1788248280.473321,
+    "domain": "_13016._https.localhost.weixin.qq.com",
+    "type": "65"
+  },
+  {
+    "ts": 1788248280.473458,
+    "domain": "localhost.weixin.qq.com",
+    "type": "1"
+  },
+  {
+    "ts": 1788248280.473794,
+    "domain": "_13017._https.localhost.weixin.qq.com",
+    "type": "65"
+  },
+  {
+    "ts": 1788248280.473902,
+    "domain": "localhost.weixin.qq.com",
+    "type": "1"
+  },
+  {
+    "ts": 1788248280.474186,
+    "domain": "_13018._https.localhost.weixin.qq.com",
+    "type": "65"
+  },
+  {
+    "ts": 1788248280.474307,
+    "domain": "localhost.weixin.qq.com",
+    "type": "1"
+  },
+  {
+    "ts": 1788248281.955233,
+    "domain": "emsg.qy.net",
+    "type": "1"
+  },
+  {
+    "ts": 1788248282.424009,
+    "domain": "res.ab.qq.com",
+    "type": "65"
+  },
+  {
+    "ts": 1788248282.424653,
+    "domain": "res.ab.qq.com",
+    "type": "1"
+  },
+  {
+    "ts": 1788248282.516787,
+    "domain": "data.ab.qq.com",
+    "type": "65"
+  },
+  {
+    "ts": 1788248282.516925,
+    "domain": "data.ab.qq.com",
+    "type": "1"
+  },
+  {
+    "ts": 1788248282.828048,
+    "domain": "persist-conn.video.qq.com",
+    "type": "65"
+  },
+  {
+    "ts": 1788248282.828208,
+    "domain": "persist-conn.video.qq.com",
+    "type": "1"
+  },
+  {
+    "ts": 1788248282.839624,
+    "domain": "vip.video.qq.com",
+    "type": "65"
+  },
+  {
+    "ts": 1788248282.839752,
+    "domain": "vip.video.qq.com",
+    "type": "1"
+  },
+  {
+    "ts": 1788248286.711346,
+    "domain": "_5284._https.ql.njmapp.com",
+    "type": "65"
+  },
+  {
+    "ts": 1788248286.711836,
+    "domain": "ql.njmapp.com",
+    "type": "1"
+  },
+  {
+    "ts": 1788248287.791469,
+    "domain": "i.gtimg.cn",
+    "type": "65"
+  },
+  {
+    "ts": 1788248287.791861,
+    "domain": "i.gtimg.cn",
+    "type": "1"
+  },
+  {
+    "ts": 1788248288.133276,
+    "domain": "rpt.gdt.qq.com",
+    "type": "65"
+  },
+  {
+    "ts": 1788248288.133828,
+    "domain": "rpt.gdt.qq.com",
+    "type": "1"
+  },
+  {
+    "ts": 1788248289.389915,
+    "domain": "_5285._https.ql.njmapp.com",
+    "type": "65"
+  },
+  {
+    "ts": 1788248289.390082,
+    "domain": "ql.njmapp.com",
+    "type": "1"
+  },
+  {
+    "ts": 1788248291.416181,
+    "domain": "_5286._https.ql.njmapp.com",
+    "type": "65"
+  },
+  {
+    "ts": 1788248291.416412,
+    "domain": "ql.njmapp.com",
+    "type": "1"
+  },
+  {
+    "ts": 1788248291.777698,
+    "domain": "ugchsy.gtimg.com",
+    "type": "65"
+  },
+  {
+    "ts": 1788248291.777867,
+    "domain": "ugchsy.gtimg.com",
+    "type": "1"
+  },
+  {
+    "ts": 1788248291.960846,
+    "domain": "webrtcpunch.video.qq.com",
+    "type": "65"
+  },
+  {
+    "ts": 1788248291.961002,
+    "domain": "webrtcpunch.video.qq.com",
+    "type": "1"
+  },
+  {
+    "ts": 1788248291.96657,
+    "domain": "ltshsy.gtimg.com",
+    "type": "65"
+  },
+  {
+    "ts": 1788248291.966725,
+    "domain": "ltshsy.gtimg.com",
+    "type": "1"
+  },
+  {
+    "ts": 1788248292.106438,
+    "domain": "vr.gdt.qq.com",
+    "type": "65"
+  },
+  {
+    "ts": 1788248292.106572,
+    "domain": "vr.gdt.qq.com",
+    "type": "1"
+  },
+  {
+    "ts": 1788248292.120036,
+    "domain": "vr.gdt.qq.com",
+    "type": "65"
+  },
+  {
+    "ts": 1788248292.120319,
+    "domain": "vr.gdt.qq.com",
+    "type": "1"
+  },
+  {
+    "ts": 1788248292.273328,
+    "domain": "vpic-cover.puui.qpic.cn",
+    "type": "65"
+  },
+  {
+    "ts": 1788248292.273501,
+    "domain": "vpic-cover.puui.qpic.cn",
+    "type": "1"
+  },
+  {
+    "ts": 1788248292.274063,
+    "domain": "vcover-vt-pic.puui.qpic.cn",
+    "type": "65"
+  },
+  {
+    "ts": 1788248292.274201,
+    "domain": "vcover-vt-pic.puui.qpic.cn",
+    "type": "1"
+  },
+  {
+    "ts": 1788248292.657351,
+    "domain": "livep.l.qq.com",
+    "type": "65"
+  },
+  {
+    "ts": 1788248292.657647,
+    "domain": "livep.l.qq.com",
+    "type": "1"
+  },
+  {
+    "ts": 1788248292.759667,
+    "domain": "tytx.m.cn.miaozhen.com",
+    "type": "65"
+  },
+  {
+    "ts": 1788248292.759863,
+    "domain": "tytx.m.cn.miaozhen.com",
+    "type": "1"
+  },
+  {
+    "ts": 1788248294.244376,
+    "domain": "_5287._https.ql.njmapp.com",
+    "type": "65"
+  },
+  {
+    "ts": 1788248294.244558,
+    "domain": "ql.njmapp.com",
+    "type": "1"
+  },
+  {
+    "ts": 1788248294.592032,
+    "domain": "tvpic.gtimg.cn",
+    "type": "65"
+  },
+  {
+    "ts": 1788248294.592188,
+    "domain": "tvpic.gtimg.cn",
+    "type": "1"
+  },
+  {
+    "ts": 1788248294.593416,
+    "domain": "community.image.video.qpic.cn",
+    "type": "65"
+  },
+  {
+    "ts": 1788248294.593555,
+    "domain": "community.image.video.qpic.cn",
+    "type": "1"
+  },
+  {
+    "ts": 1788248294.593973,
+    "domain": "vc.qpic.cn",
+    "type": "65"
+  },
+  {
+    "ts": 1788248294.594095,
+    "domain": "vc.qpic.cn",
+    "type": "1"
+  },
+  {
+    "ts": 1788248294.594393,
+    "domain": "q2.qlogo.cn",
+    "type": "65"
+  },
+  {
+    "ts": 1788248294.594511,
+    "domain": "q2.qlogo.cn",
+    "type": "1"
+  },
+  {
+    "ts": 1788248294.671152,
+    "domain": "ltsbdy.gtimg.com",
+    "type": "65"
+  },
+  {
+    "ts": 1788248294.67131,
+    "domain": "ltsbdy.gtimg.com",
+    "type": "1"
+  },
+  {
+    "ts": 1788248295.138765,
+    "domain": "webrtcice.video.qq.com",
+    "type": "1"
+  },
+  {
+    "ts": 1788248295.138935,
+    "domain": "webrtcice.video.qq.com",
+    "type": "28"
+  },
+  {
+    "ts": 1788248295.146037,
+    "domain": "webrtcice.video.qq.com",
+    "type": "28"
+  },
+  {
+    "ts": 1788248295.676474,
+    "domain": "webrtcice.video.qq.com",
+    "type": "28"
+  },
+  {
+    "ts": 1788248295.683507,
+    "domain": "webrtcice.video.qq.com",
+    "type": "28"
+  },
+  {
+    "ts": 1788248296.011861,
+    "domain": "webrtcice.video.qq.com",
+    "type": "28"
+  },
+  {
+    "ts": 1788248296.024971,
+    "domain": "webrtcice.video.qq.com",
+    "type": "28"
+  },
+  {
+    "ts": 1788248296.289867,
+    "domain": "_5288._https.ql.njmapp.com",
+    "type": "65"
+  },
+  {
+    "ts": 1788248296.290024,
+    "domain": "ql.njmapp.com",
+    "type": "1"
+  },
+  {
+    "ts": 1788248296.680206,
+    "domain": "webrtcice.video.qq.com",
+    "type": "28"
+  },
+  {
+    "ts": 1788248296.707544,
+    "domain": "webrtcice.video.qq.com",
+    "type": "28"
+  },
+  {
+    "ts": 1788248296.760862,
+    "domain": "webrtcice.video.qq.com",
+    "type": "28"
+  },
+  {
+    "ts": 1788248296.99863,
+    "domain": "webrtcice.video.qq.com",
+    "type": "28"
+  },
+  {
+    "ts": 1788248297.005996,
+    "domain": "webrtcice.video.qq.com",
+    "type": "28"
+  },
+  {
+    "ts": 1788248297.67432,
+    "domain": "webrtcice.video.qq.com",
+    "type": "28"
+  },
+  {
+    "ts": 1788248297.680922,
+    "domain": "webrtcice.video.qq.com",
+    "type": "28"
+  },
+  {
+    "ts": 1788248298.465476,
+    "domain": "_5289._https.ql.njmapp.com",
+    "type": "65"
+  },
+  {
+    "ts": 1788248298.465645,
+    "domain": "ql.njmapp.com",
+    "type": "1"
+  },
+  {
+    "ts": 1788248298.529775,
+    "domain": "webrtcice.video.qq.com",
+    "type": "28"
+  },
+  {
+    "ts": 1788248298.533259,
+    "domain": "webrtcice.video.qq.com",
+    "type": "28"
+  },
+  {
+    "ts": 1788248298.740954,
+    "domain": "webrtcice.video.qq.com",
+    "type": "28"
+  },
+  {
+    "ts": 1788248298.748297,
+    "domain": "webrtcice.video.qq.com",
+    "type": "28"
+  },
+  {
+    "ts": 1788248298.973519,
+    "domain": "webrtcice.video.qq.com",
+    "type": "28"
+  },
+  {
+    "ts": 1788248298.98357,
+    "domain": "webrtcice.video.qq.com",
+    "type": "28"
+  },
+  {
+    "ts": 1788248299.682059,
+    "domain": "webrtcice.video.qq.com",
+    "type": "28"
+  },
+  {
+    "ts": 1788248299.689871,
+    "domain": "webrtcice.video.qq.com",
+    "type": "28"
+  },
+  {
+    "ts": 1788248299.97961,
+    "domain": "webrtcice.video.qq.com",
+    "type": "28"
+  },
+  {
+    "ts": 1788248299.988081,
+    "domain": "webrtcice.video.qq.com",
+    "type": "28"
+  },
+  {
+    "ts": 1788248300.674228,
+    "domain": "webrtcice.video.qq.com",
+    "type": "28"
+  },
+  {
+    "ts": 1788248300.679704,
+    "domain": "webrtcice.video.qq.com",
+    "type": "28"
+  },
+  {
+    "ts": 1788248300.974611,
+    "domain": "webrtcice.video.qq.com",
+    "type": "28"
+  },
+  {
+    "ts": 1788248300.979469,
+    "domain": "webrtcice.video.qq.com",
+    "type": "28"
+  },
+  {
+    "ts": 1788248301.67166,
+    "domain": "webrtcice.video.qq.com",
+    "type": "28"
+  },
+  {
+    "ts": 1788248301.676664,
+    "domain": "webrtcice.video.qq.com",
+    "type": "28"
+  },
+  {
+    "ts": 1788248301.967841,
+    "domain": "webrtcice.video.qq.com",
+    "type": "28"
+  },
+  {
+    "ts": 1788248301.971865,
+    "domain": "webrtcice.video.qq.com",
+    "type": "28"
+  },
+  {
+    "ts": 1788248302.684703,
+    "domain": "webrtcice.video.qq.com",
+    "type": "28"
+  },
+  {
+    "ts": 1788248302.691756,
+    "domain": "webrtcice.video.qq.com",
+    "type": "28"
+  },
+  {
+    "ts": 1788248302.982835,
+    "domain": "webrtcice.video.qq.com",
+    "type": "28"
+  },
+  {
+    "ts": 1788248302.987558,
+    "domain": "webrtcice.video.qq.com",
+    "type": "28"
+  },
+  {
+    "ts": 1788248303.673915,
+    "domain": "webrtcice.video.qq.com",
+    "type": "28"
+  },
+  {
+    "ts": 1788248303.678009,
+    "domain": "webrtcice.video.qq.com",
+    "type": "28"
+  },
+  {
+    "ts": 1788248303.972632,
+    "domain": "webrtcice.video.qq.com",
+    "type": "28"
+  },
+  {
+    "ts": 1788248303.981113,
+    "domain": "webrtcice.video.qq.com",
+    "type": "28"
+  },
+  {
+    "ts": 1788248304.671762,
+    "domain": "webrtcice.video.qq.com",
+    "type": "28"
+  },
+  {
+    "ts": 1788248304.679414,
+    "domain": "webrtcice.video.qq.com",
+    "type": "28"
+  },
+  {
+    "ts": 1788248304.968624,
+    "domain": "webrtcice.video.qq.com",
+    "type": "28"
+  },
+  {
+    "ts": 1788248304.989665,
+    "domain": "webrtcice.video.qq.com",
+    "type": "28"
+  },
+  {
+    "ts": 1788248305.684904,
+    "domain": "webrtcice.video.qq.com",
+    "type": "28"
+  },
+  {
+    "ts": 1788248305.689574,
+    "domain": "webrtcice.video.qq.com",
+    "type": "28"
+  },
+  {
+    "ts": 1788248305.981759,
+    "domain": "webrtcice.video.qq.com",
+    "type": "28"
+  },
+  {
+    "ts": 1788248305.990409,
+    "domain": "webrtcice.video.qq.com",
+    "type": "28"
+  },
+  {
+    "ts": 1788248306.674296,
+    "domain": "webrtcice.video.qq.com",
+    "type": "28"
+  },
+  {
+    "ts": 1788248306.678722,
+    "domain": "webrtcice.video.qq.com",
+    "type": "28"
+  },
+  {
+    "ts": 1788248306.971342,
+    "domain": "webrtcice.video.qq.com",
+    "type": "28"
+  },
+  {
+    "ts": 1788248306.980355,
+    "domain": "webrtcice.video.qq.com",
+    "type": "28"
+  },
+  {
+    "ts": 1788248307.67163,
+    "domain": "webrtcice.video.qq.com",
+    "type": "28"
+  },
+  {
+    "ts": 1788248307.68028,
+    "domain": "webrtcice.video.qq.com",
+    "type": "28"
+  },
+  {
+    "ts": 1788248308.26857,
+    "domain": "webrtcice.video.qq.com",
+    "type": "28"
+  },
+  {
+    "ts": 1788248308.279421,
+    "domain": "webrtcice.video.qq.com",
+    "type": "28"
+  },
+  {
+    "ts": 1788248308.569751,
+    "domain": "galileotelemetry.tencent.com",
+    "type": "1"
+  },
+  {
+    "ts": 1788248308.686107,
+    "domain": "webrtcice.video.qq.com",
+    "type": "28"
+  },
+  {
+    "ts": 1788248308.693249,
+    "domain": "webrtcice.video.qq.com",
+    "type": "28"
+  },
+  {
+    "ts": 1788248308.981839,
+    "domain": "webrtcice.video.qq.com",
+    "type": "28"
+  },
+  {
+    "ts": 1788248308.986156,
+    "domain": "webrtcice.video.qq.com",
+    "type": "28"
+  },
+  {
+    "ts": 1788248309.385417,
+    "domain": "trace.rtbasia.com",
+    "type": "65"
+  },
+  {
+    "ts": 1788248309.386203,
+    "domain": "trace.rtbasia.com",
+    "type": "1"
+  },
+  {
+    "ts": 1788248309.488141,
+    "domain": "pd.ads.cn.miaozhen.com",
+    "type": "65"
+  },
+  {
+    "ts": 1788248309.488378,
+    "domain": "pd.ads.cn.miaozhen.com",
+    "type": "1"
+  },
+  {
+    "ts": 1788248309.568348,
+    "domain": "cm.l.qq.com",
+    "type": "65"
+  },
+  {
+    "ts": 1788248309.568533,
+    "domain": "cm.l.qq.com",
+    "type": "1"
+  },
+  {
+    "ts": 1788248309.620791,
+    "domain": "cm.cn.miaozhen.com",
+    "type": "65"
+  },
+  {
+    "ts": 1788248309.620946,
+    "domain": "cm.cn.miaozhen.com",
+    "type": "1"
+  },
+  {
+    "ts": 1788248309.681348,
+    "domain": "webrtcice.video.qq.com",
+    "type": "28"
+  },
+  {
+    "ts": 1788248309.689582,
+    "domain": "webrtcice.video.qq.com",
+    "type": "28"
+  },
+  {
+    "ts": 1788248309.972583,
+    "domain": "webrtcice.video.qq.com",
+    "type": "28"
+  },
+  {
+    "ts": 1788248309.980414,
+    "domain": "webrtcice.video.qq.com",
+    "type": "28"
+  },
+  {
+    "ts": 1788248310.672324,
+    "domain": "webrtcice.video.qq.com",
+    "type": "28"
+  },
+  {
+    "ts": 1788248310.679381,
+    "domain": "webrtcice.video.qq.com",
+    "type": "28"
+  },
+  {
+    "ts": 1788248310.968038,
+    "domain": "webrtcice.video.qq.com",
+    "type": "28"
+  },
+  {
+    "ts": 1788248310.975577,
+    "domain": "webrtcice.video.qq.com",
+    "type": "28"
+  },
+  {
+    "ts": 1788248311.646439,
+    "domain": "msg.qy.net",
+    "type": "1"
+  },
+  {
+    "ts": 1788248311.68628,
+    "domain": "webrtcice.video.qq.com",
+    "type": "28"
+  },
+  {
+    "ts": 1788248311.689842,
+    "domain": "webrtcice.video.qq.com",
+    "type": "28"
+  },
+  {
+    "ts": 1788248311.980585,
+    "domain": "webrtcice.video.qq.com",
+    "type": "28"
+  },
+  {
+    "ts": 1788248311.988129,
+    "domain": "webrtcice.video.qq.com",
+    "type": "28"
+  },
+  {
+    "ts": 1788248312.974626,
+    "domain": "webrtcice.video.qq.com",
+    "type": "28"
+  },
+  {
+    "ts": 1788248312.97919,
+    "domain": "webrtcice.video.qq.com",
+    "type": "28"
+  },
+  {
+    "ts": 1788248313.965484,
+    "domain": "webrtcice.video.qq.com",
+    "type": "28"
+  },
+  {
+    "ts": 1788248313.974212,
+    "domain": "webrtcice.video.qq.com",
+    "type": "28"
+  },
+  {
+    "ts": 1788248314.981834,
+    "domain": "webrtcice.video.qq.com",
+    "type": "28"
+  },
+  {
+    "ts": 1788248314.986305,
+    "domain": "webrtcice.video.qq.com",
+    "type": "28"
+  },
+  {
+    "ts": 1788248315.970842,
+    "domain": "webrtcice.video.qq.com",
+    "type": "28"
+  },
+  {
+    "ts": 1788248315.979726,
+    "domain": "webrtcice.video.qq.com",
+    "type": "28"
+  },
+  {
+    "ts": 1788248316.965939,
+    "domain": "webrtcice.video.qq.com",
+    "type": "28"
+  },
+  {
+    "ts": 1788248316.973527,
+    "domain": "webrtcice.video.qq.com",
+    "type": "28"
+  },
+  {
+    "ts": 1788248318.971101,
+    "domain": "webrtcice.video.qq.com",
+    "type": "28"
+  },
+  {
+    "ts": 1788248318.975927,
+    "domain": "webrtcice.video.qq.com",
+    "type": "28"
+  },
+  {
+    "ts": 1788248319.966203,
+    "domain": "webrtcice.video.qq.com",
+    "type": "28"
+  },
+  {
+    "ts": 1788248319.980161,
+    "domain": "webrtcice.video.qq.com",
+    "type": "28"
+  },
+  {
+    "ts": 1788248320.982502,
+    "domain": "webrtcice.video.qq.com",
+    "type": "28"
+  },
+  {
+    "ts": 1788248320.990643,
+    "domain": "webrtcice.video.qq.com",
+    "type": "28"
+  },
+  {
+    "ts": 1788248321.970501,
+    "domain": "webrtcice.video.qq.com",
+    "type": "28"
+  },
+  {
+    "ts": 1788248321.975444,
+    "domain": "webrtcice.video.qq.com",
+    "type": "28"
+  },
+  {
+    "ts": 1788248322.828011,
+    "domain": "p.l.qq.com",
+    "type": "65"
+  },
+  {
+    "ts": 1788248322.828153,
+    "domain": "p.l.qq.com",
+    "type": "1"
+  },
+  {
+    "ts": 1788248335.470533,
+    "domain": "msdl.microsoft.com",
+    "type": "28"
+  },
+  {
+    "ts": 1788248336.827326,
+    "domain": "docs2.gtimg.com",
+    "type": "1"
+  },
+  {
+    "ts": 1788248336.827685,
+    "domain": "docs2.gtimg.com",
+    "type": "65"
+  },
+  {
+    "ts": 1788248340.073591,
+    "domain": "ltscsy.qq.com",
+    "type": "65"
+  },
+  {
+    "ts": 1788248340.073744,
+    "domain": "ltscsy.qq.com",
+    "type": "1"
+  },
+  {
+    "ts": 1788248341.084549,
+    "domain": "webrtcice.video.qq.com",
+    "type": "28"
+  },
+  {
+    "ts": 1788248341.094331,
+    "domain": "webrtcice.video.qq.com",
+    "type": "28"
+  },
+  {
+    "ts": 1788248342.086219,
+    "domain": "webrtcice.video.qq.com",
+    "type": "28"
+  },
+  {
+    "ts": 1788248342.091262,
+    "domain": "webrtcice.video.qq.com",
+    "type": "28"
+  },
+  {
+    "ts": 1788248343.075802,
+    "domain": "webrtcice.video.qq.com",
+    "type": "28"
+  },
+  {
+    "ts": 1788248343.080449,
+    "domain": "webrtcice.video.qq.com",
+    "type": "28"
+  },
+  {
+    "ts": 1788248344.085424,
+    "domain": "webrtcice.video.qq.com",
+    "type": "28"
+  },
+  {
+    "ts": 1788248344.092878,
+    "domain": "webrtcice.video.qq.com",
+    "type": "28"
+  },
+  {
+    "ts": 1788248345.088076,
+    "domain": "webrtcice.video.qq.com",
+    "type": "28"
+  },
+  {
+    "ts": 1788248345.095493,
+    "domain": "webrtcice.video.qq.com",
+    "type": "28"
+  },
+  {
+    "ts": 1788248345.846429,
+    "domain": "beacons.gcp.gvt2.com",
+    "type": "65"
+  },
+  {
+    "ts": 1788248345.846839,
+    "domain": "beacons.gcp.gvt2.com",
+    "type": "1"
+  },
+  {
+    "ts": 1788248346.088997,
+    "domain": "webrtcice.video.qq.com",
+    "type": "28"
+  },
+  {
+    "ts": 1788248346.098752,
+    "domain": "webrtcice.video.qq.com",
+    "type": "28"
+  },
+  {
+    "ts": 1788248346.738463,
+    "domain": "webrtcice.video.qq.com",
+    "type": "28"
+  },
+  {
+    "ts": 1788248346.745817,
+    "domain": "webrtcice.video.qq.com",
+    "type": "28"
+  },
+  {
+    "ts": 1788248347.083263,
+    "domain": "webrtcice.video.qq.com",
+    "type": "28"
+  },
+  {
+    "ts": 1788248347.087716,
+    "domain": "webrtcice.video.qq.com",
+    "type": "28"
+  },
+  {
+    "ts": 1788248348.267857,
+    "domain": "webrtcice.video.qq.com",
+    "type": "28"
+  },
+  {
+    "ts": 1788248348.274719,
+    "domain": "webrtcice.video.qq.com",
+    "type": "28"
+  },
+  {
+    "ts": 1788248348.733291,
+    "domain": "webrtcice.video.qq.com",
+    "type": "28"
+  },
+  {
+    "ts": 1788248348.739896,
+    "domain": "webrtcice.video.qq.com",
+    "type": "28"
+  },
+  {
+    "ts": 1788248349.077435,
+    "domain": "webrtcice.video.qq.com",
+    "type": "28"
+  },
+  {
+    "ts": 1788248349.086195,
+    "domain": "webrtcice.video.qq.com",
+    "type": "28"
+  },
+  {
+    "ts": 1788248349.73645,
+    "domain": "webrtcice.video.qq.com",
+    "type": "28"
+  },
+  {
+    "ts": 1788248349.742235,
+    "domain": "webrtcice.video.qq.com",
+    "type": "28"
+  },
+  {
+    "ts": 1788248350.084239,
+    "domain": "webrtcice.video.qq.com",
+    "type": "28"
+  },
+  {
+    "ts": 1788248350.095154,
+    "domain": "webrtcice.video.qq.com",
+    "type": "28"
+  },
+  {
+    "ts": 1788248350.743737,
+    "domain": "webrtcice.video.qq.com",
+    "type": "28"
+  },
+  {
+    "ts": 1788248350.750348,
+    "domain": "webrtcice.video.qq.com",
+    "type": "28"
+  },
+  {
+    "ts": 1788248351.086761,
+    "domain": "webrtcice.video.qq.com",
+    "type": "28"
+  },
+  {
+    "ts": 1788248351.093648,
+    "domain": "webrtcice.video.qq.com",
+    "type": "28"
+  },
+  {
+    "ts": 1788248351.733385,
+    "domain": "webrtcice.video.qq.com",
+    "type": "28"
+  },
+  {
+    "ts": 1788248351.738148,
+    "domain": "webrtcice.video.qq.com",
+    "type": "28"
+  },
+  {
+    "ts": 1788248352.077438,
+    "domain": "webrtcice.video.qq.com",
+    "type": "28"
+  },
+  {
+    "ts": 1788248352.086389,
+    "domain": "webrtcice.video.qq.com",
+    "type": "28"
+  },
+  {
+    "ts": 1788248352.737776,
+    "domain": "webrtcice.video.qq.com",
+    "type": "28"
+  },
+  {
+    "ts": 1788248352.74351,
+    "domain": "webrtcice.video.qq.com",
+    "type": "28"
+  },
+  {
+    "ts": 1788248353.082943,
+    "domain": "webrtcice.video.qq.com",
+    "type": "28"
+  },
+  {
+    "ts": 1788248353.088168,
+    "domain": "webrtcice.video.qq.com",
+    "type": "28"
+  },
+  {
+    "ts": 1788248353.742609,
+    "domain": "webrtcice.video.qq.com",
+    "type": "28"
+  },
+  {
+    "ts": 1788248353.750923,
+    "domain": "webrtcice.video.qq.com",
+    "type": "28"
+  },
+  {
+    "ts": 1788248354.08821,
+    "domain": "webrtcice.video.qq.com",
+    "type": "28"
+  },
+  {
+    "ts": 1788248354.093312,
+    "domain": "webrtcice.video.qq.com",
+    "type": "28"
+  },
+  {
+    "ts": 1788248354.734158,
+    "domain": "webrtcice.video.qq.com",
+    "type": "28"
+  },
+  {
+    "ts": 1788248354.744336,
+    "domain": "webrtcice.video.qq.com",
+    "type": "28"
+  },
+  {
+    "ts": 1788248355.07578,
+    "domain": "webrtcice.video.qq.com",
+    "type": "28"
+  },
+  {
+    "ts": 1788248355.080939,
+    "domain": "webrtcice.video.qq.com",
+    "type": "28"
+  },
+  {
+    "ts": 1788248355.737265,
+    "domain": "webrtcice.video.qq.com",
+    "type": "28"
+  },
+  {
+    "ts": 1788248355.743089,
+    "domain": "webrtcice.video.qq.com",
+    "type": "28"
+  },
+  {
+    "ts": 1788248356.086314,
+    "domain": "webrtcice.video.qq.com",
+    "type": "28"
+  },
+  {
+    "ts": 1788248356.091386,
+    "domain": "webrtcice.video.qq.com",
+    "type": "28"
+  },
+  {
+    "ts": 1788248356.744635,
+    "domain": "webrtcice.video.qq.com",
+    "type": "28"
+  },
+  {
+    "ts": 1788248356.750234,
+    "domain": "webrtcice.video.qq.com",
+    "type": "28"
+  },
+  {
+    "ts": 1788248357.088067,
+    "domain": "webrtcice.video.qq.com",
+    "type": "28"
+  },
+  {
+    "ts": 1788248357.09361,
+    "domain": "webrtcice.video.qq.com",
+    "type": "28"
+  },
+  {
+    "ts": 1788248358.7381,
+    "domain": "webrtcice.video.qq.com",
+    "type": "28"
+  },
+  {
+    "ts": 1788248358.748304,
+    "domain": "webrtcice.video.qq.com",
+    "type": "28"
+  },
+  {
+    "ts": 1788248359.744691,
+    "domain": "webrtcice.video.qq.com",
+    "type": "28"
+  },
+  {
+    "ts": 1788248359.748676,
+    "domain": "webrtcice.video.qq.com",
+    "type": "28"
+  },
+  {
+    "ts": 1788248360.733921,
+    "domain": "webrtcice.video.qq.com",
+    "type": "28"
+  },
+  {
+    "ts": 1788248360.740895,
+    "domain": "webrtcice.video.qq.com",
+    "type": "28"
+  },
+  {
+    "ts": 1788248361.738027,
+    "domain": "webrtcice.video.qq.com",
+    "type": "28"
+  },
+  {
+    "ts": 1788248361.746567,
+    "domain": "webrtcice.video.qq.com",
+    "type": "28"
+  },
+  {
+    "ts": 1788248362.743403,
+    "domain": "webrtcice.video.qq.com",
+    "type": "28"
+  },
+  {
+    "ts": 1788248362.751543,
+    "domain": "webrtcice.video.qq.com",
+    "type": "28"
+  },
+  {
+    "ts": 1788248363.736589,
+    "domain": "webrtcice.video.qq.com",
+    "type": "28"
+  },
+  {
+    "ts": 1788248363.743133,
+    "domain": "webrtcice.video.qq.com",
+    "type": "28"
+  },
+  {
+    "ts": 1788248364.737079,
+    "domain": "webrtcice.video.qq.com",
+    "type": "28"
+  },
+  {
+    "ts": 1788248364.75295,
+    "domain": "webrtcice.video.qq.com",
+    "type": "28"
+  },
+  {
+    "ts": 1788248365.747312,
+    "domain": "webrtcice.video.qq.com",
+    "type": "28"
+  },
+  {
+    "ts": 1788248365.760259,
+    "domain": "webrtcice.video.qq.com",
+    "type": "28"
+  },
+  {
+    "ts": 1788248366.115428,
+    "domain": "beacons.gcp.gvt2.com",
+    "type": "65"
+  },
+  {
+    "ts": 1788248366.115588,
+    "domain": "beacons.gcp.gvt2.com",
+    "type": "1"
+  },
+  {
+    "ts": 1788248366.737463,
+    "domain": "webrtcice.video.qq.com",
+    "type": "28"
+  },
+  {
+    "ts": 1788248366.742825,
+    "domain": "webrtcice.video.qq.com",
+    "type": "28"
+  },
+  {
+    "ts": 1788248368.251991,
+    "domain": "webrtcice.video.qq.com",
+    "type": "28"
+  },
+  {
+    "ts": 1788248368.257626,
+    "domain": "webrtcice.video.qq.com",
+    "type": "28"
+  },
+  {
+    "ts": 1788248368.746297,
+    "domain": "webrtcice.video.qq.com",
+    "type": "28"
+  },
+  {
+    "ts": 1788248368.751458,
+    "domain": "webrtcice.video.qq.com",
+    "type": "28"
+  },
+  {
+    "ts": 1788248369.50409,
+    "domain": "claude.ai",
+    "type": "65"
+  },
+  {
+    "ts": 1788248369.504241,
+    "domain": "claude.ai",
+    "type": "1"
+  },
+  {
+    "ts": 1788248369.734482,
+    "domain": "webrtcice.video.qq.com",
+    "type": "28"
+  },
+  {
+    "ts": 1788248369.744283,
+    "domain": "webrtcice.video.qq.com",
+    "type": "28"
+  }
+]
