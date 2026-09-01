@@ -31,6 +31,19 @@ def _process_cmd(cmd, ctx):
     if op == "close":
         resp["closed"] = True
         return resp, True
+    if op == "kill":
+        # 彻底退出: 服务退出时 main() 的 finally 只 browser.close() — Chrome
+        # NetworkService 等子进程可能残留 (腾讯轮实测第二轮流量仍走残留进程)。
+        # kill op 在 close 语义上追加进程树强杀。
+        resp["closed"] = True
+        try:
+            import psutil, os
+            me = psutil.Process(os.getpid())
+            for child in me.children(recursive=True):
+                child.kill()
+        except Exception:
+            pass
+        return resp, True
 
     def get_page():
         usable = [p for p in ctx.pages
@@ -44,7 +57,19 @@ def _process_cmd(cmd, ctx):
         resp["result"] = [{"idx": i, "url": p.url[:80], "title": p.title()[:40]}
                           for i, p in enumerate(ctx.pages)]
     elif op == "goto":
-        page.goto(cmd["url"], timeout=30000, wait_until="domcontentloaded")
+        # 慢页首载超时假阴性 (腾讯频道页实测): 超时后查 URL — 已跳转即算成功
+        url = cmd["url"]
+        try:
+            page.goto(url, timeout=45000, wait_until="domcontentloaded")
+        except Exception:
+            try:
+                if url.rstrip("/") in (page.url or "").rstrip("/"):
+                    pass  # 实际已导航, 只是 load 事件慢 — 不算失败
+                else:
+                    raise
+            except Exception:
+                # 二次尝试 (commit 即返回, 等待页面自行加载)
+                page.goto(url, timeout=30000, wait_until="commit")
         resp["url"] = page.url
     elif op == "eval":
         resp["result"] = page.evaluate(cmd["js"])

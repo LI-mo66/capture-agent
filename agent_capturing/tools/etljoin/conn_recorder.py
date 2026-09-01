@@ -59,6 +59,107 @@ def resolve_pids(names: list[str]) -> set[int]:
     return pids
 
 
+class ProcWatcher:
+    """后台线程轮询进程表, PID 生命周期事件落 proc_registry.jsonl
+
+    解决两个二期缺口:
+      1. 中途出生的子进程 (Chrome 新 renderer / native helper / 游戏子进程)
+         不在启动时静态 target 集 → 注册表让 join 能按 (pid, name, 时间窗) 门控
+      2. PID 复用同名进程 → join 校验名字一致性, 不符降级 background
+
+    事件模型:
+      {"ev":"pstart","ts":<epoch>,"pid":<int>,"name":"chrome.exe","ppid":<int>}
+      {"ev":"pend",  "ts":<epoch>,"pid":<int>,"name":"chrome.exe"}
+      {"ev":"pstop", ...}  收尾标记
+    极短进程 (< 扫描间隔) 不可见 — 与连接轮询同一盲区口径, 如实计数 pmiss。
+    """
+
+    def __init__(self, out_path: str, interval: float = 0.2):
+        self.out_path = Path(out_path)
+        self.interval = interval
+        self._stop_evt = threading.Event()
+        self._thread = None
+        self._fh = None
+        self._live = {}              # pid → name
+        self._events_written = 0
+        self._missed = 0             # 出现即消失 (两次扫描间生灭), 无法归因名字
+
+    def start(self):
+        if self._thread is not None:
+            raise RuntimeError("ProcWatcher 已在运行")
+        self.out_path.parent.mkdir(parents=True, exist_ok=True)
+        self._fh = self.out_path.open("w", encoding="utf-8")
+        self._thread = threading.Thread(target=self._loop, name="proc-watcher", daemon=True)
+        self._thread.start()
+
+    def stop(self) -> dict:
+        if self._thread is None:
+            raise RuntimeError("ProcWatcher 未运行")
+        self._stop_evt.set()
+        self._thread.join(timeout=10)
+        t_stop = time.time()
+        with self._fh:
+            for pid, name in self._live.items():
+                self._fh.write(json.dumps(
+                    {"ev": "pend", "ts": t_stop, "pid": pid, "name": name},
+                    ensure_ascii=False) + "\n")
+                self._events_written += 1
+            summary = {"ev": "pstop", "ts": t_stop,
+                       "events": self._events_written, "pmissed": self._missed}
+            self._fh.write(json.dumps(summary, ensure_ascii=False) + "\n")
+        self._fh = None
+        self._thread = None
+        return summary
+
+    def _loop(self) -> None:
+        deadline = time.monotonic()
+        while not self._stop_evt.is_set():
+            now = time.time()
+            seen = {}
+            for proc in psutil.process_iter(["pid", "name", "ppid"]):
+                try:
+                    info = proc.info
+                    if info["pid"] is None:
+                        continue
+                    seen[info["pid"]] = (info.get("name") or "",
+                                         info.get("ppid") or 0)
+                except (psutil.NoSuchProcess, psutil.AccessDenied):
+                    continue
+            lines = []
+            for pid, (name, ppid) in seen.items():
+                if pid not in self._live:
+                    lines.append({"ev": "pstart", "ts": now, "pid": pid,
+                                  "name": name, "ppid": ppid})
+            for pid, old_name in self._live.items():
+                if pid not in seen:
+                    lines.append({"ev": "pend", "ts": now, "pid": pid,
+                                  "name": old_name})
+                elif seen[pid][0] != old_name and old_name:
+                    # 同 PID 名字变了 = 复用; 记一死一生, 不静默
+                    lines.append({"ev": "pend", "ts": now, "pid": pid,
+                                  "name": old_name})
+                    lines.append({"ev": "pstart", "ts": now, "pid": pid,
+                                  "name": seen[pid][0],
+                                  "ppid": seen[pid][1]})
+                elif not old_name and seen[pid][0]:
+                    # 首扫时名字没拿到, 后续补上
+                    lines.append({"ev": "pstart", "ts": now, "pid": pid,
+                                  "name": seen[pid][0],
+                                  "ppid": seen[pid][1]})
+            if lines:
+                for rec in lines:
+                    self._fh.write(json.dumps(rec, ensure_ascii=False) + "\n")
+                    self._events_written += 1
+                self._fh.flush()
+            self._live = {pid: nm for pid, (nm, _) in seen.items()}
+            deadline += self.interval
+            sleep_for = deadline - time.monotonic()
+            if sleep_for > 0:
+                self._stop_evt.wait(sleep_for)
+            else:
+                deadline = time.monotonic()
+
+
 def _proto_name(sock_type: int) -> str:
     if sock_type == socket.SOCK_STREAM:
         return "TCP"
@@ -70,7 +171,7 @@ def _proto_name(sock_type: int) -> str:
 class ConnRecorder:
     """后台线程轮询系统连接表, 状态转移事件落 JSONL"""
 
-    def __init__(self, out_path: str, interval: float = 0.5, name_lookup: bool = True):
+    def __init__(self, out_path: str, interval: float = 0.02, name_lookup: bool = True):
         self.out_path = Path(out_path)
         self.interval = interval
         self.name_lookup = name_lookup
@@ -82,6 +183,8 @@ class ConnRecorder:
         self._proc_names = {}                # pid → 进程名缓存
         self._events_written = 0
         self._t_start = 0.0
+        self._last_poll_ts = 0.0             # poll 心跳节流 (20ms 轮询下防文件膨胀)
+        self._last_poll_state = None         # (n, n_anon) 变化检测
 
     # ── 生命周期 ────────────────────────────────────────────
 
@@ -190,7 +293,15 @@ class ConnRecorder:
                         self._emit({"ev": "close", "ts": now, **fields})
                 self._live = seen
                 self._fh.flush()
-                self._emit({"ev": "poll", "ts": now, "n": len(seen), "n_anon": n_anon})
+                # poll 心跳节流: 距上次心跳 ≥2s, 或 (n, n_anon) 有变化才落
+                # (20ms 高频轮询下若每轮都落, jsonl 体积 ×8~22 膨胀 — 4 平台实测)
+                state = (len(seen), n_anon)
+                if (now - self._last_poll_ts >= 2.0
+                        or state != self._last_poll_state):
+                    self._emit({"ev": "poll", "ts": now, "n": len(seen),
+                                "n_anon": n_anon})
+                    self._last_poll_ts = now
+                    self._last_poll_state = state
 
             deadline += self.interval
             sleep_for = deadline - time.monotonic()

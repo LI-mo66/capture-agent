@@ -81,6 +81,14 @@ TLS_FIELDS = [
     "-e", "tls.handshake.extensions_server_name",
 ]
 
+# QUIC 层 (ClientHello 只做头部保护, Initial 包的 SNI 可解 — 二期 M6)
+# 注: 本机 tshark 4.6.6 无 quic.tls.* 字段 — Initial 的 CRYPTO 帧由通用
+# tls.handshake.extensions_server_name 解出; quic.version 仅作 QUIC 包标记
+# (long header Initial 才带 version)
+QUIC_FIELDS = [
+    "-e", "quic.version",
+]
+
 # DNS 层
 DNS_FIELDS = [
     "-e", "dns.qry.name",
@@ -92,7 +100,7 @@ DNS_FIELDS = [
 
 ALL_FIELDS = (
     FRAME_FIELDS + IP_FIELDS + TCP_FIELDS + UDP_FIELDS
-    + HTTP_FIELDS + TLS_FIELDS + DNS_FIELDS
+    + HTTP_FIELDS + TLS_FIELDS + QUIC_FIELDS + DNS_FIELDS
 )
 
 # ─── 流标识 ────────────────────────────────────────────────
@@ -343,13 +351,23 @@ def extract_dns(packets: list[dict]) -> dict:
 # ─── QUIC SNI 提取 ──────────────────────────────────────────
 
 def extract_quic(packets: list[dict]) -> dict:
-    """提取 QUIC (HTTP/3) 中的 SNI"""
+    """提取 QUIC (HTTP/3) Initial 包中的 SNI
+
+    QUIC 包标记 = quic.version 非空 (Initial long header 才带 version);
+    其中的 TLS CRYPTO 帧由通用 tls.handshake.extensions_server_name 解出
+    (ClientHello 仅头部保护, 可解)。 occurrence=a 多值逗号分隔。
+    """
     sni_counts = defaultdict(int)
+    quic_pkts = 0
     for pkt in packets:
-        sni = pkt.get("quic_sni", "")
-        if sni:
+        if not pkt.get("quic_version"):
+            continue
+        quic_pkts += 1
+        raw = pkt.get("tls_handshake_extensions_server_name", "")
+        for sni in [s.strip() for s in raw.split(",") if s.strip()]:
             sni_counts[sni] += 1
     return {
+        "quic_packets": quic_pkts,
         "sni_names": [
             {"value": k, "count": v}
             for k, v in sorted(sni_counts.items(), key=lambda x: -x[1])

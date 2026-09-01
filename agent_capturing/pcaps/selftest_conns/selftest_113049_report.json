@@ -1,0 +1,53 @@
+{
+  "result": "PASS",
+  "pid": 23624,
+  "pcap": "pcaps\\selftest_conns\\selftest_113049.pcapng",
+  "timeline": "pcaps\\selftest_conns\\selftest_113049.jsonl",
+  "local_ip": "172.171.53.1",
+  "summary": {
+    "total_bytes": 25467,
+    "bytes_by_label": {
+      "unattributed": 14441,
+      "target": 10362,
+      "background": 664
+    },
+    "unattributed_ratio": 0.567,
+    "top_processes": [
+      [
+        "python.exe(23624)",
+        10362
+      ],
+      [
+        "chrome.exe(25372)",
+        664
+      ]
+    ],
+    "pid_reuse_downgraded": 0,
+    "etw_rescued": 0,
+    "etw_phase2_trigger": true
+  },
+  "my_flows": [
+    {
+      "a_ip": "104.18.24.232",
+      "a_port": 80,
+      "b_ip": "172.171.53.1",
+      "b_port": 58079,
+      "proto": "TCP",
+      "bytes": 8613,
+      "label": "target",
+      "via": "5tuple",
+      "proc": "python.exe"
+    },
+    {
+      "a_ip": "104.20.23.154",
+      "a_port": 80,
+      "b_ip": "172.171.53.1",
+      "b_port": 58078,
+      "proto": "TCP",
+      "bytes": 1749,
+      "label": "target",
+      "via": "5tuple",
+      "proc": "python.exe"
+    }
+  ]
+}

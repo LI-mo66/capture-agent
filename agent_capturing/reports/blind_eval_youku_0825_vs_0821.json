@@ -1,0 +1,90 @@
+{
+  "byte_weighted": {
+    "precision": 100.0,
+    "recall": 50.34,
+    "f1": 66.97,
+    "tp_bytes": 11635320,
+    "fn_bytes": 11478381,
+    "fp_bytes": 0
+  },
+  "domain_count": {
+    "precision": 100.0,
+    "recall": 33.33,
+    "tp": 10,
+    "fn": 20,
+    "fp": 0
+  },
+  "unmapped_snis": 33,
+  "ambiguous_snis": 0,
+  "false_negatives": [
+    [
+      "image.9xsecndns.cn",
+      9124968
+    ],
+    [
+      "ts1.tc.mm.bing.net",
+      1040038
+    ],
+    [
+      "www.bing.com",
+      933250
+    ],
+    [
+      "browser.events.data.msn.cn",
+      67859
+    ],
+    [
+      "login.live.com",
+      61729
+    ],
+    [
+      "gatherer.m.qq.com",
+      43162
+    ],
+    [
+      "login.microsoftonline.com",
+      37590
+    ],
+    [
+      "browsertdidticket.m.qq.com",
+      35904
+    ],
+    [
+      "otheve.beacon.qq.com",
+      32381
+    ],
+    [
+      "hudong.alicdn.com",
+      23239
+    ],
+    [
+      "sdk.e.qq.com",
+      13996
+    ],
+    [
+      "data.bilibili.com",
+      13086
+    ],
+    [
+      "api.hwaxy.cn",
+      11258
+    ],
+    [
+      "oth.str.beacon.qq.com",
+      9229
+    ],
+    [
+      "fonts.googleapis.com",
+      8491
+    ]
+  ],
+  "false_positives": [],
+  "cross_app_mode": false,
+  "meta": {
+    "rules": "rules/优酷_20260825_AI.xml",
+    "pcap": "pcaps/优酷/20260821/电视剧/优酷_20260821_142204_00001_20260821142210.pcap",
+    "flows_labeled": "pcaps/优酷/20260821/电视剧/优酷_20260821_flows_labeled_legacy.json",
+    "mode": "held-out",
+    "unmapped_ip_bytes": 28473659
+  }
+}

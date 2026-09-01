@@ -1,0 +1,77 @@
+{
+  "result": "PASS",
+  "pid": 26584,
+  "pcap": "pcaps\\selftest_conns\\selftest_102005.pcapng",
+  "timeline": "pcaps\\selftest_conns\\selftest_102005.jsonl",
+  "local_ip": "172.171.53.1",
+  "summary": {
+    "total_bytes": 275669,
+    "bytes_by_label": {
+      "unattributed": 11681,
+      "target": 10442,
+      "background": 253546
+    },
+    "unattributed_ratio": 0.0424,
+    "top_processes": [
+      [
+        "cc-switch.exe(4436)",
+        221548
+      ],
+      [
+        "claude.exe(8756)",
+        18500
+      ],
+      [
+        "svchost.exe(4828)",
+        11378
+      ],
+      [
+        "python.exe(26584)",
+        10442
+      ],
+      [
+        "explorer.exe(5148)",
+        972
+      ],
+      [
+        "node.exe(33736)",
+        836
+      ],
+      [
+        "node.exe(25540)",
+        198
+      ],
+      [
+        "svchost.exe(7284)",
+        114
+      ]
+    ],
+    "pid_reuse_downgraded": 0,
+    "etw_rescued": 0,
+    "etw_phase2_trigger": true
+  },
+  "my_flows": [
+    {
+      "a_ip": "104.18.25.232",
+      "a_port": 80,
+      "b_ip": "172.171.53.1",
+      "b_port": 61552,
+      "proto": "TCP",
+      "bytes": 8824,
+      "label": "target",
+      "via": "5tuple",
+      "proc": "python.exe"
+    },
+    {
+      "a_ip": "104.20.23.154",
+      "a_port": 80,
+      "b_ip": "172.171.53.1",
+      "b_port": 61551,
+      "proto": "TCP",
+      "bytes": 1618,
+      "label": "target",
+      "via": "5tuple",
+      "proc": "python.exe"
+    }
+  ]
+}

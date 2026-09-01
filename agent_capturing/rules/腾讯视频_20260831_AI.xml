@@ -1,0 +1,145 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  腾讯视频规则 (2026-08-31, 二期三源流程: psutil 时间线×pcap + ETW pass2 + QUIC SNI)
+  数据: 电视剧轮 62MB (无ETW) + 少儿_etw轮 25MB (三源, ETW 救回 160 QUIC 流 7.9MB)
+  方法: 三源归因 flows_labeled label=target 的 264 流 + SNI/QUIC SNI/DNS 双证据
+        (域名须命中 target 流的远端 IP 才收录) — background 域名 (微信/输入法/claude) 一概不进
+  视频 CDN: vfiles/vm.gtimg.cn (文件) + 58.221.x QUIC + pbaccess.video.qq.com (鉴权)
+  QUIC 域名 9 个 (M6 提取): vfiles/vm.gtimg.cn, pbaccess.video.qq.com, tv/vcover-hz-pic/
+  vpic-cover.puui.qpic.cn, ltsbdy.gtimg.com, vc.qpic.cn, otheve.beacon.qq.com
+-->
+<rule>
+  <version>260831</version>
+  <id>3501</id>
+  <tcp>
+  <!-- ═══ Tier 1: 腾讯视频专属域 priority 1 ═══ -->
+
+  <!-- video.qq.com 系: 播放鉴权/持久连接/调度 (pbaccess/persist-conn/vip/iwan-s/webrtcpunch) -->
+  <type value="1">
+    <priority>1</priority>
+    <min_plen>61</min_plen>
+    <max_plen>1460</max_plen>
+    <ssl_server>
+      <content>video.qq.com</content>
+      <offset>2000</offset>
+    </ssl_server>
+  </type>
+
+  <!-- v.qq.com 主站 -->
+  <type value="2">
+    <priority>1</priority>
+    <min_plen>61</min_plen>
+    <max_plen>1460</max_plen>
+    <ssl_server>
+      <content>v.qq.com</content>
+      <offset>2000</offset>
+    </ssl_server>
+  </type>
+
+  <!-- ═══ Tier 2: 视频内容 CDN priority 2 ═══ -->
+
+  <!-- vfiles.gtimg.cn / vm.gtimg.cn: 视频文件 CDN (含 QUIC 主力); tvpic/ltsbdy 同族 -->
+  <type value="3">
+    <priority>2</priority>
+    <min_plen>61</min_plen>
+    <max_plen>1460</max_plen>
+    <ssl_server>
+      <content>gtimg.cn</content>
+      <offset>2000</offset>
+      <noletter>both</noletter>
+    </ssl_server>
+  </type>
+
+  <!-- puui.qpic.cn 封面图 CDN (tv/vcover-hz-pic/vpic-cover/media-img 子域实测) -->
+  <type value="4">
+    <priority>2</priority>
+    <min_plen>61</min_plen>
+    <max_plen>1460</max_plen>
+    <ssl_server>
+      <content>puui.qpic.cn</content>
+      <offset>2000</offset>
+    </ssl_server>
+  </type>
+
+  <!-- vd6.l.qq.com: 视频调度域 -->
+  <type value="5">
+    <priority>2</priority>
+    <min_plen>61</min_plen>
+    <max_plen>1460</max_plen>
+    <ssl_server>
+      <content>vd6.l.qq.com</content>
+      <offset>2000</offset>
+    </ssl_server>
+  </type>
+
+  <!-- vip.image.video.qpic.cn: 视频图片 CDN -->
+  <type value="6">
+    <priority>2</priority>
+    <min_plen>61</min_plen>
+    <max_plen>1460</max_plen>
+    <ssl_server>
+      <content>image.video.qpic.cn</content>
+      <offset>2000</offset>
+    </ssl_server>
+  </type>
+
+  <!-- ═══ Tier 3: 腾讯共用服务 priority 3 (noletter 防误伤) ═══ -->
+
+  <!-- qpic.cn 封面/媒体图 (gif.media/vc 子域; 共用域加 noletter) -->
+  <type value="7">
+    <priority>3</priority>
+    <min_plen>61</min_plen>
+    <max_plen>1460</max_plen>
+    <ssl_server>
+      <content>qpic.cn</content>
+      <offset>2000</offset>
+      <noletter>both</noletter>
+    </ssl_server>
+  </type>
+
+  <!-- res.ab.qq.com 资源 -->
+  <type value="8">
+    <priority>3</priority>
+    <min_plen>61</min_plen>
+    <max_plen>1460</max_plen>
+    <ssl_server>
+      <content>res.ab.qq.com</content>
+      <offset>2000</offset>
+    </ssl_server>
+  </type>
+
+  <!-- staticfile.qq.com 静态资源 -->
+  <type value="9">
+    <priority>3</priority>
+    <min_plen>61</min_plen>
+    <max_plen>1460</max_plen>
+    <ssl_server>
+      <content>staticfile.qq.com</content>
+      <offset>2000</offset>
+    </ssl_server>
+  </type>
+
+  <!-- galileotelemetry: 播放器遥测 -->
+  <type value="10">
+    <priority>3</priority>
+    <min_plen>61</min_plen>
+    <max_plen>1460</max_plen>
+    <ssl_server>
+      <content>galileotelemetry.tencent.com</content>
+      <offset>2000</offset>
+    </ssl_server>
+  </type>
+
+  <!-- otheve.beacon.qq.com: 播放器 beacon (与微信 beacon 同域族, noletter) -->
+  <type value="11">
+    <priority>3</priority>
+    <min_plen>61</min_plen>
+    <max_plen>1460</max_plen>
+    <ssl_server>
+      <content>beacon.qq.com</content>
+      <offset>2000</offset>
+      <noletter>both</noletter>
+    </ssl_server>
+  </type>
+  </tcp>
+</rule>

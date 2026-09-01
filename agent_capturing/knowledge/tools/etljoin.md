@@ -1,60 +1,84 @@
-# etljoin 进程归因工具 (2026-08-25 上线)
+# etljoin 进程归因工具 (2026-08-25 上线; 2026-08-31 二期 M0-M5 落地)
 
-pcap 无 PID 的宿主机抓包 → 用 psutil 连接时间线事后归因。
+pcap 无 PID 的宿主机抓包 → psutil 连接时间线主归因 + ETW Kernel-Network 定向补盲。
 
 ## 用法
 
 ```
-# 采集 (时间线后启先停, 覆盖整个抓包窗)
-tshark -i <iface> -w x.pcapng -a duration:N   # 或 capture_controller
-python -m tools.etljoin record --out x.conns.jsonl --duration N
+# 采集 (capture_controller, 时间线后启先停; --etw 开 ETW 补盲 — 需管理员, 弹一次 UAC)
+python tools/capture/capture_controller.py --app X --channel C --total-size 60 \
+    --target-name chrome.exe [--timeline-interval 0.02] [--etw]
 
-# 归因
-python -m tools.etljoin join x.pcapng --timeline x.conns.jsonl --pid <P> [-o out.json]
-# --name 按进程名解析当前 PID — 进程已退场时不准 (e2e 实测踩坑), 优先 --pid
+# 归因 (三值标签 + pass2 补归因 + PID 注册表门控)
+python -m tools.etljoin join <pcap> --timeline <...>_conns_timeline.jsonl \
+    --pid <P>... [--proc-registry <...>_proc_registry.jsonl] \
+    [--etw-events <...>.events.jsonl] -o out.json
 
-# 自测 (金标准, 6 断言)
+# ETW 单独录制/解析
+python tools/etljoin/etw_session.py record --out x.etl --duration 30
+python tools/etljoin/etw_parse.py x.etl x.events.jsonl
+
+# 自测 (金标准)
 python -m tools.etljoin selftest
 ```
 
-## 实测结论 (Windows + tshark 4.6.6 + psutil 7.2.2)
+## 二期新增 (2026-08-31)
 
-- selftest 6/6 PASS; 浏览器 e2e manifest 对账 3/3 host = **100%** (目标 ≥90%)
-- 长连接归因完整; 覆盖窗内公网 TCP 零漏网 (时长 ≥2×轮询间隔的流)
-- unattributed ~2%: 多播/SSDP/mDNS 噪音 + 轮询间隙 (<2×interval) 生灭的短连接, 原理性限制
-- ETW 二期触发线: unattributed 字节 >2% **且影响数据质量** (当前噪音为主, 不触发)
+- **20ms 默认 + poll 节流**: unattributed TCP 流 5~21 条 → 0~2 条 (4 平台实测);
+  poll 心跳 ≥2s 一条或 n/n_anon 变化才落 — 文件不再 ×20 膨胀 (实测占比 6.5%)
+- **ETW 轨 (M0-M2)**: Kernel-Network 事件平面 (PID+daddr/saddr/dport/sport 全有,
+  **UDP sendto 远端可见 — psutil 盲区补齐**); pass2 只对 pass1 unattributed 的流
+  补归因 (via=etw); 实测盲区 UDP 流被救回为 target
+- **PID 注册表门控 (M3)**: ProcWatcher 落 proc_registry.jsonl (pstart/pend);
+  join 判 target 加 (pid, name, 时间窗) 三元组校验, 名字不符降级+计数
+- **QUIC SNI 提取 (M6)**: pcap_analyzer 加 quic.version 标记; Initial 的 SNI 由
+  通用 tls.handshake.extensions_server_name 解出。**踩坑: 本机 tshark 4.6.6 无
+  quic.tls.* 字段** (计划里的字段名不存在); 优酷 pcap 实测解出 5 个 QUIC SNI
+  (且全为 background 遥测 — 与进程归因结合可分开"谁的 QUIC")
+- **盲考评价 (M8)**: tools/generate/blind_eval.py — 标签来自 flows_labeled 进程
+  归因 (DNS 桥接 IP→域名), 切断 classify_sni 循环论证; 字节加权 P/R + 计数
+  P/R + unmapped/ambiguous 单列; held-out 与 --cross-app 两模式
+- **keyword 不可收窄** (M0 实测): Kernel-Network 只有 IPV4/IPV6 两档 —
+  全量录靠 maxSize 兜底, 解析侧过滤; 空闲系统 76 ev/s ≈ 0.12MB/min, 体量无忧
+- **SystemTime 偏移不可靠** (M0 实测 +07:59 错位): 解析按本地时截断, join 用
+  宽容窗 (max(5s, tol)) 吸收常数偏移
+- **netsh trace 起停均需管理员**: etw_session 非管理员自动弹 UAC helper (一次)
+
+## M8 盲考首跑结果 (优酷 0825 规则 vs 0821 held-out 会话)
+
+- **字节加权 P=100% R=50.3%** (循环论证版自报 F1=100% — 对比鲜明)
+- 漏报第一名 image.9xsecndns.cn 9.1MB = 真实规则缺口 (优酷系 CDN, 规则未收录);
+  其余 bing/msn/microsoft 漏报实为 legacy 归因把浏览器遥测标 target 的噪音 —
+  两类问题盲考都暴露了, 这正是它存在的意义
+- 跨应用负例 (无关浏览器会话): 0 误报; 12 条 pattern 逐条核查, 共享 CDN 的
+  noletter 约束有效 (mmstat.com 命中 3 个但均为优酷埋点)
+
+## M8 踩坑
+
+- **held-out 考卷是历史会话**: local_ip 不能取今天的网卡 IP — 从 flows 端点
+  频次推断本机 IP (历史会话当时的 IP 不在 meta 里)
+- **peer 选择方向写反** (a_ip==local 取 b_ip 的分支逻辑): 首跑 65 SNI 全
+  unmapped 的根因
+
+## 实测结论
+
+- selftest 6/6 PASS; e2e manifest 对账 100%; M2 闭环: 盲区 UDP 流 pass2 救回
+- 事件量: 空闲 76 ev/s; tracerpt XML ≈ ETL 等大; 解析丢弃如实计数 (non_kn/v6)
 
 ## 关键踩坑 (按代价排序)
 
-1. **tshark 就绪延迟**: Npcap 打开接口 1-3s, 起了不等于在抓。
-   判定 = pcap 文件 size > 0, 不是进程启动。
-2. **停止顺序**: 先停 tshark 再停 recorder — 保证 pcap 窗 ⊆ 时间线窗,
-   否则 pcap 尾部流量全部 unattributed (e2e 首次 94% 假漏网)。
-3. **chrome_driver 残留服务偷答**: 9322 被旧进程占住, 新代码起不来但客户端
-   能连 (旧服务应答, 新 op 返回 unknown op)。起服务前必须探测端口空闲 +
-   发 manifest op 探活确认是新代码。
-4. **单包流 join bug**: 瞬时流 (first==last) 交叠恒 0, 接纳条件需 `ov >= 0`
-   而非 `ov > 0` (join_flows._best_interval, 已修)。
-5. **resolve_pids 时效性**: 进程名→PID 只对"当前存活"成立。浏览器关闭后再
-   resolve 会拿到用户自己开的实例 (e2e 首次 0% 的根因)。
-   正确做法: 启动前后 PID 差集。
-6. **close 后 chrome_driver 不退出**: server 主循环卡 accept, close op 只回
-   响应。收尾用 drv.kill(), 不 wait。
-7. **Windows GBK 控制台**: 所有新工具照抄 platform_compat 的 stdout
-   reconfigure 惯例; 子进程 subprocess 必须 encoding="utf-8"。
-
-## 已知边界 (docstring 已写死)
-
-- 轮询间隙生灭的短连接 (DNS beacon 类) 不可见 → ETW 二期 (Kernel-Network
-  事件) 覆盖, 触发条件见计划文件
-- 无远端地址的 UDP (未 connect 的 sendto 型 QUIC) 无法五元组关联, 计入心跳
-  n_anon 量化
-- 多播/SSDP 永远无 PID, 属系统级噪音, 不算漏网
-- IPv6 流计数后跳过 (当前 v4-only, 如实上报不静默)
+1. tshark 就绪判定 = pcap size>0 (Npcap 开接口 1-3s)
+2. 停止顺序: 先 tshark 后 recorder (pcap 窗 ⊆ 时间线窗)
+3. chrome_driver 残留服务偷答 9322 (探活 manifest op)
+4. 单包流 ov>=0 (join_flows._best_interval)
+5. resolve_pids 时效性 (启动前后 PID 差集)
+6. ring buffer 尾包 terminate 截断 → editcap 修复
+7. GBK 控制台: 所有入口 reconfigure + subprocess encoding="utf-8"
+8. **canonical 键方向**: 验证断言别写死端点位置 (小端点在前, 8.8.8.8 排 a 端)
 
 ## 下游接口
 
-- flows_labeled.json: {meta, flows[{5元组, pid, proc, label(target/background/
-  unattributed), via(5tuple/local-fallback), bytes, pkts, first/last_ts}], summary}
-- chrome_driver `{"op":"manifest"}`: request 级语义真值 (host/count/bytes/method),
-  交叉验证或未来做语义-连线对齐的基础
+- flows_labeled.json: flows[{5元组,pid,proc,label,via(5tuple/local-fallback/etw),…}],
+  summary 加 etw_rescued / pid_reuse_downgraded
+- chrome_driver {"op":"manifest"}: 语义真值源
+

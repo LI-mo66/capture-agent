@@ -36,28 +36,35 @@ FOR each 频道:
 ## 工具
 
 ```bash
-# 抓包 (含连接时间线录制 — 浏览器/目标进程须已启动, 进程名启动时解析为 PID)
+# ★ 一键会话 (推荐): 清残留→浏览器+PID差集→抓包→驱动→按序停→join→域名提取 全自动
+#   已有菜谱 (recipes/*.json) 的站点一条命令跑完; --etw 加三源增强 (点一次 UAC)
+python tools/capture/session_runner.py --recipe recipes/腾讯视频.json [--etw]
+python tools/capture/session_runner.py --app X --entry-url URL --card-selector "div.focus-list__item"  # 新站现场模式
+
+# 手动分步 (排查/特殊场景才用):
 python tools/capture/capture_controller.py --app <app> --channel <channel> --total-size 150 \
-    --target-name chrome.exe
+    --target-pid <P>…   # 浏览器须先启动; PID 差集获取, 勿用 --target-name (混入用户 chrome)
 
 # 视频计时器（确认播放后调用）
 python tools/capture/video_timer.py --max-sec 60
-# 返回: ended|timeout|stalled|paused|no_video
 ```
 
-## 进程归因 (etljoin, 抓包完成后)
+## 进程归因与规则生成 (抓包完成后)
 
 ```bash
-# 抓包结束时 metadata 已存 target_pids + 时间线路径; 控制器会打印现成命令
-python -m tools.etljoin join <pcap> --timeline <...>_conns_timeline.jsonl \
-    --pid <P1> --pid <P2> -o <...>_flows_labeled.json
+# 一键 runner 已自动完成 join; 手动时:
+python -m tools.etljoin join <pcap> --timeline <…>_conns_timeline.jsonl \
+    --proc-registry <…>_proc_registry.jsonl [--etw-events <…>.events.jsonl] \
+    --pid <P1> --pid <P2> -o <…>_flows_labeled.json
+
+# 域名证据 (规则候选 — AI 读此 JSON 写规则, 不再手抄 SNI 列表):
+python tools/analyze/target_domains.py --pcap <主pcap> --flows-labeled <flows_labeled.json>
 ```
 
-- **分析/生成规则只用 label=target 的流** — background 流是 claude/discord 等杂包,
-  unattributed 是存疑区 (多播噪音或轮询间隙短连接)
-- 时序铁律: tshark 就绪(等 pcap 有数据) → recorder 启动; 停止时 tshark 先、recorder 后
-  (capture_controller 已内置, 勿手动颠倒)
-- `--target-name` 在抓包启动时解析 PID — 目标进程必须先于抓包启动
+- **规则只收录 target_domains.json 里的域名**; background_domains 是负参考
+- 新站探索后把菜谱固化到 recipes/<app>.json (下次一键复跑)
+- ETW 增强: etw_session 内建 ASCII 暂存 + Base64 传参 (中文路径免疫), 失败自动降级双源
+- 收尾必杀浏览器: `driver_cmd({"op": "kill"})` (close 不杀进程, 下轮流量会串台)
 
 ## 文件管理
 

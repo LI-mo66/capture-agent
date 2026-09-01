@@ -1,0 +1,17 @@
+{
+  "etl_bytes": 3145728,
+  "xml_bytes": 848486,
+  "my_pid": 29824,
+  "events": 451,
+  "with_pid": 451,
+  "udp_events": 153,
+  "udp_with_remote": 0,
+  "event_ids": {
+    "?": 451
+  },
+  "gates": {
+    "G1_pid_visible": false,
+    "G2_udp_remote_5tuple": false
+  },
+  "my_pid_events": 0
+}

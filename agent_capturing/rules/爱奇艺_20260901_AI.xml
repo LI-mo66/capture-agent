@@ -1,0 +1,110 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  爱奇艺规则 (2026-09-01, 一键流程: session_runner + target_domains 域名证据)
+  数据: 首页 46MB / 50s / target 90.6% (driver chrome 8 PID)
+  方法: target_domains.json 域名证据 (52 域名全来自 label=target 流, 映射率 100%)
+  域族: iqiyi.com (主站/静态/播放接口) + iqiyipic.com (图片 CDN, QUIC 重) +
+        qy.net (消息通道) + 71edge.com (视频 CDN) + qq.com 广告系 (P3 noletter)
+-->
+<rule>
+  <version>260901</version>
+  <id>3502</id>
+  <tcp>
+  <!-- ═══ Tier 1: iqiyi.com 父域 priority 1 ═══ -->
+  <type value="1">
+    <priority>1</priority>
+    <min_plen>61</min_plen>
+    <max_plen>1460</max_plen>
+    <ssl_server>
+      <content>iqiyi.com</content>
+      <offset>2000</offset>
+      <noletter>both</noletter>
+    </ssl_server>
+  </type>
+
+  <!-- ═══ Tier 2: 专属 CDN/服务 priority 2 ═══ -->
+
+  <!-- iqiyipic.com 图片 CDN (pic0-9 子域 + www, QUIC 主力之一) -->
+  <type value="2">
+    <priority>2</priority>
+    <min_plen>61</min_plen>
+    <max_plen>1460</max_plen>
+    <ssl_server>
+      <content>iqiyipic.com</content>
+      <offset>2000</offset>
+    </ssl_server>
+  </type>
+
+  <!-- qy.net 消息/信令通道 (qmsg/msg/amsg/emsg/bmsg) -->
+  <type value="3">
+    <priority>2</priority>
+    <min_plen>61</min_plen>
+    <max_plen>1460</max_plen>
+    <ssl_server>
+      <content>qy.net</content>
+      <offset>2000</offset>
+    </ssl_server>
+  </type>
+
+  <!-- 71edge.com 视频 CDN (bscdnct/n1cloudcdnct.inter 子域) -->
+  <type value="4">
+    <priority>2</priority>
+    <min_plen>61</min_plen>
+    <max_plen>1460</max_plen>
+    <ssl_server>
+      <content>71edge.com</content>
+      <offset>2000</offset>
+    </ssl_server>
+  </type>
+
+  <!-- ═══ Tier 3: 广告/遥测/第三方 priority 3 (noletter 防误伤) ═══ -->
+
+  <!-- qq.com 广告系 beacon (播放器广告位遥测) -->
+  <type value="5">
+    <priority>3</priority>
+    <min_plen>61</min_plen>
+    <max_plen>1460</max_plen>
+    <ssl_server>
+      <content>beacon.qq.com</content>
+      <offset>2000</offset>
+      <noletter>both</noletter>
+    </ssl_server>
+  </type>
+
+  <!-- gdtimg.com 广告素材 CDN -->
+  <type value="6">
+    <priority>3</priority>
+    <min_plen>61</min_plen>
+    <max_plen>1460</max_plen>
+    <ssl_server>
+      <content>gdtimg.com</content>
+      <offset>2000</offset>
+      <noletter>both</noletter>
+    </ssl_server>
+  </type>
+
+  <!-- miaozhen.com 秒针广告监测 -->
+  <type value="7">
+    <priority>3</priority>
+    <min_plen>61</min_plen>
+    <max_plen>1460</max_plen>
+    <ssl_server>
+      <content>miaozhen.com</content>
+      <offset>2000</offset>
+      <noletter>both</noletter>
+    </ssl_server>
+  </type>
+
+  <!-- rumt-zh.com 隐私合规采集 (OneKey) -->
+  <type value="8">
+    <priority>3</priority>
+    <min_plen>61</min_plen>
+    <max_plen>1460</max_plen>
+    <ssl_server>
+      <content>rumt-zh.com</content>
+      <offset>2000</offset>
+      <noletter>both</noletter>
+    </ssl_server>
+  </type>
+  </tcp>
+</rule>

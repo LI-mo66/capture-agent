@@ -1,0 +1,73 @@
+{
+  "result": "PASS",
+  "pid": 9520,
+  "pcap": "pcaps\\selftest_conns\\selftest_162630.pcapng",
+  "timeline": "pcaps\\selftest_conns\\selftest_162630.jsonl",
+  "local_ip": "172.171.53.1",
+  "summary": {
+    "total_bytes": 25100,
+    "bytes_by_label": {
+      "unattributed": 8270,
+      "target": 10205,
+      "background": 6625
+    },
+    "unattributed_ratio": 0.3295,
+    "top_processes": [
+      [
+        "python.exe(9520)",
+        10205
+      ],
+      [
+        "Weixin.exe(20000)",
+        4003
+      ],
+      [
+        "wetype_update.exe(11080)",
+        1338
+      ],
+      [
+        "?(0)",
+        678
+      ],
+      [
+        "svchost.exe(4828)",
+        430
+      ],
+      [
+        "wemeetapp.exe(13048)",
+        121
+      ],
+      [
+        "msedge.exe(27612)",
+        55
+      ]
+    ],
+    "pid_reuse_downgraded": 0,
+    "etw_rescued": 0,
+    "etw_phase2_trigger": true
+  },
+  "my_flows": [
+    {
+      "a_ip": "104.18.24.232",
+      "a_port": 80,
+      "b_ip": "172.171.53.1",
+      "b_port": 19518,
+      "proto": "TCP",
+      "bytes": 8530,
+      "label": "target",
+      "via": "5tuple",
+      "proc": "python.exe"
+    },
+    {
+      "a_ip": "172.66.147.243",
+      "a_port": 80,
+      "b_ip": "172.171.53.1",
+      "b_port": 19517,
+      "proto": "TCP",
+      "bytes": 1675,
+      "label": "target",
+      "via": "5tuple",
+      "proc": "python.exe"
+    }
+  ]
+}

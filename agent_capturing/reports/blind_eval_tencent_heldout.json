@@ -1,0 +1,91 @@
+{
+  "byte_weighted": {
+    "precision": 86.56,
+    "recall": 18.43,
+    "f1": 30.38,
+    "tp_bytes": 4702120,
+    "fn_bytes": 20817656,
+    "fp_bytes": 730301
+  },
+  "domain_count": {
+    "precision": 88.24,
+    "recall": 53.57,
+    "tp": 15,
+    "fn": 13,
+    "fp": 2
+  },
+  "unmapped_snis": 18,
+  "ambiguous_snis": 0,
+  "false_negatives": [
+    [
+      "cdc305725ad281a95bd860a31e2df558.v.smtcdns.com",
+      12690780
+    ],
+    [
+      "ltstyyjt.gtimg.com",
+      2558947
+    ],
+    [
+      "ltscsysw.gtimg.com",
+      2547474
+    ],
+    [
+      "ltshsy.gtimg.com",
+      2537426
+    ],
+    [
+      "h.trace.qq.com",
+      197870
+    ],
+    [
+      "aegis.qq.com",
+      101964
+    ],
+    [
+      "snowflake.qq.com",
+      58838
+    ],
+    [
+      "config.ab.qq.com",
+      47190
+    ],
+    [
+      "beacon.cdn.qq.com",
+      22847
+    ],
+    [
+      "data.ab.qq.com",
+      16921
+    ],
+    [
+      "game.weixin.qq.com",
+      16712
+    ],
+    [
+      "p.l.qq.com",
+      11694
+    ],
+    [
+      "xs.gdt.qq.com",
+      8993
+    ]
+  ],
+  "false_positives": [
+    [
+      "wework.qpic.cn",
+      720725
+    ],
+    [
+      "pgdt.gtimg.cn",
+      9576
+    ]
+  ],
+  "cross_app_mode": false,
+  "meta": {
+    "rules": "rules/腾讯视频_20260831_AI.xml",
+    "pcap": "pcaps/腾讯视频/20260831/电视剧/腾讯视频_20260831_155323_00001_20260831155327.pcap",
+    "flows_labeled": "pcaps/腾讯视频/20260831/电视剧/腾讯视频_20260831_flows_labeled.json",
+    "mode": "held-out",
+    "unmapped_ip_bytes": 13564639
+  }
+}
