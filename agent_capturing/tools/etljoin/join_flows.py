@@ -196,6 +196,73 @@ def load_legacy(path: str) -> dict:
     return dict(done)
 
 
+def load_proc_registry(path: str) -> dict:
+    """proc_registry.jsonl → {pid: [(t_start, t_end, name, ppid)] 生命周期区间}
+
+    pstart/pend 事件对重建; 同 PID 多段 (复用) 自然分段。
+    """
+    cur = {}                                  # pid → (t_start, name, ppid)
+    done = defaultdict(list)
+    with open(path, encoding="utf-8") as fh:
+        for line in fh:
+            try:
+                ev = json.loads(line)
+            except ValueError:
+                continue
+            kind = ev.get("ev")
+            if kind == "pstart":
+                cur[ev["pid"]] = (ev["ts"], ev.get("name", ""),
+                                  ev.get("ppid", 0))
+            elif kind == "pend":
+                st = cur.pop(ev["pid"], None)
+                if st is not None:
+                    done[ev["pid"]].append((st[0], ev["ts"], st[1], st[2]))
+    for pid, st in cur.items():               # 未闭合 — 收在最后观测
+        done[pid].append((st[0], st[0], st[1], st[2]))
+    return dict(done)
+
+
+def _registry_ok(registry: dict, pid: int, first: float, last: float,
+                 expect_names: set) -> tuple:
+    """PID 注册表门控: (pid, 时间窗) 命中且名字 ∈ 期望名 → True
+
+    expect_names 为空 (调用方没给 --target-name) 时退化为纯时间窗命中。
+    名字不符 = PID 复用给了非目标进程 → False (调用方降级)。
+    无注册表/时间窗不在注册表内时不加门, 保持一期语义 (不因缺数据误杀)。
+    """
+    if not registry or pid not in registry:
+        return True, ""
+    best = _best_interval(registry[pid], first, last, 0.0)
+    if best is None:
+        return True, ""
+    name = best[2] or ""
+    if expect_names and name and name.lower() not in expect_names:
+        return False, name
+    return True, name
+
+
+def load_etw(path: str) -> dict:
+    """etw_parse 产物 events.jsonl → {canonical_key: [(ts, pid)] 列表}
+
+    pass2 补归因索引: 同流多事件 (send/connect) 全保留, 匹配时取时间窗内
+    任意命中即归因 (事件方向已归一化为 lip=本机侧)。
+    proto 推断: connect 事件仅 TCP 有 (含 mss 握手签名), 其余 (send/recv)
+    UDP/TCP 均可能 — 两种 proto 键都索引, 匹配侧按流的 proto 取。
+    """
+    idx = defaultdict(list)
+    with open(path, encoding="utf-8") as fh:
+        for line in fh:
+            try:
+                ev = json.loads(line)
+            except ValueError:
+                continue
+            for proto in ("TCP", "UDP"):
+                key = canonical_key(proto, ev["lip"], ev["lport"],
+                                    ev["rip"], ev["rport"])
+                idx[key].append((ev["ts"], ev["pid"]))
+    return dict(idx)
+
+
 # ─── Join ──────────────────────────────────────────────────────
 
 def _best_interval(intervals: list, first: float, last: float, tol: float):
@@ -215,9 +282,18 @@ def _best_interval(intervals: list, first: float, last: float, tol: float):
 
 def join(pcap_path: str, timeline_path: str = None, legacy_path: str = None,
          target_pids: set = None, legacy_index: dict = None,
-         interval: float = None) -> dict:
-    """join 主入口; legacy_index/interval 可由调用方预加载 (selftest 复用)"""
+         interval: float = None, proc_registry: dict = None,
+         expect_names: set = None, etw_events: dict = None) -> dict:
+    """join 主入口; legacy_index/interval/proc_registry/etw_events 可由调用方预加载
+
+    proc_registry: load_proc_registry() 的产物 — (pid, name, 时间窗) 门控用;
+    expect_names: 目标进程名小写集 (--target-name), 注册表名字不在此集 → 降级 background
+    etw_events: load_etw() 的产物 — pass2 补归因 (pass1 unattributed 的流用
+                ETW 事件按五元组+时间窗再归因, via=etw; 主要覆盖 psutil 盲区
+                的 UDP sendto/QUIC 流)
+    """
     target_pids = target_pids or set()
+    expect_names = expect_names or set()
     flows, pcap_stats = extract_flows(pcap_path)
 
     index = {}
@@ -228,10 +304,14 @@ def join(pcap_path: str, timeline_path: str = None, legacy_path: str = None,
     legacy_index = legacy_index if legacy_index is not None else (
         load_legacy(legacy_path) if legacy_path else {})
     tol = max(1.0, 2 * (interval or 0.5))
+    # pass2 宽容窗: ETW SystemTime 有常数偏移 (spike 实测), 用宽窗吸收
+    etw_tol = max(5.0, tol)
 
     out_flows = []
     by_label = defaultdict(int)
     by_proc = defaultdict(int)
+    pid_reuse_downgraded = 0
+    etw_rescued = 0
     for f in flows:
         key = (f["proto"], f["a_ip"], f["a_port"], f["b_ip"], f["b_port"])
         iv = _best_interval(index.get(key, []), f["first_ts"], f["last_ts"], tol)
@@ -244,16 +324,51 @@ def join(pcap_path: str, timeline_path: str = None, legacy_path: str = None,
                 if iv is not None:
                     via = "local-fallback"
                     break
+        if iv is None and etw_events:         # pass2: ETW 事件补归因 (宽窗)
+            for ts_e, pid_e in etw_events.get(key, []):
+                if (f["first_ts"] - etw_tol) <= ts_e <= (f["last_ts"] + etw_tol):
+                    pid, proc = pid_e, ""
+                    label = "target" if pid in target_pids else "background"
+                    ok, reg_name = _registry_ok(proc_registry, pid,
+                                                f["first_ts"], f["last_ts"],
+                                                expect_names)
+                    if not ok:
+                        label = "background"
+                        pid_reuse_downgraded += 1
+                    elif label == "target":
+                        etw_rescued += 1
+                    rec = dict(f, pid=pid, proc=proc, label=label, via="etw")
+                    out_flows.append(rec)
+                    by_label[label] += f["bytes"]
+                    by_proc["%s(%d)" % (proc or "?", pid)] += f["bytes"]
+                    break
+            else:
+                rec = dict(f, pid=None, proc="", label="unattributed", via=via)
+                out_flows.append(rec)
+                by_label["unattributed"] += f["bytes"]
+            continue
         if iv is None:
             pid, proc, label = None, "", "unattributed"
         else:
             pid, proc = iv[2], iv[3]
             label = "target" if pid in target_pids else "background"
-        rec = dict(f, pid=pid, proc=proc, label=label, via=via)
+        if iv is not None and label == "target":
+            # 门控只约束 target 流 (background 降无可降, 且 PID 复用计数只对
+            # "本应是目标却被复用"的流才有意义 — 否则统计被无关进程污染)
+            ok, reg_name = _registry_ok(proc_registry, pid,
+                                        f["first_ts"], f["last_ts"],
+                                        expect_names)
+            if not ok:
+                # PID 复用给了非目标进程 — 降级并如实计数, 不静默
+                label = "background"
+                pid_reuse_downgraded += 1
+                if reg_name and not proc:
+                    proc = reg_name
+        rec = dict(f, pid=(iv[2] if iv else None), proc=proc, label=label, via=via)
         out_flows.append(rec)
         by_label[label] += f["bytes"]
-        if pid is not None:
-            by_proc["%s(%d)" % (proc or "?", pid)] += f["bytes"]
+        if rec["pid"] is not None:
+            by_proc["%s(%d)" % (proc or "?", rec["pid"])] += f["bytes"]
 
     total = sum(by_label.values()) or 1
     unattr_ratio = by_label["unattributed"] / total
@@ -265,6 +380,7 @@ def join(pcap_path: str, timeline_path: str = None, legacy_path: str = None,
             "poll_interval_s": interval, "tolerance_s": tol,
             "generated_at": time.strftime("%Y-%m-%d %H:%M:%S"),
             "pcap_stats": pcap_stats,
+            "etw_pass2": bool(etw_events),
         },
         "flows": flows_sorted,
         "summary": {
@@ -272,6 +388,8 @@ def join(pcap_path: str, timeline_path: str = None, legacy_path: str = None,
             "bytes_by_label": dict(by_label),
             "unattributed_ratio": round(unattr_ratio, 4),
             "top_processes": sorted(by_proc.items(), key=lambda x: -x[1])[:10],
+            "pid_reuse_downgraded": pid_reuse_downgraded,
+            "etw_rescued": etw_rescued,
             "etw_phase2_trigger": unattr_ratio > 0.02,
         },
     }
@@ -288,6 +406,12 @@ def main(argv=None):
                     help="目标 PID (可多次)")
     ap.add_argument("--name", action="append", default=[],
                     help="目标进程名 (可多次, 解析为当前 PID — 抓包后进程已退场时不准, 优先 --pid)")
+    ap.add_argument("--proc-registry", default=None,
+                    help="proc_registry.jsonl (ProcWatcher 产物) — (pid,name,时间窗) 门控, "
+                         "PID 复用名字不符降级 background")
+    ap.add_argument("--etw-events", default=None,
+                    help="etw_parse 产物 events.jsonl — pass2 补归因: pass1 unattributed "
+                         "的流 (psutil 盲区的 UDP sendto/QUIC) 用 ETW 事件再归因")
     ap.add_argument("-o", "--out", default=None, help="输出 flows_labeled.json")
     args = ap.parse_args(argv)
 
@@ -300,7 +424,12 @@ def main(argv=None):
                   file=sys.stderr)
         target_pids |= resolved
 
-    result = join(args.pcap, args.timeline, args.legacy, target_pids)
+    registry = load_proc_registry(args.proc_registry) if args.proc_registry else None
+    etw_idx = load_etw(args.etw_events) if args.etw_events else None
+    result = join(args.pcap, args.timeline, args.legacy, target_pids,
+                  proc_registry=registry,
+                  expect_names={n.lower() for n in args.name} if args.name else None,
+                  etw_events=etw_idx)
     out = args.out or str(Path(args.pcap).with_suffix(".flows_labeled.json"))
     with open(out, "w", encoding="utf-8") as fh:
         json.dump(result, fh, ensure_ascii=False, indent=2)

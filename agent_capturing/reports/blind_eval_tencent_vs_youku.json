@@ -1,0 +1,36 @@
+{
+  "byte_weighted": {
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1": 0.0,
+    "tp_bytes": 0,
+    "fn_bytes": 0,
+    "fp_bytes": 8
+  },
+  "domain_count": {
+    "precision": 0.0,
+    "recall": 0.0,
+    "tp": 0,
+    "fn": 0,
+    "fp": 2
+  },
+  "unmapped_snis": 0,
+  "ambiguous_snis": 0,
+  "false_negatives": [],
+  "false_positives": [
+    [
+      "otheve.beacon.qq.com",
+      6
+    ],
+    [
+      "oth.str.beacon.qq.com",
+      2
+    ]
+  ],
+  "cross_app_mode": true,
+  "meta": {
+    "rules": "rules/腾讯视频_20260831_AI.xml",
+    "pcap": "pcaps/优酷/20260825/电视剧/fixed.pcap",
+    "mode": "cross-app"
+  }
+}

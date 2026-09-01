@@ -1,0 +1,7323 @@
+[
+  {
+    "ts": 1788229680.337267,
+    "connections": [
+      {
+        "process": "com.vortex.helper.exe",
+        "pid": 22824,
+        "protocol": "TCP",
+        "local": "0.0.0.0:53",
+        "state": "LISTENING",
+        "ts": 1788229680.337267
+      },
+      {
+        "process": "svchost.exe",
+        "pid": 1456,
+        "protocol": "TCP",
+        "local": "0.0.0.0:135",
+        "state": "LISTENING",
+        "ts": 1788229680.337267
+      },
+      {
+        "process": "System",
+        "pid": 4,
+        "protocol": "TCP",
+        "local": "0.0.0.0:445",
+        "state": "LISTENING",
+        "ts": 1788229680.337267
+      },
+      {
+        "process": "svchost.exe",
+        "pid": 5608,
+        "protocol": "TCP",
+        "local": "0.0.0.0:3389",
+        "state": "LISTENING",
+        "ts": 1788229680.337267
+      },
+      {
+        "process": "svchost.exe",
+        "pid": 8688,
+        "protocol": "TCP",
+        "local": "0.0.0.0:5040",
+        "state": "LISTENING",
+        "ts": 1788229680.337267
+      },
+      {
+        "process": "System",
+        "pid": 4,
+        "protocol": "TCP",
+        "local": "0.0.0.0:5357",
+        "state": "LISTENING",
+        "ts": 1788229680.337267
+      },
+      {
+        "process": "svchost.exe",
+        "pid": 7284,
+        "protocol": "TCP",
+        "local": "0.0.0.0:7680",
+        "state": "LISTENING",
+        "ts": 1788229680.337267
+      },
+      {
+        "process": "com.vortex.helper.exe",
+        "pid": 22824,
+        "protocol": "TCP",
+        "local": "0.0.0.0:7897",
+        "state": "LISTENING",
+        "ts": 1788229680.337267
+      },
+      {
+        "process": "lsass.exe",
+        "pid": 1148,
+        "protocol": "TCP",
+        "local": "0.0.0.0:49664",
+        "state": "LISTENING",
+        "ts": 1788229680.337267
+      },
+      {
+        "process": "wininit.exe",
+        "pid": 628,
+        "protocol": "TCP",
+        "local": "0.0.0.0:49665",
+        "state": "LISTENING",
+        "ts": 1788229680.337267
+      },
+      {
+        "process": "svchost.exe",
+        "pid": 3060,
+        "protocol": "TCP",
+        "local": "0.0.0.0:49667",
+        "state": "LISTENING",
+        "ts": 1788229680.337267
+      },
+      {
+        "process": "svchost.exe",
+        "pid": 3364,
+        "protocol": "TCP",
+        "local": "0.0.0.0:49668",
+        "state": "LISTENING",
+        "ts": 1788229680.337267
+      },
+      {
+        "process": "spoolsv.exe",
+        "pid": 3780,
+        "protocol": "TCP",
+        "local": "0.0.0.0:49704",
+        "state": "LISTENING",
+        "ts": 1788229680.337267
+      },
+      {
+        "process": "svchost.exe",
+        "pid": 6880,
+        "protocol": "TCP",
+        "local": "0.0.0.0:49745",
+        "state": "LISTENING",
+        "ts": 1788229680.337267
+      },
+      {
+        "process": "svchost.exe",
+        "pid": 4596,
+        "protocol": "TCP",
+        "local": "0.0.0.0:49765",
+        "state": "LISTENING",
+        "ts": 1788229680.337267
+      },
+      {
+        "process": "services.exe",
+        "pid": 1108,
+        "protocol": "TCP",
+        "local": "0.0.0.0:49766",
+        "state": "LISTENING",
+        "ts": 1788229680.337267
+      },
+      {
+        "process": "System",
+        "pid": 4,
+        "protocol": "TCP",
+        "local": "127.0.0.1:1001",
+        "state": "LISTENING",
+        "ts": 1788229680.337267
+      },
+      {
+        "process": "FoxitProtect.exe",
+        "pid": 4708,
+        "protocol": "TCP",
+        "local": "127.0.0.1:4000",
+        "state": "LISTENING",
+        "ts": 1788229680.337267
+      },
+      {
+        "process": "python.exe",
+        "pid": 30956,
+        "protocol": "TCP",
+        "local": "127.0.0.1:9322",
+        "state": "LISTENING",
+        "ts": 1788229680.337267
+      },
+      {
+        "process": "YunDetectService.exe",
+        "pid": 14800,
+        "protocol": "TCP",
+        "local": "127.0.0.1:10000",
+        "state": "LISTENING",
+        "ts": 1788229680.337267
+      },
+      {
+        "process": "System Idle Process",
+        "pid": 0,
+        "protocol": "TCP",
+        "local": "127.0.0.1:10366",
+        "state": "TIME_WAIT",
+        "ts": 1788229680.337267
+      },
+      {
+        "process": "System Idle Process",
+        "pid": 0,
+        "protocol": "TCP",
+        "local": "127.0.0.1:10367",
+        "state": "TIME_WAIT",
+        "ts": 1788229680.337267
+      },
+      {
+        "process": "claude.exe",
+        "pid": 8756,
+        "protocol": "TCP",
+        "local": "127.0.0.1:10676",
+        "state": "ESTABLISHED",
+        "ts": 1788229680.337267
+      },
+      {
+        "process": "cc-switch.exe",
+        "pid": 4436,
+        "protocol": "TCP",
+        "local": "127.0.0.1:15721",
+        "state": "LISTENING",
+        "ts": 1788229680.337267
+      },
+      {
+        "process": "cc-switch.exe",
+        "pid": 4436,
+        "protocol": "TCP",
+        "local": "127.0.0.1:15721",
+        "state": "ESTABLISHED",
+        "ts": 1788229680.337267
+      },
+      {
+        "process": "cc-switch.exe",
+        "pid": 4436,
+        "protocol": "TCP",
+        "local": "127.0.0.1:15721",
+        "state": "ESTABLISHED",
+        "ts": 1788229680.337267
+      },
+      {
+        "process": "svchost.exe",
+        "pid": 4620,
+        "protocol": "TCP",
+        "local": "127.0.0.1:28317",
+        "state": "LISTENING",
+        "ts": 1788229680.337267
+      },
+      {
+        "process": "HillstoneSecureConnectService.exe",
+        "pid": 5540,
+        "protocol": "TCP",
+        "local": "127.0.0.1:35421",
+        "state": "LISTENING",
+        "ts": 1788229680.337267
+      },
+      {
+        "process": "msedge.exe",
+        "pid": 22264,
+        "protocol": "TCP",
+        "local": "127.0.0.1:35853",
+        "state": "ESTABLISHED",
+        "ts": 1788229680.337267
+      },
+      {
+        "process": "com.vortex.helper.exe",
+        "pid": 22824,
+        "protocol": "TCP",
+        "local": "127.0.0.1:39798",
+        "state": "LISTENING",
+        "ts": 1788229680.337267
+      },
+      {
+        "process": "explorer.exe",
+        "pid": 5148,
+        "protocol": "TCP",
+        "local": "127.0.0.1:50215",
+        "state": "LISTENING",
+        "ts": 1788229680.337267
+      },
+      {
+        "process": "explorer.exe",
+        "pid": 5148,
+        "protocol": "TCP",
+        "local": "127.0.0.1:50215",
+        "state": "ESTABLISHED",
+        "ts": 1788229680.337267
+      },
+      {
+        "process": "HipsDaemon.exe",
+        "pid": 32680,
+        "protocol": "TCP",
+        "local": "127.0.0.1:51553",
+        "state": "LISTENING",
+        "ts": 1788229680.337267
+      },
+      {
+        "process": "claude.exe",
+        "pid": 23216,
+        "protocol": "TCP",
+        "local": "127.0.0.1:56062",
+        "state": "ESTABLISHED",
+        "ts": 1788229680.337267
+      },
+      {
+        "process": "python.exe",
+        "pid": 30956,
+        "protocol": "TCP",
+        "local": "127.0.0.1:60611",
+        "state": "ESTABLISHED",
+        "ts": 1788229680.337267
+      },
+      {
+        "process": "python.exe",
+        "pid": 30956,
+        "protocol": "TCP",
+        "local": "127.0.0.1:60612",
+        "state": "ESTABLISHED",
+        "ts": 1788229680.337267
+      },
+      {
+        "process": "System",
+        "pid": 4,
+        "protocol": "TCP",
+        "local": "172.171.53.1:139",
+        "state": "LISTENING",
+        "ts": 1788229680.337267
+      },
+      {
+        "process": "wetype_server.exe",
+        "pid": 6204,
+        "protocol": "TCP",
+        "local": "172.171.53.1:10069",
+        "state": "ESTABLISHED",
+        "ts": 1788229680.337267
+      },
+      {
+        "process": "wemeetapp.exe",
+        "pid": 13048,
+        "protocol": "TCP",
+        "local": "172.171.53.1:10239",
+        "state": "ESTABLISHED",
+        "ts": 1788229680.337267
+      },
+      {
+        "process": "chrome.exe",
+        "pid": 17280,
+        "protocol": "TCP",
+        "local": "172.171.53.1:10365",
+        "state": "SYN_SENT",
+        "ts": 1788229680.337267
+      },
+      {
+        "process": "explorer.exe",
+        "pid": 5148,
+        "protocol": "TCP",
+        "local": "172.171.53.1:10740",
+        "state": "ESTABLISHED",
+        "ts": 1788229680.337267
+      },
+      {
+        "process": "explorer.exe",
+        "pid": 5148,
+        "protocol": "TCP",
+        "local": "172.171.53.1:10743",
+        "state": "ESTABLISHED",
+        "ts": 1788229680.337267
+      },
+      {
+        "process": "chrome.exe",
+        "pid": 17280,
+        "protocol": "TCP",
+        "local": "172.171.53.1:10955",
+        "state": "SYN_SENT",
+        "ts": 1788229680.337267
+      },
+      {
+        "process": "chrome.exe",
+        "pid": 17280,
+        "protocol": "TCP",
+        "local": "172.171.53.1:11685",
+        "state": "SYN_SENT",
+        "ts": 1788229680.337267
+      },
+      {
+        "process": "chrome.exe",
+        "pid": 17280,
+        "protocol": "TCP",
+        "local": "172.171.53.1:12092",
+        "state": "SYN_SENT",
+        "ts": 1788229680.337267
+      },
+      {
+        "process": "chrome.exe",
+        "pid": 17280,
+        "protocol": "TCP",
+        "local": "172.171.53.1:12383",
+        "state": "SYN_SENT",
+        "ts": 1788229680.337267
+      },
+      {
+        "process": "chrome.exe",
+        "pid": 17280,
+        "protocol": "TCP",
+        "local": "172.171.53.1:14079",
+        "state": "SYN_SENT",
+        "ts": 1788229680.337267
+      },
+      {
+        "process": "chrome.exe",
+        "pid": 17280,
+        "protocol": "TCP",
+        "local": "172.171.53.1:15475",
+        "state": "SYN_SENT",
+        "ts": 1788229680.337267
+      },
+      {
+        "process": "chrome.exe",
+        "pid": 17280,
+        "protocol": "TCP",
+        "local": "172.171.53.1:17509",
+        "state": "SYN_SENT",
+        "ts": 1788229680.337267
+      },
+      {
+        "process": "chrome.exe",
+        "pid": 17280,
+        "protocol": "TCP",
+        "local": "172.171.53.1:17738",
+        "state": "SYN_SENT",
+        "ts": 1788229680.337267
+      },
+      {
+        "process": "chrome.exe",
+        "pid": 17280,
+        "protocol": "TCP",
+        "local": "172.171.53.1:18383",
+        "state": "SYN_SENT",
+        "ts": 1788229680.337267
+      },
+      {
+        "process": "System Idle Process",
+        "pid": 0,
+        "protocol": "TCP",
+        "local": "172.171.53.1:23088",
+        "state": "TIME_WAIT",
+        "ts": 1788229680.337267
+      },
+      {
+        "process": "explorer.exe",
+        "pid": 5148,
+        "protocol": "TCP",
+        "local": "172.171.53.1:23503",
+        "state": "ESTABLISHED",
+        "ts": 1788229680.337267
+      },
+      {
+        "process": "svchost.exe",
+        "pid": 4828,
+        "protocol": "TCP",
+        "local": "172.171.53.1:23725",
+        "state": "ESTABLISHED",
+        "ts": 1788229680.337267
+      },
+      {
+        "process": "explorer.exe",
+        "pid": 5148,
+        "protocol": "TCP",
+        "local": "172.171.53.1:23946",
+        "state": "ESTABLISHED",
+        "ts": 1788229680.337267
+      },
+      {
+        "process": "chrome.exe",
+        "pid": 17280,
+        "protocol": "TCP",
+        "local": "172.171.53.1:25499",
+        "state": "SYN_SENT",
+        "ts": 1788229680.337267
+      },
+      {
+        "process": "claude.exe",
+        "pid": 8756,
+        "protocol": "TCP",
+        "local": "172.171.53.1:31034",
+        "state": "ESTABLISHED",
+        "ts": 1788229680.337267
+      },
+      {
+        "process": "chrome.exe",
+        "pid": 17280,
+        "protocol": "TCP",
+        "local": "172.171.53.1:31458",
+        "state": "SYN_SENT",
+        "ts": 1788229680.337267
+      },
+      {
+        "process": "chrome.exe",
+        "pid": 17280,
+        "protocol": "TCP",
+        "local": "172.171.53.1:33171",
+        "state": "SYN_SENT",
+        "ts": 1788229680.337267
+      },
+      {
+        "process": "chrome.exe",
+        "pid": 17280,
+        "protocol": "TCP",
+        "local": "172.171.53.1:34075",
+        "state": "SYN_SENT",
+        "ts": 1788229680.337267
+      },
+      {
+        "process": "wetype_update.exe",
+        "pid": 11080,
+        "protocol": "TCP",
+        "local": "172.171.53.1:34723",
+        "state": "ESTABLISHED",
+        "ts": 1788229680.337267
+      },
+      {
+        "process": "chrome.exe",
+        "pid": 17280,
+        "protocol": "TCP",
+        "local": "172.171.53.1:35022",
+        "state": "ESTABLISHED",
+        "ts": 1788229680.337267
+      },
+      {
+        "process": "wetype_server.exe",
+        "pid": 6204,
+        "protocol": "TCP",
+        "local": "172.171.53.1:37752",
+        "state": "ESTABLISHED",
+        "ts": 1788229680.337267
+      },
+      {
+        "process": "chrome.exe",
+        "pid": 17280,
+        "protocol": "TCP",
+        "local": "172.171.53.1:38194",
+        "state": "SYN_SENT",
+        "ts": 1788229680.337267
+      },
+      {
+        "process": "System Idle Process",
+        "pid": 0,
+        "protocol": "TCP",
+        "local": "172.171.53.1:38609",
+        "state": "TIME_WAIT",
+        "ts": 1788229680.337267
+      },
+      {
+        "process": "chrome.exe",
+        "pid": 17280,
+        "protocol": "TCP",
+        "local": "172.171.53.1:40692",
+        "state": "SYN_SENT",
+        "ts": 1788229680.337267
+      },
+      {
+        "process": "chrome.exe",
+        "pid": 17280,
+        "protocol": "TCP",
+        "local": "172.171.53.1:43145",
+        "state": "SYN_SENT",
+        "ts": 1788229680.337267
+      },
+      {
+        "process": "chrome.exe",
+        "pid": 17280,
+        "protocol": "TCP",
+        "local": "172.171.53.1:45133",
+        "state": "SYN_SENT",
+        "ts": 1788229680.337267
+      },
+      {
+        "process": "chrome.exe",
+        "pid": 17280,
+        "protocol": "TCP",
+        "local": "172.171.53.1:45560",
+        "state": "SYN_SENT",
+        "ts": 1788229680.337267
+      },
+      {
+        "process": "claude.exe",
+        "pid": 8756,
+        "protocol": "TCP",
+        "local": "172.171.53.1:46435",
+        "state": "ESTABLISHED",
+        "ts": 1788229680.337267
+      },
+      {
+        "process": "chrome.exe",
+        "pid": 17280,
+        "protocol": "TCP",
+        "local": "172.171.53.1:46518",
+        "state": "SYN_SENT",
+        "ts": 1788229680.337267
+      },
+      {
+        "process": "chrome.exe",
+        "pid": 17280,
+        "protocol": "TCP",
+        "local": "172.171.53.1:47336",
+        "state": "SYN_SENT",
+        "ts": 1788229680.337267
+      },
+      {
+        "process": "chrome.exe",
+        "pid": 17280,
+        "protocol": "TCP",
+        "local": "172.171.53.1:50205",
+        "state": "SYN_SENT",
+        "ts": 1788229680.337267
+      },
+      {
+        "process": "System Idle Process",
+        "pid": 0,
+        "protocol": "TCP",
+        "local": "172.171.53.1:50593",
+        "state": "TIME_WAIT",
+        "ts": 1788229680.337267
+      },
+      {
+        "process": "System Idle Process",
+        "pid": 0,
+        "protocol": "TCP",
+        "local": "172.171.53.1:51632",
+        "state": "TIME_WAIT",
+        "ts": 1788229680.337267
+      },
+      {
+        "process": "System Idle Process",
+        "pid": 0,
+        "protocol": "TCP",
+        "local": "172.171.53.1:51633",
+        "state": "TIME_WAIT",
+        "ts": 1788229680.337267
+      },
+      {
+        "process": "chrome.exe",
+        "pid": 17280,
+        "protocol": "TCP",
+        "local": "172.171.53.1:52445",
+        "state": "SYN_SENT",
+        "ts": 1788229680.337267
+      },
+      {
+        "process": "chrome.exe",
+        "pid": 17280,
+        "protocol": "TCP",
+        "local": "172.171.53.1:55559",
+        "state": "SYN_SENT",
+        "ts": 1788229680.337267
+      },
+      {
+        "process": "chrome.exe",
+        "pid": 17280,
+        "protocol": "TCP",
+        "local": "172.171.53.1:56464",
+        "state": "SYN_SENT",
+        "ts": 1788229680.337267
+      },
+      {
+        "process": "System Idle Process",
+        "pid": 0,
+        "protocol": "TCP",
+        "local": "172.171.53.1:58298",
+        "state": "TIME_WAIT",
+        "ts": 1788229680.337267
+      },
+      {
+        "process": "wetype_renderer.exe",
+        "pid": 1356,
+        "protocol": "TCP",
+        "local": "172.171.53.1:60501",
+        "state": "ESTABLISHED",
+        "ts": 1788229680.337267
+      },
+      {
+        "process": "chrome.exe",
+        "pid": 17280,
+        "protocol": "TCP",
+        "local": "172.171.53.1:60919",
+        "state": "SYN_SENT",
+        "ts": 1788229680.337267
+      },
+      {
+        "process": "com.vortex.helper.exe",
+        "pid": 22824,
+        "protocol": "TCP",
+        "local": "[::]:53",
+        "state": "LISTENING",
+        "ts": 1788229680.337267
+      },
+      {
+        "process": "svchost.exe",
+        "pid": 1456,
+        "protocol": "TCP",
+        "local": "[::]:135",
+        "state": "LISTENING",
+        "ts": 1788229680.337267
+      },
+      {
+        "process": "System",
+        "pid": 4,
+        "protocol": "TCP",
+        "local": "[::]:445",
+        "state": "LISTENING",
+        "ts": 1788229680.337267
+      },
+      {
+        "process": "svchost.exe",
+        "pid": 5608,
+        "protocol": "TCP",
+        "local": "[::]:3389",
+        "state": "LISTENING",
+        "ts": 1788229680.337267
+      },
+      {
+        "process": "System",
+        "pid": 4,
+        "protocol": "TCP",
+        "local": "[::]:5357",
+        "state": "LISTENING",
+        "ts": 1788229680.337267
+      },
+      {
+        "process": "svchost.exe",
+        "pid": 7284,
+        "protocol": "TCP",
+        "local": "[::]:7680",
+        "state": "LISTENING",
+        "ts": 1788229680.337267
+      },
+      {
+        "process": "com.vortex.helper.exe",
+        "pid": 22824,
+        "protocol": "TCP",
+        "local": "[::]:7897",
+        "state": "LISTENING",
+        "ts": 1788229680.337267
+      },
+      {
+        "process": "lsass.exe",
+        "pid": 1148,
+        "protocol": "TCP",
+        "local": "[::]:49664",
+        "state": "LISTENING",
+        "ts": 1788229680.337267
+      },
+      {
+        "process": "wininit.exe",
+        "pid": 628,
+        "protocol": "TCP",
+        "local": "[::]:49665",
+        "state": "LISTENING",
+        "ts": 1788229680.337267
+      },
+      {
+        "process": "svchost.exe",
+        "pid": 3060,
+        "protocol": "TCP",
+        "local": "[::]:49667",
+        "state": "LISTENING",
+        "ts": 1788229680.337267
+      },
+      {
+        "process": "svchost.exe",
+        "pid": 3364,
+        "protocol": "TCP",
+        "local": "[::]:49668",
+        "state": "LISTENING",
+        "ts": 1788229680.337267
+      },
+      {
+        "process": "spoolsv.exe",
+        "pid": 3780,
+        "protocol": "TCP",
+        "local": "[::]:49704",
+        "state": "LISTENING",
+        "ts": 1788229680.337267
+      },
+      {
+        "process": "svchost.exe",
+        "pid": 6880,
+        "protocol": "TCP",
+        "local": "[::]:49745",
+        "state": "LISTENING",
+        "ts": 1788229680.337267
+      },
+      {
+        "process": "svchost.exe",
+        "pid": 4596,
+        "protocol": "TCP",
+        "local": "[::]:49765",
+        "state": "LISTENING",
+        "ts": 1788229680.337267
+      },
+      {
+        "process": "services.exe",
+        "pid": 1108,
+        "protocol": "TCP",
+        "local": "[::]:49766",
+        "state": "LISTENING",
+        "ts": 1788229680.337267
+      },
+      {
+        "process": "node.exe",
+        "pid": 3424,
+        "protocol": "TCP",
+        "local": "[::1]:5173",
+        "state": "LISTENING",
+        "ts": 1788229680.337267
+      },
+      {
+        "process": "node.exe",
+        "pid": 18872,
+        "protocol": "TCP",
+        "local": "[::1]:5174",
+        "state": "LISTENING",
+        "ts": 1788229680.337267
+      },
+      {
+        "process": "OneDrive.Sync.Service.exe",
+        "pid": 19508,
+        "protocol": "TCP",
+        "local": "[::1]:42050",
+        "state": "LISTENING",
+        "ts": 1788229680.337267
+      },
+      {
+        "process": "jhi_service.exe",
+        "pid": 5316,
+        "protocol": "TCP",
+        "local": "[::1]:49723",
+        "state": "LISTENING",
+        "ts": 1788229680.337267
+      },
+      {
+        "process": "com.vortex.helper.exe",
+        "pid": 22824,
+        "protocol": "UDP",
+        "local": "0.0.0.0:53",
+        "state": "",
+        "ts": 1788229680.337267
+      },
+      {
+        "process": "svchost.exe",
+        "pid": 4420,
+        "protocol": "UDP",
+        "local": "0.0.0.0:500",
+        "state": "",
+        "ts": 1788229680.337267
+      },
+      {
+        "process": "svchost.exe",
+        "pid": 5608,
+        "protocol": "UDP",
+        "local": "0.0.0.0:3389",
+        "state": "",
+        "ts": 1788229680.337267
+      },
+      {
+        "process": "dasHost.exe",
+        "pid": 2712,
+        "protocol": "UDP",
+        "local": "0.0.0.0:3702",
+        "state": "",
+        "ts": 1788229680.337267
+      },
+      {
+        "process": "dasHost.exe",
+        "pid": 2712,
+        "protocol": "UDP",
+        "local": "0.0.0.0:3702",
+        "state": "",
+        "ts": 1788229680.337267
+      },
+      {
+        "process": "svchost.exe",
+        "pid": 4420,
+        "protocol": "UDP",
+        "local": "0.0.0.0:4500",
+        "state": "",
+        "ts": 1788229680.337267
+      },
+      {
+        "process": "svchost.exe",
+        "pid": 8688,
+        "protocol": "UDP",
+        "local": "0.0.0.0:5050",
+        "state": "",
+        "ts": 1788229680.337267
+      },
+      {
+        "process": "svchost.exe",
+        "pid": 2748,
+        "protocol": "UDP",
+        "local": "0.0.0.0:5353",
+        "state": "",
+        "ts": 1788229680.337267
+      },
+      {
+        "process": "wemeetapp.exe",
+        "pid": 13048,
+        "protocol": "UDP",
+        "local": "0.0.0.0:5353",
+        "state": "",
+        "ts": 1788229680.337267
+      },
+      {
+        "process": "wemeetapp.exe",
+        "pid": 13048,
+        "protocol": "UDP",
+        "local": "0.0.0.0:5353",
+        "state": "",
+        "ts": 1788229680.337267
+      },
+      {
+        "process": "svchost.exe",
+        "pid": 2748,
+        "protocol": "UDP",
+        "local": "0.0.0.0:5355",
+        "state": "",
+        "ts": 1788229680.337267
+      },
+      {
+        "process": "com.vortex.helper.exe",
+        "pid": 22824,
+        "protocol": "UDP",
+        "local": "0.0.0.0:7897",
+        "state": "",
+        "ts": 1788229680.337267
+      },
+      {
+        "process": "wemeetapp.exe",
+        "pid": 13048,
+        "protocol": "UDP",
+        "local": "0.0.0.0:9085",
+        "state": "",
+        "ts": 1788229680.337267
+      },
+      {
+        "process": "wemeetapp.exe",
+        "pid": 13048,
+        "protocol": "UDP",
+        "local": "0.0.0.0:49287",
+        "state": "",
+        "ts": 1788229680.337267
+      },
+      {
+        "process": "dasHost.exe",
+        "pid": 2712,
+        "protocol": "UDP",
+        "local": "0.0.0.0:49635",
+        "state": "",
+        "ts": 1788229680.337267
+      },
+      {
+        "process": "spoolsv.exe",
+        "pid": 3780,
+        "protocol": "UDP",
+        "local": "0.0.0.0:49903",
+        "state": "",
+        "ts": 1788229680.337267
+      },
+      {
+        "process": "claude.exe",
+        "pid": 8756,
+        "protocol": "UDP",
+        "local": "0.0.0.0:51649",
+        "state": "",
+        "ts": 1788229680.337267
+      },
+      {
+        "process": "wemeetapp.exe",
+        "pid": 13048,
+        "protocol": "UDP",
+        "local": "0.0.0.0:54449",
+        "state": "",
+        "ts": 1788229680.337267
+      },
+      {
+        "process": "wemeetapp.exe",
+        "pid": 13048,
+        "protocol": "UDP",
+        "local": "0.0.0.0:55873",
+        "state": "",
+        "ts": 1788229680.337267
+      },
+      {
+        "process": "svchost.exe",
+        "pid": 2748,
+        "protocol": "UDP",
+        "local": "0.0.0.0:56221",
+        "state": "",
+        "ts": 1788229680.337267
+      },
+      {
+        "process": "wemeetapp.exe",
+        "pid": 13048,
+        "protocol": "UDP",
+        "local": "0.0.0.0:57092",
+        "state": "",
+        "ts": 1788229680.337267
+      },
+      {
+        "process": "wemeetapp.exe",
+        "pid": 13048,
+        "protocol": "UDP",
+        "local": "0.0.0.0:58095",
+        "state": "",
+        "ts": 1788229680.337267
+      },
+      {
+        "process": "svchost.exe",
+        "pid": 2748,
+        "protocol": "UDP",
+        "local": "0.0.0.0:60116",
+        "state": "",
+        "ts": 1788229680.337267
+      },
+      {
+        "process": "wemeetapp.exe",
+        "pid": 13048,
+        "protocol": "UDP",
+        "local": "0.0.0.0:60220",
+        "state": "",
+        "ts": 1788229680.337267
+      },
+      {
+        "process": "svchost.exe",
+        "pid": 2748,
+        "protocol": "UDP",
+        "local": "0.0.0.0:60655",
+        "state": "",
+        "ts": 1788229680.337267
+      },
+      {
+        "process": "claude.exe",
+        "pid": 8756,
+        "protocol": "UDP",
+        "local": "0.0.0.0:64243",
+        "state": "",
+        "ts": 1788229680.337267
+      },
+      {
+        "process": "svchost.exe",
+        "pid": 11208,
+        "protocol": "UDP",
+        "local": "127.0.0.1:1900",
+        "state": "",
+        "ts": 1788229680.337267
+      },
+      {
+        "process": "svchost.exe",
+        "pid": 4440,
+        "protocol": "UDP",
+        "local": "127.0.0.1:56416",
+        "state": "",
+        "ts": 1788229680.337267
+      },
+      {
+        "process": "svchost.exe",
+        "pid": 11208,
+        "protocol": "UDP",
+        "local": "127.0.0.1:64033",
+        "state": "",
+        "ts": 1788229680.337267
+      },
+      {
+        "process": "System",
+        "pid": 4,
+        "protocol": "UDP",
+        "local": "172.171.53.1:137",
+        "state": "",
+        "ts": 1788229680.337267
+      },
+      {
+        "process": "System",
+        "pid": 4,
+        "protocol": "UDP",
+        "local": "172.171.53.1:138",
+        "state": "",
+        "ts": 1788229680.337267
+      },
+      {
+        "process": "svchost.exe",
+        "pid": 11208,
+        "protocol": "UDP",
+        "local": "172.171.53.1:1900",
+        "state": "",
+        "ts": 1788229680.337267
+      },
+      {
+        "process": "svchost.exe",
+        "pid": 9140,
+        "protocol": "UDP",
+        "local": "172.171.53.1:2177",
+        "state": "",
+        "ts": 1788229680.337267
+      },
+      {
+        "process": "svchost.exe",
+        "pid": 11208,
+        "protocol": "UDP",
+        "local": "172.171.53.1:64032",
+        "state": "",
+        "ts": 1788229680.337267
+      },
+      {
+        "process": "com.vortex.helper.exe",
+        "pid": 22824,
+        "protocol": "UDP",
+        "local": "[::]:53",
+        "state": "",
+        "ts": 1788229680.337267
+      },
+      {
+        "process": "svchost.exe",
+        "pid": 4420,
+        "protocol": "UDP",
+        "local": "[::]:500",
+        "state": "",
+        "ts": 1788229680.337267
+      },
+      {
+        "process": "svchost.exe",
+        "pid": 5608,
+        "protocol": "UDP",
+        "local": "[::]:3389",
+        "state": "",
+        "ts": 1788229680.337267
+      },
+      {
+        "process": "dasHost.exe",
+        "pid": 2712,
+        "protocol": "UDP",
+        "local": "[::]:3702",
+        "state": "",
+        "ts": 1788229680.337267
+      },
+      {
+        "process": "dasHost.exe",
+        "pid": 2712,
+        "protocol": "UDP",
+        "local": "[::]:3702",
+        "state": "",
+        "ts": 1788229680.337267
+      },
+      {
+        "process": "svchost.exe",
+        "pid": 4420,
+        "protocol": "UDP",
+        "local": "[::]:4500",
+        "state": "",
+        "ts": 1788229680.337267
+      },
+      {
+        "process": "svchost.exe",
+        "pid": 2748,
+        "protocol": "UDP",
+        "local": "[::]:5353",
+        "state": "",
+        "ts": 1788229680.337267
+      },
+      {
+        "process": "wemeetapp.exe",
+        "pid": 13048,
+        "protocol": "UDP",
+        "local": "[::]:5353",
+        "state": "",
+        "ts": 1788229680.337267
+      },
+      {
+        "process": "svchost.exe",
+        "pid": 2748,
+        "protocol": "UDP",
+        "local": "[::]:5355",
+        "state": "",
+        "ts": 1788229680.337267
+      },
+      {
+        "process": "com.vortex.helper.exe",
+        "pid": 22824,
+        "protocol": "UDP",
+        "local": "[::]:7897",
+        "state": "",
+        "ts": 1788229680.337267
+      },
+      {
+        "process": "dasHost.exe",
+        "pid": 2712,
+        "protocol": "UDP",
+        "local": "[::]:49636",
+        "state": "",
+        "ts": 1788229680.337267
+      },
+      {
+        "process": "svchost.exe",
+        "pid": 2748,
+        "protocol": "UDP",
+        "local": "[::]:56221",
+        "state": "",
+        "ts": 1788229680.337267
+      },
+      {
+        "process": "svchost.exe",
+        "pid": 2748,
+        "protocol": "UDP",
+        "local": "[::]:60116",
+        "state": "",
+        "ts": 1788229680.337267
+      },
+      {
+        "process": "svchost.exe",
+        "pid": 2748,
+        "protocol": "UDP",
+        "local": "[::]:60655",
+        "state": "",
+        "ts": 1788229680.337267
+      },
+      {
+        "process": "svchost.exe",
+        "pid": 11208,
+        "protocol": "UDP",
+        "local": "[::1]:1900",
+        "state": "",
+        "ts": 1788229680.337267
+      },
+      {
+        "process": "svchost.exe",
+        "pid": 11208,
+        "protocol": "UDP",
+        "local": "[::1]:64031",
+        "state": "",
+        "ts": 1788229680.337267
+      },
+      {
+        "process": "svchost.exe",
+        "pid": 11208,
+        "protocol": "UDP",
+        "local": "[fe80::1211:e96a:8da8:a6f4%19]:1900",
+        "state": "",
+        "ts": 1788229680.337267
+      },
+      {
+        "process": "svchost.exe",
+        "pid": 9140,
+        "protocol": "UDP",
+        "local": "[fe80::1211:e96a:8da8:a6f4%19]:2177",
+        "state": "",
+        "ts": 1788229680.337267
+      },
+      {
+        "process": "svchost.exe",
+        "pid": 11208,
+        "protocol": "UDP",
+        "local": "[fe80::1211:e96a:8da8:a6f4%19]:64030",
+        "state": "",
+        "ts": 1788229680.337267
+      }
+    ]
+  },
+  {
+    "ts": 1788229684.2183561,
+    "connections": [
+      {
+        "process": "com.vortex.helper.exe",
+        "pid": 22824,
+        "protocol": "TCP",
+        "local": "0.0.0.0:53",
+        "state": "LISTENING",
+        "ts": 1788229684.2183561
+      },
+      {
+        "process": "svchost.exe",
+        "pid": 1456,
+        "protocol": "TCP",
+        "local": "0.0.0.0:135",
+        "state": "LISTENING",
+        "ts": 1788229684.2183561
+      },
+      {
+        "process": "System",
+        "pid": 4,
+        "protocol": "TCP",
+        "local": "0.0.0.0:445",
+        "state": "LISTENING",
+        "ts": 1788229684.2183561
+      },
+      {
+        "process": "svchost.exe",
+        "pid": 5608,
+        "protocol": "TCP",
+        "local": "0.0.0.0:3389",
+        "state": "LISTENING",
+        "ts": 1788229684.2183561
+      },
+      {
+        "process": "svchost.exe",
+        "pid": 8688,
+        "protocol": "TCP",
+        "local": "0.0.0.0:5040",
+        "state": "LISTENING",
+        "ts": 1788229684.2183561
+      },
+      {
+        "process": "System",
+        "pid": 4,
+        "protocol": "TCP",
+        "local": "0.0.0.0:5357",
+        "state": "LISTENING",
+        "ts": 1788229684.2183561
+      },
+      {
+        "process": "svchost.exe",
+        "pid": 7284,
+        "protocol": "TCP",
+        "local": "0.0.0.0:7680",
+        "state": "LISTENING",
+        "ts": 1788229684.2183561
+      },
+      {
+        "process": "com.vortex.helper.exe",
+        "pid": 22824,
+        "protocol": "TCP",
+        "local": "0.0.0.0:7897",
+        "state": "LISTENING",
+        "ts": 1788229684.2183561
+      },
+      {
+        "process": "lsass.exe",
+        "pid": 1148,
+        "protocol": "TCP",
+        "local": "0.0.0.0:49664",
+        "state": "LISTENING",
+        "ts": 1788229684.2183561
+      },
+      {
+        "process": "wininit.exe",
+        "pid": 628,
+        "protocol": "TCP",
+        "local": "0.0.0.0:49665",
+        "state": "LISTENING",
+        "ts": 1788229684.2183561
+      },
+      {
+        "process": "svchost.exe",
+        "pid": 3060,
+        "protocol": "TCP",
+        "local": "0.0.0.0:49667",
+        "state": "LISTENING",
+        "ts": 1788229684.2183561
+      },
+      {
+        "process": "svchost.exe",
+        "pid": 3364,
+        "protocol": "TCP",
+        "local": "0.0.0.0:49668",
+        "state": "LISTENING",
+        "ts": 1788229684.2183561
+      },
+      {
+        "process": "spoolsv.exe",
+        "pid": 3780,
+        "protocol": "TCP",
+        "local": "0.0.0.0:49704",
+        "state": "LISTENING",
+        "ts": 1788229684.2183561
+      },
+      {
+        "process": "svchost.exe",
+        "pid": 6880,
+        "protocol": "TCP",
+        "local": "0.0.0.0:49745",
+        "state": "LISTENING",
+        "ts": 1788229684.2183561
+      },
+      {
+        "process": "svchost.exe",
+        "pid": 4596,
+        "protocol": "TCP",
+        "local": "0.0.0.0:49765",
+        "state": "LISTENING",
+        "ts": 1788229684.2183561
+      },
+      {
+        "process": "services.exe",
+        "pid": 1108,
+        "protocol": "TCP",
+        "local": "0.0.0.0:49766",
+        "state": "LISTENING",
+        "ts": 1788229684.2183561
+      },
+      {
+        "process": "System",
+        "pid": 4,
+        "protocol": "TCP",
+        "local": "127.0.0.1:1001",
+        "state": "LISTENING",
+        "ts": 1788229684.2183561
+      },
+      {
+        "process": "FoxitProtect.exe",
+        "pid": 4708,
+        "protocol": "TCP",
+        "local": "127.0.0.1:4000",
+        "state": "LISTENING",
+        "ts": 1788229684.2183561
+      },
+      {
+        "process": "python.exe",
+        "pid": 30956,
+        "protocol": "TCP",
+        "local": "127.0.0.1:9322",
+        "state": "LISTENING",
+        "ts": 1788229684.2183561
+      },
+      {
+        "process": "python.exe",
+        "pid": 30956,
+        "protocol": "TCP",
+        "local": "127.0.0.1:9322",
+        "state": "CLOSE_WAIT",
+        "ts": 1788229684.2183561
+      },
+      {
+        "process": "YunDetectService.exe",
+        "pid": 14800,
+        "protocol": "TCP",
+        "local": "127.0.0.1:10000",
+        "state": "LISTENING",
+        "ts": 1788229684.2183561
+      },
+      {
+        "process": "System Idle Process",
+        "pid": 0,
+        "protocol": "TCP",
+        "local": "127.0.0.1:10366",
+        "state": "TIME_WAIT",
+        "ts": 1788229684.2183561
+      },
+      {
+        "process": "System Idle Process",
+        "pid": 0,
+        "protocol": "TCP",
+        "local": "127.0.0.1:10367",
+        "state": "TIME_WAIT",
+        "ts": 1788229684.2183561
+      },
+      {
+        "process": "claude.exe",
+        "pid": 8756,
+        "protocol": "TCP",
+        "local": "127.0.0.1:10676",
+        "state": "ESTABLISHED",
+        "ts": 1788229684.2183561
+      },
+      {
+        "process": "cc-switch.exe",
+        "pid": 4436,
+        "protocol": "TCP",
+        "local": "127.0.0.1:15721",
+        "state": "LISTENING",
+        "ts": 1788229684.2183561
+      },
+      {
+        "process": "cc-switch.exe",
+        "pid": 4436,
+        "protocol": "TCP",
+        "local": "127.0.0.1:15721",
+        "state": "ESTABLISHED",
+        "ts": 1788229684.2183561
+      },
+      {
+        "process": "cc-switch.exe",
+        "pid": 4436,
+        "protocol": "TCP",
+        "local": "127.0.0.1:15721",
+        "state": "ESTABLISHED",
+        "ts": 1788229684.2183561
+      },
+      {
+        "process": "python.exe",
+        "pid": 29468,
+        "protocol": "TCP",
+        "local": "127.0.0.1:20120",
+        "state": "FIN_WAIT_2",
+        "ts": 1788229684.2183561
+      },
+      {
+        "process": "svchost.exe",
+        "pid": 4620,
+        "protocol": "TCP",
+        "local": "127.0.0.1:28317",
+        "state": "LISTENING",
+        "ts": 1788229684.2183561
+      },
+      {
+        "process": "HillstoneSecureConnectService.exe",
+        "pid": 5540,
+        "protocol": "TCP",
+        "local": "127.0.0.1:35421",
+        "state": "LISTENING",
+        "ts": 1788229684.2183561
+      },
+      {
+        "process": "msedge.exe",
+        "pid": 22264,
+        "protocol": "TCP",
+        "local": "127.0.0.1:35853",
+        "state": "ESTABLISHED",
+        "ts": 1788229684.2183561
+      },
+      {
+        "process": "com.vortex.helper.exe",
+        "pid": 22824,
+        "protocol": "TCP",
+        "local": "127.0.0.1:39798",
+        "state": "LISTENING",
+        "ts": 1788229684.2183561
+      },
+      {
+        "process": "explorer.exe",
+        "pid": 5148,
+        "protocol": "TCP",
+        "local": "127.0.0.1:50215",
+        "state": "LISTENING",
+        "ts": 1788229684.2183561
+      },
+      {
+        "process": "explorer.exe",
+        "pid": 5148,
+        "protocol": "TCP",
+        "local": "127.0.0.1:50215",
+        "state": "ESTABLISHED",
+        "ts": 1788229684.2183561
+      },
+      {
+        "process": "HipsDaemon.exe",
+        "pid": 32680,
+        "protocol": "TCP",
+        "local": "127.0.0.1:51553",
+        "state": "LISTENING",
+        "ts": 1788229684.2183561
+      },
+      {
+        "process": "claude.exe",
+        "pid": 23216,
+        "protocol": "TCP",
+        "local": "127.0.0.1:56062",
+        "state": "ESTABLISHED",
+        "ts": 1788229684.2183561
+      },
+      {
+        "process": "python.exe",
+        "pid": 30956,
+        "protocol": "TCP",
+        "local": "127.0.0.1:60611",
+        "state": "ESTABLISHED",
+        "ts": 1788229684.2183561
+      },
+      {
+        "process": "python.exe",
+        "pid": 30956,
+        "protocol": "TCP",
+        "local": "127.0.0.1:60612",
+        "state": "ESTABLISHED",
+        "ts": 1788229684.2183561
+      },
+      {
+        "process": "System",
+        "pid": 4,
+        "protocol": "TCP",
+        "local": "172.171.53.1:139",
+        "state": "LISTENING",
+        "ts": 1788229684.2183561
+      },
+      {
+        "process": "wetype_server.exe",
+        "pid": 6204,
+        "protocol": "TCP",
+        "local": "172.171.53.1:10069",
+        "state": "ESTABLISHED",
+        "ts": 1788229684.2183561
+      },
+      {
+        "process": "wemeetapp.exe",
+        "pid": 13048,
+        "protocol": "TCP",
+        "local": "172.171.53.1:10239",
+        "state": "ESTABLISHED",
+        "ts": 1788229684.2183561
+      },
+      {
+        "process": "chrome.exe",
+        "pid": 17280,
+        "protocol": "TCP",
+        "local": "172.171.53.1:10365",
+        "state": "SYN_SENT",
+        "ts": 1788229684.2183561
+      },
+      {
+        "process": "explorer.exe",
+        "pid": 5148,
+        "protocol": "TCP",
+        "local": "172.171.53.1:10740",
+        "state": "ESTABLISHED",
+        "ts": 1788229684.2183561
+      },
+      {
+        "process": "explorer.exe",
+        "pid": 5148,
+        "protocol": "TCP",
+        "local": "172.171.53.1:10743",
+        "state": "ESTABLISHED",
+        "ts": 1788229684.2183561
+      },
+      {
+        "process": "chrome.exe",
+        "pid": 17280,
+        "protocol": "TCP",
+        "local": "172.171.53.1:10955",
+        "state": "SYN_SENT",
+        "ts": 1788229684.2183561
+      },
+      {
+        "process": "chrome.exe",
+        "pid": 17280,
+        "protocol": "TCP",
+        "local": "172.171.53.1:11073",
+        "state": "ESTABLISHED",
+        "ts": 1788229684.2183561
+      },
+      {
+        "process": "chrome.exe",
+        "pid": 17280,
+        "protocol": "TCP",
+        "local": "172.171.53.1:11685",
+        "state": "SYN_SENT",
+        "ts": 1788229684.2183561
+      },
+      {
+        "process": "chrome.exe",
+        "pid": 17280,
+        "protocol": "TCP",
+        "local": "172.171.53.1:11705",
+        "state": "ESTABLISHED",
+        "ts": 1788229684.2183561
+      },
+      {
+        "process": "chrome.exe",
+        "pid": 17280,
+        "protocol": "TCP",
+        "local": "172.171.53.1:12092",
+        "state": "SYN_SENT",
+        "ts": 1788229684.2183561
+      },
+      {
+        "process": "chrome.exe",
+        "pid": 17280,
+        "protocol": "TCP",
+        "local": "172.171.53.1:12383",
+        "state": "SYN_SENT",
+        "ts": 1788229684.2183561
+      },
+      {
+        "process": "chrome.exe",
+        "pid": 17280,
+        "protocol": "TCP",
+        "local": "172.171.53.1:14079",
+        "state": "SYN_SENT",
+        "ts": 1788229684.2183561
+      },
+      {
+        "process": "chrome.exe",
+        "pid": 17280,
+        "protocol": "TCP",
+        "local": "172.171.53.1:14876",
+        "state": "SYN_SENT",
+        "ts": 1788229684.2183561
+      },
+      {
+        "process": "chrome.exe",
+        "pid": 17280,
+        "protocol": "TCP",
+        "local": "172.171.53.1:15475",
+        "state": "SYN_SENT",
+        "ts": 1788229684.2183561
+      },
+      {
+        "process": "chrome.exe",
+        "pid": 17280,
+        "protocol": "TCP",
+        "local": "172.171.53.1:16056",
+        "state": "SYN_SENT",
+        "ts": 1788229684.2183561
+      },
+      {
+        "process": "chrome.exe",
+        "pid": 17280,
+        "protocol": "TCP",
+        "local": "172.171.53.1:17509",
+        "state": "SYN_SENT",
+        "ts": 1788229684.2183561
+      },
+      {
+        "process": "chrome.exe",
+        "pid": 17280,
+        "protocol": "TCP",
+        "local": "172.171.53.1:17738",
+        "state": "SYN_SENT",
+        "ts": 1788229684.2183561
+      },
+      {
+        "process": "chrome.exe",
+        "pid": 17280,
+        "protocol": "TCP",
+        "local": "172.171.53.1:18383",
+        "state": "SYN_SENT",
+        "ts": 1788229684.2183561
+      },
+      {
+        "process": "chrome.exe",
+        "pid": 17280,
+        "protocol": "TCP",
+        "local": "172.171.53.1:20119",
+        "state": "SYN_SENT",
+        "ts": 1788229684.2183561
+      },
+      {
+        "process": "chrome.exe",
+        "pid": 17280,
+        "protocol": "TCP",
+        "local": "172.171.53.1:22839",
+        "state": "ESTABLISHED",
+        "ts": 1788229684.2183561
+      },
+      {
+        "process": "System Idle Process",
+        "pid": 0,
+        "protocol": "TCP",
+        "local": "172.171.53.1:23088",
+        "state": "TIME_WAIT",
+        "ts": 1788229684.2183561
+      },
+      {
+        "process": "explorer.exe",
+        "pid": 5148,
+        "protocol": "TCP",
+        "local": "172.171.53.1:23503",
+        "state": "ESTABLISHED",
+        "ts": 1788229684.2183561
+      },
+      {
+        "process": "svchost.exe",
+        "pid": 4828,
+        "protocol": "TCP",
+        "local": "172.171.53.1:23725",
+        "state": "ESTABLISHED",
+        "ts": 1788229684.2183561
+      },
+      {
+        "process": "explorer.exe",
+        "pid": 5148,
+        "protocol": "TCP",
+        "local": "172.171.53.1:23946",
+        "state": "ESTABLISHED",
+        "ts": 1788229684.2183561
+      },
+      {
+        "process": "chrome.exe",
+        "pid": 17280,
+        "protocol": "TCP",
+        "local": "172.171.53.1:25499",
+        "state": "SYN_SENT",
+        "ts": 1788229684.2183561
+      },
+      {
+        "process": "chrome.exe",
+        "pid": 17280,
+        "protocol": "TCP",
+        "local": "172.171.53.1:27123",
+        "state": "ESTABLISHED",
+        "ts": 1788229684.2183561
+      },
+      {
+        "process": "claude.exe",
+        "pid": 8756,
+        "protocol": "TCP",
+        "local": "172.171.53.1:31034",
+        "state": "ESTABLISHED",
+        "ts": 1788229684.2183561
+      },
+      {
+        "process": "chrome.exe",
+        "pid": 17280,
+        "protocol": "TCP",
+        "local": "172.171.53.1:31458",
+        "state": "SYN_SENT",
+        "ts": 1788229684.2183561
+      },
+      {
+        "process": "chrome.exe",
+        "pid": 17280,
+        "protocol": "TCP",
+        "local": "172.171.53.1:33171",
+        "state": "SYN_SENT",
+        "ts": 1788229684.2183561
+      },
+      {
+        "process": "chrome.exe",
+        "pid": 17280,
+        "protocol": "TCP",
+        "local": "172.171.53.1:34075",
+        "state": "SYN_SENT",
+        "ts": 1788229684.2183561
+      },
+      {
+        "process": "wetype_update.exe",
+        "pid": 11080,
+        "protocol": "TCP",
+        "local": "172.171.53.1:34723",
+        "state": "ESTABLISHED",
+        "ts": 1788229684.2183561
+      },
+      {
+        "process": "chrome.exe",
+        "pid": 17280,
+        "protocol": "TCP",
+        "local": "172.171.53.1:35022",
+        "state": "ESTABLISHED",
+        "ts": 1788229684.2183561
+      },
+      {
+        "process": "wetype_server.exe",
+        "pid": 6204,
+        "protocol": "TCP",
+        "local": "172.171.53.1:37752",
+        "state": "ESTABLISHED",
+        "ts": 1788229684.2183561
+      },
+      {
+        "process": "chrome.exe",
+        "pid": 17280,
+        "protocol": "TCP",
+        "local": "172.171.53.1:38194",
+        "state": "SYN_SENT",
+        "ts": 1788229684.2183561
+      },
+      {
+        "process": "System Idle Process",
+        "pid": 0,
+        "protocol": "TCP",
+        "local": "172.171.53.1:38609",
+        "state": "TIME_WAIT",
+        "ts": 1788229684.2183561
+      },
+      {
+        "process": "chrome.exe",
+        "pid": 17280,
+        "protocol": "TCP",
+        "local": "172.171.53.1:40692",
+        "state": "SYN_SENT",
+        "ts": 1788229684.2183561
+      },
+      {
+        "process": "chrome.exe",
+        "pid": 17280,
+        "protocol": "TCP",
+        "local": "172.171.53.1:43145",
+        "state": "SYN_SENT",
+        "ts": 1788229684.2183561
+      },
+      {
+        "process": "chrome.exe",
+        "pid": 17280,
+        "protocol": "TCP",
+        "local": "172.171.53.1:45133",
+        "state": "SYN_SENT",
+        "ts": 1788229684.2183561
+      },
+      {
+        "process": "chrome.exe",
+        "pid": 17280,
+        "protocol": "TCP",
+        "local": "172.171.53.1:45560",
+        "state": "SYN_SENT",
+        "ts": 1788229684.2183561
+      },
+      {
+        "process": "claude.exe",
+        "pid": 8756,
+        "protocol": "TCP",
+        "local": "172.171.53.1:46435",
+        "state": "ESTABLISHED",
+        "ts": 1788229684.2183561
+      },
+      {
+        "process": "chrome.exe",
+        "pid": 17280,
+        "protocol": "TCP",
+        "local": "172.171.53.1:46518",
+        "state": "SYN_SENT",
+        "ts": 1788229684.2183561
+      },
+      {
+        "process": "chrome.exe",
+        "pid": 17280,
+        "protocol": "TCP",
+        "local": "172.171.53.1:47336",
+        "state": "SYN_SENT",
+        "ts": 1788229684.2183561
+      },
+      {
+        "process": "chrome.exe",
+        "pid": 17280,
+        "protocol": "TCP",
+        "local": "172.171.53.1:50205",
+        "state": "SYN_SENT",
+        "ts": 1788229684.2183561
+      },
+      {
+        "process": "System Idle Process",
+        "pid": 0,
+        "protocol": "TCP",
+        "local": "172.171.53.1:50593",
+        "state": "TIME_WAIT",
+        "ts": 1788229684.2183561
+      },
+      {
+        "process": "System Idle Process",
+        "pid": 0,
+        "protocol": "TCP",
+        "local": "172.171.53.1:51632",
+        "state": "TIME_WAIT",
+        "ts": 1788229684.2183561
+      },
+      {
+        "process": "System Idle Process",
+        "pid": 0,
+        "protocol": "TCP",
+        "local": "172.171.53.1:51633",
+        "state": "TIME_WAIT",
+        "ts": 1788229684.2183561
+      },
+      {
+        "process": "chrome.exe",
+        "pid": 17280,
+        "protocol": "TCP",
+        "local": "172.171.53.1:52445",
+        "state": "SYN_SENT",
+        "ts": 1788229684.2183561
+      },
+      {
+        "process": "chrome.exe",
+        "pid": 17280,
+        "protocol": "TCP",
+        "local": "172.171.53.1:55559",
+        "state": "SYN_SENT",
+        "ts": 1788229684.2183561
+      },
+      {
+        "process": "chrome.exe",
+        "pid": 17280,
+        "protocol": "TCP",
+        "local": "172.171.53.1:56464",
+        "state": "SYN_SENT",
+        "ts": 1788229684.2183561
+      },
+      {
+        "process": "System Idle Process",
+        "pid": 0,
+        "protocol": "TCP",
+        "local": "172.171.53.1:58298",
+        "state": "TIME_WAIT",
+        "ts": 1788229684.2183561
+      },
+      {
+        "process": "wetype_renderer.exe",
+        "pid": 1356,
+        "protocol": "TCP",
+        "local": "172.171.53.1:60501",
+        "state": "ESTABLISHED",
+        "ts": 1788229684.2183561
+      },
+      {
+        "process": "chrome.exe",
+        "pid": 17280,
+        "protocol": "TCP",
+        "local": "172.171.53.1:60919",
+        "state": "SYN_SENT",
+        "ts": 1788229684.2183561
+      },
+      {
+        "process": "chrome.exe",
+        "pid": 17280,
+        "protocol": "TCP",
+        "local": "172.171.53.1:62291",
+        "state": "SYN_SENT",
+        "ts": 1788229684.2183561
+      },
+      {
+        "process": "com.vortex.helper.exe",
+        "pid": 22824,
+        "protocol": "TCP",
+        "local": "[::]:53",
+        "state": "LISTENING",
+        "ts": 1788229684.2183561
+      },
+      {
+        "process": "svchost.exe",
+        "pid": 1456,
+        "protocol": "TCP",
+        "local": "[::]:135",
+        "state": "LISTENING",
+        "ts": 1788229684.2183561
+      },
+      {
+        "process": "System",
+        "pid": 4,
+        "protocol": "TCP",
+        "local": "[::]:445",
+        "state": "LISTENING",
+        "ts": 1788229684.2183561
+      },
+      {
+        "process": "svchost.exe",
+        "pid": 5608,
+        "protocol": "TCP",
+        "local": "[::]:3389",
+        "state": "LISTENING",
+        "ts": 1788229684.2183561
+      },
+      {
+        "process": "System",
+        "pid": 4,
+        "protocol": "TCP",
+        "local": "[::]:5357",
+        "state": "LISTENING",
+        "ts": 1788229684.2183561
+      },
+      {
+        "process": "svchost.exe",
+        "pid": 7284,
+        "protocol": "TCP",
+        "local": "[::]:7680",
+        "state": "LISTENING",
+        "ts": 1788229684.2183561
+      },
+      {
+        "process": "com.vortex.helper.exe",
+        "pid": 22824,
+        "protocol": "TCP",
+        "local": "[::]:7897",
+        "state": "LISTENING",
+        "ts": 1788229684.2183561
+      },
+      {
+        "process": "lsass.exe",
+        "pid": 1148,
+        "protocol": "TCP",
+        "local": "[::]:49664",
+        "state": "LISTENING",
+        "ts": 1788229684.2183561
+      },
+      {
+        "process": "wininit.exe",
+        "pid": 628,
+        "protocol": "TCP",
+        "local": "[::]:49665",
+        "state": "LISTENING",
+        "ts": 1788229684.2183561
+      },
+      {
+        "process": "svchost.exe",
+        "pid": 3060,
+        "protocol": "TCP",
+        "local": "[::]:49667",
+        "state": "LISTENING",
+        "ts": 1788229684.2183561
+      },
+      {
+        "process": "svchost.exe",
+        "pid": 3364,
+        "protocol": "TCP",
+        "local": "[::]:49668",
+        "state": "LISTENING",
+        "ts": 1788229684.2183561
+      },
+      {
+        "process": "spoolsv.exe",
+        "pid": 3780,
+        "protocol": "TCP",
+        "local": "[::]:49704",
+        "state": "LISTENING",
+        "ts": 1788229684.2183561
+      },
+      {
+        "process": "svchost.exe",
+        "pid": 6880,
+        "protocol": "TCP",
+        "local": "[::]:49745",
+        "state": "LISTENING",
+        "ts": 1788229684.2183561
+      },
+      {
+        "process": "svchost.exe",
+        "pid": 4596,
+        "protocol": "TCP",
+        "local": "[::]:49765",
+        "state": "LISTENING",
+        "ts": 1788229684.2183561
+      },
+      {
+        "process": "services.exe",
+        "pid": 1108,
+        "protocol": "TCP",
+        "local": "[::]:49766",
+        "state": "LISTENING",
+        "ts": 1788229684.2183561
+      },
+      {
+        "process": "node.exe",
+        "pid": 3424,
+        "protocol": "TCP",
+        "local": "[::1]:5173",
+        "state": "LISTENING",
+        "ts": 1788229684.2183561
+      },
+      {
+        "process": "node.exe",
+        "pid": 18872,
+        "protocol": "TCP",
+        "local": "[::1]:5174",
+        "state": "LISTENING",
+        "ts": 1788229684.2183561
+      },
+      {
+        "process": "OneDrive.Sync.Service.exe",
+        "pid": 19508,
+        "protocol": "TCP",
+        "local": "[::1]:42050",
+        "state": "LISTENING",
+        "ts": 1788229684.2183561
+      },
+      {
+        "process": "jhi_service.exe",
+        "pid": 5316,
+        "protocol": "TCP",
+        "local": "[::1]:49723",
+        "state": "LISTENING",
+        "ts": 1788229684.2183561
+      },
+      {
+        "process": "com.vortex.helper.exe",
+        "pid": 22824,
+        "protocol": "UDP",
+        "local": "0.0.0.0:53",
+        "state": "",
+        "ts": 1788229684.2183561
+      },
+      {
+        "process": "svchost.exe",
+        "pid": 4420,
+        "protocol": "UDP",
+        "local": "0.0.0.0:500",
+        "state": "",
+        "ts": 1788229684.2183561
+      },
+      {
+        "process": "svchost.exe",
+        "pid": 5608,
+        "protocol": "UDP",
+        "local": "0.0.0.0:3389",
+        "state": "",
+        "ts": 1788229684.2183561
+      },
+      {
+        "process": "dasHost.exe",
+        "pid": 2712,
+        "protocol": "UDP",
+        "local": "0.0.0.0:3702",
+        "state": "",
+        "ts": 1788229684.2183561
+      },
+      {
+        "process": "dasHost.exe",
+        "pid": 2712,
+        "protocol": "UDP",
+        "local": "0.0.0.0:3702",
+        "state": "",
+        "ts": 1788229684.2183561
+      },
+      {
+        "process": "svchost.exe",
+        "pid": 4420,
+        "protocol": "UDP",
+        "local": "0.0.0.0:4500",
+        "state": "",
+        "ts": 1788229684.2183561
+      },
+      {
+        "process": "svchost.exe",
+        "pid": 8688,
+        "protocol": "UDP",
+        "local": "0.0.0.0:5050",
+        "state": "",
+        "ts": 1788229684.2183561
+      },
+      {
+        "process": "wemeetapp.exe",
+        "pid": 13048,
+        "protocol": "UDP",
+        "local": "0.0.0.0:5353",
+        "state": "",
+        "ts": 1788229684.2183561
+      },
+      {
+        "process": "svchost.exe",
+        "pid": 2748,
+        "protocol": "UDP",
+        "local": "0.0.0.0:5353",
+        "state": "",
+        "ts": 1788229684.2183561
+      },
+      {
+        "process": "wemeetapp.exe",
+        "pid": 13048,
+        "protocol": "UDP",
+        "local": "0.0.0.0:5353",
+        "state": "",
+        "ts": 1788229684.2183561
+      },
+      {
+        "process": "svchost.exe",
+        "pid": 2748,
+        "protocol": "UDP",
+        "local": "0.0.0.0:5355",
+        "state": "",
+        "ts": 1788229684.2183561
+      },
+      {
+        "process": "com.vortex.helper.exe",
+        "pid": 22824,
+        "protocol": "UDP",
+        "local": "0.0.0.0:7897",
+        "state": "",
+        "ts": 1788229684.2183561
+      },
+      {
+        "process": "wemeetapp.exe",
+        "pid": 13048,
+        "protocol": "UDP",
+        "local": "0.0.0.0:9085",
+        "state": "",
+        "ts": 1788229684.2183561
+      },
+      {
+        "process": "wemeetapp.exe",
+        "pid": 13048,
+        "protocol": "UDP",
+        "local": "0.0.0.0:49287",
+        "state": "",
+        "ts": 1788229684.2183561
+      },
+      {
+        "process": "dasHost.exe",
+        "pid": 2712,
+        "protocol": "UDP",
+        "local": "0.0.0.0:49635",
+        "state": "",
+        "ts": 1788229684.2183561
+      },
+      {
+        "process": "spoolsv.exe",
+        "pid": 3780,
+        "protocol": "UDP",
+        "local": "0.0.0.0:49903",
+        "state": "",
+        "ts": 1788229684.2183561
+      },
+      {
+        "process": "claude.exe",
+        "pid": 8756,
+        "protocol": "UDP",
+        "local": "0.0.0.0:51649",
+        "state": "",
+        "ts": 1788229684.2183561
+      },
+      {
+        "process": "wemeetapp.exe",
+        "pid": 13048,
+        "protocol": "UDP",
+        "local": "0.0.0.0:54449",
+        "state": "",
+        "ts": 1788229684.2183561
+      },
+      {
+        "process": "chrome.exe",
+        "pid": 17280,
+        "protocol": "UDP",
+        "local": "0.0.0.0:54555",
+        "state": "",
+        "ts": 1788229684.2183561
+      },
+      {
+        "process": "wemeetapp.exe",
+        "pid": 13048,
+        "protocol": "UDP",
+        "local": "0.0.0.0:55873",
+        "state": "",
+        "ts": 1788229684.2183561
+      },
+      {
+        "process": "svchost.exe",
+        "pid": 2748,
+        "protocol": "UDP",
+        "local": "0.0.0.0:56221",
+        "state": "",
+        "ts": 1788229684.2183561
+      },
+      {
+        "process": "wemeetapp.exe",
+        "pid": 13048,
+        "protocol": "UDP",
+        "local": "0.0.0.0:57092",
+        "state": "",
+        "ts": 1788229684.2183561
+      },
+      {
+        "process": "wemeetapp.exe",
+        "pid": 13048,
+        "protocol": "UDP",
+        "local": "0.0.0.0:58095",
+        "state": "",
+        "ts": 1788229684.2183561
+      },
+      {
+        "process": "chrome.exe",
+        "pid": 17280,
+        "protocol": "UDP",
+        "local": "0.0.0.0:58347",
+        "state": "",
+        "ts": 1788229684.2183561
+      },
+      {
+        "process": "svchost.exe",
+        "pid": 2748,
+        "protocol": "UDP",
+        "local": "0.0.0.0:60116",
+        "state": "",
+        "ts": 1788229684.2183561
+      },
+      {
+        "process": "wemeetapp.exe",
+        "pid": 13048,
+        "protocol": "UDP",
+        "local": "0.0.0.0:60220",
+        "state": "",
+        "ts": 1788229684.2183561
+      },
+      {
+        "process": "svchost.exe",
+        "pid": 2748,
+        "protocol": "UDP",
+        "local": "0.0.0.0:60655",
+        "state": "",
+        "ts": 1788229684.2183561
+      },
+      {
+        "process": "claude.exe",
+        "pid": 8756,
+        "protocol": "UDP",
+        "local": "0.0.0.0:64243",
+        "state": "",
+        "ts": 1788229684.2183561
+      },
+      {
+        "process": "svchost.exe",
+        "pid": 11208,
+        "protocol": "UDP",
+        "local": "127.0.0.1:1900",
+        "state": "",
+        "ts": 1788229684.2183561
+      },
+      {
+        "process": "svchost.exe",
+        "pid": 4440,
+        "protocol": "UDP",
+        "local": "127.0.0.1:56416",
+        "state": "",
+        "ts": 1788229684.2183561
+      },
+      {
+        "process": "svchost.exe",
+        "pid": 11208,
+        "protocol": "UDP",
+        "local": "127.0.0.1:64033",
+        "state": "",
+        "ts": 1788229684.2183561
+      },
+      {
+        "process": "System",
+        "pid": 4,
+        "protocol": "UDP",
+        "local": "172.171.53.1:137",
+        "state": "",
+        "ts": 1788229684.2183561
+      },
+      {
+        "process": "System",
+        "pid": 4,
+        "protocol": "UDP",
+        "local": "172.171.53.1:138",
+        "state": "",
+        "ts": 1788229684.2183561
+      },
+      {
+        "process": "svchost.exe",
+        "pid": 11208,
+        "protocol": "UDP",
+        "local": "172.171.53.1:1900",
+        "state": "",
+        "ts": 1788229684.2183561
+      },
+      {
+        "process": "svchost.exe",
+        "pid": 9140,
+        "protocol": "UDP",
+        "local": "172.171.53.1:2177",
+        "state": "",
+        "ts": 1788229684.2183561
+      },
+      {
+        "process": "svchost.exe",
+        "pid": 11208,
+        "protocol": "UDP",
+        "local": "172.171.53.1:64032",
+        "state": "",
+        "ts": 1788229684.2183561
+      },
+      {
+        "process": "com.vortex.helper.exe",
+        "pid": 22824,
+        "protocol": "UDP",
+        "local": "[::]:53",
+        "state": "",
+        "ts": 1788229684.2183561
+      },
+      {
+        "process": "svchost.exe",
+        "pid": 4420,
+        "protocol": "UDP",
+        "local": "[::]:500",
+        "state": "",
+        "ts": 1788229684.2183561
+      },
+      {
+        "process": "svchost.exe",
+        "pid": 5608,
+        "protocol": "UDP",
+        "local": "[::]:3389",
+        "state": "",
+        "ts": 1788229684.2183561
+      },
+      {
+        "process": "dasHost.exe",
+        "pid": 2712,
+        "protocol": "UDP",
+        "local": "[::]:3702",
+        "state": "",
+        "ts": 1788229684.2183561
+      },
+      {
+        "process": "dasHost.exe",
+        "pid": 2712,
+        "protocol": "UDP",
+        "local": "[::]:3702",
+        "state": "",
+        "ts": 1788229684.2183561
+      },
+      {
+        "process": "svchost.exe",
+        "pid": 4420,
+        "protocol": "UDP",
+        "local": "[::]:4500",
+        "state": "",
+        "ts": 1788229684.2183561
+      },
+      {
+        "process": "wemeetapp.exe",
+        "pid": 13048,
+        "protocol": "UDP",
+        "local": "[::]:5353",
+        "state": "",
+        "ts": 1788229684.2183561
+      },
+      {
+        "process": "svchost.exe",
+        "pid": 2748,
+        "protocol": "UDP",
+        "local": "[::]:5353",
+        "state": "",
+        "ts": 1788229684.2183561
+      },
+      {
+        "process": "svchost.exe",
+        "pid": 2748,
+        "protocol": "UDP",
+        "local": "[::]:5355",
+        "state": "",
+        "ts": 1788229684.2183561
+      },
+      {
+        "process": "com.vortex.helper.exe",
+        "pid": 22824,
+        "protocol": "UDP",
+        "local": "[::]:7897",
+        "state": "",
+        "ts": 1788229684.2183561
+      },
+      {
+        "process": "dasHost.exe",
+        "pid": 2712,
+        "protocol": "UDP",
+        "local": "[::]:49636",
+        "state": "",
+        "ts": 1788229684.2183561
+      },
+      {
+        "process": "svchost.exe",
+        "pid": 2748,
+        "protocol": "UDP",
+        "local": "[::]:56221",
+        "state": "",
+        "ts": 1788229684.2183561
+      },
+      {
+        "process": "svchost.exe",
+        "pid": 2748,
+        "protocol": "UDP",
+        "local": "[::]:60116",
+        "state": "",
+        "ts": 1788229684.2183561
+      },
+      {
+        "process": "svchost.exe",
+        "pid": 2748,
+        "protocol": "UDP",
+        "local": "[::]:60655",
+        "state": "",
+        "ts": 1788229684.2183561
+      },
+      {
+        "process": "svchost.exe",
+        "pid": 11208,
+        "protocol": "UDP",
+        "local": "[::1]:1900",
+        "state": "",
+        "ts": 1788229684.2183561
+      },
+      {
+        "process": "svchost.exe",
+        "pid": 11208,
+        "protocol": "UDP",
+        "local": "[::1]:64031",
+        "state": "",
+        "ts": 1788229684.2183561
+      },
+      {
+        "process": "svchost.exe",
+        "pid": 11208,
+        "protocol": "UDP",
+        "local": "[fe80::1211:e96a:8da8:a6f4%19]:1900",
+        "state": "",
+        "ts": 1788229684.2183561
+      },
+      {
+        "process": "svchost.exe",
+        "pid": 9140,
+        "protocol": "UDP",
+        "local": "[fe80::1211:e96a:8da8:a6f4%19]:2177",
+        "state": "",
+        "ts": 1788229684.2183561
+      },
+      {
+        "process": "svchost.exe",
+        "pid": 11208,
+        "protocol": "UDP",
+        "local": "[fe80::1211:e96a:8da8:a6f4%19]:64030",
+        "state": "",
+        "ts": 1788229684.2183561
+      }
+    ]
+  },
+  {
+    "ts": 1788229688.2544696,
+    "connections": [
+      {
+        "process": "com.vortex.helper.exe",
+        "pid": 22824,
+        "protocol": "TCP",
+        "local": "0.0.0.0:53",
+        "state": "LISTENING",
+        "ts": 1788229688.2544696
+      },
+      {
+        "process": "svchost.exe",
+        "pid": 1456,
+        "protocol": "TCP",
+        "local": "0.0.0.0:135",
+        "state": "LISTENING",
+        "ts": 1788229688.2544696
+      },
+      {
+        "process": "System",
+        "pid": 4,
+        "protocol": "TCP",
+        "local": "0.0.0.0:445",
+        "state": "LISTENING",
+        "ts": 1788229688.2544696
+      },
+      {
+        "process": "svchost.exe",
+        "pid": 5608,
+        "protocol": "TCP",
+        "local": "0.0.0.0:3389",
+        "state": "LISTENING",
+        "ts": 1788229688.2544696
+      },
+      {
+        "process": "svchost.exe",
+        "pid": 8688,
+        "protocol": "TCP",
+        "local": "0.0.0.0:5040",
+        "state": "LISTENING",
+        "ts": 1788229688.2544696
+      },
+      {
+        "process": "System",
+        "pid": 4,
+        "protocol": "TCP",
+        "local": "0.0.0.0:5357",
+        "state": "LISTENING",
+        "ts": 1788229688.2544696
+      },
+      {
+        "process": "svchost.exe",
+        "pid": 7284,
+        "protocol": "TCP",
+        "local": "0.0.0.0:7680",
+        "state": "LISTENING",
+        "ts": 1788229688.2544696
+      },
+      {
+        "process": "com.vortex.helper.exe",
+        "pid": 22824,
+        "protocol": "TCP",
+        "local": "0.0.0.0:7897",
+        "state": "LISTENING",
+        "ts": 1788229688.2544696
+      },
+      {
+        "process": "lsass.exe",
+        "pid": 1148,
+        "protocol": "TCP",
+        "local": "0.0.0.0:49664",
+        "state": "LISTENING",
+        "ts": 1788229688.2544696
+      },
+      {
+        "process": "wininit.exe",
+        "pid": 628,
+        "protocol": "TCP",
+        "local": "0.0.0.0:49665",
+        "state": "LISTENING",
+        "ts": 1788229688.2544696
+      },
+      {
+        "process": "svchost.exe",
+        "pid": 3060,
+        "protocol": "TCP",
+        "local": "0.0.0.0:49667",
+        "state": "LISTENING",
+        "ts": 1788229688.2544696
+      },
+      {
+        "process": "svchost.exe",
+        "pid": 3364,
+        "protocol": "TCP",
+        "local": "0.0.0.0:49668",
+        "state": "LISTENING",
+        "ts": 1788229688.2544696
+      },
+      {
+        "process": "spoolsv.exe",
+        "pid": 3780,
+        "protocol": "TCP",
+        "local": "0.0.0.0:49704",
+        "state": "LISTENING",
+        "ts": 1788229688.2544696
+      },
+      {
+        "process": "svchost.exe",
+        "pid": 6880,
+        "protocol": "TCP",
+        "local": "0.0.0.0:49745",
+        "state": "LISTENING",
+        "ts": 1788229688.2544696
+      },
+      {
+        "process": "svchost.exe",
+        "pid": 4596,
+        "protocol": "TCP",
+        "local": "0.0.0.0:49765",
+        "state": "LISTENING",
+        "ts": 1788229688.2544696
+      },
+      {
+        "process": "services.exe",
+        "pid": 1108,
+        "protocol": "TCP",
+        "local": "0.0.0.0:49766",
+        "state": "LISTENING",
+        "ts": 1788229688.2544696
+      },
+      {
+        "process": "System",
+        "pid": 4,
+        "protocol": "TCP",
+        "local": "127.0.0.1:1001",
+        "state": "LISTENING",
+        "ts": 1788229688.2544696
+      },
+      {
+        "process": "FoxitProtect.exe",
+        "pid": 4708,
+        "protocol": "TCP",
+        "local": "127.0.0.1:4000",
+        "state": "LISTENING",
+        "ts": 1788229688.2544696
+      },
+      {
+        "process": "python.exe",
+        "pid": 30956,
+        "protocol": "TCP",
+        "local": "127.0.0.1:9322",
+        "state": "LISTENING",
+        "ts": 1788229688.2544696
+      },
+      {
+        "process": "YunDetectService.exe",
+        "pid": 14800,
+        "protocol": "TCP",
+        "local": "127.0.0.1:10000",
+        "state": "LISTENING",
+        "ts": 1788229688.2544696
+      },
+      {
+        "process": "System Idle Process",
+        "pid": 0,
+        "protocol": "TCP",
+        "local": "127.0.0.1:10366",
+        "state": "TIME_WAIT",
+        "ts": 1788229688.2544696
+      },
+      {
+        "process": "System Idle Process",
+        "pid": 0,
+        "protocol": "TCP",
+        "local": "127.0.0.1:10367",
+        "state": "TIME_WAIT",
+        "ts": 1788229688.2544696
+      },
+      {
+        "process": "claude.exe",
+        "pid": 8756,
+        "protocol": "TCP",
+        "local": "127.0.0.1:10676",
+        "state": "ESTABLISHED",
+        "ts": 1788229688.2544696
+      },
+      {
+        "process": "cc-switch.exe",
+        "pid": 4436,
+        "protocol": "TCP",
+        "local": "127.0.0.1:15721",
+        "state": "LISTENING",
+        "ts": 1788229688.2544696
+      },
+      {
+        "process": "cc-switch.exe",
+        "pid": 4436,
+        "protocol": "TCP",
+        "local": "127.0.0.1:15721",
+        "state": "ESTABLISHED",
+        "ts": 1788229688.2544696
+      },
+      {
+        "process": "cc-switch.exe",
+        "pid": 4436,
+        "protocol": "TCP",
+        "local": "127.0.0.1:15721",
+        "state": "ESTABLISHED",
+        "ts": 1788229688.2544696
+      },
+      {
+        "process": "System Idle Process",
+        "pid": 0,
+        "protocol": "TCP",
+        "local": "127.0.0.1:20120",
+        "state": "TIME_WAIT",
+        "ts": 1788229688.2544696
+      },
+      {
+        "process": "svchost.exe",
+        "pid": 4620,
+        "protocol": "TCP",
+        "local": "127.0.0.1:28317",
+        "state": "LISTENING",
+        "ts": 1788229688.2544696
+      },
+      {
+        "process": "HillstoneSecureConnectService.exe",
+        "pid": 5540,
+        "protocol": "TCP",
+        "local": "127.0.0.1:35421",
+        "state": "LISTENING",
+        "ts": 1788229688.2544696
+      },
+      {
+        "process": "msedge.exe",
+        "pid": 22264,
+        "protocol": "TCP",
+        "local": "127.0.0.1:35853",
+        "state": "ESTABLISHED",
+        "ts": 1788229688.2544696
+      },
+      {
+        "process": "com.vortex.helper.exe",
+        "pid": 22824,
+        "protocol": "TCP",
+        "local": "127.0.0.1:39798",
+        "state": "LISTENING",
+        "ts": 1788229688.2544696
+      },
+      {
+        "process": "explorer.exe",
+        "pid": 5148,
+        "protocol": "TCP",
+        "local": "127.0.0.1:50215",
+        "state": "LISTENING",
+        "ts": 1788229688.2544696
+      },
+      {
+        "process": "explorer.exe",
+        "pid": 5148,
+        "protocol": "TCP",
+        "local": "127.0.0.1:50215",
+        "state": "ESTABLISHED",
+        "ts": 1788229688.2544696
+      },
+      {
+        "process": "HipsDaemon.exe",
+        "pid": 32680,
+        "protocol": "TCP",
+        "local": "127.0.0.1:51553",
+        "state": "LISTENING",
+        "ts": 1788229688.2544696
+      },
+      {
+        "process": "claude.exe",
+        "pid": 23216,
+        "protocol": "TCP",
+        "local": "127.0.0.1:56062",
+        "state": "ESTABLISHED",
+        "ts": 1788229688.2544696
+      },
+      {
+        "process": "python.exe",
+        "pid": 30956,
+        "protocol": "TCP",
+        "local": "127.0.0.1:60611",
+        "state": "ESTABLISHED",
+        "ts": 1788229688.2544696
+      },
+      {
+        "process": "python.exe",
+        "pid": 30956,
+        "protocol": "TCP",
+        "local": "127.0.0.1:60612",
+        "state": "ESTABLISHED",
+        "ts": 1788229688.2544696
+      },
+      {
+        "process": "System",
+        "pid": 4,
+        "protocol": "TCP",
+        "local": "172.171.53.1:139",
+        "state": "LISTENING",
+        "ts": 1788229688.2544696
+      },
+      {
+        "process": "wetype_server.exe",
+        "pid": 6204,
+        "protocol": "TCP",
+        "local": "172.171.53.1:10069",
+        "state": "ESTABLISHED",
+        "ts": 1788229688.2544696
+      },
+      {
+        "process": "wemeetapp.exe",
+        "pid": 13048,
+        "protocol": "TCP",
+        "local": "172.171.53.1:10239",
+        "state": "ESTABLISHED",
+        "ts": 1788229688.2544696
+      },
+      {
+        "process": "chrome.exe",
+        "pid": 17280,
+        "protocol": "TCP",
+        "local": "172.171.53.1:10365",
+        "state": "SYN_SENT",
+        "ts": 1788229688.2544696
+      },
+      {
+        "process": "explorer.exe",
+        "pid": 5148,
+        "protocol": "TCP",
+        "local": "172.171.53.1:10740",
+        "state": "ESTABLISHED",
+        "ts": 1788229688.2544696
+      },
+      {
+        "process": "explorer.exe",
+        "pid": 5148,
+        "protocol": "TCP",
+        "local": "172.171.53.1:10743",
+        "state": "ESTABLISHED",
+        "ts": 1788229688.2544696
+      },
+      {
+        "process": "chrome.exe",
+        "pid": 17280,
+        "protocol": "TCP",
+        "local": "172.171.53.1:10955",
+        "state": "SYN_SENT",
+        "ts": 1788229688.2544696
+      },
+      {
+        "process": "chrome.exe",
+        "pid": 17280,
+        "protocol": "TCP",
+        "local": "172.171.53.1:11073",
+        "state": "ESTABLISHED",
+        "ts": 1788229688.2544696
+      },
+      {
+        "process": "chrome.exe",
+        "pid": 17280,
+        "protocol": "TCP",
+        "local": "172.171.53.1:11603",
+        "state": "ESTABLISHED",
+        "ts": 1788229688.2544696
+      },
+      {
+        "process": "chrome.exe",
+        "pid": 17280,
+        "protocol": "TCP",
+        "local": "172.171.53.1:11685",
+        "state": "SYN_SENT",
+        "ts": 1788229688.2544696
+      },
+      {
+        "process": "chrome.exe",
+        "pid": 17280,
+        "protocol": "TCP",
+        "local": "172.171.53.1:11705",
+        "state": "ESTABLISHED",
+        "ts": 1788229688.2544696
+      },
+      {
+        "process": "chrome.exe",
+        "pid": 17280,
+        "protocol": "TCP",
+        "local": "172.171.53.1:12092",
+        "state": "SYN_SENT",
+        "ts": 1788229688.2544696
+      },
+      {
+        "process": "chrome.exe",
+        "pid": 17280,
+        "protocol": "TCP",
+        "local": "172.171.53.1:12383",
+        "state": "SYN_SENT",
+        "ts": 1788229688.2544696
+      },
+      {
+        "process": "chrome.exe",
+        "pid": 17280,
+        "protocol": "TCP",
+        "local": "172.171.53.1:14055",
+        "state": "ESTABLISHED",
+        "ts": 1788229688.2544696
+      },
+      {
+        "process": "chrome.exe",
+        "pid": 17280,
+        "protocol": "TCP",
+        "local": "172.171.53.1:14079",
+        "state": "SYN_SENT",
+        "ts": 1788229688.2544696
+      },
+      {
+        "process": "chrome.exe",
+        "pid": 17280,
+        "protocol": "TCP",
+        "local": "172.171.53.1:14876",
+        "state": "SYN_SENT",
+        "ts": 1788229688.2544696
+      },
+      {
+        "process": "chrome.exe",
+        "pid": 17280,
+        "protocol": "TCP",
+        "local": "172.171.53.1:14963",
+        "state": "SYN_SENT",
+        "ts": 1788229688.2544696
+      },
+      {
+        "process": "chrome.exe",
+        "pid": 17280,
+        "protocol": "TCP",
+        "local": "172.171.53.1:15475",
+        "state": "SYN_SENT",
+        "ts": 1788229688.2544696
+      },
+      {
+        "process": "chrome.exe",
+        "pid": 17280,
+        "protocol": "TCP",
+        "local": "172.171.53.1:15848",
+        "state": "ESTABLISHED",
+        "ts": 1788229688.2544696
+      },
+      {
+        "process": "chrome.exe",
+        "pid": 17280,
+        "protocol": "TCP",
+        "local": "172.171.53.1:16056",
+        "state": "SYN_SENT",
+        "ts": 1788229688.2544696
+      },
+      {
+        "process": "chrome.exe",
+        "pid": 17280,
+        "protocol": "TCP",
+        "local": "172.171.53.1:16535",
+        "state": "ESTABLISHED",
+        "ts": 1788229688.2544696
+      },
+      {
+        "process": "chrome.exe",
+        "pid": 17280,
+        "protocol": "TCP",
+        "local": "172.171.53.1:17509",
+        "state": "SYN_SENT",
+        "ts": 1788229688.2544696
+      },
+      {
+        "process": "chrome.exe",
+        "pid": 17280,
+        "protocol": "TCP",
+        "local": "172.171.53.1:17738",
+        "state": "SYN_SENT",
+        "ts": 1788229688.2544696
+      },
+      {
+        "process": "chrome.exe",
+        "pid": 17280,
+        "protocol": "TCP",
+        "local": "172.171.53.1:18383",
+        "state": "SYN_SENT",
+        "ts": 1788229688.2544696
+      },
+      {
+        "process": "chrome.exe",
+        "pid": 17280,
+        "protocol": "TCP",
+        "local": "172.171.53.1:20119",
+        "state": "SYN_SENT",
+        "ts": 1788229688.2544696
+      },
+      {
+        "process": "chrome.exe",
+        "pid": 17280,
+        "protocol": "TCP",
+        "local": "172.171.53.1:20586",
+        "state": "ESTABLISHED",
+        "ts": 1788229688.2544696
+      },
+      {
+        "process": "chrome.exe",
+        "pid": 17280,
+        "protocol": "TCP",
+        "local": "172.171.53.1:21189",
+        "state": "ESTABLISHED",
+        "ts": 1788229688.2544696
+      },
+      {
+        "process": "chrome.exe",
+        "pid": 17280,
+        "protocol": "TCP",
+        "local": "172.171.53.1:22839",
+        "state": "ESTABLISHED",
+        "ts": 1788229688.2544696
+      },
+      {
+        "process": "System Idle Process",
+        "pid": 0,
+        "protocol": "TCP",
+        "local": "172.171.53.1:23088",
+        "state": "TIME_WAIT",
+        "ts": 1788229688.2544696
+      },
+      {
+        "process": "explorer.exe",
+        "pid": 5148,
+        "protocol": "TCP",
+        "local": "172.171.53.1:23503",
+        "state": "ESTABLISHED",
+        "ts": 1788229688.2544696
+      },
+      {
+        "process": "svchost.exe",
+        "pid": 4828,
+        "protocol": "TCP",
+        "local": "172.171.53.1:23725",
+        "state": "ESTABLISHED",
+        "ts": 1788229688.2544696
+      },
+      {
+        "process": "explorer.exe",
+        "pid": 5148,
+        "protocol": "TCP",
+        "local": "172.171.53.1:23946",
+        "state": "ESTABLISHED",
+        "ts": 1788229688.2544696
+      },
+      {
+        "process": "chrome.exe",
+        "pid": 17280,
+        "protocol": "TCP",
+        "local": "172.171.53.1:24865",
+        "state": "SYN_SENT",
+        "ts": 1788229688.2544696
+      },
+      {
+        "process": "chrome.exe",
+        "pid": 17280,
+        "protocol": "TCP",
+        "local": "172.171.53.1:25242",
+        "state": "ESTABLISHED",
+        "ts": 1788229688.2544696
+      },
+      {
+        "process": "chrome.exe",
+        "pid": 17280,
+        "protocol": "TCP",
+        "local": "172.171.53.1:25499",
+        "state": "SYN_SENT",
+        "ts": 1788229688.2544696
+      },
+      {
+        "process": "chrome.exe",
+        "pid": 17280,
+        "protocol": "TCP",
+        "local": "172.171.53.1:27123",
+        "state": "ESTABLISHED",
+        "ts": 1788229688.2544696
+      },
+      {
+        "process": "chrome.exe",
+        "pid": 17280,
+        "protocol": "TCP",
+        "local": "172.171.53.1:27994",
+        "state": "ESTABLISHED",
+        "ts": 1788229688.2544696
+      },
+      {
+        "process": "chrome.exe",
+        "pid": 17280,
+        "protocol": "TCP",
+        "local": "172.171.53.1:29736",
+        "state": "ESTABLISHED",
+        "ts": 1788229688.2544696
+      },
+      {
+        "process": "claude.exe",
+        "pid": 8756,
+        "protocol": "TCP",
+        "local": "172.171.53.1:31034",
+        "state": "ESTABLISHED",
+        "ts": 1788229688.2544696
+      },
+      {
+        "process": "chrome.exe",
+        "pid": 17280,
+        "protocol": "TCP",
+        "local": "172.171.53.1:31458",
+        "state": "SYN_SENT",
+        "ts": 1788229688.2544696
+      },
+      {
+        "process": "chrome.exe",
+        "pid": 17280,
+        "protocol": "TCP",
+        "local": "172.171.53.1:33171",
+        "state": "SYN_SENT",
+        "ts": 1788229688.2544696
+      },
+      {
+        "process": "chrome.exe",
+        "pid": 17280,
+        "protocol": "TCP",
+        "local": "172.171.53.1:34075",
+        "state": "SYN_SENT",
+        "ts": 1788229688.2544696
+      },
+      {
+        "process": "wetype_update.exe",
+        "pid": 11080,
+        "protocol": "TCP",
+        "local": "172.171.53.1:34723",
+        "state": "ESTABLISHED",
+        "ts": 1788229688.2544696
+      },
+      {
+        "process": "chrome.exe",
+        "pid": 17280,
+        "protocol": "TCP",
+        "local": "172.171.53.1:34828",
+        "state": "ESTABLISHED",
+        "ts": 1788229688.2544696
+      },
+      {
+        "process": "chrome.exe",
+        "pid": 17280,
+        "protocol": "TCP",
+        "local": "172.171.53.1:35022",
+        "state": "ESTABLISHED",
+        "ts": 1788229688.2544696
+      },
+      {
+        "process": "chrome.exe",
+        "pid": 17280,
+        "protocol": "TCP",
+        "local": "172.171.53.1:37742",
+        "state": "ESTABLISHED",
+        "ts": 1788229688.2544696
+      },
+      {
+        "process": "wetype_server.exe",
+        "pid": 6204,
+        "protocol": "TCP",
+        "local": "172.171.53.1:37752",
+        "state": "ESTABLISHED",
+        "ts": 1788229688.2544696
+      },
+      {
+        "process": "chrome.exe",
+        "pid": 17280,
+        "protocol": "TCP",
+        "local": "172.171.53.1:38194",
+        "state": "SYN_SENT",
+        "ts": 1788229688.2544696
+      },
+      {
+        "process": "System Idle Process",
+        "pid": 0,
+        "protocol": "TCP",
+        "local": "172.171.53.1:38609",
+        "state": "TIME_WAIT",
+        "ts": 1788229688.2544696
+      },
+      {
+        "process": "chrome.exe",
+        "pid": 17280,
+        "protocol": "TCP",
+        "local": "172.171.53.1:40352",
+        "state": "SYN_SENT",
+        "ts": 1788229688.2544696
+      },
+      {
+        "process": "chrome.exe",
+        "pid": 17280,
+        "protocol": "TCP",
+        "local": "172.171.53.1:40692",
+        "state": "SYN_SENT",
+        "ts": 1788229688.2544696
+      },
+      {
+        "process": "chrome.exe",
+        "pid": 17280,
+        "protocol": "TCP",
+        "local": "172.171.53.1:43145",
+        "state": "SYN_SENT",
+        "ts": 1788229688.2544696
+      },
+      {
+        "process": "chrome.exe",
+        "pid": 17280,
+        "protocol": "TCP",
+        "local": "172.171.53.1:45133",
+        "state": "SYN_SENT",
+        "ts": 1788229688.2544696
+      },
+      {
+        "process": "chrome.exe",
+        "pid": 17280,
+        "protocol": "TCP",
+        "local": "172.171.53.1:45560",
+        "state": "SYN_SENT",
+        "ts": 1788229688.2544696
+      },
+      {
+        "process": "claude.exe",
+        "pid": 8756,
+        "protocol": "TCP",
+        "local": "172.171.53.1:46435",
+        "state": "ESTABLISHED",
+        "ts": 1788229688.2544696
+      },
+      {
+        "process": "chrome.exe",
+        "pid": 17280,
+        "protocol": "TCP",
+        "local": "172.171.53.1:46518",
+        "state": "SYN_SENT",
+        "ts": 1788229688.2544696
+      },
+      {
+        "process": "chrome.exe",
+        "pid": 17280,
+        "protocol": "TCP",
+        "local": "172.171.53.1:46775",
+        "state": "SYN_SENT",
+        "ts": 1788229688.2544696
+      },
+      {
+        "process": "chrome.exe",
+        "pid": 17280,
+        "protocol": "TCP",
+        "local": "172.171.53.1:47336",
+        "state": "SYN_SENT",
+        "ts": 1788229688.2544696
+      },
+      {
+        "process": "chrome.exe",
+        "pid": 17280,
+        "protocol": "TCP",
+        "local": "172.171.53.1:47398",
+        "state": "ESTABLISHED",
+        "ts": 1788229688.2544696
+      },
+      {
+        "process": "chrome.exe",
+        "pid": 17280,
+        "protocol": "TCP",
+        "local": "172.171.53.1:48587",
+        "state": "SYN_SENT",
+        "ts": 1788229688.2544696
+      },
+      {
+        "process": "chrome.exe",
+        "pid": 17280,
+        "protocol": "TCP",
+        "local": "172.171.53.1:50205",
+        "state": "SYN_SENT",
+        "ts": 1788229688.2544696
+      },
+      {
+        "process": "chrome.exe",
+        "pid": 17280,
+        "protocol": "TCP",
+        "local": "172.171.53.1:50526",
+        "state": "ESTABLISHED",
+        "ts": 1788229688.2544696
+      },
+      {
+        "process": "System Idle Process",
+        "pid": 0,
+        "protocol": "TCP",
+        "local": "172.171.53.1:50593",
+        "state": "TIME_WAIT",
+        "ts": 1788229688.2544696
+      },
+      {
+        "process": "System Idle Process",
+        "pid": 0,
+        "protocol": "TCP",
+        "local": "172.171.53.1:51632",
+        "state": "TIME_WAIT",
+        "ts": 1788229688.2544696
+      },
+      {
+        "process": "System Idle Process",
+        "pid": 0,
+        "protocol": "TCP",
+        "local": "172.171.53.1:51633",
+        "state": "TIME_WAIT",
+        "ts": 1788229688.2544696
+      },
+      {
+        "process": "chrome.exe",
+        "pid": 17280,
+        "protocol": "TCP",
+        "local": "172.171.53.1:51959",
+        "state": "ESTABLISHED",
+        "ts": 1788229688.2544696
+      },
+      {
+        "process": "chrome.exe",
+        "pid": 17280,
+        "protocol": "TCP",
+        "local": "172.171.53.1:52445",
+        "state": "SYN_SENT",
+        "ts": 1788229688.2544696
+      },
+      {
+        "process": "chrome.exe",
+        "pid": 17280,
+        "protocol": "TCP",
+        "local": "172.171.53.1:52526",
+        "state": "ESTABLISHED",
+        "ts": 1788229688.2544696
+      },
+      {
+        "process": "chrome.exe",
+        "pid": 17280,
+        "protocol": "TCP",
+        "local": "172.171.53.1:53379",
+        "state": "ESTABLISHED",
+        "ts": 1788229688.2544696
+      },
+      {
+        "process": "chrome.exe",
+        "pid": 17280,
+        "protocol": "TCP",
+        "local": "172.171.53.1:54238",
+        "state": "ESTABLISHED",
+        "ts": 1788229688.2544696
+      },
+      {
+        "process": "chrome.exe",
+        "pid": 17280,
+        "protocol": "TCP",
+        "local": "172.171.53.1:54808",
+        "state": "SYN_SENT",
+        "ts": 1788229688.2544696
+      },
+      {
+        "process": "chrome.exe",
+        "pid": 17280,
+        "protocol": "TCP",
+        "local": "172.171.53.1:55176",
+        "state": "ESTABLISHED",
+        "ts": 1788229688.2544696
+      },
+      {
+        "process": "chrome.exe",
+        "pid": 17280,
+        "protocol": "TCP",
+        "local": "172.171.53.1:55559",
+        "state": "SYN_SENT",
+        "ts": 1788229688.2544696
+      },
+      {
+        "process": "chrome.exe",
+        "pid": 17280,
+        "protocol": "TCP",
+        "local": "172.171.53.1:56464",
+        "state": "SYN_SENT",
+        "ts": 1788229688.2544696
+      },
+      {
+        "process": "chrome.exe",
+        "pid": 17280,
+        "protocol": "TCP",
+        "local": "172.171.53.1:57928",
+        "state": "ESTABLISHED",
+        "ts": 1788229688.2544696
+      },
+      {
+        "process": "System Idle Process",
+        "pid": 0,
+        "protocol": "TCP",
+        "local": "172.171.53.1:58298",
+        "state": "TIME_WAIT",
+        "ts": 1788229688.2544696
+      },
+      {
+        "process": "wetype_renderer.exe",
+        "pid": 1356,
+        "protocol": "TCP",
+        "local": "172.171.53.1:60501",
+        "state": "ESTABLISHED",
+        "ts": 1788229688.2544696
+      },
+      {
+        "process": "chrome.exe",
+        "pid": 17280,
+        "protocol": "TCP",
+        "local": "172.171.53.1:60502",
+        "state": "ESTABLISHED",
+        "ts": 1788229688.2544696
+      },
+      {
+        "process": "chrome.exe",
+        "pid": 17280,
+        "protocol": "TCP",
+        "local": "172.171.53.1:60919",
+        "state": "SYN_SENT",
+        "ts": 1788229688.2544696
+      },
+      {
+        "process": "chrome.exe",
+        "pid": 17280,
+        "protocol": "TCP",
+        "local": "172.171.53.1:62291",
+        "state": "SYN_SENT",
+        "ts": 1788229688.2544696
+      },
+      {
+        "process": "com.vortex.helper.exe",
+        "pid": 22824,
+        "protocol": "TCP",
+        "local": "[::]:53",
+        "state": "LISTENING",
+        "ts": 1788229688.2544696
+      },
+      {
+        "process": "svchost.exe",
+        "pid": 1456,
+        "protocol": "TCP",
+        "local": "[::]:135",
+        "state": "LISTENING",
+        "ts": 1788229688.2544696
+      },
+      {
+        "process": "System",
+        "pid": 4,
+        "protocol": "TCP",
+        "local": "[::]:445",
+        "state": "LISTENING",
+        "ts": 1788229688.2544696
+      },
+      {
+        "process": "svchost.exe",
+        "pid": 5608,
+        "protocol": "TCP",
+        "local": "[::]:3389",
+        "state": "LISTENING",
+        "ts": 1788229688.2544696
+      },
+      {
+        "process": "System",
+        "pid": 4,
+        "protocol": "TCP",
+        "local": "[::]:5357",
+        "state": "LISTENING",
+        "ts": 1788229688.2544696
+      },
+      {
+        "process": "svchost.exe",
+        "pid": 7284,
+        "protocol": "TCP",
+        "local": "[::]:7680",
+        "state": "LISTENING",
+        "ts": 1788229688.2544696
+      },
+      {
+        "process": "com.vortex.helper.exe",
+        "pid": 22824,
+        "protocol": "TCP",
+        "local": "[::]:7897",
+        "state": "LISTENING",
+        "ts": 1788229688.2544696
+      },
+      {
+        "process": "lsass.exe",
+        "pid": 1148,
+        "protocol": "TCP",
+        "local": "[::]:49664",
+        "state": "LISTENING",
+        "ts": 1788229688.2544696
+      },
+      {
+        "process": "wininit.exe",
+        "pid": 628,
+        "protocol": "TCP",
+        "local": "[::]:49665",
+        "state": "LISTENING",
+        "ts": 1788229688.2544696
+      },
+      {
+        "process": "svchost.exe",
+        "pid": 3060,
+        "protocol": "TCP",
+        "local": "[::]:49667",
+        "state": "LISTENING",
+        "ts": 1788229688.2544696
+      },
+      {
+        "process": "svchost.exe",
+        "pid": 3364,
+        "protocol": "TCP",
+        "local": "[::]:49668",
+        "state": "LISTENING",
+        "ts": 1788229688.2544696
+      },
+      {
+        "process": "spoolsv.exe",
+        "pid": 3780,
+        "protocol": "TCP",
+        "local": "[::]:49704",
+        "state": "LISTENING",
+        "ts": 1788229688.2544696
+      },
+      {
+        "process": "svchost.exe",
+        "pid": 6880,
+        "protocol": "TCP",
+        "local": "[::]:49745",
+        "state": "LISTENING",
+        "ts": 1788229688.2544696
+      },
+      {
+        "process": "svchost.exe",
+        "pid": 4596,
+        "protocol": "TCP",
+        "local": "[::]:49765",
+        "state": "LISTENING",
+        "ts": 1788229688.2544696
+      },
+      {
+        "process": "services.exe",
+        "pid": 1108,
+        "protocol": "TCP",
+        "local": "[::]:49766",
+        "state": "LISTENING",
+        "ts": 1788229688.2544696
+      },
+      {
+        "process": "node.exe",
+        "pid": 3424,
+        "protocol": "TCP",
+        "local": "[::1]:5173",
+        "state": "LISTENING",
+        "ts": 1788229688.2544696
+      },
+      {
+        "process": "node.exe",
+        "pid": 18872,
+        "protocol": "TCP",
+        "local": "[::1]:5174",
+        "state": "LISTENING",
+        "ts": 1788229688.2544696
+      },
+      {
+        "process": "OneDrive.Sync.Service.exe",
+        "pid": 19508,
+        "protocol": "TCP",
+        "local": "[::1]:42050",
+        "state": "LISTENING",
+        "ts": 1788229688.2544696
+      },
+      {
+        "process": "jhi_service.exe",
+        "pid": 5316,
+        "protocol": "TCP",
+        "local": "[::1]:49723",
+        "state": "LISTENING",
+        "ts": 1788229688.2544696
+      },
+      {
+        "process": "com.vortex.helper.exe",
+        "pid": 22824,
+        "protocol": "UDP",
+        "local": "0.0.0.0:53",
+        "state": "",
+        "ts": 1788229688.2544696
+      },
+      {
+        "process": "svchost.exe",
+        "pid": 4420,
+        "protocol": "UDP",
+        "local": "0.0.0.0:500",
+        "state": "",
+        "ts": 1788229688.2544696
+      },
+      {
+        "process": "svchost.exe",
+        "pid": 5608,
+        "protocol": "UDP",
+        "local": "0.0.0.0:3389",
+        "state": "",
+        "ts": 1788229688.2544696
+      },
+      {
+        "process": "dasHost.exe",
+        "pid": 2712,
+        "protocol": "UDP",
+        "local": "0.0.0.0:3702",
+        "state": "",
+        "ts": 1788229688.2544696
+      },
+      {
+        "process": "dasHost.exe",
+        "pid": 2712,
+        "protocol": "UDP",
+        "local": "0.0.0.0:3702",
+        "state": "",
+        "ts": 1788229688.2544696
+      },
+      {
+        "process": "svchost.exe",
+        "pid": 4420,
+        "protocol": "UDP",
+        "local": "0.0.0.0:4500",
+        "state": "",
+        "ts": 1788229688.2544696
+      },
+      {
+        "process": "svchost.exe",
+        "pid": 8688,
+        "protocol": "UDP",
+        "local": "0.0.0.0:5050",
+        "state": "",
+        "ts": 1788229688.2544696
+      },
+      {
+        "process": "wemeetapp.exe",
+        "pid": 13048,
+        "protocol": "UDP",
+        "local": "0.0.0.0:5353",
+        "state": "",
+        "ts": 1788229688.2544696
+      },
+      {
+        "process": "svchost.exe",
+        "pid": 2748,
+        "protocol": "UDP",
+        "local": "0.0.0.0:5353",
+        "state": "",
+        "ts": 1788229688.2544696
+      },
+      {
+        "process": "wemeetapp.exe",
+        "pid": 13048,
+        "protocol": "UDP",
+        "local": "0.0.0.0:5353",
+        "state": "",
+        "ts": 1788229688.2544696
+      },
+      {
+        "process": "svchost.exe",
+        "pid": 2748,
+        "protocol": "UDP",
+        "local": "0.0.0.0:5355",
+        "state": "",
+        "ts": 1788229688.2544696
+      },
+      {
+        "process": "com.vortex.helper.exe",
+        "pid": 22824,
+        "protocol": "UDP",
+        "local": "0.0.0.0:7897",
+        "state": "",
+        "ts": 1788229688.2544696
+      },
+      {
+        "process": "wemeetapp.exe",
+        "pid": 13048,
+        "protocol": "UDP",
+        "local": "0.0.0.0:9085",
+        "state": "",
+        "ts": 1788229688.2544696
+      },
+      {
+        "process": "wemeetapp.exe",
+        "pid": 13048,
+        "protocol": "UDP",
+        "local": "0.0.0.0:49287",
+        "state": "",
+        "ts": 1788229688.2544696
+      },
+      {
+        "process": "dasHost.exe",
+        "pid": 2712,
+        "protocol": "UDP",
+        "local": "0.0.0.0:49635",
+        "state": "",
+        "ts": 1788229688.2544696
+      },
+      {
+        "process": "spoolsv.exe",
+        "pid": 3780,
+        "protocol": "UDP",
+        "local": "0.0.0.0:49903",
+        "state": "",
+        "ts": 1788229688.2544696
+      },
+      {
+        "process": "claude.exe",
+        "pid": 8756,
+        "protocol": "UDP",
+        "local": "0.0.0.0:51649",
+        "state": "",
+        "ts": 1788229688.2544696
+      },
+      {
+        "process": "wemeetapp.exe",
+        "pid": 13048,
+        "protocol": "UDP",
+        "local": "0.0.0.0:54449",
+        "state": "",
+        "ts": 1788229688.2544696
+      },
+      {
+        "process": "chrome.exe",
+        "pid": 17280,
+        "protocol": "UDP",
+        "local": "0.0.0.0:54555",
+        "state": "",
+        "ts": 1788229688.2544696
+      },
+      {
+        "process": "chrome.exe",
+        "pid": 17280,
+        "protocol": "UDP",
+        "local": "0.0.0.0:55736",
+        "state": "",
+        "ts": 1788229688.2544696
+      },
+      {
+        "process": "wemeetapp.exe",
+        "pid": 13048,
+        "protocol": "UDP",
+        "local": "0.0.0.0:55873",
+        "state": "",
+        "ts": 1788229688.2544696
+      },
+      {
+        "process": "svchost.exe",
+        "pid": 2748,
+        "protocol": "UDP",
+        "local": "0.0.0.0:56221",
+        "state": "",
+        "ts": 1788229688.2544696
+      },
+      {
+        "process": "wemeetapp.exe",
+        "pid": 13048,
+        "protocol": "UDP",
+        "local": "0.0.0.0:57092",
+        "state": "",
+        "ts": 1788229688.2544696
+      },
+      {
+        "process": "wemeetapp.exe",
+        "pid": 13048,
+        "protocol": "UDP",
+        "local": "0.0.0.0:58095",
+        "state": "",
+        "ts": 1788229688.2544696
+      },
+      {
+        "process": "chrome.exe",
+        "pid": 17280,
+        "protocol": "UDP",
+        "local": "0.0.0.0:58347",
+        "state": "",
+        "ts": 1788229688.2544696
+      },
+      {
+        "process": "svchost.exe",
+        "pid": 2748,
+        "protocol": "UDP",
+        "local": "0.0.0.0:60116",
+        "state": "",
+        "ts": 1788229688.2544696
+      },
+      {
+        "process": "wemeetapp.exe",
+        "pid": 13048,
+        "protocol": "UDP",
+        "local": "0.0.0.0:60220",
+        "state": "",
+        "ts": 1788229688.2544696
+      },
+      {
+        "process": "svchost.exe",
+        "pid": 2748,
+        "protocol": "UDP",
+        "local": "0.0.0.0:60655",
+        "state": "",
+        "ts": 1788229688.2544696
+      },
+      {
+        "process": "chrome.exe",
+        "pid": 17280,
+        "protocol": "UDP",
+        "local": "0.0.0.0:61999",
+        "state": "",
+        "ts": 1788229688.2544696
+      },
+      {
+        "process": "claude.exe",
+        "pid": 8756,
+        "protocol": "UDP",
+        "local": "0.0.0.0:64243",
+        "state": "",
+        "ts": 1788229688.2544696
+      },
+      {
+        "process": "svchost.exe",
+        "pid": 11208,
+        "protocol": "UDP",
+        "local": "127.0.0.1:1900",
+        "state": "",
+        "ts": 1788229688.2544696
+      },
+      {
+        "process": "svchost.exe",
+        "pid": 4440,
+        "protocol": "UDP",
+        "local": "127.0.0.1:56416",
+        "state": "",
+        "ts": 1788229688.2544696
+      },
+      {
+        "process": "svchost.exe",
+        "pid": 11208,
+        "protocol": "UDP",
+        "local": "127.0.0.1:64033",
+        "state": "",
+        "ts": 1788229688.2544696
+      },
+      {
+        "process": "System",
+        "pid": 4,
+        "protocol": "UDP",
+        "local": "172.171.53.1:137",
+        "state": "",
+        "ts": 1788229688.2544696
+      },
+      {
+        "process": "System",
+        "pid": 4,
+        "protocol": "UDP",
+        "local": "172.171.53.1:138",
+        "state": "",
+        "ts": 1788229688.2544696
+      },
+      {
+        "process": "svchost.exe",
+        "pid": 11208,
+        "protocol": "UDP",
+        "local": "172.171.53.1:1900",
+        "state": "",
+        "ts": 1788229688.2544696
+      },
+      {
+        "process": "svchost.exe",
+        "pid": 9140,
+        "protocol": "UDP",
+        "local": "172.171.53.1:2177",
+        "state": "",
+        "ts": 1788229688.2544696
+      },
+      {
+        "process": "svchost.exe",
+        "pid": 11208,
+        "protocol": "UDP",
+        "local": "172.171.53.1:64032",
+        "state": "",
+        "ts": 1788229688.2544696
+      },
+      {
+        "process": "com.vortex.helper.exe",
+        "pid": 22824,
+        "protocol": "UDP",
+        "local": "[::]:53",
+        "state": "",
+        "ts": 1788229688.2544696
+      },
+      {
+        "process": "svchost.exe",
+        "pid": 4420,
+        "protocol": "UDP",
+        "local": "[::]:500",
+        "state": "",
+        "ts": 1788229688.2544696
+      },
+      {
+        "process": "svchost.exe",
+        "pid": 5608,
+        "protocol": "UDP",
+        "local": "[::]:3389",
+        "state": "",
+        "ts": 1788229688.2544696
+      },
+      {
+        "process": "dasHost.exe",
+        "pid": 2712,
+        "protocol": "UDP",
+        "local": "[::]:3702",
+        "state": "",
+        "ts": 1788229688.2544696
+      },
+      {
+        "process": "dasHost.exe",
+        "pid": 2712,
+        "protocol": "UDP",
+        "local": "[::]:3702",
+        "state": "",
+        "ts": 1788229688.2544696
+      },
+      {
+        "process": "svchost.exe",
+        "pid": 4420,
+        "protocol": "UDP",
+        "local": "[::]:4500",
+        "state": "",
+        "ts": 1788229688.2544696
+      },
+      {
+        "process": "svchost.exe",
+        "pid": 2748,
+        "protocol": "UDP",
+        "local": "[::]:5353",
+        "state": "",
+        "ts": 1788229688.2544696
+      },
+      {
+        "process": "wemeetapp.exe",
+        "pid": 13048,
+        "protocol": "UDP",
+        "local": "[::]:5353",
+        "state": "",
+        "ts": 1788229688.2544696
+      },
+      {
+        "process": "svchost.exe",
+        "pid": 2748,
+        "protocol": "UDP",
+        "local": "[::]:5355",
+        "state": "",
+        "ts": 1788229688.2544696
+      },
+      {
+        "process": "com.vortex.helper.exe",
+        "pid": 22824,
+        "protocol": "UDP",
+        "local": "[::]:7897",
+        "state": "",
+        "ts": 1788229688.2544696
+      },
+      {
+        "process": "dasHost.exe",
+        "pid": 2712,
+        "protocol": "UDP",
+        "local": "[::]:49636",
+        "state": "",
+        "ts": 1788229688.2544696
+      },
+      {
+        "process": "svchost.exe",
+        "pid": 2748,
+        "protocol": "UDP",
+        "local": "[::]:56221",
+        "state": "",
+        "ts": 1788229688.2544696
+      },
+      {
+        "process": "svchost.exe",
+        "pid": 2748,
+        "protocol": "UDP",
+        "local": "[::]:60116",
+        "state": "",
+        "ts": 1788229688.2544696
+      },
+      {
+        "process": "svchost.exe",
+        "pid": 2748,
+        "protocol": "UDP",
+        "local": "[::]:60655",
+        "state": "",
+        "ts": 1788229688.2544696
+      },
+      {
+        "process": "svchost.exe",
+        "pid": 11208,
+        "protocol": "UDP",
+        "local": "[::1]:1900",
+        "state": "",
+        "ts": 1788229688.2544696
+      },
+      {
+        "process": "svchost.exe",
+        "pid": 11208,
+        "protocol": "UDP",
+        "local": "[::1]:64031",
+        "state": "",
+        "ts": 1788229688.2544696
+      },
+      {
+        "process": "svchost.exe",
+        "pid": 11208,
+        "protocol": "UDP",
+        "local": "[fe80::1211:e96a:8da8:a6f4%19]:1900",
+        "state": "",
+        "ts": 1788229688.2544696
+      },
+      {
+        "process": "svchost.exe",
+        "pid": 9140,
+        "protocol": "UDP",
+        "local": "[fe80::1211:e96a:8da8:a6f4%19]:2177",
+        "state": "",
+        "ts": 1788229688.2544696
+      },
+      {
+        "process": "svchost.exe",
+        "pid": 11208,
+        "protocol": "UDP",
+        "local": "[fe80::1211:e96a:8da8:a6f4%19]:64030",
+        "state": "",
+        "ts": 1788229688.2544696
+      }
+    ]
+  },
+  {
+    "ts": 1788229692.10213,
+    "connections": [
+      {
+        "process": "com.vortex.helper.exe",
+        "pid": 22824,
+        "protocol": "TCP",
+        "local": "0.0.0.0:53",
+        "state": "LISTENING",
+        "ts": 1788229692.10213
+      },
+      {
+        "process": "svchost.exe",
+        "pid": 1456,
+        "protocol": "TCP",
+        "local": "0.0.0.0:135",
+        "state": "LISTENING",
+        "ts": 1788229692.10213
+      },
+      {
+        "process": "System",
+        "pid": 4,
+        "protocol": "TCP",
+        "local": "0.0.0.0:445",
+        "state": "LISTENING",
+        "ts": 1788229692.10213
+      },
+      {
+        "process": "svchost.exe",
+        "pid": 5608,
+        "protocol": "TCP",
+        "local": "0.0.0.0:3389",
+        "state": "LISTENING",
+        "ts": 1788229692.10213
+      },
+      {
+        "process": "svchost.exe",
+        "pid": 8688,
+        "protocol": "TCP",
+        "local": "0.0.0.0:5040",
+        "state": "LISTENING",
+        "ts": 1788229692.10213
+      },
+      {
+        "process": "System",
+        "pid": 4,
+        "protocol": "TCP",
+        "local": "0.0.0.0:5357",
+        "state": "LISTENING",
+        "ts": 1788229692.10213
+      },
+      {
+        "process": "svchost.exe",
+        "pid": 7284,
+        "protocol": "TCP",
+        "local": "0.0.0.0:7680",
+        "state": "LISTENING",
+        "ts": 1788229692.10213
+      },
+      {
+        "process": "com.vortex.helper.exe",
+        "pid": 22824,
+        "protocol": "TCP",
+        "local": "0.0.0.0:7897",
+        "state": "LISTENING",
+        "ts": 1788229692.10213
+      },
+      {
+        "process": "lsass.exe",
+        "pid": 1148,
+        "protocol": "TCP",
+        "local": "0.0.0.0:49664",
+        "state": "LISTENING",
+        "ts": 1788229692.10213
+      },
+      {
+        "process": "wininit.exe",
+        "pid": 628,
+        "protocol": "TCP",
+        "local": "0.0.0.0:49665",
+        "state": "LISTENING",
+        "ts": 1788229692.10213
+      },
+      {
+        "process": "svchost.exe",
+        "pid": 3060,
+        "protocol": "TCP",
+        "local": "0.0.0.0:49667",
+        "state": "LISTENING",
+        "ts": 1788229692.10213
+      },
+      {
+        "process": "svchost.exe",
+        "pid": 3364,
+        "protocol": "TCP",
+        "local": "0.0.0.0:49668",
+        "state": "LISTENING",
+        "ts": 1788229692.10213
+      },
+      {
+        "process": "spoolsv.exe",
+        "pid": 3780,
+        "protocol": "TCP",
+        "local": "0.0.0.0:49704",
+        "state": "LISTENING",
+        "ts": 1788229692.10213
+      },
+      {
+        "process": "svchost.exe",
+        "pid": 6880,
+        "protocol": "TCP",
+        "local": "0.0.0.0:49745",
+        "state": "LISTENING",
+        "ts": 1788229692.10213
+      },
+      {
+        "process": "svchost.exe",
+        "pid": 4596,
+        "protocol": "TCP",
+        "local": "0.0.0.0:49765",
+        "state": "LISTENING",
+        "ts": 1788229692.10213
+      },
+      {
+        "process": "services.exe",
+        "pid": 1108,
+        "protocol": "TCP",
+        "local": "0.0.0.0:49766",
+        "state": "LISTENING",
+        "ts": 1788229692.10213
+      },
+      {
+        "process": "System",
+        "pid": 4,
+        "protocol": "TCP",
+        "local": "127.0.0.1:1001",
+        "state": "LISTENING",
+        "ts": 1788229692.10213
+      },
+      {
+        "process": "FoxitProtect.exe",
+        "pid": 4708,
+        "protocol": "TCP",
+        "local": "127.0.0.1:4000",
+        "state": "LISTENING",
+        "ts": 1788229692.10213
+      },
+      {
+        "process": "python.exe",
+        "pid": 30956,
+        "protocol": "TCP",
+        "local": "127.0.0.1:9322",
+        "state": "LISTENING",
+        "ts": 1788229692.10213
+      },
+      {
+        "process": "YunDetectService.exe",
+        "pid": 14800,
+        "protocol": "TCP",
+        "local": "127.0.0.1:10000",
+        "state": "LISTENING",
+        "ts": 1788229692.10213
+      },
+      {
+        "process": "System Idle Process",
+        "pid": 0,
+        "protocol": "TCP",
+        "local": "127.0.0.1:10366",
+        "state": "TIME_WAIT",
+        "ts": 1788229692.10213
+      },
+      {
+        "process": "System Idle Process",
+        "pid": 0,
+        "protocol": "TCP",
+        "local": "127.0.0.1:10367",
+        "state": "TIME_WAIT",
+        "ts": 1788229692.10213
+      },
+      {
+        "process": "claude.exe",
+        "pid": 8756,
+        "protocol": "TCP",
+        "local": "127.0.0.1:10676",
+        "state": "ESTABLISHED",
+        "ts": 1788229692.10213
+      },
+      {
+        "process": "cc-switch.exe",
+        "pid": 4436,
+        "protocol": "TCP",
+        "local": "127.0.0.1:15721",
+        "state": "LISTENING",
+        "ts": 1788229692.10213
+      },
+      {
+        "process": "cc-switch.exe",
+        "pid": 4436,
+        "protocol": "TCP",
+        "local": "127.0.0.1:15721",
+        "state": "ESTABLISHED",
+        "ts": 1788229692.10213
+      },
+      {
+        "process": "cc-switch.exe",
+        "pid": 4436,
+        "protocol": "TCP",
+        "local": "127.0.0.1:15721",
+        "state": "ESTABLISHED",
+        "ts": 1788229692.10213
+      },
+      {
+        "process": "System Idle Process",
+        "pid": 0,
+        "protocol": "TCP",
+        "local": "127.0.0.1:20120",
+        "state": "TIME_WAIT",
+        "ts": 1788229692.10213
+      },
+      {
+        "process": "svchost.exe",
+        "pid": 4620,
+        "protocol": "TCP",
+        "local": "127.0.0.1:28317",
+        "state": "LISTENING",
+        "ts": 1788229692.10213
+      },
+      {
+        "process": "System Idle Process",
+        "pid": 0,
+        "protocol": "TCP",
+        "local": "127.0.0.1:29737",
+        "state": "TIME_WAIT",
+        "ts": 1788229692.10213
+      },
+      {
+        "process": "HillstoneSecureConnectService.exe",
+        "pid": 5540,
+        "protocol": "TCP",
+        "local": "127.0.0.1:35421",
+        "state": "LISTENING",
+        "ts": 1788229692.10213
+      },
+      {
+        "process": "msedge.exe",
+        "pid": 22264,
+        "protocol": "TCP",
+        "local": "127.0.0.1:35853",
+        "state": "ESTABLISHED",
+        "ts": 1788229692.10213
+      },
+      {
+        "process": "com.vortex.helper.exe",
+        "pid": 22824,
+        "protocol": "TCP",
+        "local": "127.0.0.1:39798",
+        "state": "LISTENING",
+        "ts": 1788229692.10213
+      },
+      {
+        "process": "explorer.exe",
+        "pid": 5148,
+        "protocol": "TCP",
+        "local": "127.0.0.1:50215",
+        "state": "LISTENING",
+        "ts": 1788229692.10213
+      },
+      {
+        "process": "explorer.exe",
+        "pid": 5148,
+        "protocol": "TCP",
+        "local": "127.0.0.1:50215",
+        "state": "ESTABLISHED",
+        "ts": 1788229692.10213
+      },
+      {
+        "process": "HipsDaemon.exe",
+        "pid": 32680,
+        "protocol": "TCP",
+        "local": "127.0.0.1:51553",
+        "state": "LISTENING",
+        "ts": 1788229692.10213
+      },
+      {
+        "process": "claude.exe",
+        "pid": 23216,
+        "protocol": "TCP",
+        "local": "127.0.0.1:56062",
+        "state": "ESTABLISHED",
+        "ts": 1788229692.10213
+      },
+      {
+        "process": "python.exe",
+        "pid": 30956,
+        "protocol": "TCP",
+        "local": "127.0.0.1:60611",
+        "state": "ESTABLISHED",
+        "ts": 1788229692.10213
+      },
+      {
+        "process": "python.exe",
+        "pid": 30956,
+        "protocol": "TCP",
+        "local": "127.0.0.1:60612",
+        "state": "ESTABLISHED",
+        "ts": 1788229692.10213
+      },
+      {
+        "process": "System",
+        "pid": 4,
+        "protocol": "TCP",
+        "local": "172.171.53.1:139",
+        "state": "LISTENING",
+        "ts": 1788229692.10213
+      },
+      {
+        "process": "wetype_server.exe",
+        "pid": 6204,
+        "protocol": "TCP",
+        "local": "172.171.53.1:10069",
+        "state": "ESTABLISHED",
+        "ts": 1788229692.10213
+      },
+      {
+        "process": "wemeetapp.exe",
+        "pid": 13048,
+        "protocol": "TCP",
+        "local": "172.171.53.1:10239",
+        "state": "ESTABLISHED",
+        "ts": 1788229692.10213
+      },
+      {
+        "process": "chrome.exe",
+        "pid": 17280,
+        "protocol": "TCP",
+        "local": "172.171.53.1:10365",
+        "state": "SYN_SENT",
+        "ts": 1788229692.10213
+      },
+      {
+        "process": "explorer.exe",
+        "pid": 5148,
+        "protocol": "TCP",
+        "local": "172.171.53.1:10740",
+        "state": "ESTABLISHED",
+        "ts": 1788229692.10213
+      },
+      {
+        "process": "explorer.exe",
+        "pid": 5148,
+        "protocol": "TCP",
+        "local": "172.171.53.1:10743",
+        "state": "ESTABLISHED",
+        "ts": 1788229692.10213
+      },
+      {
+        "process": "chrome.exe",
+        "pid": 17280,
+        "protocol": "TCP",
+        "local": "172.171.53.1:10955",
+        "state": "SYN_SENT",
+        "ts": 1788229692.10213
+      },
+      {
+        "process": "chrome.exe",
+        "pid": 17280,
+        "protocol": "TCP",
+        "local": "172.171.53.1:11073",
+        "state": "ESTABLISHED",
+        "ts": 1788229692.10213
+      },
+      {
+        "process": "chrome.exe",
+        "pid": 17280,
+        "protocol": "TCP",
+        "local": "172.171.53.1:11603",
+        "state": "ESTABLISHED",
+        "ts": 1788229692.10213
+      },
+      {
+        "process": "chrome.exe",
+        "pid": 17280,
+        "protocol": "TCP",
+        "local": "172.171.53.1:11685",
+        "state": "SYN_SENT",
+        "ts": 1788229692.10213
+      },
+      {
+        "process": "chrome.exe",
+        "pid": 17280,
+        "protocol": "TCP",
+        "local": "172.171.53.1:11705",
+        "state": "ESTABLISHED",
+        "ts": 1788229692.10213
+      },
+      {
+        "process": "chrome.exe",
+        "pid": 17280,
+        "protocol": "TCP",
+        "local": "172.171.53.1:12092",
+        "state": "SYN_SENT",
+        "ts": 1788229692.10213
+      },
+      {
+        "process": "chrome.exe",
+        "pid": 17280,
+        "protocol": "TCP",
+        "local": "172.171.53.1:12383",
+        "state": "SYN_SENT",
+        "ts": 1788229692.10213
+      },
+      {
+        "process": "chrome.exe",
+        "pid": 17280,
+        "protocol": "TCP",
+        "local": "172.171.53.1:14055",
+        "state": "ESTABLISHED",
+        "ts": 1788229692.10213
+      },
+      {
+        "process": "chrome.exe",
+        "pid": 17280,
+        "protocol": "TCP",
+        "local": "172.171.53.1:14079",
+        "state": "SYN_SENT",
+        "ts": 1788229692.10213
+      },
+      {
+        "process": "chrome.exe",
+        "pid": 17280,
+        "protocol": "TCP",
+        "local": "172.171.53.1:14876",
+        "state": "SYN_SENT",
+        "ts": 1788229692.10213
+      },
+      {
+        "process": "chrome.exe",
+        "pid": 17280,
+        "protocol": "TCP",
+        "local": "172.171.53.1:14963",
+        "state": "SYN_SENT",
+        "ts": 1788229692.10213
+      },
+      {
+        "process": "chrome.exe",
+        "pid": 17280,
+        "protocol": "TCP",
+        "local": "172.171.53.1:15475",
+        "state": "SYN_SENT",
+        "ts": 1788229692.10213
+      },
+      {
+        "process": "chrome.exe",
+        "pid": 17280,
+        "protocol": "TCP",
+        "local": "172.171.53.1:15848",
+        "state": "ESTABLISHED",
+        "ts": 1788229692.10213
+      },
+      {
+        "process": "chrome.exe",
+        "pid": 17280,
+        "protocol": "TCP",
+        "local": "172.171.53.1:16056",
+        "state": "SYN_SENT",
+        "ts": 1788229692.10213
+      },
+      {
+        "process": "chrome.exe",
+        "pid": 17280,
+        "protocol": "TCP",
+        "local": "172.171.53.1:16535",
+        "state": "ESTABLISHED",
+        "ts": 1788229692.10213
+      },
+      {
+        "process": "chrome.exe",
+        "pid": 17280,
+        "protocol": "TCP",
+        "local": "172.171.53.1:17509",
+        "state": "SYN_SENT",
+        "ts": 1788229692.10213
+      },
+      {
+        "process": "chrome.exe",
+        "pid": 17280,
+        "protocol": "TCP",
+        "local": "172.171.53.1:17738",
+        "state": "SYN_SENT",
+        "ts": 1788229692.10213
+      },
+      {
+        "process": "chrome.exe",
+        "pid": 17280,
+        "protocol": "TCP",
+        "local": "172.171.53.1:18383",
+        "state": "SYN_SENT",
+        "ts": 1788229692.10213
+      },
+      {
+        "process": "chrome.exe",
+        "pid": 17280,
+        "protocol": "TCP",
+        "local": "172.171.53.1:20119",
+        "state": "SYN_SENT",
+        "ts": 1788229692.10213
+      },
+      {
+        "process": "chrome.exe",
+        "pid": 17280,
+        "protocol": "TCP",
+        "local": "172.171.53.1:20586",
+        "state": "ESTABLISHED",
+        "ts": 1788229692.10213
+      },
+      {
+        "process": "chrome.exe",
+        "pid": 17280,
+        "protocol": "TCP",
+        "local": "172.171.53.1:21189",
+        "state": "ESTABLISHED",
+        "ts": 1788229692.10213
+      },
+      {
+        "process": "chrome.exe",
+        "pid": 17280,
+        "protocol": "TCP",
+        "local": "172.171.53.1:22839",
+        "state": "ESTABLISHED",
+        "ts": 1788229692.10213
+      },
+      {
+        "process": "System Idle Process",
+        "pid": 0,
+        "protocol": "TCP",
+        "local": "172.171.53.1:23088",
+        "state": "TIME_WAIT",
+        "ts": 1788229692.10213
+      },
+      {
+        "process": "explorer.exe",
+        "pid": 5148,
+        "protocol": "TCP",
+        "local": "172.171.53.1:23503",
+        "state": "ESTABLISHED",
+        "ts": 1788229692.10213
+      },
+      {
+        "process": "svchost.exe",
+        "pid": 4828,
+        "protocol": "TCP",
+        "local": "172.171.53.1:23725",
+        "state": "ESTABLISHED",
+        "ts": 1788229692.10213
+      },
+      {
+        "process": "explorer.exe",
+        "pid": 5148,
+        "protocol": "TCP",
+        "local": "172.171.53.1:23946",
+        "state": "ESTABLISHED",
+        "ts": 1788229692.10213
+      },
+      {
+        "process": "chrome.exe",
+        "pid": 17280,
+        "protocol": "TCP",
+        "local": "172.171.53.1:24865",
+        "state": "SYN_SENT",
+        "ts": 1788229692.10213
+      },
+      {
+        "process": "chrome.exe",
+        "pid": 17280,
+        "protocol": "TCP",
+        "local": "172.171.53.1:25242",
+        "state": "ESTABLISHED",
+        "ts": 1788229692.10213
+      },
+      {
+        "process": "chrome.exe",
+        "pid": 17280,
+        "protocol": "TCP",
+        "local": "172.171.53.1:25499",
+        "state": "SYN_SENT",
+        "ts": 1788229692.10213
+      },
+      {
+        "process": "chrome.exe",
+        "pid": 17280,
+        "protocol": "TCP",
+        "local": "172.171.53.1:27123",
+        "state": "ESTABLISHED",
+        "ts": 1788229692.10213
+      },
+      {
+        "process": "chrome.exe",
+        "pid": 17280,
+        "protocol": "TCP",
+        "local": "172.171.53.1:27994",
+        "state": "ESTABLISHED",
+        "ts": 1788229692.10213
+      },
+      {
+        "process": "chrome.exe",
+        "pid": 17280,
+        "protocol": "TCP",
+        "local": "172.171.53.1:29736",
+        "state": "ESTABLISHED",
+        "ts": 1788229692.10213
+      },
+      {
+        "process": "claude.exe",
+        "pid": 8756,
+        "protocol": "TCP",
+        "local": "172.171.53.1:31034",
+        "state": "ESTABLISHED",
+        "ts": 1788229692.10213
+      },
+      {
+        "process": "chrome.exe",
+        "pid": 17280,
+        "protocol": "TCP",
+        "local": "172.171.53.1:31458",
+        "state": "SYN_SENT",
+        "ts": 1788229692.10213
+      },
+      {
+        "process": "chrome.exe",
+        "pid": 17280,
+        "protocol": "TCP",
+        "local": "172.171.53.1:33171",
+        "state": "SYN_SENT",
+        "ts": 1788229692.10213
+      },
+      {
+        "process": "chrome.exe",
+        "pid": 17280,
+        "protocol": "TCP",
+        "local": "172.171.53.1:34075",
+        "state": "SYN_SENT",
+        "ts": 1788229692.10213
+      },
+      {
+        "process": "wetype_update.exe",
+        "pid": 11080,
+        "protocol": "TCP",
+        "local": "172.171.53.1:34723",
+        "state": "ESTABLISHED",
+        "ts": 1788229692.10213
+      },
+      {
+        "process": "System Idle Process",
+        "pid": 0,
+        "protocol": "TCP",
+        "local": "172.171.53.1:34828",
+        "state": "TIME_WAIT",
+        "ts": 1788229692.10213
+      },
+      {
+        "process": "chrome.exe",
+        "pid": 17280,
+        "protocol": "TCP",
+        "local": "172.171.53.1:35022",
+        "state": "ESTABLISHED",
+        "ts": 1788229692.10213
+      },
+      {
+        "process": "chrome.exe",
+        "pid": 17280,
+        "protocol": "TCP",
+        "local": "172.171.53.1:37742",
+        "state": "ESTABLISHED",
+        "ts": 1788229692.10213
+      },
+      {
+        "process": "wetype_server.exe",
+        "pid": 6204,
+        "protocol": "TCP",
+        "local": "172.171.53.1:37752",
+        "state": "ESTABLISHED",
+        "ts": 1788229692.10213
+      },
+      {
+        "process": "chrome.exe",
+        "pid": 17280,
+        "protocol": "TCP",
+        "local": "172.171.53.1:38194",
+        "state": "SYN_SENT",
+        "ts": 1788229692.10213
+      },
+      {
+        "process": "System Idle Process",
+        "pid": 0,
+        "protocol": "TCP",
+        "local": "172.171.53.1:38609",
+        "state": "TIME_WAIT",
+        "ts": 1788229692.10213
+      },
+      {
+        "process": "chrome.exe",
+        "pid": 17280,
+        "protocol": "TCP",
+        "local": "172.171.53.1:40352",
+        "state": "SYN_SENT",
+        "ts": 1788229692.10213
+      },
+      {
+        "process": "chrome.exe",
+        "pid": 17280,
+        "protocol": "TCP",
+        "local": "172.171.53.1:40692",
+        "state": "SYN_SENT",
+        "ts": 1788229692.10213
+      },
+      {
+        "process": "chrome.exe",
+        "pid": 17280,
+        "protocol": "TCP",
+        "local": "172.171.53.1:43145",
+        "state": "SYN_SENT",
+        "ts": 1788229692.10213
+      },
+      {
+        "process": "chrome.exe",
+        "pid": 17280,
+        "protocol": "TCP",
+        "local": "172.171.53.1:45133",
+        "state": "SYN_SENT",
+        "ts": 1788229692.10213
+      },
+      {
+        "process": "chrome.exe",
+        "pid": 17280,
+        "protocol": "TCP",
+        "local": "172.171.53.1:45560",
+        "state": "SYN_SENT",
+        "ts": 1788229692.10213
+      },
+      {
+        "process": "claude.exe",
+        "pid": 8756,
+        "protocol": "TCP",
+        "local": "172.171.53.1:46435",
+        "state": "ESTABLISHED",
+        "ts": 1788229692.10213
+      },
+      {
+        "process": "chrome.exe",
+        "pid": 17280,
+        "protocol": "TCP",
+        "local": "172.171.53.1:46518",
+        "state": "SYN_SENT",
+        "ts": 1788229692.10213
+      },
+      {
+        "process": "chrome.exe",
+        "pid": 17280,
+        "protocol": "TCP",
+        "local": "172.171.53.1:46775",
+        "state": "SYN_SENT",
+        "ts": 1788229692.10213
+      },
+      {
+        "process": "chrome.exe",
+        "pid": 17280,
+        "protocol": "TCP",
+        "local": "172.171.53.1:47336",
+        "state": "SYN_SENT",
+        "ts": 1788229692.10213
+      },
+      {
+        "process": "chrome.exe",
+        "pid": 17280,
+        "protocol": "TCP",
+        "local": "172.171.53.1:47398",
+        "state": "ESTABLISHED",
+        "ts": 1788229692.10213
+      },
+      {
+        "process": "chrome.exe",
+        "pid": 17280,
+        "protocol": "TCP",
+        "local": "172.171.53.1:48587",
+        "state": "SYN_SENT",
+        "ts": 1788229692.10213
+      },
+      {
+        "process": "chrome.exe",
+        "pid": 17280,
+        "protocol": "TCP",
+        "local": "172.171.53.1:50205",
+        "state": "SYN_SENT",
+        "ts": 1788229692.10213
+      },
+      {
+        "process": "chrome.exe",
+        "pid": 17280,
+        "protocol": "TCP",
+        "local": "172.171.53.1:50526",
+        "state": "ESTABLISHED",
+        "ts": 1788229692.10213
+      },
+      {
+        "process": "System Idle Process",
+        "pid": 0,
+        "protocol": "TCP",
+        "local": "172.171.53.1:50593",
+        "state": "TIME_WAIT",
+        "ts": 1788229692.10213
+      },
+      {
+        "process": "System Idle Process",
+        "pid": 0,
+        "protocol": "TCP",
+        "local": "172.171.53.1:51632",
+        "state": "TIME_WAIT",
+        "ts": 1788229692.10213
+      },
+      {
+        "process": "System Idle Process",
+        "pid": 0,
+        "protocol": "TCP",
+        "local": "172.171.53.1:51633",
+        "state": "TIME_WAIT",
+        "ts": 1788229692.10213
+      },
+      {
+        "process": "chrome.exe",
+        "pid": 17280,
+        "protocol": "TCP",
+        "local": "172.171.53.1:51959",
+        "state": "ESTABLISHED",
+        "ts": 1788229692.10213
+      },
+      {
+        "process": "chrome.exe",
+        "pid": 17280,
+        "protocol": "TCP",
+        "local": "172.171.53.1:52445",
+        "state": "SYN_SENT",
+        "ts": 1788229692.10213
+      },
+      {
+        "process": "chrome.exe",
+        "pid": 17280,
+        "protocol": "TCP",
+        "local": "172.171.53.1:52526",
+        "state": "ESTABLISHED",
+        "ts": 1788229692.10213
+      },
+      {
+        "process": "chrome.exe",
+        "pid": 17280,
+        "protocol": "TCP",
+        "local": "172.171.53.1:53379",
+        "state": "ESTABLISHED",
+        "ts": 1788229692.10213
+      },
+      {
+        "process": "chrome.exe",
+        "pid": 17280,
+        "protocol": "TCP",
+        "local": "172.171.53.1:54238",
+        "state": "ESTABLISHED",
+        "ts": 1788229692.10213
+      },
+      {
+        "process": "chrome.exe",
+        "pid": 17280,
+        "protocol": "TCP",
+        "local": "172.171.53.1:54808",
+        "state": "SYN_SENT",
+        "ts": 1788229692.10213
+      },
+      {
+        "process": "chrome.exe",
+        "pid": 17280,
+        "protocol": "TCP",
+        "local": "172.171.53.1:55176",
+        "state": "ESTABLISHED",
+        "ts": 1788229692.10213
+      },
+      {
+        "process": "chrome.exe",
+        "pid": 17280,
+        "protocol": "TCP",
+        "local": "172.171.53.1:55559",
+        "state": "SYN_SENT",
+        "ts": 1788229692.10213
+      },
+      {
+        "process": "chrome.exe",
+        "pid": 17280,
+        "protocol": "TCP",
+        "local": "172.171.53.1:56464",
+        "state": "SYN_SENT",
+        "ts": 1788229692.10213
+      },
+      {
+        "process": "chrome.exe",
+        "pid": 17280,
+        "protocol": "TCP",
+        "local": "172.171.53.1:57928",
+        "state": "ESTABLISHED",
+        "ts": 1788229692.10213
+      },
+      {
+        "process": "System Idle Process",
+        "pid": 0,
+        "protocol": "TCP",
+        "local": "172.171.53.1:58298",
+        "state": "TIME_WAIT",
+        "ts": 1788229692.10213
+      },
+      {
+        "process": "wetype_renderer.exe",
+        "pid": 1356,
+        "protocol": "TCP",
+        "local": "172.171.53.1:60501",
+        "state": "ESTABLISHED",
+        "ts": 1788229692.10213
+      },
+      {
+        "process": "chrome.exe",
+        "pid": 17280,
+        "protocol": "TCP",
+        "local": "172.171.53.1:60502",
+        "state": "ESTABLISHED",
+        "ts": 1788229692.10213
+      },
+      {
+        "process": "chrome.exe",
+        "pid": 17280,
+        "protocol": "TCP",
+        "local": "172.171.53.1:60919",
+        "state": "SYN_SENT",
+        "ts": 1788229692.10213
+      },
+      {
+        "process": "chrome.exe",
+        "pid": 17280,
+        "protocol": "TCP",
+        "local": "172.171.53.1:62250",
+        "state": "ESTABLISHED",
+        "ts": 1788229692.10213
+      },
+      {
+        "process": "chrome.exe",
+        "pid": 17280,
+        "protocol": "TCP",
+        "local": "172.171.53.1:62291",
+        "state": "SYN_SENT",
+        "ts": 1788229692.10213
+      },
+      {
+        "process": "com.vortex.helper.exe",
+        "pid": 22824,
+        "protocol": "TCP",
+        "local": "[::]:53",
+        "state": "LISTENING",
+        "ts": 1788229692.10213
+      },
+      {
+        "process": "svchost.exe",
+        "pid": 1456,
+        "protocol": "TCP",
+        "local": "[::]:135",
+        "state": "LISTENING",
+        "ts": 1788229692.10213
+      },
+      {
+        "process": "System",
+        "pid": 4,
+        "protocol": "TCP",
+        "local": "[::]:445",
+        "state": "LISTENING",
+        "ts": 1788229692.10213
+      },
+      {
+        "process": "svchost.exe",
+        "pid": 5608,
+        "protocol": "TCP",
+        "local": "[::]:3389",
+        "state": "LISTENING",
+        "ts": 1788229692.10213
+      },
+      {
+        "process": "System",
+        "pid": 4,
+        "protocol": "TCP",
+        "local": "[::]:5357",
+        "state": "LISTENING",
+        "ts": 1788229692.10213
+      },
+      {
+        "process": "svchost.exe",
+        "pid": 7284,
+        "protocol": "TCP",
+        "local": "[::]:7680",
+        "state": "LISTENING",
+        "ts": 1788229692.10213
+      },
+      {
+        "process": "com.vortex.helper.exe",
+        "pid": 22824,
+        "protocol": "TCP",
+        "local": "[::]:7897",
+        "state": "LISTENING",
+        "ts": 1788229692.10213
+      },
+      {
+        "process": "lsass.exe",
+        "pid": 1148,
+        "protocol": "TCP",
+        "local": "[::]:49664",
+        "state": "LISTENING",
+        "ts": 1788229692.10213
+      },
+      {
+        "process": "wininit.exe",
+        "pid": 628,
+        "protocol": "TCP",
+        "local": "[::]:49665",
+        "state": "LISTENING",
+        "ts": 1788229692.10213
+      },
+      {
+        "process": "svchost.exe",
+        "pid": 3060,
+        "protocol": "TCP",
+        "local": "[::]:49667",
+        "state": "LISTENING",
+        "ts": 1788229692.10213
+      },
+      {
+        "process": "svchost.exe",
+        "pid": 3364,
+        "protocol": "TCP",
+        "local": "[::]:49668",
+        "state": "LISTENING",
+        "ts": 1788229692.10213
+      },
+      {
+        "process": "spoolsv.exe",
+        "pid": 3780,
+        "protocol": "TCP",
+        "local": "[::]:49704",
+        "state": "LISTENING",
+        "ts": 1788229692.10213
+      },
+      {
+        "process": "svchost.exe",
+        "pid": 6880,
+        "protocol": "TCP",
+        "local": "[::]:49745",
+        "state": "LISTENING",
+        "ts": 1788229692.10213
+      },
+      {
+        "process": "svchost.exe",
+        "pid": 4596,
+        "protocol": "TCP",
+        "local": "[::]:49765",
+        "state": "LISTENING",
+        "ts": 1788229692.10213
+      },
+      {
+        "process": "services.exe",
+        "pid": 1108,
+        "protocol": "TCP",
+        "local": "[::]:49766",
+        "state": "LISTENING",
+        "ts": 1788229692.10213
+      },
+      {
+        "process": "node.exe",
+        "pid": 3424,
+        "protocol": "TCP",
+        "local": "[::1]:5173",
+        "state": "LISTENING",
+        "ts": 1788229692.10213
+      },
+      {
+        "process": "node.exe",
+        "pid": 18872,
+        "protocol": "TCP",
+        "local": "[::1]:5174",
+        "state": "LISTENING",
+        "ts": 1788229692.10213
+      },
+      {
+        "process": "OneDrive.Sync.Service.exe",
+        "pid": 19508,
+        "protocol": "TCP",
+        "local": "[::1]:42050",
+        "state": "LISTENING",
+        "ts": 1788229692.10213
+      },
+      {
+        "process": "jhi_service.exe",
+        "pid": 5316,
+        "protocol": "TCP",
+        "local": "[::1]:49723",
+        "state": "LISTENING",
+        "ts": 1788229692.10213
+      },
+      {
+        "process": "com.vortex.helper.exe",
+        "pid": 22824,
+        "protocol": "UDP",
+        "local": "0.0.0.0:53",
+        "state": "",
+        "ts": 1788229692.10213
+      },
+      {
+        "process": "svchost.exe",
+        "pid": 4420,
+        "protocol": "UDP",
+        "local": "0.0.0.0:500",
+        "state": "",
+        "ts": 1788229692.10213
+      },
+      {
+        "process": "svchost.exe",
+        "pid": 5608,
+        "protocol": "UDP",
+        "local": "0.0.0.0:3389",
+        "state": "",
+        "ts": 1788229692.10213
+      },
+      {
+        "process": "dasHost.exe",
+        "pid": 2712,
+        "protocol": "UDP",
+        "local": "0.0.0.0:3702",
+        "state": "",
+        "ts": 1788229692.10213
+      },
+      {
+        "process": "dasHost.exe",
+        "pid": 2712,
+        "protocol": "UDP",
+        "local": "0.0.0.0:3702",
+        "state": "",
+        "ts": 1788229692.10213
+      },
+      {
+        "process": "svchost.exe",
+        "pid": 4420,
+        "protocol": "UDP",
+        "local": "0.0.0.0:4500",
+        "state": "",
+        "ts": 1788229692.10213
+      },
+      {
+        "process": "svchost.exe",
+        "pid": 8688,
+        "protocol": "UDP",
+        "local": "0.0.0.0:5050",
+        "state": "",
+        "ts": 1788229692.10213
+      },
+      {
+        "process": "wemeetapp.exe",
+        "pid": 13048,
+        "protocol": "UDP",
+        "local": "0.0.0.0:5353",
+        "state": "",
+        "ts": 1788229692.10213
+      },
+      {
+        "process": "svchost.exe",
+        "pid": 2748,
+        "protocol": "UDP",
+        "local": "0.0.0.0:5353",
+        "state": "",
+        "ts": 1788229692.10213
+      },
+      {
+        "process": "wemeetapp.exe",
+        "pid": 13048,
+        "protocol": "UDP",
+        "local": "0.0.0.0:5353",
+        "state": "",
+        "ts": 1788229692.10213
+      },
+      {
+        "process": "svchost.exe",
+        "pid": 2748,
+        "protocol": "UDP",
+        "local": "0.0.0.0:5355",
+        "state": "",
+        "ts": 1788229692.10213
+      },
+      {
+        "process": "com.vortex.helper.exe",
+        "pid": 22824,
+        "protocol": "UDP",
+        "local": "0.0.0.0:7897",
+        "state": "",
+        "ts": 1788229692.10213
+      },
+      {
+        "process": "wemeetapp.exe",
+        "pid": 13048,
+        "protocol": "UDP",
+        "local": "0.0.0.0:9085",
+        "state": "",
+        "ts": 1788229692.10213
+      },
+      {
+        "process": "wemeetapp.exe",
+        "pid": 13048,
+        "protocol": "UDP",
+        "local": "0.0.0.0:49287",
+        "state": "",
+        "ts": 1788229692.10213
+      },
+      {
+        "process": "dasHost.exe",
+        "pid": 2712,
+        "protocol": "UDP",
+        "local": "0.0.0.0:49635",
+        "state": "",
+        "ts": 1788229692.10213
+      },
+      {
+        "process": "spoolsv.exe",
+        "pid": 3780,
+        "protocol": "UDP",
+        "local": "0.0.0.0:49903",
+        "state": "",
+        "ts": 1788229692.10213
+      },
+      {
+        "process": "claude.exe",
+        "pid": 8756,
+        "protocol": "UDP",
+        "local": "0.0.0.0:51649",
+        "state": "",
+        "ts": 1788229692.10213
+      },
+      {
+        "process": "wemeetapp.exe",
+        "pid": 13048,
+        "protocol": "UDP",
+        "local": "0.0.0.0:54449",
+        "state": "",
+        "ts": 1788229692.10213
+      },
+      {
+        "process": "chrome.exe",
+        "pid": 17280,
+        "protocol": "UDP",
+        "local": "0.0.0.0:54555",
+        "state": "",
+        "ts": 1788229692.10213
+      },
+      {
+        "process": "chrome.exe",
+        "pid": 17280,
+        "protocol": "UDP",
+        "local": "0.0.0.0:55736",
+        "state": "",
+        "ts": 1788229692.10213
+      },
+      {
+        "process": "wemeetapp.exe",
+        "pid": 13048,
+        "protocol": "UDP",
+        "local": "0.0.0.0:55873",
+        "state": "",
+        "ts": 1788229692.10213
+      },
+      {
+        "process": "svchost.exe",
+        "pid": 2748,
+        "protocol": "UDP",
+        "local": "0.0.0.0:56221",
+        "state": "",
+        "ts": 1788229692.10213
+      },
+      {
+        "process": "wemeetapp.exe",
+        "pid": 13048,
+        "protocol": "UDP",
+        "local": "0.0.0.0:57092",
+        "state": "",
+        "ts": 1788229692.10213
+      },
+      {
+        "process": "wemeetapp.exe",
+        "pid": 13048,
+        "protocol": "UDP",
+        "local": "0.0.0.0:58095",
+        "state": "",
+        "ts": 1788229692.10213
+      },
+      {
+        "process": "chrome.exe",
+        "pid": 17280,
+        "protocol": "UDP",
+        "local": "0.0.0.0:58347",
+        "state": "",
+        "ts": 1788229692.10213
+      },
+      {
+        "process": "svchost.exe",
+        "pid": 2748,
+        "protocol": "UDP",
+        "local": "0.0.0.0:60116",
+        "state": "",
+        "ts": 1788229692.10213
+      },
+      {
+        "process": "wemeetapp.exe",
+        "pid": 13048,
+        "protocol": "UDP",
+        "local": "0.0.0.0:60220",
+        "state": "",
+        "ts": 1788229692.10213
+      },
+      {
+        "process": "svchost.exe",
+        "pid": 2748,
+        "protocol": "UDP",
+        "local": "0.0.0.0:60655",
+        "state": "",
+        "ts": 1788229692.10213
+      },
+      {
+        "process": "chrome.exe",
+        "pid": 17280,
+        "protocol": "UDP",
+        "local": "0.0.0.0:61999",
+        "state": "",
+        "ts": 1788229692.10213
+      },
+      {
+        "process": "claude.exe",
+        "pid": 8756,
+        "protocol": "UDP",
+        "local": "0.0.0.0:64243",
+        "state": "",
+        "ts": 1788229692.10213
+      },
+      {
+        "process": "svchost.exe",
+        "pid": 11208,
+        "protocol": "UDP",
+        "local": "127.0.0.1:1900",
+        "state": "",
+        "ts": 1788229692.10213
+      },
+      {
+        "process": "svchost.exe",
+        "pid": 4440,
+        "protocol": "UDP",
+        "local": "127.0.0.1:56416",
+        "state": "",
+        "ts": 1788229692.10213
+      },
+      {
+        "process": "svchost.exe",
+        "pid": 11208,
+        "protocol": "UDP",
+        "local": "127.0.0.1:64033",
+        "state": "",
+        "ts": 1788229692.10213
+      },
+      {
+        "process": "System",
+        "pid": 4,
+        "protocol": "UDP",
+        "local": "172.171.53.1:137",
+        "state": "",
+        "ts": 1788229692.10213
+      },
+      {
+        "process": "System",
+        "pid": 4,
+        "protocol": "UDP",
+        "local": "172.171.53.1:138",
+        "state": "",
+        "ts": 1788229692.10213
+      },
+      {
+        "process": "svchost.exe",
+        "pid": 11208,
+        "protocol": "UDP",
+        "local": "172.171.53.1:1900",
+        "state": "",
+        "ts": 1788229692.10213
+      },
+      {
+        "process": "svchost.exe",
+        "pid": 9140,
+        "protocol": "UDP",
+        "local": "172.171.53.1:2177",
+        "state": "",
+        "ts": 1788229692.10213
+      },
+      {
+        "process": "svchost.exe",
+        "pid": 11208,
+        "protocol": "UDP",
+        "local": "172.171.53.1:64032",
+        "state": "",
+        "ts": 1788229692.10213
+      },
+      {
+        "process": "com.vortex.helper.exe",
+        "pid": 22824,
+        "protocol": "UDP",
+        "local": "[::]:53",
+        "state": "",
+        "ts": 1788229692.10213
+      },
+      {
+        "process": "svchost.exe",
+        "pid": 4420,
+        "protocol": "UDP",
+        "local": "[::]:500",
+        "state": "",
+        "ts": 1788229692.10213
+      },
+      {
+        "process": "svchost.exe",
+        "pid": 5608,
+        "protocol": "UDP",
+        "local": "[::]:3389",
+        "state": "",
+        "ts": 1788229692.10213
+      },
+      {
+        "process": "dasHost.exe",
+        "pid": 2712,
+        "protocol": "UDP",
+        "local": "[::]:3702",
+        "state": "",
+        "ts": 1788229692.10213
+      },
+      {
+        "process": "dasHost.exe",
+        "pid": 2712,
+        "protocol": "UDP",
+        "local": "[::]:3702",
+        "state": "",
+        "ts": 1788229692.10213
+      },
+      {
+        "process": "svchost.exe",
+        "pid": 4420,
+        "protocol": "UDP",
+        "local": "[::]:4500",
+        "state": "",
+        "ts": 1788229692.10213
+      },
+      {
+        "process": "svchost.exe",
+        "pid": 2748,
+        "protocol": "UDP",
+        "local": "[::]:5353",
+        "state": "",
+        "ts": 1788229692.10213
+      },
+      {
+        "process": "wemeetapp.exe",
+        "pid": 13048,
+        "protocol": "UDP",
+        "local": "[::]:5353",
+        "state": "",
+        "ts": 1788229692.10213
+      },
+      {
+        "process": "svchost.exe",
+        "pid": 2748,
+        "protocol": "UDP",
+        "local": "[::]:5355",
+        "state": "",
+        "ts": 1788229692.10213
+      },
+      {
+        "process": "com.vortex.helper.exe",
+        "pid": 22824,
+        "protocol": "UDP",
+        "local": "[::]:7897",
+        "state": "",
+        "ts": 1788229692.10213
+      },
+      {
+        "process": "dasHost.exe",
+        "pid": 2712,
+        "protocol": "UDP",
+        "local": "[::]:49636",
+        "state": "",
+        "ts": 1788229692.10213
+      },
+      {
+        "process": "svchost.exe",
+        "pid": 2748,
+        "protocol": "UDP",
+        "local": "[::]:56221",
+        "state": "",
+        "ts": 1788229692.10213
+      },
+      {
+        "process": "svchost.exe",
+        "pid": 2748,
+        "protocol": "UDP",
+        "local": "[::]:60116",
+        "state": "",
+        "ts": 1788229692.10213
+      },
+      {
+        "process": "svchost.exe",
+        "pid": 2748,
+        "protocol": "UDP",
+        "local": "[::]:60655",
+        "state": "",
+        "ts": 1788229692.10213
+      },
+      {
+        "process": "svchost.exe",
+        "pid": 11208,
+        "protocol": "UDP",
+        "local": "[::1]:1900",
+        "state": "",
+        "ts": 1788229692.10213
+      },
+      {
+        "process": "svchost.exe",
+        "pid": 11208,
+        "protocol": "UDP",
+        "local": "[::1]:64031",
+        "state": "",
+        "ts": 1788229692.10213
+      },
+      {
+        "process": "svchost.exe",
+        "pid": 11208,
+        "protocol": "UDP",
+        "local": "[fe80::1211:e96a:8da8:a6f4%19]:1900",
+        "state": "",
+        "ts": 1788229692.10213
+      },
+      {
+        "process": "svchost.exe",
+        "pid": 9140,
+        "protocol": "UDP",
+        "local": "[fe80::1211:e96a:8da8:a6f4%19]:2177",
+        "state": "",
+        "ts": 1788229692.10213
+      },
+      {
+        "process": "svchost.exe",
+        "pid": 11208,
+        "protocol": "UDP",
+        "local": "[fe80::1211:e96a:8da8:a6f4%19]:64030",
+        "state": "",
+        "ts": 1788229692.10213
+      }
+    ]
+  },
+  {
+    "ts": 1788229696.0099704,
+    "connections": [
+      {
+        "process": "com.vortex.helper.exe",
+        "pid": 22824,
+        "protocol": "TCP",
+        "local": "0.0.0.0:53",
+        "state": "LISTENING",
+        "ts": 1788229696.0099704
+      },
+      {
+        "process": "svchost.exe",
+        "pid": 1456,
+        "protocol": "TCP",
+        "local": "0.0.0.0:135",
+        "state": "LISTENING",
+        "ts": 1788229696.0099704
+      },
+      {
+        "process": "System",
+        "pid": 4,
+        "protocol": "TCP",
+        "local": "0.0.0.0:445",
+        "state": "LISTENING",
+        "ts": 1788229696.0099704
+      },
+      {
+        "process": "svchost.exe",
+        "pid": 5608,
+        "protocol": "TCP",
+        "local": "0.0.0.0:3389",
+        "state": "LISTENING",
+        "ts": 1788229696.0099704
+      },
+      {
+        "process": "svchost.exe",
+        "pid": 8688,
+        "protocol": "TCP",
+        "local": "0.0.0.0:5040",
+        "state": "LISTENING",
+        "ts": 1788229696.0099704
+      },
+      {
+        "process": "System",
+        "pid": 4,
+        "protocol": "TCP",
+        "local": "0.0.0.0:5357",
+        "state": "LISTENING",
+        "ts": 1788229696.0099704
+      },
+      {
+        "process": "svchost.exe",
+        "pid": 7284,
+        "protocol": "TCP",
+        "local": "0.0.0.0:7680",
+        "state": "LISTENING",
+        "ts": 1788229696.0099704
+      },
+      {
+        "process": "com.vortex.helper.exe",
+        "pid": 22824,
+        "protocol": "TCP",
+        "local": "0.0.0.0:7897",
+        "state": "LISTENING",
+        "ts": 1788229696.0099704
+      },
+      {
+        "process": "lsass.exe",
+        "pid": 1148,
+        "protocol": "TCP",
+        "local": "0.0.0.0:49664",
+        "state": "LISTENING",
+        "ts": 1788229696.0099704
+      },
+      {
+        "process": "wininit.exe",
+        "pid": 628,
+        "protocol": "TCP",
+        "local": "0.0.0.0:49665",
+        "state": "LISTENING",
+        "ts": 1788229696.0099704
+      },
+      {
+        "process": "svchost.exe",
+        "pid": 3060,
+        "protocol": "TCP",
+        "local": "0.0.0.0:49667",
+        "state": "LISTENING",
+        "ts": 1788229696.0099704
+      },
+      {
+        "process": "svchost.exe",
+        "pid": 3364,
+        "protocol": "TCP",
+        "local": "0.0.0.0:49668",
+        "state": "LISTENING",
+        "ts": 1788229696.0099704
+      },
+      {
+        "process": "spoolsv.exe",
+        "pid": 3780,
+        "protocol": "TCP",
+        "local": "0.0.0.0:49704",
+        "state": "LISTENING",
+        "ts": 1788229696.0099704
+      },
+      {
+        "process": "svchost.exe",
+        "pid": 6880,
+        "protocol": "TCP",
+        "local": "0.0.0.0:49745",
+        "state": "LISTENING",
+        "ts": 1788229696.0099704
+      },
+      {
+        "process": "svchost.exe",
+        "pid": 4596,
+        "protocol": "TCP",
+        "local": "0.0.0.0:49765",
+        "state": "LISTENING",
+        "ts": 1788229696.0099704
+      },
+      {
+        "process": "services.exe",
+        "pid": 1108,
+        "protocol": "TCP",
+        "local": "0.0.0.0:49766",
+        "state": "LISTENING",
+        "ts": 1788229696.0099704
+      },
+      {
+        "process": "System",
+        "pid": 4,
+        "protocol": "TCP",
+        "local": "127.0.0.1:1001",
+        "state": "LISTENING",
+        "ts": 1788229696.0099704
+      },
+      {
+        "process": "FoxitProtect.exe",
+        "pid": 4708,
+        "protocol": "TCP",
+        "local": "127.0.0.1:4000",
+        "state": "LISTENING",
+        "ts": 1788229696.0099704
+      },
+      {
+        "process": "python.exe",
+        "pid": 30956,
+        "protocol": "TCP",
+        "local": "127.0.0.1:9322",
+        "state": "LISTENING",
+        "ts": 1788229696.0099704
+      },
+      {
+        "process": "YunDetectService.exe",
+        "pid": 14800,
+        "protocol": "TCP",
+        "local": "127.0.0.1:10000",
+        "state": "LISTENING",
+        "ts": 1788229696.0099704
+      },
+      {
+        "process": "System Idle Process",
+        "pid": 0,
+        "protocol": "TCP",
+        "local": "127.0.0.1:10366",
+        "state": "TIME_WAIT",
+        "ts": 1788229696.0099704
+      },
+      {
+        "process": "System Idle Process",
+        "pid": 0,
+        "protocol": "TCP",
+        "local": "127.0.0.1:10367",
+        "state": "TIME_WAIT",
+        "ts": 1788229696.0099704
+      },
+      {
+        "process": "claude.exe",
+        "pid": 8756,
+        "protocol": "TCP",
+        "local": "127.0.0.1:10676",
+        "state": "ESTABLISHED",
+        "ts": 1788229696.0099704
+      },
+      {
+        "process": "cc-switch.exe",
+        "pid": 4436,
+        "protocol": "TCP",
+        "local": "127.0.0.1:15721",
+        "state": "LISTENING",
+        "ts": 1788229696.0099704
+      },
+      {
+        "process": "cc-switch.exe",
+        "pid": 4436,
+        "protocol": "TCP",
+        "local": "127.0.0.1:15721",
+        "state": "ESTABLISHED",
+        "ts": 1788229696.0099704
+      },
+      {
+        "process": "cc-switch.exe",
+        "pid": 4436,
+        "protocol": "TCP",
+        "local": "127.0.0.1:15721",
+        "state": "ESTABLISHED",
+        "ts": 1788229696.0099704
+      },
+      {
+        "process": "System Idle Process",
+        "pid": 0,
+        "protocol": "TCP",
+        "local": "127.0.0.1:20120",
+        "state": "TIME_WAIT",
+        "ts": 1788229696.0099704
+      },
+      {
+        "process": "svchost.exe",
+        "pid": 4620,
+        "protocol": "TCP",
+        "local": "127.0.0.1:28317",
+        "state": "LISTENING",
+        "ts": 1788229696.0099704
+      },
+      {
+        "process": "System Idle Process",
+        "pid": 0,
+        "protocol": "TCP",
+        "local": "127.0.0.1:29737",
+        "state": "TIME_WAIT",
+        "ts": 1788229696.0099704
+      },
+      {
+        "process": "System Idle Process",
+        "pid": 0,
+        "protocol": "TCP",
+        "local": "127.0.0.1:32841",
+        "state": "TIME_WAIT",
+        "ts": 1788229696.0099704
+      },
+      {
+        "process": "HillstoneSecureConnectService.exe",
+        "pid": 5540,
+        "protocol": "TCP",
+        "local": "127.0.0.1:35421",
+        "state": "LISTENING",
+        "ts": 1788229696.0099704
+      },
+      {
+        "process": "msedge.exe",
+        "pid": 22264,
+        "protocol": "TCP",
+        "local": "127.0.0.1:35853",
+        "state": "ESTABLISHED",
+        "ts": 1788229696.0099704
+      },
+      {
+        "process": "com.vortex.helper.exe",
+        "pid": 22824,
+        "protocol": "TCP",
+        "local": "127.0.0.1:39798",
+        "state": "LISTENING",
+        "ts": 1788229696.0099704
+      },
+      {
+        "process": "explorer.exe",
+        "pid": 5148,
+        "protocol": "TCP",
+        "local": "127.0.0.1:50215",
+        "state": "LISTENING",
+        "ts": 1788229696.0099704
+      },
+      {
+        "process": "explorer.exe",
+        "pid": 5148,
+        "protocol": "TCP",
+        "local": "127.0.0.1:50215",
+        "state": "ESTABLISHED",
+        "ts": 1788229696.0099704
+      },
+      {
+        "process": "HipsDaemon.exe",
+        "pid": 32680,
+        "protocol": "TCP",
+        "local": "127.0.0.1:51553",
+        "state": "LISTENING",
+        "ts": 1788229696.0099704
+      },
+      {
+        "process": "claude.exe",
+        "pid": 23216,
+        "protocol": "TCP",
+        "local": "127.0.0.1:56062",
+        "state": "ESTABLISHED",
+        "ts": 1788229696.0099704
+      },
+      {
+        "process": "python.exe",
+        "pid": 30956,
+        "protocol": "TCP",
+        "local": "127.0.0.1:60611",
+        "state": "ESTABLISHED",
+        "ts": 1788229696.0099704
+      },
+      {
+        "process": "python.exe",
+        "pid": 30956,
+        "protocol": "TCP",
+        "local": "127.0.0.1:60612",
+        "state": "ESTABLISHED",
+        "ts": 1788229696.0099704
+      },
+      {
+        "process": "System",
+        "pid": 4,
+        "protocol": "TCP",
+        "local": "172.171.53.1:139",
+        "state": "LISTENING",
+        "ts": 1788229696.0099704
+      },
+      {
+        "process": "wetype_server.exe",
+        "pid": 6204,
+        "protocol": "TCP",
+        "local": "172.171.53.1:10069",
+        "state": "ESTABLISHED",
+        "ts": 1788229696.0099704
+      },
+      {
+        "process": "wemeetapp.exe",
+        "pid": 13048,
+        "protocol": "TCP",
+        "local": "172.171.53.1:10239",
+        "state": "ESTABLISHED",
+        "ts": 1788229696.0099704
+      },
+      {
+        "process": "explorer.exe",
+        "pid": 5148,
+        "protocol": "TCP",
+        "local": "172.171.53.1:10740",
+        "state": "ESTABLISHED",
+        "ts": 1788229696.0099704
+      },
+      {
+        "process": "explorer.exe",
+        "pid": 5148,
+        "protocol": "TCP",
+        "local": "172.171.53.1:10743",
+        "state": "ESTABLISHED",
+        "ts": 1788229696.0099704
+      },
+      {
+        "process": "chrome.exe",
+        "pid": 17280,
+        "protocol": "TCP",
+        "local": "172.171.53.1:10955",
+        "state": "SYN_SENT",
+        "ts": 1788229696.0099704
+      },
+      {
+        "process": "chrome.exe",
+        "pid": 17280,
+        "protocol": "TCP",
+        "local": "172.171.53.1:11073",
+        "state": "ESTABLISHED",
+        "ts": 1788229696.0099704
+      },
+      {
+        "process": "chrome.exe",
+        "pid": 17280,
+        "protocol": "TCP",
+        "local": "172.171.53.1:11603",
+        "state": "ESTABLISHED",
+        "ts": 1788229696.0099704
+      },
+      {
+        "process": "chrome.exe",
+        "pid": 17280,
+        "protocol": "TCP",
+        "local": "172.171.53.1:11685",
+        "state": "SYN_SENT",
+        "ts": 1788229696.0099704
+      },
+      {
+        "process": "chrome.exe",
+        "pid": 17280,
+        "protocol": "TCP",
+        "local": "172.171.53.1:11705",
+        "state": "ESTABLISHED",
+        "ts": 1788229696.0099704
+      },
+      {
+        "process": "chrome.exe",
+        "pid": 17280,
+        "protocol": "TCP",
+        "local": "172.171.53.1:12092",
+        "state": "SYN_SENT",
+        "ts": 1788229696.0099704
+      },
+      {
+        "process": "chrome.exe",
+        "pid": 17280,
+        "protocol": "TCP",
+        "local": "172.171.53.1:12383",
+        "state": "SYN_SENT",
+        "ts": 1788229696.0099704
+      },
+      {
+        "process": "chrome.exe",
+        "pid": 17280,
+        "protocol": "TCP",
+        "local": "172.171.53.1:12551",
+        "state": "SYN_SENT",
+        "ts": 1788229696.0099704
+      },
+      {
+        "process": "chrome.exe",
+        "pid": 17280,
+        "protocol": "TCP",
+        "local": "172.171.53.1:12588",
+        "state": "ESTABLISHED",
+        "ts": 1788229696.0099704
+      },
+      {
+        "process": "chrome.exe",
+        "pid": 17280,
+        "protocol": "TCP",
+        "local": "172.171.53.1:13310",
+        "state": "SYN_SENT",
+        "ts": 1788229696.0099704
+      },
+      {
+        "process": "chrome.exe",
+        "pid": 17280,
+        "protocol": "TCP",
+        "local": "172.171.53.1:14055",
+        "state": "ESTABLISHED",
+        "ts": 1788229696.0099704
+      },
+      {
+        "process": "chrome.exe",
+        "pid": 17280,
+        "protocol": "TCP",
+        "local": "172.171.53.1:14079",
+        "state": "SYN_SENT",
+        "ts": 1788229696.0099704
+      },
+      {
+        "process": "chrome.exe",
+        "pid": 17280,
+        "protocol": "TCP",
+        "local": "172.171.53.1:14876",
+        "state": "SYN_SENT",
+        "ts": 1788229696.0099704
+      },
+      {
+        "process": "chrome.exe",
+        "pid": 17280,
+        "protocol": "TCP",
+        "local": "172.171.53.1:14963",
+        "state": "SYN_SENT",
+        "ts": 1788229696.0099704
+      },
+      {
+        "process": "chrome.exe",
+        "pid": 17280,
+        "protocol": "TCP",
+        "local": "172.171.53.1:15848",
+        "state": "ESTABLISHED",
+        "ts": 1788229696.0099704
+      },
+      {
+        "process": "chrome.exe",
+        "pid": 17280,
+        "protocol": "TCP",
+        "local": "172.171.53.1:16056",
+        "state": "SYN_SENT",
+        "ts": 1788229696.0099704
+      },
+      {
+        "process": "chrome.exe",
+        "pid": 17280,
+        "protocol": "TCP",
+        "local": "172.171.53.1:16535",
+        "state": "ESTABLISHED",
+        "ts": 1788229696.0099704
+      },
+      {
+        "process": "chrome.exe",
+        "pid": 17280,
+        "protocol": "TCP",
+        "local": "172.171.53.1:17492",
+        "state": "ESTABLISHED",
+        "ts": 1788229696.0099704
+      },
+      {
+        "process": "chrome.exe",
+        "pid": 17280,
+        "protocol": "TCP",
+        "local": "172.171.53.1:17509",
+        "state": "SYN_SENT",
+        "ts": 1788229696.0099704
+      },
+      {
+        "process": "chrome.exe",
+        "pid": 17280,
+        "protocol": "TCP",
+        "local": "172.171.53.1:17702",
+        "state": "SYN_SENT",
+        "ts": 1788229696.0099704
+      },
+      {
+        "process": "chrome.exe",
+        "pid": 17280,
+        "protocol": "TCP",
+        "local": "172.171.53.1:18383",
+        "state": "SYN_SENT",
+        "ts": 1788229696.0099704
+      },
+      {
+        "process": "chrome.exe",
+        "pid": 17280,
+        "protocol": "TCP",
+        "local": "172.171.53.1:20119",
+        "state": "SYN_SENT",
+        "ts": 1788229696.0099704
+      },
+      {
+        "process": "chrome.exe",
+        "pid": 17280,
+        "protocol": "TCP",
+        "local": "172.171.53.1:20586",
+        "state": "ESTABLISHED",
+        "ts": 1788229696.0099704
+      },
+      {
+        "process": "chrome.exe",
+        "pid": 17280,
+        "protocol": "TCP",
+        "local": "172.171.53.1:21189",
+        "state": "ESTABLISHED",
+        "ts": 1788229696.0099704
+      },
+      {
+        "process": "chrome.exe",
+        "pid": 17280,
+        "protocol": "TCP",
+        "local": "172.171.53.1:22839",
+        "state": "ESTABLISHED",
+        "ts": 1788229696.0099704
+      },
+      {
+        "process": "System Idle Process",
+        "pid": 0,
+        "protocol": "TCP",
+        "local": "172.171.53.1:23088",
+        "state": "TIME_WAIT",
+        "ts": 1788229696.0099704
+      },
+      {
+        "process": "explorer.exe",
+        "pid": 5148,
+        "protocol": "TCP",
+        "local": "172.171.53.1:23503",
+        "state": "ESTABLISHED",
+        "ts": 1788229696.0099704
+      },
+      {
+        "process": "svchost.exe",
+        "pid": 4828,
+        "protocol": "TCP",
+        "local": "172.171.53.1:23725",
+        "state": "ESTABLISHED",
+        "ts": 1788229696.0099704
+      },
+      {
+        "process": "explorer.exe",
+        "pid": 5148,
+        "protocol": "TCP",
+        "local": "172.171.53.1:23946",
+        "state": "ESTABLISHED",
+        "ts": 1788229696.0099704
+      },
+      {
+        "process": "chrome.exe",
+        "pid": 17280,
+        "protocol": "TCP",
+        "local": "172.171.53.1:24865",
+        "state": "SYN_SENT",
+        "ts": 1788229696.0099704
+      },
+      {
+        "process": "chrome.exe",
+        "pid": 17280,
+        "protocol": "TCP",
+        "local": "172.171.53.1:25242",
+        "state": "ESTABLISHED",
+        "ts": 1788229696.0099704
+      },
+      {
+        "process": "chrome.exe",
+        "pid": 17280,
+        "protocol": "TCP",
+        "local": "172.171.53.1:25499",
+        "state": "SYN_SENT",
+        "ts": 1788229696.0099704
+      },
+      {
+        "process": "chrome.exe",
+        "pid": 17280,
+        "protocol": "TCP",
+        "local": "172.171.53.1:25667",
+        "state": "ESTABLISHED",
+        "ts": 1788229696.0099704
+      },
+      {
+        "process": "chrome.exe",
+        "pid": 17280,
+        "protocol": "TCP",
+        "local": "172.171.53.1:26652",
+        "state": "ESTABLISHED",
+        "ts": 1788229696.0099704
+      },
+      {
+        "process": "chrome.exe",
+        "pid": 17280,
+        "protocol": "TCP",
+        "local": "172.171.53.1:27123",
+        "state": "ESTABLISHED",
+        "ts": 1788229696.0099704
+      },
+      {
+        "process": "chrome.exe",
+        "pid": 17280,
+        "protocol": "TCP",
+        "local": "172.171.53.1:27994",
+        "state": "ESTABLISHED",
+        "ts": 1788229696.0099704
+      },
+      {
+        "process": "chrome.exe",
+        "pid": 17280,
+        "protocol": "TCP",
+        "local": "172.171.53.1:29736",
+        "state": "ESTABLISHED",
+        "ts": 1788229696.0099704
+      },
+      {
+        "process": "claude.exe",
+        "pid": 8756,
+        "protocol": "TCP",
+        "local": "172.171.53.1:31034",
+        "state": "ESTABLISHED",
+        "ts": 1788229696.0099704
+      },
+      {
+        "process": "chrome.exe",
+        "pid": 17280,
+        "protocol": "TCP",
+        "local": "172.171.53.1:31320",
+        "state": "ESTABLISHED",
+        "ts": 1788229696.0099704
+      },
+      {
+        "process": "chrome.exe",
+        "pid": 17280,
+        "protocol": "TCP",
+        "local": "172.171.53.1:32840",
+        "state": "SYN_SENT",
+        "ts": 1788229696.0099704
+      },
+      {
+        "process": "chrome.exe",
+        "pid": 17280,
+        "protocol": "TCP",
+        "local": "172.171.53.1:34075",
+        "state": "SYN_SENT",
+        "ts": 1788229696.0099704
+      },
+      {
+        "process": "wetype_update.exe",
+        "pid": 11080,
+        "protocol": "TCP",
+        "local": "172.171.53.1:34723",
+        "state": "ESTABLISHED",
+        "ts": 1788229696.0099704
+      },
+      {
+        "process": "System Idle Process",
+        "pid": 0,
+        "protocol": "TCP",
+        "local": "172.171.53.1:34828",
+        "state": "TIME_WAIT",
+        "ts": 1788229696.0099704
+      },
+      {
+        "process": "chrome.exe",
+        "pid": 17280,
+        "protocol": "TCP",
+        "local": "172.171.53.1:35022",
+        "state": "ESTABLISHED",
+        "ts": 1788229696.0099704
+      },
+      {
+        "process": "chrome.exe",
+        "pid": 17280,
+        "protocol": "TCP",
+        "local": "172.171.53.1:35329",
+        "state": "ESTABLISHED",
+        "ts": 1788229696.0099704
+      },
+      {
+        "process": "chrome.exe",
+        "pid": 17280,
+        "protocol": "TCP",
+        "local": "172.171.53.1:37742",
+        "state": "ESTABLISHED",
+        "ts": 1788229696.0099704
+      },
+      {
+        "process": "wetype_server.exe",
+        "pid": 6204,
+        "protocol": "TCP",
+        "local": "172.171.53.1:37752",
+        "state": "ESTABLISHED",
+        "ts": 1788229696.0099704
+      },
+      {
+        "process": "System Idle Process",
+        "pid": 0,
+        "protocol": "TCP",
+        "local": "172.171.53.1:38609",
+        "state": "TIME_WAIT",
+        "ts": 1788229696.0099704
+      },
+      {
+        "process": "chrome.exe",
+        "pid": 17280,
+        "protocol": "TCP",
+        "local": "172.171.53.1:40217",
+        "state": "ESTABLISHED",
+        "ts": 1788229696.0099704
+      },
+      {
+        "process": "chrome.exe",
+        "pid": 17280,
+        "protocol": "TCP",
+        "local": "172.171.53.1:40352",
+        "state": "SYN_SENT",
+        "ts": 1788229696.0099704
+      },
+      {
+        "process": "chrome.exe",
+        "pid": 17280,
+        "protocol": "TCP",
+        "local": "172.171.53.1:40692",
+        "state": "SYN_SENT",
+        "ts": 1788229696.0099704
+      },
+      {
+        "process": "chrome.exe",
+        "pid": 17280,
+        "protocol": "TCP",
+        "local": "172.171.53.1:43145",
+        "state": "SYN_SENT",
+        "ts": 1788229696.0099704
+      },
+      {
+        "process": "chrome.exe",
+        "pid": 17280,
+        "protocol": "TCP",
+        "local": "172.171.53.1:45133",
+        "state": "SYN_SENT",
+        "ts": 1788229696.0099704
+      },
+      {
+        "process": "chrome.exe",
+        "pid": 17280,
+        "protocol": "TCP",
+        "local": "172.171.53.1:45560",
+        "state": "SYN_SENT",
+        "ts": 1788229696.0099704
+      },
+      {
+        "process": "chrome.exe",
+        "pid": 17280,
+        "protocol": "TCP",
+        "local": "172.171.53.1:45586",
+        "state": "SYN_SENT",
+        "ts": 1788229696.0099704
+      },
+      {
+        "process": "claude.exe",
+        "pid": 8756,
+        "protocol": "TCP",
+        "local": "172.171.53.1:46435",
+        "state": "ESTABLISHED",
+        "ts": 1788229696.0099704
+      },
+      {
+        "process": "chrome.exe",
+        "pid": 17280,
+        "protocol": "TCP",
+        "local": "172.171.53.1:46704",
+        "state": "ESTABLISHED",
+        "ts": 1788229696.0099704
+      },
+      {
+        "process": "chrome.exe",
+        "pid": 17280,
+        "protocol": "TCP",
+        "local": "172.171.53.1:46775",
+        "state": "SYN_SENT",
+        "ts": 1788229696.0099704
+      },
+      {
+        "process": "chrome.exe",
+        "pid": 17280,
+        "protocol": "TCP",
+        "local": "172.171.53.1:47336",
+        "state": "SYN_SENT",
+        "ts": 1788229696.0099704
+      },
+      {
+        "process": "chrome.exe",
+        "pid": 17280,
+        "protocol": "TCP",
+        "local": "172.171.53.1:47398",
+        "state": "ESTABLISHED",
+        "ts": 1788229696.0099704
+      },
+      {
+        "process": "chrome.exe",
+        "pid": 17280,
+        "protocol": "TCP",
+        "local": "172.171.53.1:48587",
+        "state": "SYN_SENT",
+        "ts": 1788229696.0099704
+      },
+      {
+        "process": "chrome.exe",
+        "pid": 17280,
+        "protocol": "TCP",
+        "local": "172.171.53.1:50526",
+        "state": "ESTABLISHED",
+        "ts": 1788229696.0099704
+      },
+      {
+        "process": "System Idle Process",
+        "pid": 0,
+        "protocol": "TCP",
+        "local": "172.171.53.1:50593",
+        "state": "TIME_WAIT",
+        "ts": 1788229696.0099704
+      },
+      {
+        "process": "System Idle Process",
+        "pid": 0,
+        "protocol": "TCP",
+        "local": "172.171.53.1:51632",
+        "state": "TIME_WAIT",
+        "ts": 1788229696.0099704
+      },
+      {
+        "process": "System Idle Process",
+        "pid": 0,
+        "protocol": "TCP",
+        "local": "172.171.53.1:51633",
+        "state": "TIME_WAIT",
+        "ts": 1788229696.0099704
+      },
+      {
+        "process": "chrome.exe",
+        "pid": 17280,
+        "protocol": "TCP",
+        "local": "172.171.53.1:51959",
+        "state": "ESTABLISHED",
+        "ts": 1788229696.0099704
+      },
+      {
+        "process": "chrome.exe",
+        "pid": 17280,
+        "protocol": "TCP",
+        "local": "172.171.53.1:52445",
+        "state": "SYN_SENT",
+        "ts": 1788229696.0099704
+      },
+      {
+        "process": "chrome.exe",
+        "pid": 17280,
+        "protocol": "TCP",
+        "local": "172.171.53.1:52526",
+        "state": "ESTABLISHED",
+        "ts": 1788229696.0099704
+      },
+      {
+        "process": "chrome.exe",
+        "pid": 17280,
+        "protocol": "TCP",
+        "local": "172.171.53.1:53379",
+        "state": "ESTABLISHED",
+        "ts": 1788229696.0099704
+      },
+      {
+        "process": "chrome.exe",
+        "pid": 17280,
+        "protocol": "TCP",
+        "local": "172.171.53.1:54238",
+        "state": "ESTABLISHED",
+        "ts": 1788229696.0099704
+      },
+      {
+        "process": "chrome.exe",
+        "pid": 17280,
+        "protocol": "TCP",
+        "local": "172.171.53.1:54808",
+        "state": "SYN_SENT",
+        "ts": 1788229696.0099704
+      },
+      {
+        "process": "chrome.exe",
+        "pid": 17280,
+        "protocol": "TCP",
+        "local": "172.171.53.1:55176",
+        "state": "ESTABLISHED",
+        "ts": 1788229696.0099704
+      },
+      {
+        "process": "chrome.exe",
+        "pid": 17280,
+        "protocol": "TCP",
+        "local": "172.171.53.1:55559",
+        "state": "SYN_SENT",
+        "ts": 1788229696.0099704
+      },
+      {
+        "process": "chrome.exe",
+        "pid": 17280,
+        "protocol": "TCP",
+        "local": "172.171.53.1:56464",
+        "state": "SYN_SENT",
+        "ts": 1788229696.0099704
+      },
+      {
+        "process": "chrome.exe",
+        "pid": 17280,
+        "protocol": "TCP",
+        "local": "172.171.53.1:57928",
+        "state": "ESTABLISHED",
+        "ts": 1788229696.0099704
+      },
+      {
+        "process": "System Idle Process",
+        "pid": 0,
+        "protocol": "TCP",
+        "local": "172.171.53.1:58298",
+        "state": "TIME_WAIT",
+        "ts": 1788229696.0099704
+      },
+      {
+        "process": "wetype_renderer.exe",
+        "pid": 1356,
+        "protocol": "TCP",
+        "local": "172.171.53.1:60501",
+        "state": "ESTABLISHED",
+        "ts": 1788229696.0099704
+      },
+      {
+        "process": "chrome.exe",
+        "pid": 17280,
+        "protocol": "TCP",
+        "local": "172.171.53.1:60502",
+        "state": "ESTABLISHED",
+        "ts": 1788229696.0099704
+      },
+      {
+        "process": "chrome.exe",
+        "pid": 17280,
+        "protocol": "TCP",
+        "local": "172.171.53.1:60919",
+        "state": "SYN_SENT",
+        "ts": 1788229696.0099704
+      },
+      {
+        "process": "chrome.exe",
+        "pid": 17280,
+        "protocol": "TCP",
+        "local": "172.171.53.1:62250",
+        "state": "ESTABLISHED",
+        "ts": 1788229696.0099704
+      },
+      {
+        "process": "chrome.exe",
+        "pid": 17280,
+        "protocol": "TCP",
+        "local": "172.171.53.1:62291",
+        "state": "SYN_SENT",
+        "ts": 1788229696.0099704
+      },
+      {
+        "process": "chrome.exe",
+        "pid": 17280,
+        "protocol": "TCP",
+        "local": "172.171.53.1:64711",
+        "state": "LAST_ACK",
+        "ts": 1788229696.0099704
+      },
+      {
+        "process": "com.vortex.helper.exe",
+        "pid": 22824,
+        "protocol": "TCP",
+        "local": "[::]:53",
+        "state": "LISTENING",
+        "ts": 1788229696.0099704
+      },
+      {
+        "process": "svchost.exe",
+        "pid": 1456,
+        "protocol": "TCP",
+        "local": "[::]:135",
+        "state": "LISTENING",
+        "ts": 1788229696.0099704
+      },
+      {
+        "process": "System",
+        "pid": 4,
+        "protocol": "TCP",
+        "local": "[::]:445",
+        "state": "LISTENING",
+        "ts": 1788229696.0099704
+      },
+      {
+        "process": "svchost.exe",
+        "pid": 5608,
+        "protocol": "TCP",
+        "local": "[::]:3389",
+        "state": "LISTENING",
+        "ts": 1788229696.0099704
+      },
+      {
+        "process": "System",
+        "pid": 4,
+        "protocol": "TCP",
+        "local": "[::]:5357",
+        "state": "LISTENING",
+        "ts": 1788229696.0099704
+      },
+      {
+        "process": "svchost.exe",
+        "pid": 7284,
+        "protocol": "TCP",
+        "local": "[::]:7680",
+        "state": "LISTENING",
+        "ts": 1788229696.0099704
+      },
+      {
+        "process": "com.vortex.helper.exe",
+        "pid": 22824,
+        "protocol": "TCP",
+        "local": "[::]:7897",
+        "state": "LISTENING",
+        "ts": 1788229696.0099704
+      },
+      {
+        "process": "lsass.exe",
+        "pid": 1148,
+        "protocol": "TCP",
+        "local": "[::]:49664",
+        "state": "LISTENING",
+        "ts": 1788229696.0099704
+      },
+      {
+        "process": "wininit.exe",
+        "pid": 628,
+        "protocol": "TCP",
+        "local": "[::]:49665",
+        "state": "LISTENING",
+        "ts": 1788229696.0099704
+      },
+      {
+        "process": "svchost.exe",
+        "pid": 3060,
+        "protocol": "TCP",
+        "local": "[::]:49667",
+        "state": "LISTENING",
+        "ts": 1788229696.0099704
+      },
+      {
+        "process": "svchost.exe",
+        "pid": 3364,
+        "protocol": "TCP",
+        "local": "[::]:49668",
+        "state": "LISTENING",
+        "ts": 1788229696.0099704
+      },
+      {
+        "process": "spoolsv.exe",
+        "pid": 3780,
+        "protocol": "TCP",
+        "local": "[::]:49704",
+        "state": "LISTENING",
+        "ts": 1788229696.0099704
+      },
+      {
+        "process": "svchost.exe",
+        "pid": 6880,
+        "protocol": "TCP",
+        "local": "[::]:49745",
+        "state": "LISTENING",
+        "ts": 1788229696.0099704
+      },
+      {
+        "process": "svchost.exe",
+        "pid": 4596,
+        "protocol": "TCP",
+        "local": "[::]:49765",
+        "state": "LISTENING",
+        "ts": 1788229696.0099704
+      },
+      {
+        "process": "services.exe",
+        "pid": 1108,
+        "protocol": "TCP",
+        "local": "[::]:49766",
+        "state": "LISTENING",
+        "ts": 1788229696.0099704
+      },
+      {
+        "process": "node.exe",
+        "pid": 3424,
+        "protocol": "TCP",
+        "local": "[::1]:5173",
+        "state": "LISTENING",
+        "ts": 1788229696.0099704
+      },
+      {
+        "process": "node.exe",
+        "pid": 18872,
+        "protocol": "TCP",
+        "local": "[::1]:5174",
+        "state": "LISTENING",
+        "ts": 1788229696.0099704
+      },
+      {
+        "process": "OneDrive.Sync.Service.exe",
+        "pid": 19508,
+        "protocol": "TCP",
+        "local": "[::1]:42050",
+        "state": "LISTENING",
+        "ts": 1788229696.0099704
+      },
+      {
+        "process": "jhi_service.exe",
+        "pid": 5316,
+        "protocol": "TCP",
+        "local": "[::1]:49723",
+        "state": "LISTENING",
+        "ts": 1788229696.0099704
+      },
+      {
+        "process": "com.vortex.helper.exe",
+        "pid": 22824,
+        "protocol": "UDP",
+        "local": "0.0.0.0:53",
+        "state": "",
+        "ts": 1788229696.0099704
+      },
+      {
+        "process": "svchost.exe",
+        "pid": 4420,
+        "protocol": "UDP",
+        "local": "0.0.0.0:500",
+        "state": "",
+        "ts": 1788229696.0099704
+      },
+      {
+        "process": "svchost.exe",
+        "pid": 5608,
+        "protocol": "UDP",
+        "local": "0.0.0.0:3389",
+        "state": "",
+        "ts": 1788229696.0099704
+      },
+      {
+        "process": "dasHost.exe",
+        "pid": 2712,
+        "protocol": "UDP",
+        "local": "0.0.0.0:3702",
+        "state": "",
+        "ts": 1788229696.0099704
+      },
+      {
+        "process": "dasHost.exe",
+        "pid": 2712,
+        "protocol": "UDP",
+        "local": "0.0.0.0:3702",
+        "state": "",
+        "ts": 1788229696.0099704
+      },
+      {
+        "process": "svchost.exe",
+        "pid": 4420,
+        "protocol": "UDP",
+        "local": "0.0.0.0:4500",
+        "state": "",
+        "ts": 1788229696.0099704
+      },
+      {
+        "process": "svchost.exe",
+        "pid": 8688,
+        "protocol": "UDP",
+        "local": "0.0.0.0:5050",
+        "state": "",
+        "ts": 1788229696.0099704
+      },
+      {
+        "process": "wemeetapp.exe",
+        "pid": 13048,
+        "protocol": "UDP",
+        "local": "0.0.0.0:5353",
+        "state": "",
+        "ts": 1788229696.0099704
+      },
+      {
+        "process": "svchost.exe",
+        "pid": 2748,
+        "protocol": "UDP",
+        "local": "0.0.0.0:5353",
+        "state": "",
+        "ts": 1788229696.0099704
+      },
+      {
+        "process": "wemeetapp.exe",
+        "pid": 13048,
+        "protocol": "UDP",
+        "local": "0.0.0.0:5353",
+        "state": "",
+        "ts": 1788229696.0099704
+      },
+      {
+        "process": "svchost.exe",
+        "pid": 2748,
+        "protocol": "UDP",
+        "local": "0.0.0.0:5355",
+        "state": "",
+        "ts": 1788229696.0099704
+      },
+      {
+        "process": "com.vortex.helper.exe",
+        "pid": 22824,
+        "protocol": "UDP",
+        "local": "0.0.0.0:7897",
+        "state": "",
+        "ts": 1788229696.0099704
+      },
+      {
+        "process": "wemeetapp.exe",
+        "pid": 13048,
+        "protocol": "UDP",
+        "local": "0.0.0.0:9085",
+        "state": "",
+        "ts": 1788229696.0099704
+      },
+      {
+        "process": "wemeetapp.exe",
+        "pid": 13048,
+        "protocol": "UDP",
+        "local": "0.0.0.0:49287",
+        "state": "",
+        "ts": 1788229696.0099704
+      },
+      {
+        "process": "dasHost.exe",
+        "pid": 2712,
+        "protocol": "UDP",
+        "local": "0.0.0.0:49635",
+        "state": "",
+        "ts": 1788229696.0099704
+      },
+      {
+        "process": "spoolsv.exe",
+        "pid": 3780,
+        "protocol": "UDP",
+        "local": "0.0.0.0:49903",
+        "state": "",
+        "ts": 1788229696.0099704
+      },
+      {
+        "process": "chrome.exe",
+        "pid": 17280,
+        "protocol": "UDP",
+        "local": "0.0.0.0:50205",
+        "state": "",
+        "ts": 1788229696.0099704
+      },
+      {
+        "process": "claude.exe",
+        "pid": 8756,
+        "protocol": "UDP",
+        "local": "0.0.0.0:51649",
+        "state": "",
+        "ts": 1788229696.0099704
+      },
+      {
+        "process": "wemeetapp.exe",
+        "pid": 13048,
+        "protocol": "UDP",
+        "local": "0.0.0.0:54449",
+        "state": "",
+        "ts": 1788229696.0099704
+      },
+      {
+        "process": "chrome.exe",
+        "pid": 17280,
+        "protocol": "UDP",
+        "local": "0.0.0.0:54555",
+        "state": "",
+        "ts": 1788229696.0099704
+      },
+      {
+        "process": "chrome.exe",
+        "pid": 17280,
+        "protocol": "UDP",
+        "local": "0.0.0.0:55736",
+        "state": "",
+        "ts": 1788229696.0099704
+      },
+      {
+        "process": "wemeetapp.exe",
+        "pid": 13048,
+        "protocol": "UDP",
+        "local": "0.0.0.0:55873",
+        "state": "",
+        "ts": 1788229696.0099704
+      },
+      {
+        "process": "svchost.exe",
+        "pid": 2748,
+        "protocol": "UDP",
+        "local": "0.0.0.0:56221",
+        "state": "",
+        "ts": 1788229696.0099704
+      },
+      {
+        "process": "wemeetapp.exe",
+        "pid": 13048,
+        "protocol": "UDP",
+        "local": "0.0.0.0:57092",
+        "state": "",
+        "ts": 1788229696.0099704
+      },
+      {
+        "process": "wemeetapp.exe",
+        "pid": 13048,
+        "protocol": "UDP",
+        "local": "0.0.0.0:58095",
+        "state": "",
+        "ts": 1788229696.0099704
+      },
+      {
+        "process": "chrome.exe",
+        "pid": 17280,
+        "protocol": "UDP",
+        "local": "0.0.0.0:58347",
+        "state": "",
+        "ts": 1788229696.0099704
+      },
+      {
+        "process": "svchost.exe",
+        "pid": 2748,
+        "protocol": "UDP",
+        "local": "0.0.0.0:60116",
+        "state": "",
+        "ts": 1788229696.0099704
+      },
+      {
+        "process": "wemeetapp.exe",
+        "pid": 13048,
+        "protocol": "UDP",
+        "local": "0.0.0.0:60220",
+        "state": "",
+        "ts": 1788229696.0099704
+      },
+      {
+        "process": "svchost.exe",
+        "pid": 2748,
+        "protocol": "UDP",
+        "local": "0.0.0.0:60655",
+        "state": "",
+        "ts": 1788229696.0099704
+      },
+      {
+        "process": "chrome.exe",
+        "pid": 17280,
+        "protocol": "UDP",
+        "local": "0.0.0.0:61999",
+        "state": "",
+        "ts": 1788229696.0099704
+      },
+      {
+        "process": "chrome.exe",
+        "pid": 17280,
+        "protocol": "UDP",
+        "local": "0.0.0.0:63635",
+        "state": "",
+        "ts": 1788229696.0099704
+      },
+      {
+        "process": "claude.exe",
+        "pid": 8756,
+        "protocol": "UDP",
+        "local": "0.0.0.0:64243",
+        "state": "",
+        "ts": 1788229696.0099704
+      },
+      {
+        "process": "svchost.exe",
+        "pid": 11208,
+        "protocol": "UDP",
+        "local": "127.0.0.1:1900",
+        "state": "",
+        "ts": 1788229696.0099704
+      },
+      {
+        "process": "svchost.exe",
+        "pid": 4440,
+        "protocol": "UDP",
+        "local": "127.0.0.1:56416",
+        "state": "",
+        "ts": 1788229696.0099704
+      },
+      {
+        "process": "svchost.exe",
+        "pid": 11208,
+        "protocol": "UDP",
+        "local": "127.0.0.1:64033",
+        "state": "",
+        "ts": 1788229696.0099704
+      },
+      {
+        "process": "System",
+        "pid": 4,
+        "protocol": "UDP",
+        "local": "172.171.53.1:137",
+        "state": "",
+        "ts": 1788229696.0099704
+      },
+      {
+        "process": "System",
+        "pid": 4,
+        "protocol": "UDP",
+        "local": "172.171.53.1:138",
+        "state": "",
+        "ts": 1788229696.0099704
+      },
+      {
+        "process": "svchost.exe",
+        "pid": 11208,
+        "protocol": "UDP",
+        "local": "172.171.53.1:1900",
+        "state": "",
+        "ts": 1788229696.0099704
+      },
+      {
+        "process": "svchost.exe",
+        "pid": 9140,
+        "protocol": "UDP",
+        "local": "172.171.53.1:2177",
+        "state": "",
+        "ts": 1788229696.0099704
+      },
+      {
+        "process": "svchost.exe",
+        "pid": 11208,
+        "protocol": "UDP",
+        "local": "172.171.53.1:64032",
+        "state": "",
+        "ts": 1788229696.0099704
+      },
+      {
+        "process": "com.vortex.helper.exe",
+        "pid": 22824,
+        "protocol": "UDP",
+        "local": "[::]:53",
+        "state": "",
+        "ts": 1788229696.0099704
+      },
+      {
+        "process": "svchost.exe",
+        "pid": 4420,
+        "protocol": "UDP",
+        "local": "[::]:500",
+        "state": "",
+        "ts": 1788229696.0099704
+      },
+      {
+        "process": "svchost.exe",
+        "pid": 5608,
+        "protocol": "UDP",
+        "local": "[::]:3389",
+        "state": "",
+        "ts": 1788229696.0099704
+      },
+      {
+        "process": "dasHost.exe",
+        "pid": 2712,
+        "protocol": "UDP",
+        "local": "[::]:3702",
+        "state": "",
+        "ts": 1788229696.0099704
+      },
+      {
+        "process": "dasHost.exe",
+        "pid": 2712,
+        "protocol": "UDP",
+        "local": "[::]:3702",
+        "state": "",
+        "ts": 1788229696.0099704
+      },
+      {
+        "process": "svchost.exe",
+        "pid": 4420,
+        "protocol": "UDP",
+        "local": "[::]:4500",
+        "state": "",
+        "ts": 1788229696.0099704
+      },
+      {
+        "process": "wemeetapp.exe",
+        "pid": 13048,
+        "protocol": "UDP",
+        "local": "[::]:5353",
+        "state": "",
+        "ts": 1788229696.0099704
+      },
+      {
+        "process": "svchost.exe",
+        "pid": 2748,
+        "protocol": "UDP",
+        "local": "[::]:5353",
+        "state": "",
+        "ts": 1788229696.0099704
+      },
+      {
+        "process": "svchost.exe",
+        "pid": 2748,
+        "protocol": "UDP",
+        "local": "[::]:5355",
+        "state": "",
+        "ts": 1788229696.0099704
+      },
+      {
+        "process": "com.vortex.helper.exe",
+        "pid": 22824,
+        "protocol": "UDP",
+        "local": "[::]:7897",
+        "state": "",
+        "ts": 1788229696.0099704
+      },
+      {
+        "process": "dasHost.exe",
+        "pid": 2712,
+        "protocol": "UDP",
+        "local": "[::]:49636",
+        "state": "",
+        "ts": 1788229696.0099704
+      },
+      {
+        "process": "svchost.exe",
+        "pid": 2748,
+        "protocol": "UDP",
+        "local": "[::]:56221",
+        "state": "",
+        "ts": 1788229696.0099704
+      },
+      {
+        "process": "svchost.exe",
+        "pid": 2748,
+        "protocol": "UDP",
+        "local": "[::]:60116",
+        "state": "",
+        "ts": 1788229696.0099704
+      },
+      {
+        "process": "svchost.exe",
+        "pid": 2748,
+        "protocol": "UDP",
+        "local": "[::]:60655",
+        "state": "",
+        "ts": 1788229696.0099704
+      },
+      {
+        "process": "svchost.exe",
+        "pid": 11208,
+        "protocol": "UDP",
+        "local": "[::1]:1900",
+        "state": "",
+        "ts": 1788229696.0099704
+      },
+      {
+        "process": "svchost.exe",
+        "pid": 11208,
+        "protocol": "UDP",
+        "local": "[::1]:64031",
+        "state": "",
+        "ts": 1788229696.0099704
+      },
+      {
+        "process": "svchost.exe",
+        "pid": 11208,
+        "protocol": "UDP",
+        "local": "[fe80::1211:e96a:8da8:a6f4%19]:1900",
+        "state": "",
+        "ts": 1788229696.0099704
+      },
+      {
+        "process": "svchost.exe",
+        "pid": 9140,
+        "protocol": "UDP",
+        "local": "[fe80::1211:e96a:8da8:a6f4%19]:2177",
+        "state": "",
+        "ts": 1788229696.0099704
+      },
+      {
+        "process": "svchost.exe",
+        "pid": 11208,
+        "protocol": "UDP",
+        "local": "[fe80::1211:e96a:8da8:a6f4%19]:64030",
+        "state": "",
+        "ts": 1788229696.0099704
+      }
+    ]
+  }
+]

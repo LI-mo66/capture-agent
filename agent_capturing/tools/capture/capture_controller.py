@@ -242,6 +242,7 @@ def run_capture(
     duration_seconds: int | None = None,
     target_names: list[str] | None = None,
     target_pids: set[int] | None = None,
+    timeline_interval: float = 0.02,
 ) -> dict:
     """
     执行抓包
@@ -258,6 +259,7 @@ def run_capture(
         target_names: 目标进程名列表 (如 ["chrome.exe"]) — 启动时解析为 PID 集,
                       存入 metadata 供 etljoin join --pid 使用; 连接时间线同步录制
         target_pids: 显式目标 PID 集 (优先于 target_names)
+        timeline_interval: 连接时间线轮询间隔秒 (默认 0.02 = 20ms, 实测最优)
 
     Returns:
         metadata dict
@@ -373,6 +375,7 @@ def run_capture(
 
     process = None
     recorder = None
+    watcher = None
 
     try:
         process = subprocess.Popen(
@@ -395,12 +398,17 @@ def run_capture(
             print("  [!] 警告: tshark 20s 未产出数据, 继续但可能漏包")
 
         # 连接时间线: tshark 就绪后再启动 (保证 pcap 窗 ⊆ 时间线窗需先停 tshark
-        # 后停 recorder, 见 finally)
+        # 后停 recorder, 见 finally)。20ms 为二期实测最优 (4 平台对比: unattributed
+        # TCP 流 5~21 条 → 0~2 条); 500ms 档保留给低配采集机。
         if resolved_pids:
-            from tools.etljoin.conn_recorder import ConnRecorder
-            recorder = ConnRecorder(str(conn_timeline_path), interval=0.5)
+            from tools.etljoin.conn_recorder import ConnRecorder, ProcWatcher
+            recorder = ConnRecorder(str(conn_timeline_path),
+                                    interval=timeline_interval)
             recorder.start()
-            print(f"  📡 连接时间线录制中 (psutil 0.5s) → {conn_timeline_path.name}")
+            watcher = ProcWatcher(str(output_path / f"{file_prefix}_proc_registry.jsonl"),
+                                  interval=0.2)
+            watcher.start()
+            print(f"  📡 连接时间线录制中 (psutil {timeline_interval * 1000:.0f}ms) → {conn_timeline_path.name}")
             print(f"     目标 PID: {sorted(resolved_pids)}")
 
         # 轮询等待: tshark 自然退出 / 累计达到 total_size_mb / 流量停滞 (stall_timeout)
@@ -459,6 +467,14 @@ def run_capture(
                 print(f"  📡 时间线已停止 ({summary.get('events', 0)} 事件)")
             except Exception as exc:
                 print(f"  [!] 时间线停止异常: {exc}")
+        if watcher:
+            try:
+                wsummary = watcher.stop()
+                metadata["proc_registry_events"] = wsummary.get("events", 0)
+                print(f"  📡 PID 注册表已停止 ({wsummary.get('events', 0)} 事件, "
+                      f"{wsummary.get('pmissed', 0)} 极短进程漏记)")
+            except Exception as exc:
+                print(f"  [!] PID 注册表停止异常: {exc}")
         # 停止 DNS 监控
         if dns_proc:
             dns_proc.terminate()
@@ -681,6 +697,8 @@ def main():
     parser.add_argument("--target-pid", type=int, action="append", default=None,
                         help="目标 PID 直传 (可多次) — 优先于 --target-name; 推荐用启动前后 "
                              "PID 差集获得, 避免同名进程 (如用户自己开的 chrome) 混入 target")
+    parser.add_argument("--timeline-interval", type=float, default=0.02,
+                        help="连接时间线轮询间隔秒 (默认 0.02=20ms; 低配机可退 0.5)")
 
     args = parser.parse_args()
 
@@ -726,6 +744,7 @@ def main():
             duration_seconds=args.duration,
             target_names=args.target_name,
             target_pids=set(args.target_pid) if args.target_pid else None,
+            timeline_interval=args.timeline_interval,
         )
 
 

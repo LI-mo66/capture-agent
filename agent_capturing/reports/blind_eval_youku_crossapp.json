@@ -1,0 +1,27 @@
+{
+  "byte_weighted": {
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1": 0.0,
+    "tp_bytes": 0,
+    "fn_bytes": 0,
+    "fp_bytes": 0
+  },
+  "domain_count": {
+    "precision": 0.0,
+    "recall": 0.0,
+    "tp": 0,
+    "fn": 0,
+    "fp": 0
+  },
+  "unmapped_snis": 0,
+  "ambiguous_snis": 0,
+  "false_negatives": [],
+  "false_positives": [],
+  "cross_app_mode": true,
+  "meta": {
+    "rules": "rules/优酷_20260825_AI.xml",
+    "pcap": "pcaps/selftest_conns/e2e2_chrome.pcapng",
+    "mode": "cross-app"
+  }
+}

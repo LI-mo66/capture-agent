@@ -1,0 +1,332 @@
+{"ev": "start", "ts": 1788229493.370603, "interval": 0.02, "psutil": "7.2.2"}
+{"ev": "open", "ts": 1788229493.371164, "proto": "TCP", "lip": "172.171.53.1", "lport": 45449, "rip": "8.8.4.4", "rport": 443, "pid": 2660, "status": "SYN_SENT", "proc": "chrome.exe"}
+{"ev": "open", "ts": 1788229493.371164, "proto": "TCP", "lip": "172.171.53.1", "lport": 43884, "rip": "8.8.4.4", "rport": 443, "pid": 2660, "status": "SYN_SENT", "proc": "chrome.exe"}
+{"ev": "open", "ts": 1788229493.371164, "proto": "TCP", "lip": "172.171.53.1", "lport": 55537, "rip": "74.125.142.84", "rport": 443, "pid": 2660, "status": "SYN_SENT", "proc": "chrome.exe"}
+{"ev": "open", "ts": 1788229493.371164, "proto": "TCP", "lip": "172.171.53.1", "lport": 36708, "rip": "8.8.8.8", "rport": 443, "pid": 2660, "status": "SYN_SENT", "proc": "chrome.exe"}
+{"ev": "open", "ts": 1788229493.371164, "proto": "TCP", "lip": "172.171.53.1", "lport": 59184, "rip": "8.133.182.104", "rport": 443, "pid": 0, "status": "TIME_WAIT"}
+{"ev": "open", "ts": 1788229493.371164, "proto": "TCP", "lip": "172.171.53.1", "lport": 50589, "rip": "8.8.4.4", "rport": 443, "pid": 2660, "status": "SYN_SENT", "proc": "chrome.exe"}
+{"ev": "open", "ts": 1788229493.371164, "proto": "TCP", "lip": "127.0.0.1", "lport": 53823, "rip": "127.0.0.1", "rport": 9322, "pid": 0, "status": "TIME_WAIT"}
+{"ev": "open", "ts": 1788229493.371164, "proto": "TCP", "lip": "172.171.53.1", "lport": 10069, "rip": "101.226.95.60", "rport": 443, "pid": 6204, "status": "ESTABLISHED", "proc": "wetype_server.exe"}
+{"ev": "open", "ts": 1788229493.371164, "proto": "TCP", "lip": "127.0.0.1", "lport": 53822, "rip": "127.0.0.1", "rport": 9322, "pid": 0, "status": "TIME_WAIT"}
+{"ev": "open", "ts": 1788229493.371164, "proto": "TCP", "lip": "172.171.53.1", "lport": 18359, "rip": "8.8.4.4", "rport": 443, "pid": 28936, "status": "SYN_SENT", "proc": "wemeetapp.exe"}
+{"ev": "open", "ts": 1788229493.371164, "proto": "TCP", "lip": "127.0.0.1", "lport": 40909, "rip": "127.0.0.1", "rport": 9322, "pid": 0, "status": "TIME_WAIT"}
+{"ev": "open", "ts": 1788229493.371164, "proto": "TCP", "lip": "172.171.53.1", "lport": 23503, "rip": "52.110.12.132", "rport": 443, "pid": 5148, "status": "ESTABLISHED", "proc": "explorer.exe"}
+{"ev": "open", "ts": 1788229493.371164, "proto": "TCP", "lip": "127.0.0.1", "lport": 44705, "rip": "127.0.0.1", "rport": 9322, "pid": 0, "status": "TIME_WAIT"}
+{"ev": "open", "ts": 1788229493.371164, "proto": "TCP", "lip": "127.0.0.1", "lport": 53821, "rip": "127.0.0.1", "rport": 9322, "pid": 0, "status": "TIME_WAIT"}
+{"ev": "open", "ts": 1788229493.371164, "proto": "TCP", "lip": "127.0.0.1", "lport": 35853, "rip": "127.0.0.1", "rport": 50215, "pid": 22264, "status": "ESTABLISHED", "proc": "msedge.exe"}
+{"ev": "open", "ts": 1788229493.371164, "proto": "TCP", "lip": "172.171.53.1", "lport": 37752, "rip": "101.226.95.60", "rport": 443, "pid": 6204, "status": "ESTABLISHED", "proc": "wetype_server.exe"}
+{"ev": "open", "ts": 1788229493.371164, "proto": "TCP", "lip": "172.171.53.1", "lport": 57619, "rip": "8.8.4.4", "rport": 443, "pid": 2660, "status": "SYN_SENT", "proc": "chrome.exe"}
+{"ev": "open", "ts": 1788229493.371164, "proto": "TCP", "lip": "172.171.53.1", "lport": 16276, "rip": "8.8.8.8", "rport": 443, "pid": 2660, "status": "SYN_SENT", "proc": "chrome.exe"}
+{"ev": "open", "ts": 1788229493.371164, "proto": "TCP", "lip": "172.171.53.1", "lport": 61700, "rip": "192.179.26.139", "rport": 80, "pid": 2660, "status": "SYN_SENT", "proc": "chrome.exe"}
+{"ev": "open", "ts": 1788229493.371164, "proto": "TCP", "lip": "127.0.0.1", "lport": 40910, "rip": "127.0.0.1", "rport": 40911, "pid": 7500, "status": "ESTABLISHED", "proc": "python.exe"}
+{"ev": "open", "ts": 1788229493.371164, "proto": "TCP", "lip": "172.171.53.1", "lport": 23946, "rip": "23.197.49.18", "rport": 443, "pid": 5148, "status": "ESTABLISHED", "proc": "explorer.exe"}
+{"ev": "open", "ts": 1788229493.371164, "proto": "TCP", "lip": "172.171.53.1", "lport": 34308, "rip": "74.179.71.159", "rport": 443, "pid": 0, "status": "TIME_WAIT"}
+{"ev": "open", "ts": 1788229493.371164, "proto": "TCP", "lip": "172.171.53.1", "lport": 62283, "rip": "8.8.4.4", "rport": 443, "pid": 2660, "status": "SYN_SENT", "proc": "chrome.exe"}
+{"ev": "open", "ts": 1788229493.371164, "proto": "TCP", "lip": "172.171.53.1", "lport": 19093, "rip": "180.163.150.162", "rport": 443, "pid": 2660, "status": "ESTABLISHED", "proc": "chrome.exe"}
+{"ev": "open", "ts": 1788229493.371164, "proto": "TCP", "lip": "172.171.53.1", "lport": 55538, "rip": "8.8.4.4", "rport": 443, "pid": 28936, "status": "SYN_SENT", "proc": "wemeetapp.exe"}
+{"ev": "open", "ts": 1788229493.371164, "proto": "TCP", "lip": "127.0.0.1", "lport": 40911, "rip": "127.0.0.1", "rport": 40910, "pid": 7500, "status": "ESTABLISHED", "proc": "python.exe"}
+{"ev": "open", "ts": 1788229493.371164, "proto": "TCP", "lip": "172.171.53.1", "lport": 60566, "rip": "157.240.7.20", "rport": 443, "pid": 2660, "status": "SYN_SENT", "proc": "chrome.exe"}
+{"ev": "open", "ts": 1788229493.371164, "proto": "TCP", "lip": "172.171.53.1", "lport": 10743, "rip": "23.197.49.18", "rport": 443, "pid": 5148, "status": "ESTABLISHED", "proc": "explorer.exe"}
+{"ev": "open", "ts": 1788229493.371164, "proto": "TCP", "lip": "127.0.0.1", "lport": 15721, "rip": "127.0.0.1", "rport": 56062, "pid": 4436, "status": "ESTABLISHED", "proc": "cc-switch.exe"}
+{"ev": "open", "ts": 1788229493.371164, "proto": "TCP", "lip": "172.171.53.1", "lport": 37887, "rip": "8.8.4.4", "rport": 443, "pid": 2660, "status": "SYN_SENT", "proc": "chrome.exe"}
+{"ev": "open", "ts": 1788229493.371164, "proto": "TCP", "lip": "172.171.53.1", "lport": 18358, "rip": "157.240.7.20", "rport": 443, "pid": 2660, "status": "SYN_SENT", "proc": "chrome.exe"}
+{"ev": "open", "ts": 1788229493.371164, "proto": "TCP", "lip": "172.171.53.1", "lport": 28023, "rip": "8.8.4.4", "rport": 443, "pid": 2660, "status": "SYN_SENT", "proc": "chrome.exe"}
+{"ev": "open", "ts": 1788229493.371164, "proto": "TCP", "lip": "127.0.0.1", "lport": 50215, "rip": "127.0.0.1", "rport": 35853, "pid": 5148, "status": "ESTABLISHED", "proc": "explorer.exe"}
+{"ev": "open", "ts": 1788229493.371164, "proto": "TCP", "lip": "172.171.53.1", "lport": 15808, "rip": "8.8.4.4", "rport": 443, "pid": 2660, "status": "SYN_SENT", "proc": "chrome.exe"}
+{"ev": "open", "ts": 1788229493.371164, "proto": "TCP", "lip": "172.171.53.1", "lport": 40906, "rip": "8.133.182.104", "rport": 443, "pid": 0, "status": "TIME_WAIT"}
+{"ev": "open", "ts": 1788229493.371164, "proto": "TCP", "lip": "172.171.53.1", "lport": 10740, "rip": "23.197.49.18", "rport": 443, "pid": 5148, "status": "ESTABLISHED", "proc": "explorer.exe"}
+{"ev": "open", "ts": 1788229493.371164, "proto": "TCP", "lip": "127.0.0.1", "lport": 25696, "rip": "127.0.0.1", "rport": 9322, "pid": 0, "status": "TIME_WAIT"}
+{"ev": "open", "ts": 1788229493.371164, "proto": "TCP", "lip": "172.171.53.1", "lport": 27105, "rip": "8.8.8.8", "rport": 443, "pid": 2660, "status": "SYN_SENT", "proc": "chrome.exe"}
+{"ev": "open", "ts": 1788229493.371164, "proto": "TCP", "lip": "172.171.53.1", "lport": 60462, "rip": "157.240.7.20", "rport": 443, "pid": 2660, "status": "SYN_SENT", "proc": "chrome.exe"}
+{"ev": "open", "ts": 1788229493.371164, "proto": "TCP", "lip": "172.171.53.1", "lport": 56457, "rip": "8.8.4.4", "rport": 443, "pid": 2660, "status": "SYN_SENT", "proc": "chrome.exe"}
+{"ev": "open", "ts": 1788229493.371164, "proto": "TCP", "lip": "172.171.53.1", "lport": 64906, "rip": "8.8.4.4", "rport": 443, "pid": 2660, "status": "SYN_SENT", "proc": "chrome.exe"}
+{"ev": "open", "ts": 1788229493.371164, "proto": "TCP", "lip": "172.171.53.1", "lport": 29984, "rip": "74.125.142.84", "rport": 443, "pid": 2660, "status": "SYN_SENT", "proc": "chrome.exe"}
+{"ev": "open", "ts": 1788229493.371164, "proto": "TCP", "lip": "172.171.53.1", "lport": 64815, "rip": "8.8.8.8", "rport": 443, "pid": 2660, "status": "SYN_SENT", "proc": "chrome.exe"}
+{"ev": "open", "ts": 1788229493.371164, "proto": "TCP", "lip": "172.171.53.1", "lport": 34723, "rip": "101.226.95.60", "rport": 443, "pid": 11080, "status": "ESTABLISHED", "proc": "wetype_update.exe"}
+{"ev": "open", "ts": 1788229493.371164, "proto": "TCP", "lip": "127.0.0.1", "lport": 10676, "rip": "127.0.0.1", "rport": 15721, "pid": 8756, "status": "ESTABLISHED", "proc": "claude.exe"}
+{"ev": "open", "ts": 1788229493.371164, "proto": "TCP", "lip": "127.0.0.1", "lport": 53827, "rip": "127.0.0.1", "rport": 53826, "pid": 30272, "status": "ESTABLISHED", "proc": "python.exe"}
+{"ev": "open", "ts": 1788229493.371164, "proto": "TCP", "lip": "172.171.53.1", "lport": 10239, "rip": "221.229.52.198", "rport": 80, "pid": 13048, "status": "ESTABLISHED", "proc": "wemeetapp.exe"}
+{"ev": "open", "ts": 1788229493.371164, "proto": "TCP", "lip": "172.171.53.1", "lport": 33779, "rip": "8.8.4.4", "rport": 443, "pid": 2660, "status": "SYN_SENT", "proc": "chrome.exe"}
+{"ev": "open", "ts": 1788229493.371164, "proto": "TCP", "lip": "172.171.53.1", "lport": 17242, "rip": "192.179.26.139", "rport": 80, "pid": 2660, "status": "SYN_SENT", "proc": "chrome.exe"}
+{"ev": "open", "ts": 1788229493.371164, "proto": "TCP", "lip": "127.0.0.1", "lport": 25697, "rip": "127.0.0.1", "rport": 9322, "pid": 0, "status": "TIME_WAIT"}
+{"ev": "open", "ts": 1788229493.371164, "proto": "TCP", "lip": "127.0.0.1", "lport": 53826, "rip": "127.0.0.1", "rport": 53827, "pid": 30272, "status": "ESTABLISHED", "proc": "python.exe"}
+{"ev": "open", "ts": 1788229493.371164, "proto": "TCP", "lip": "127.0.0.1", "lport": 53825, "rip": "127.0.0.1", "rport": 9322, "pid": 0, "status": "TIME_WAIT"}
+{"ev": "open", "ts": 1788229493.371164, "proto": "TCP", "lip": "172.171.53.1", "lport": 31756, "rip": "8.8.4.4", "rport": 443, "pid": 2660, "status": "SYN_SENT", "proc": "chrome.exe"}
+{"ev": "open", "ts": 1788229493.371164, "proto": "TCP", "lip": "127.0.0.1", "lport": 59183, "rip": "127.0.0.1", "rport": 9322, "pid": 0, "status": "TIME_WAIT"}
+{"ev": "open", "ts": 1788229493.371164, "proto": "TCP", "lip": "172.171.53.1", "lport": 23725, "rip": "4.145.79.82", "rport": 443, "pid": 4828, "status": "ESTABLISHED", "proc": "svchost.exe"}
+{"ev": "open", "ts": 1788229493.371164, "proto": "TCP", "lip": "127.0.0.1", "lport": 15721, "rip": "127.0.0.1", "rport": 10676, "pid": 4436, "status": "ESTABLISHED", "proc": "cc-switch.exe"}
+{"ev": "open", "ts": 1788229493.371164, "proto": "TCP", "lip": "172.171.53.1", "lport": 39863, "rip": "160.79.104.10", "rport": 443, "pid": 8756, "status": "ESTABLISHED", "proc": "claude.exe"}
+{"ev": "open", "ts": 1788229493.371164, "proto": "TCP", "lip": "127.0.0.1", "lport": 53824, "rip": "127.0.0.1", "rport": 9322, "pid": 0, "status": "TIME_WAIT"}
+{"ev": "open", "ts": 1788229493.371164, "proto": "TCP", "lip": "127.0.0.1", "lport": 56062, "rip": "127.0.0.1", "rport": 15721, "pid": 23216, "status": "ESTABLISHED", "proc": "claude.exe"}
+{"ev": "open", "ts": 1788229493.371164, "proto": "TCP", "lip": "172.171.53.1", "lport": 55890, "rip": "157.240.7.20", "rport": 443, "pid": 2660, "status": "SYN_SENT", "proc": "chrome.exe"}
+{"ev": "open", "ts": 1788229493.371164, "proto": "TCP", "lip": "172.171.53.1", "lport": 53807, "rip": "34.149.66.163", "rport": 443, "pid": 8756, "status": "ESTABLISHED", "proc": "claude.exe"}
+{"ev": "poll", "ts": 1788229493.371164, "n": 61, "n_anon": 96}
+{"ev": "open", "ts": 1788229494.0861096, "proto": "TCP", "lip": "172.171.53.1", "lport": 19205, "rip": "8.8.4.4", "rport": 443, "pid": 2660, "status": "SYN_SENT", "proc": "chrome.exe"}
+{"ev": "poll", "ts": 1788229494.0861096, "n": 62, "n_anon": 96}
+{"ev": "open", "ts": 1788229494.2841227, "proto": "TCP", "lip": "172.171.53.1", "lport": 28966, "rip": "8.8.8.8", "rport": 443, "pid": 2660, "status": "SYN_SENT", "proc": "chrome.exe"}
+{"ev": "poll", "ts": 1788229494.2841227, "n": 63, "n_anon": 96}
+{"ev": "open", "ts": 1788229494.509408, "proto": "TCP", "lip": "172.171.53.1", "lport": 26113, "rip": "8.8.4.4", "rport": 443, "pid": 2660, "status": "SYN_SENT", "proc": "chrome.exe"}
+{"ev": "poll", "ts": 1788229494.509408, "n": 64, "n_anon": 96}
+{"ev": "open", "ts": 1788229494.653697, "proto": "TCP", "lip": "172.171.53.1", "lport": 26597, "rip": "8.8.4.4", "rport": 443, "pid": 2660, "status": "SYN_SENT", "proc": "chrome.exe"}
+{"ev": "poll", "ts": 1788229494.653697, "n": 65, "n_anon": 96}
+{"ev": "open", "ts": 1788229495.0124254, "proto": "TCP", "lip": "127.0.0.1", "lport": 26598, "rip": "127.0.0.1", "rport": 9322, "pid": 0, "status": "TIME_WAIT"}
+{"ev": "poll", "ts": 1788229495.0124254, "n": 66, "n_anon": 96}
+{"ev": "poll", "ts": 1788229497.048882, "n": 66, "n_anon": 96}
+{"ev": "open", "ts": 1788229497.235736, "proto": "TCP", "lip": "172.171.53.1", "lport": 43804, "rip": "8.8.4.4", "rport": 443, "pid": 2660, "status": "SYN_SENT", "proc": "chrome.exe"}
+{"ev": "poll", "ts": 1788229497.235736, "n": 67, "n_anon": 96}
+{"ev": "open", "ts": 1788229497.3488355, "proto": "TCP", "lip": "172.171.53.1", "lport": 62774, "rip": "8.8.4.4", "rport": 443, "pid": 2660, "status": "SYN_SENT", "proc": "chrome.exe"}
+{"ev": "open", "ts": 1788229497.3488355, "proto": "TCP", "lip": "172.171.53.1", "lport": 54592, "rip": "8.8.8.8", "rport": 443, "pid": 2660, "status": "SYN_SENT", "proc": "chrome.exe"}
+{"ev": "poll", "ts": 1788229497.3488355, "n": 69, "n_anon": 96}
+{"ev": "open", "ts": 1788229497.7523406, "proto": "TCP", "lip": "172.171.53.1", "lport": 14087, "rip": "8.8.4.4", "rport": 443, "pid": 2660, "status": "SYN_SENT", "proc": "chrome.exe"}
+{"ev": "poll", "ts": 1788229497.7523406, "n": 70, "n_anon": 96}
+{"ev": "open", "ts": 1788229499.3048477, "proto": "TCP", "lip": "fe80::1211:e96a:8da8:a6f4", "lport": 14088, "rip": "fe80::de81:bbd0:452:f46b", "rport": 7680, "pid": 7284, "status": "ESTABLISHED", "proc": "svchost.exe"}
+{"ev": "open", "ts": 1788229499.3048477, "proto": "TCP", "lip": "fe80::1211:e96a:8da8:a6f4", "lport": 14089, "rip": "fe80::de81:bbd0:452:f46b", "rport": 7680, "pid": 7284, "status": "SYN_SENT", "proc": "svchost.exe"}
+{"ev": "poll", "ts": 1788229499.3048477, "n": 72, "n_anon": 96}
+{"ev": "close", "ts": 1788229499.3340209, "proto": "TCP", "lip": "fe80::1211:e96a:8da8:a6f4", "lport": 14088, "rip": "fe80::de81:bbd0:452:f46b", "rport": 7680, "pid": 7284, "status": "ESTABLISHED"}
+{"ev": "close", "ts": 1788229499.3340209, "proto": "TCP", "lip": "fe80::1211:e96a:8da8:a6f4", "lport": 14089, "rip": "fe80::de81:bbd0:452:f46b", "rport": 7680, "pid": 7284, "status": "SYN_SENT"}
+{"ev": "poll", "ts": 1788229499.3340209, "n": 70, "n_anon": 96}
+{"ev": "open", "ts": 1788229500.0184438, "proto": "TCP", "lip": "127.0.0.1", "lport": 9322, "rip": "127.0.0.1", "rport": 14092, "pid": 7500, "status": "CLOSE_WAIT", "proc": "python.exe"}
+{"ev": "open", "ts": 1788229500.0184438, "proto": "TCP", "lip": "127.0.0.1", "lport": 14092, "rip": "127.0.0.1", "rport": 9322, "pid": 25856, "status": "FIN_WAIT2", "proc": "python.exe"}
+{"ev": "poll", "ts": 1788229500.0184438, "n": 72, "n_anon": 96}
+{"ev": "poll", "ts": 1788229500.4688227, "n": 72, "n_anon": 97}
+{"ev": "poll", "ts": 1788229502.4699566, "n": 72, "n_anon": 97}
+{"ev": "poll", "ts": 1788229504.485047, "n": 72, "n_anon": 97}
+{"ev": "open", "ts": 1788229506.0446155, "proto": "TCP", "lip": "172.171.53.1", "lport": 29497, "rip": "192.179.26.101", "rport": 80, "pid": 2660, "status": "SYN_SENT", "proc": "chrome.exe"}
+{"ev": "close", "ts": 1788229506.0446155, "proto": "TCP", "lip": "172.171.53.1", "lport": 61700, "rip": "192.179.26.139", "rport": 80, "pid": 2660, "status": "SYN_SENT"}
+{"ev": "close", "ts": 1788229506.0446155, "proto": "TCP", "lip": "172.171.53.1", "lport": 55890, "rip": "157.240.7.20", "rport": 443, "pid": 2660, "status": "SYN_SENT"}
+{"ev": "poll", "ts": 1788229506.0446155, "n": 71, "n_anon": 97}
+{"ev": "close", "ts": 1788229506.070763, "proto": "TCP", "lip": "172.171.53.1", "lport": 60566, "rip": "157.240.7.20", "rport": 443, "pid": 2660, "status": "SYN_SENT"}
+{"ev": "close", "ts": 1788229506.070763, "proto": "TCP", "lip": "172.171.53.1", "lport": 29984, "rip": "74.125.142.84", "rport": 443, "pid": 2660, "status": "SYN_SENT"}
+{"ev": "poll", "ts": 1788229506.070763, "n": 69, "n_anon": 97}
+{"ev": "close", "ts": 1788229506.2827766, "proto": "TCP", "lip": "172.171.53.1", "lport": 17242, "rip": "192.179.26.139", "rport": 80, "pid": 2660, "status": "SYN_SENT"}
+{"ev": "poll", "ts": 1788229506.2827766, "n": 68, "n_anon": 97}
+{"ev": "open", "ts": 1788229506.3017218, "proto": "TCP", "lip": "172.171.53.1", "lport": 58870, "rip": "192.179.26.101", "rport": 80, "pid": 2660, "status": "SYN_SENT", "proc": "chrome.exe"}
+{"ev": "close", "ts": 1788229506.3017218, "proto": "TCP", "lip": "172.171.53.1", "lport": 18358, "rip": "157.240.7.20", "rport": 443, "pid": 2660, "status": "SYN_SENT"}
+{"ev": "close", "ts": 1788229506.3348138, "proto": "TCP", "lip": "172.171.53.1", "lport": 55537, "rip": "74.125.142.84", "rport": 443, "pid": 2660, "status": "SYN_SENT"}
+{"ev": "close", "ts": 1788229506.3348138, "proto": "TCP", "lip": "172.171.53.1", "lport": 18359, "rip": "8.8.4.4", "rport": 443, "pid": 28936, "status": "SYN_SENT"}
+{"ev": "close", "ts": 1788229506.3348138, "proto": "TCP", "lip": "172.171.53.1", "lport": 60462, "rip": "157.240.7.20", "rport": 443, "pid": 2660, "status": "SYN_SENT"}
+{"ev": "poll", "ts": 1788229506.3348138, "n": 65, "n_anon": 97}
+{"ev": "close", "ts": 1788229506.617912, "proto": "TCP", "lip": "172.171.53.1", "lport": 55538, "rip": "8.8.4.4", "rport": 443, "pid": 28936, "status": "SYN_SENT"}
+{"ev": "poll", "ts": 1788229506.617912, "n": 64, "n_anon": 97}
+{"ev": "open", "ts": 1788229506.9980767, "proto": "TCP", "lip": "172.171.53.1", "lport": 22169, "rip": "74.125.142.84", "rport": 443, "pid": 2660, "status": "SYN_SENT", "proc": "chrome.exe"}
+{"ev": "poll", "ts": 1788229506.9980767, "n": 65, "n_anon": 97}
+{"ev": "open", "ts": 1788229507.267033, "proto": "TCP", "lip": "172.171.53.1", "lport": 21078, "rip": "74.125.142.84", "rport": 443, "pid": 2660, "status": "SYN_SENT", "proc": "chrome.exe"}
+{"ev": "poll", "ts": 1788229507.267033, "n": 66, "n_anon": 97}
+{"ev": "poll", "ts": 1788229509.2867515, "n": 66, "n_anon": 97}
+{"ev": "close", "ts": 1788229511.033857, "proto": "TCP", "lip": "172.171.53.1", "lport": 56457, "rip": "8.8.4.4", "rport": 443, "pid": 2660, "status": "SYN_SENT"}
+{"ev": "poll", "ts": 1788229511.033857, "n": 65, "n_anon": 97}
+{"ev": "open", "ts": 1788229511.0504394, "proto": "TCP", "lip": "172.171.53.1", "lport": 51870, "rip": "8.8.8.8", "rport": 443, "pid": 2660, "status": "SYN_SENT", "proc": "chrome.exe"}
+{"ev": "open", "ts": 1788229511.0504394, "proto": "TCP", "lip": "172.171.53.1", "lport": 34448, "rip": "8.8.8.8", "rport": 443, "pid": 2660, "status": "SYN_SENT", "proc": "chrome.exe"}
+{"ev": "open", "ts": 1788229511.0504394, "proto": "TCP", "lip": "172.171.53.1", "lport": 23555, "rip": "8.8.8.8", "rport": 443, "pid": 2660, "status": "SYN_SENT", "proc": "chrome.exe"}
+{"ev": "open", "ts": 1788229511.0504394, "proto": "TCP", "lip": "172.171.53.1", "lport": 31293, "rip": "8.8.4.4", "rport": 443, "pid": 2660, "status": "SYN_SENT", "proc": "chrome.exe"}
+{"ev": "close", "ts": 1788229511.0504394, "proto": "TCP", "lip": "172.171.53.1", "lport": 15808, "rip": "8.8.4.4", "rport": 443, "pid": 2660, "status": "SYN_SENT"}
+{"ev": "close", "ts": 1788229511.0504394, "proto": "TCP", "lip": "172.171.53.1", "lport": 27105, "rip": "8.8.8.8", "rport": 443, "pid": 2660, "status": "SYN_SENT"}
+{"ev": "close", "ts": 1788229511.0504394, "proto": "TCP", "lip": "172.171.53.1", "lport": 31756, "rip": "8.8.4.4", "rport": 443, "pid": 2660, "status": "SYN_SENT"}
+{"ev": "poll", "ts": 1788229511.0504394, "n": 66, "n_anon": 97}
+{"ev": "open", "ts": 1788229511.2998698, "proto": "TCP", "lip": "172.171.53.1", "lport": 22556, "rip": "8.8.8.8", "rport": 443, "pid": 2660, "status": "SYN_SENT", "proc": "chrome.exe"}
+{"ev": "open", "ts": 1788229511.2998698, "proto": "TCP", "lip": "172.171.53.1", "lport": 17216, "rip": "8.8.8.8", "rport": 443, "pid": 2660, "status": "SYN_SENT", "proc": "chrome.exe"}
+{"ev": "open", "ts": 1788229511.2998698, "proto": "TCP", "lip": "172.171.53.1", "lport": 16521, "rip": "8.8.8.8", "rport": 443, "pid": 2660, "status": "SYN_SENT", "proc": "chrome.exe"}
+{"ev": "open", "ts": 1788229511.2998698, "proto": "TCP", "lip": "172.171.53.1", "lport": 14313, "rip": "8.8.4.4", "rport": 443, "pid": 2660, "status": "SYN_SENT", "proc": "chrome.exe"}
+{"ev": "close", "ts": 1788229511.2998698, "proto": "TCP", "lip": "172.171.53.1", "lport": 45449, "rip": "8.8.4.4", "rport": 443, "pid": 2660, "status": "SYN_SENT"}
+{"ev": "close", "ts": 1788229511.2998698, "proto": "TCP", "lip": "172.171.53.1", "lport": 16276, "rip": "8.8.8.8", "rport": 443, "pid": 2660, "status": "SYN_SENT"}
+{"ev": "close", "ts": 1788229511.2998698, "proto": "TCP", "lip": "172.171.53.1", "lport": 28023, "rip": "8.8.4.4", "rport": 443, "pid": 2660, "status": "SYN_SENT"}
+{"ev": "close", "ts": 1788229511.2998698, "proto": "TCP", "lip": "172.171.53.1", "lport": 33779, "rip": "8.8.4.4", "rport": 443, "pid": 2660, "status": "SYN_SENT"}
+{"ev": "close", "ts": 1788229511.917453, "proto": "TCP", "lip": "172.171.53.1", "lport": 37887, "rip": "8.8.4.4", "rport": 443, "pid": 2660, "status": "SYN_SENT"}
+{"ev": "poll", "ts": 1788229511.917453, "n": 65, "n_anon": 97}
+{"ev": "open", "ts": 1788229511.9488657, "proto": "TCP", "lip": "172.171.53.1", "lport": 34835, "rip": "8.8.4.4", "rport": 443, "pid": 2660, "status": "SYN_SENT", "proc": "chrome.exe"}
+{"ev": "open", "ts": 1788229511.9488657, "proto": "TCP", "lip": "172.171.53.1", "lport": 34530, "rip": "8.8.8.8", "rport": 443, "pid": 2660, "status": "SYN_SENT", "proc": "chrome.exe"}
+{"ev": "close", "ts": 1788229511.9488657, "proto": "TCP", "lip": "172.171.53.1", "lport": 64815, "rip": "8.8.8.8", "rport": 443, "pid": 2660, "status": "SYN_SENT"}
+{"ev": "poll", "ts": 1788229511.9488657, "n": 66, "n_anon": 97}
+{"ev": "open", "ts": 1788229511.9674888, "proto": "TCP", "lip": "172.171.53.1", "lport": 11717, "rip": "8.8.8.8", "rport": 443, "pid": 2660, "status": "SYN_SENT", "proc": "chrome.exe"}
+{"ev": "close", "ts": 1788229511.9674888, "proto": "TCP", "lip": "172.171.53.1", "lport": 62283, "rip": "8.8.4.4", "rport": 443, "pid": 2660, "status": "SYN_SENT"}
+{"ev": "open", "ts": 1788229512.0173914, "proto": "TCP", "lip": "172.171.53.1", "lport": 60499, "rip": "8.8.8.8", "rport": 443, "pid": 2660, "status": "SYN_SENT", "proc": "chrome.exe"}
+{"ev": "close", "ts": 1788229512.0173914, "proto": "TCP", "lip": "172.171.53.1", "lport": 50589, "rip": "8.8.4.4", "rport": 443, "pid": 2660, "status": "SYN_SENT"}
+{"ev": "open", "ts": 1788229512.7490344, "proto": "TCP", "lip": "172.171.53.1", "lport": 60500, "rip": "101.226.95.60", "rport": 443, "pid": 1356, "status": "SYN_SENT", "proc": "wetype_renderer.exe"}
+{"ev": "poll", "ts": 1788229512.7490344, "n": 67, "n_anon": 97}
+{"ev": "open", "ts": 1788229512.7661362, "proto": "TCP", "lip": "172.171.53.1", "lport": 60500, "rip": "101.226.95.60", "rport": 443, "pid": 0, "status": "TIME_WAIT"}
+{"ev": "open", "ts": 1788229512.7661362, "proto": "TCP", "lip": "172.171.53.1", "lport": 60501, "rip": "101.226.95.60", "rport": 443, "pid": 1356, "status": "ESTABLISHED", "proc": "wetype_renderer.exe"}
+{"ev": "close", "ts": 1788229512.7661362, "proto": "TCP", "lip": "172.171.53.1", "lport": 60500, "rip": "101.226.95.60", "rport": 443, "pid": 1356, "status": "SYN_SENT"}
+{"ev": "poll", "ts": 1788229512.7661362, "n": 68, "n_anon": 97}
+{"ev": "open", "ts": 1788229513.2425897, "proto": "TCP", "lip": "172.171.53.1", "lport": 33609, "rip": "8.8.8.8", "rport": 443, "pid": 2660, "status": "SYN_SENT", "proc": "chrome.exe"}
+{"ev": "close", "ts": 1788229513.2425897, "proto": "TCP", "lip": "172.171.53.1", "lport": 43884, "rip": "8.8.4.4", "rport": 443, "pid": 2660, "status": "SYN_SENT"}
+{"ev": "open", "ts": 1788229513.2689085, "proto": "TCP", "lip": "172.171.53.1", "lport": 52021, "rip": "8.8.4.4", "rport": 443, "pid": 2660, "status": "SYN_SENT", "proc": "chrome.exe"}
+{"ev": "close", "ts": 1788229513.2689085, "proto": "TCP", "lip": "172.171.53.1", "lport": 36708, "rip": "8.8.8.8", "rport": 443, "pid": 2660, "status": "SYN_SENT"}
+{"ev": "close", "ts": 1788229513.3005161, "proto": "TCP", "lip": "172.171.53.1", "lport": 64906, "rip": "8.8.4.4", "rport": 443, "pid": 2660, "status": "SYN_SENT"}
+{"ev": "poll", "ts": 1788229513.3005161, "n": 67, "n_anon": 97}
+{"ev": "open", "ts": 1788229513.3029876, "proto": "TCP", "lip": "172.171.53.1", "lport": 59604, "rip": "8.8.8.8", "rport": 443, "pid": 2660, "status": "SYN_SENT", "proc": "chrome.exe"}
+{"ev": "poll", "ts": 1788229513.3029876, "n": 68, "n_anon": 97}
+{"ev": "open", "ts": 1788229513.4151165, "proto": "TCP", "lip": "172.171.53.1", "lport": 44604, "rip": "8.8.8.8", "rport": 443, "pid": 2660, "status": "SYN_SENT", "proc": "chrome.exe"}
+{"ev": "close", "ts": 1788229513.4151165, "proto": "TCP", "lip": "172.171.53.1", "lport": 57619, "rip": "8.8.4.4", "rport": 443, "pid": 2660, "status": "SYN_SENT"}
+{"ev": "close", "ts": 1788229514.0506532, "proto": "TCP", "lip": "172.171.53.1", "lport": 40906, "rip": "8.133.182.104", "rport": 443, "pid": 0, "status": "TIME_WAIT"}
+{"ev": "poll", "ts": 1788229514.0506532, "n": 67, "n_anon": 97}
+{"ev": "open", "ts": 1788229515.1332307, "proto": "TCP", "lip": "172.171.53.1", "lport": 24889, "rip": "8.8.8.8", "rport": 443, "pid": 2660, "status": "SYN_SENT", "proc": "chrome.exe"}
+{"ev": "close", "ts": 1788229515.1332307, "proto": "TCP", "lip": "172.171.53.1", "lport": 19205, "rip": "8.8.4.4", "rport": 443, "pid": 2660, "status": "SYN_SENT"}
+{"ev": "open", "ts": 1788229515.317114, "proto": "TCP", "lip": "172.171.53.1", "lport": 20897, "rip": "8.8.4.4", "rport": 443, "pid": 2660, "status": "SYN_SENT", "proc": "chrome.exe"}
+{"ev": "close", "ts": 1788229515.317114, "proto": "TCP", "lip": "172.171.53.1", "lport": 28966, "rip": "8.8.8.8", "rport": 443, "pid": 2660, "status": "SYN_SENT"}
+{"ev": "close", "ts": 1788229515.530774, "proto": "TCP", "lip": "172.171.53.1", "lport": 26113, "rip": "8.8.4.4", "rport": 443, "pid": 2660, "status": "SYN_SENT"}
+{"ev": "poll", "ts": 1788229515.530774, "n": 66, "n_anon": 97}
+{"ev": "open", "ts": 1788229515.5505073, "proto": "TCP", "lip": "172.171.53.1", "lport": 30606, "rip": "8.8.8.8", "rport": 443, "pid": 2660, "status": "SYN_SENT", "proc": "chrome.exe"}
+{"ev": "poll", "ts": 1788229515.5505073, "n": 67, "n_anon": 97}
+{"ev": "open", "ts": 1788229515.5835564, "proto": "TCP", "lip": "172.171.53.1", "lport": 37480, "rip": "8.8.8.8", "rport": 443, "pid": 2660, "status": "SYN_SENT", "proc": "chrome.exe"}
+{"ev": "close", "ts": 1788229515.5835564, "proto": "TCP", "lip": "172.171.53.1", "lport": 26597, "rip": "8.8.4.4", "rport": 443, "pid": 2660, "status": "SYN_SENT"}
+{"ev": "poll", "ts": 1788229517.5658953, "n": 67, "n_anon": 97}
+{"ev": "open", "ts": 1788229518.2420902, "proto": "TCP", "lip": "172.171.53.1", "lport": 26454, "rip": "8.8.8.8", "rport": 443, "pid": 2660, "status": "SYN_SENT", "proc": "chrome.exe"}
+{"ev": "close", "ts": 1788229518.2420902, "proto": "TCP", "lip": "172.171.53.1", "lport": 43804, "rip": "8.8.4.4", "rport": 443, "pid": 2660, "status": "SYN_SENT"}
+{"ev": "open", "ts": 1788229518.3523328, "proto": "TCP", "lip": "172.171.53.1", "lport": 54709, "rip": "8.8.8.8", "rport": 443, "pid": 2660, "status": "SYN_SENT", "proc": "chrome.exe"}
+{"ev": "close", "ts": 1788229518.3523328, "proto": "TCP", "lip": "172.171.53.1", "lport": 62774, "rip": "8.8.4.4", "rport": 443, "pid": 2660, "status": "SYN_SENT"}
+{"ev": "close", "ts": 1788229518.3523328, "proto": "TCP", "lip": "172.171.53.1", "lport": 54592, "rip": "8.8.8.8", "rport": 443, "pid": 2660, "status": "SYN_SENT"}
+{"ev": "poll", "ts": 1788229518.3523328, "n": 66, "n_anon": 97}
+{"ev": "open", "ts": 1788229518.3850393, "proto": "TCP", "lip": "172.171.53.1", "lport": 50889, "rip": "8.8.4.4", "rport": 443, "pid": 2660, "status": "SYN_SENT", "proc": "chrome.exe"}
+{"ev": "poll", "ts": 1788229518.3850393, "n": 67, "n_anon": 97}
+{"ev": "close", "ts": 1788229518.7667153, "proto": "TCP", "lip": "172.171.53.1", "lport": 14087, "rip": "8.8.4.4", "rport": 443, "pid": 2660, "status": "SYN_SENT"}
+{"ev": "poll", "ts": 1788229518.7667153, "n": 66, "n_anon": 97}
+{"ev": "open", "ts": 1788229518.7831771, "proto": "TCP", "lip": "172.171.53.1", "lport": 26544, "rip": "8.8.8.8", "rport": 443, "pid": 2660, "status": "SYN_SENT", "proc": "chrome.exe"}
+{"ev": "poll", "ts": 1788229518.7831771, "n": 67, "n_anon": 97}
+{"ev": "close", "ts": 1788229520.066624, "proto": "TCP", "lip": "127.0.0.1", "lport": 40909, "rip": "127.0.0.1", "rport": 9322, "pid": 0, "status": "TIME_WAIT"}
+{"ev": "poll", "ts": 1788229520.066624, "n": 66, "n_anon": 97}
+{"ev": "close", "ts": 1788229521.0661452, "proto": "TCP", "lip": "127.0.0.1", "lport": 25696, "rip": "127.0.0.1", "rport": 9322, "pid": 0, "status": "TIME_WAIT"}
+{"ev": "poll", "ts": 1788229521.0661452, "n": 65, "n_anon": 97}
+{"ev": "poll", "ts": 1788229523.082129, "n": 65, "n_anon": 97}
+{"ev": "poll", "ts": 1788229523.1173706, "n": 65, "n_anon": 98}
+{"ev": "poll", "ts": 1788229525.1323788, "n": 65, "n_anon": 98}
+{"ev": "close", "ts": 1788229526.0490816, "proto": "TCP", "lip": "127.0.0.1", "lport": 25697, "rip": "127.0.0.1", "rport": 9322, "pid": 0, "status": "TIME_WAIT"}
+{"ev": "poll", "ts": 1788229526.0490816, "n": 64, "n_anon": 98}
+{"ev": "open", "ts": 1788229527.065148, "proto": "TCP", "lip": "172.171.53.1", "lport": 19839, "rip": "192.179.26.113", "rport": 80, "pid": 2660, "status": "SYN_SENT", "proc": "chrome.exe"}
+{"ev": "close", "ts": 1788229527.065148, "proto": "TCP", "lip": "172.171.53.1", "lport": 29497, "rip": "192.179.26.101", "rport": 80, "pid": 2660, "status": "SYN_SENT"}
+{"ev": "close", "ts": 1788229527.3311806, "proto": "TCP", "lip": "172.171.53.1", "lport": 58870, "rip": "192.179.26.101", "rport": 80, "pid": 2660, "status": "SYN_SENT"}
+{"ev": "poll", "ts": 1788229527.3311806, "n": 63, "n_anon": 98}
+{"ev": "open", "ts": 1788229527.3662713, "proto": "TCP", "lip": "172.171.53.1", "lport": 38156, "rip": "192.179.26.113", "rport": 80, "pid": 2660, "status": "SYN_SENT", "proc": "chrome.exe"}
+{"ev": "poll", "ts": 1788229527.3662713, "n": 64, "n_anon": 98}
+{"ev": "close", "ts": 1788229528.0418346, "proto": "TCP", "lip": "172.171.53.1", "lport": 22169, "rip": "74.125.142.84", "rport": 443, "pid": 2660, "status": "SYN_SENT"}
+{"ev": "poll", "ts": 1788229528.0418346, "n": 63, "n_anon": 98}
+{"ev": "close", "ts": 1788229528.0671742, "proto": "TCP", "lip": "172.171.53.1", "lport": 34308, "rip": "74.179.71.159", "rport": 443, "pid": 0, "status": "TIME_WAIT"}
+{"ev": "poll", "ts": 1788229528.0671742, "n": 62, "n_anon": 98}
+{"ev": "poll", "ts": 1788229528.2312164, "n": 62, "n_anon": 97}
+{"ev": "close", "ts": 1788229528.2956684, "proto": "TCP", "lip": "172.171.53.1", "lport": 21078, "rip": "74.125.142.84", "rport": 443, "pid": 2660, "status": "SYN_SENT"}
+{"ev": "poll", "ts": 1788229528.2956684, "n": 61, "n_anon": 97}
+{"ev": "poll", "ts": 1788229529.9808767, "n": 61, "n_anon": 96}
+{"ev": "open", "ts": 1788229530.6571777, "proto": "TCP", "lip": "172.171.53.1", "lport": 26974, "rip": "74.125.142.84", "rport": 443, "pid": 2660, "status": "SYN_SENT", "proc": "chrome.exe"}
+{"ev": "poll", "ts": 1788229530.6571777, "n": 62, "n_anon": 96}
+{"ev": "open", "ts": 1788229530.9144883, "proto": "TCP", "lip": "172.171.53.1", "lport": 18406, "rip": "74.125.142.84", "rport": 443, "pid": 2660, "status": "SYN_SENT", "proc": "chrome.exe"}
+{"ev": "poll", "ts": 1788229530.9144883, "n": 63, "n_anon": 96}
+{"ev": "close", "ts": 1788229532.0641282, "proto": "TCP", "lip": "127.0.0.1", "lport": 44705, "rip": "127.0.0.1", "rport": 9322, "pid": 0, "status": "TIME_WAIT"}
+{"ev": "close", "ts": 1788229532.0641282, "proto": "TCP", "lip": "127.0.0.1", "lport": 59183, "rip": "127.0.0.1", "rport": 9322, "pid": 0, "status": "TIME_WAIT"}
+{"ev": "poll", "ts": 1788229532.0641282, "n": 61, "n_anon": 96}
+{"ev": "open", "ts": 1788229532.080906, "proto": "TCP", "lip": "172.171.53.1", "lport": 33558, "rip": "8.8.4.4", "rport": 443, "pid": 2660, "status": "SYN_SENT", "proc": "chrome.exe"}
+{"ev": "open", "ts": 1788229532.080906, "proto": "TCP", "lip": "172.171.53.1", "lport": 25561, "rip": "8.8.8.8", "rport": 443, "pid": 2660, "status": "SYN_SENT", "proc": "chrome.exe"}
+{"ev": "open", "ts": 1788229532.080906, "proto": "TCP", "lip": "172.171.53.1", "lport": 24481, "rip": "8.8.4.4", "rport": 443, "pid": 2660, "status": "SYN_SENT", "proc": "chrome.exe"}
+{"ev": "open", "ts": 1788229532.080906, "proto": "TCP", "lip": "172.171.53.1", "lport": 49980, "rip": "8.8.4.4", "rport": 443, "pid": 2660, "status": "SYN_SENT", "proc": "chrome.exe"}
+{"ev": "close", "ts": 1788229532.080906, "proto": "TCP", "lip": "172.171.53.1", "lport": 51870, "rip": "8.8.8.8", "rport": 443, "pid": 2660, "status": "SYN_SENT"}
+{"ev": "close", "ts": 1788229532.080906, "proto": "TCP", "lip": "172.171.53.1", "lport": 34448, "rip": "8.8.8.8", "rport": 443, "pid": 2660, "status": "SYN_SENT"}
+{"ev": "close", "ts": 1788229532.080906, "proto": "TCP", "lip": "172.171.53.1", "lport": 23555, "rip": "8.8.8.8", "rport": 443, "pid": 2660, "status": "SYN_SENT"}
+{"ev": "close", "ts": 1788229532.080906, "proto": "TCP", "lip": "172.171.53.1", "lport": 31293, "rip": "8.8.4.4", "rport": 443, "pid": 2660, "status": "SYN_SENT"}
+{"ev": "close", "ts": 1788229532.3151367, "proto": "TCP", "lip": "172.171.53.1", "lport": 17216, "rip": "8.8.8.8", "rport": 443, "pid": 2660, "status": "SYN_SENT"}
+{"ev": "poll", "ts": 1788229532.3151367, "n": 60, "n_anon": 96}
+{"ev": "open", "ts": 1788229532.3317084, "proto": "TCP", "lip": "172.171.53.1", "lport": 28492, "rip": "8.8.4.4", "rport": 443, "pid": 2660, "status": "SYN_SENT", "proc": "chrome.exe"}
+{"ev": "open", "ts": 1788229532.3317084, "proto": "TCP", "lip": "172.171.53.1", "lport": 19913, "rip": "8.8.8.8", "rport": 443, "pid": 2660, "status": "SYN_SENT", "proc": "chrome.exe"}
+{"ev": "open", "ts": 1788229532.3317084, "proto": "TCP", "lip": "172.171.53.1", "lport": 50094, "rip": "8.8.4.4", "rport": 443, "pid": 2660, "status": "SYN_SENT", "proc": "chrome.exe"}
+{"ev": "open", "ts": 1788229532.3317084, "proto": "TCP", "lip": "172.171.53.1", "lport": 28263, "rip": "8.8.4.4", "rport": 443, "pid": 2660, "status": "SYN_SENT", "proc": "chrome.exe"}
+{"ev": "close", "ts": 1788229532.3317084, "proto": "TCP", "lip": "172.171.53.1", "lport": 22556, "rip": "8.8.8.8", "rport": 443, "pid": 2660, "status": "SYN_SENT"}
+{"ev": "close", "ts": 1788229532.3317084, "proto": "TCP", "lip": "172.171.53.1", "lport": 16521, "rip": "8.8.8.8", "rport": 443, "pid": 2660, "status": "SYN_SENT"}
+{"ev": "close", "ts": 1788229532.3317084, "proto": "TCP", "lip": "172.171.53.1", "lport": 14313, "rip": "8.8.4.4", "rport": 443, "pid": 2660, "status": "SYN_SENT"}
+{"ev": "poll", "ts": 1788229532.3317084, "n": 61, "n_anon": 96}
+{"ev": "close", "ts": 1788229532.9646225, "proto": "TCP", "lip": "172.171.53.1", "lport": 34530, "rip": "8.8.8.8", "rport": 443, "pid": 2660, "status": "SYN_SENT"}
+{"ev": "poll", "ts": 1788229532.9646225, "n": 60, "n_anon": 96}
+{"ev": "close", "ts": 1788229532.9813194, "proto": "TCP", "lip": "172.171.53.1", "lport": 34835, "rip": "8.8.4.4", "rport": 443, "pid": 2660, "status": "SYN_SENT"}
+{"ev": "close", "ts": 1788229532.9813194, "proto": "TCP", "lip": "172.171.53.1", "lport": 11717, "rip": "8.8.8.8", "rport": 443, "pid": 2660, "status": "SYN_SENT"}
+{"ev": "poll", "ts": 1788229532.9813194, "n": 58, "n_anon": 96}
+{"ev": "close", "ts": 1788229533.047996, "proto": "TCP", "lip": "172.171.53.1", "lport": 60499, "rip": "8.8.8.8", "rport": 443, "pid": 2660, "status": "SYN_SENT"}
+{"ev": "poll", "ts": 1788229533.047996, "n": 57, "n_anon": 96}
+{"ev": "close", "ts": 1788229534.2650838, "proto": "TCP", "lip": "172.171.53.1", "lport": 33609, "rip": "8.8.8.8", "rport": 443, "pid": 2660, "status": "SYN_SENT"}
+{"ev": "poll", "ts": 1788229534.2650838, "n": 56, "n_anon": 96}
+{"ev": "close", "ts": 1788229534.298215, "proto": "TCP", "lip": "172.171.53.1", "lport": 52021, "rip": "8.8.4.4", "rport": 443, "pid": 2660, "status": "SYN_SENT"}
+{"ev": "poll", "ts": 1788229534.298215, "n": 55, "n_anon": 96}
+{"ev": "close", "ts": 1788229534.3295465, "proto": "TCP", "lip": "172.171.53.1", "lport": 59604, "rip": "8.8.8.8", "rport": 443, "pid": 2660, "status": "SYN_SENT"}
+{"ev": "poll", "ts": 1788229534.3295465, "n": 54, "n_anon": 96}
+{"ev": "open", "ts": 1788229534.4480863, "proto": "TCP", "lip": "172.171.53.1", "lport": 20024, "rip": "8.8.8.8", "rport": 443, "pid": 2660, "status": "SYN_SENT", "proc": "chrome.exe"}
+{"ev": "close", "ts": 1788229534.4480863, "proto": "TCP", "lip": "172.171.53.1", "lport": 44604, "rip": "8.8.8.8", "rport": 443, "pid": 2660, "status": "SYN_SENT"}
+{"ev": "open", "ts": 1788229534.6830013, "proto": "TCP", "lip": "172.171.53.1", "lport": 52853, "rip": "8.8.4.4", "rport": 443, "pid": 2660, "status": "SYN_SENT", "proc": "chrome.exe"}
+{"ev": "poll", "ts": 1788229534.6830013, "n": 55, "n_anon": 96}
+{"ev": "open", "ts": 1788229534.9474945, "proto": "TCP", "lip": "172.171.53.1", "lport": 46673, "rip": "8.8.4.4", "rport": 443, "pid": 2660, "status": "SYN_SENT", "proc": "chrome.exe"}
+{"ev": "poll", "ts": 1788229534.9474945, "n": 56, "n_anon": 96}
+{"ev": "open", "ts": 1788229534.9808655, "proto": "TCP", "lip": "172.171.53.1", "lport": 50587, "rip": "8.8.4.4", "rport": 443, "pid": 2660, "status": "SYN_SENT", "proc": "chrome.exe"}
+{"ev": "poll", "ts": 1788229534.9808655, "n": 57, "n_anon": 96}
+{"ev": "close", "ts": 1788229536.163388, "proto": "TCP", "lip": "172.171.53.1", "lport": 24889, "rip": "8.8.8.8", "rport": 443, "pid": 2660, "status": "SYN_SENT"}
+{"ev": "poll", "ts": 1788229536.163388, "n": 56, "n_anon": 96}
+{"ev": "close", "ts": 1788229536.3478813, "proto": "TCP", "lip": "172.171.53.1", "lport": 20897, "rip": "8.8.4.4", "rport": 443, "pid": 2660, "status": "SYN_SENT"}
+{"ev": "poll", "ts": 1788229536.3478813, "n": 55, "n_anon": 96}
+{"ev": "close", "ts": 1788229536.564658, "proto": "TCP", "lip": "172.171.53.1", "lport": 30606, "rip": "8.8.8.8", "rport": 443, "pid": 2660, "status": "SYN_SENT"}
+{"ev": "poll", "ts": 1788229536.564658, "n": 54, "n_anon": 96}
+{"ev": "close", "ts": 1788229536.6398306, "proto": "TCP", "lip": "172.171.53.1", "lport": 37480, "rip": "8.8.8.8", "rport": 443, "pid": 2660, "status": "SYN_SENT"}
+{"ev": "poll", "ts": 1788229536.6398306, "n": 53, "n_anon": 96}
+{"ev": "poll", "ts": 1788229538.664421, "n": 53, "n_anon": 96}
+{"ev": "close", "ts": 1788229538.930007, "proto": "TCP", "lip": "172.171.53.1", "lport": 39863, "rip": "160.79.104.10", "rport": 443, "pid": 8756, "status": "ESTABLISHED"}
+{"ev": "poll", "ts": 1788229538.930007, "n": 52, "n_anon": 96}
+{"ev": "close", "ts": 1788229539.2803874, "proto": "TCP", "lip": "172.171.53.1", "lport": 26454, "rip": "8.8.8.8", "rport": 443, "pid": 2660, "status": "SYN_SENT"}
+{"ev": "poll", "ts": 1788229539.2803874, "n": 51, "n_anon": 96}
+{"ev": "open", "ts": 1788229539.3302724, "proto": "TCP", "lip": "172.171.53.1", "lport": 50590, "rip": "192.168.3.26", "rport": 7680, "pid": 7284, "status": "SYN_SENT", "proc": "svchost.exe"}
+{"ev": "poll", "ts": 1788229539.3302724, "n": 52, "n_anon": 96}
+{"ev": "close", "ts": 1788229539.386251, "proto": "TCP", "lip": "172.171.53.1", "lport": 54709, "rip": "8.8.8.8", "rport": 443, "pid": 2660, "status": "SYN_SENT"}
+{"ev": "close", "ts": 1788229539.386251, "proto": "TCP", "lip": "172.171.53.1", "lport": 50889, "rip": "8.8.4.4", "rport": 443, "pid": 2660, "status": "SYN_SENT"}
+{"ev": "poll", "ts": 1788229539.386251, "n": 50, "n_anon": 96}
+{"ev": "close", "ts": 1788229539.812098, "proto": "TCP", "lip": "172.171.53.1", "lport": 26544, "rip": "8.8.8.8", "rport": 443, "pid": 2660, "status": "SYN_SENT"}
+{"ev": "poll", "ts": 1788229539.812098, "n": 49, "n_anon": 96}
+{"ev": "poll", "ts": 1788229541.812865, "n": 49, "n_anon": 96}
+{"ev": "poll", "ts": 1788229543.8282273, "n": 49, "n_anon": 96}
+{"ev": "poll", "ts": 1788229545.8301802, "n": 49, "n_anon": 96}
+{"ev": "poll", "ts": 1788229547.830258, "n": 49, "n_anon": 96}
+{"ev": "close", "ts": 1788229548.1134896, "proto": "TCP", "lip": "172.171.53.1", "lport": 19839, "rip": "192.179.26.113", "rport": 80, "pid": 2660, "status": "SYN_SENT"}
+{"ev": "poll", "ts": 1788229548.1134896, "n": 48, "n_anon": 96}
+{"ev": "close", "ts": 1788229548.3800898, "proto": "TCP", "lip": "172.171.53.1", "lport": 38156, "rip": "192.179.26.113", "rport": 80, "pid": 2660, "status": "SYN_SENT"}
+{"ev": "poll", "ts": 1788229548.3800898, "n": 47, "n_anon": 96}
+{"ev": "open", "ts": 1788229549.9965458, "proto": "TCP", "lip": "172.171.53.1", "lport": 50593, "rip": "115.227.12.42", "rport": 443, "pid": 13048, "status": "ESTABLISHED", "proc": "wemeetapp.exe"}
+{"ev": "poll", "ts": 1788229549.9965458, "n": 48, "n_anon": 96}
+{"ev": "close", "ts": 1788229551.4854956, "proto": "TCP", "lip": "172.171.53.1", "lport": 26974, "rip": "74.125.142.84", "rport": 443, "pid": 2660, "status": "SYN_SENT"}
+{"ev": "close", "ts": 1788229551.4854956, "proto": "TCP", "lip": "172.171.53.1", "lport": 50590, "rip": "192.168.3.26", "rport": 7680, "pid": 7284, "status": "SYN_SENT"}
+{"ev": "close", "ts": 1788229551.4854956, "proto": "TCP", "lip": "172.171.53.1", "lport": 59184, "rip": "8.133.182.104", "rport": 443, "pid": 0, "status": "TIME_WAIT"}
+{"ev": "close", "ts": 1788229551.4854956, "proto": "TCP", "lip": "127.0.0.1", "lport": 53823, "rip": "127.0.0.1", "rport": 9322, "pid": 0, "status": "TIME_WAIT"}
+{"ev": "close", "ts": 1788229551.4854956, "proto": "TCP", "lip": "172.171.53.1", "lport": 10069, "rip": "101.226.95.60", "rport": 443, "pid": 6204, "status": "ESTABLISHED"}
+{"ev": "close", "ts": 1788229551.4854956, "proto": "TCP", "lip": "127.0.0.1", "lport": 53822, "rip": "127.0.0.1", "rport": 9322, "pid": 0, "status": "TIME_WAIT"}
+{"ev": "close", "ts": 1788229551.4854956, "proto": "TCP", "lip": "172.171.53.1", "lport": 60500, "rip": "101.226.95.60", "rport": 443, "pid": 0, "status": "TIME_WAIT"}
+{"ev": "close", "ts": 1788229551.4854956, "proto": "TCP", "lip": "172.171.53.1", "lport": 18406, "rip": "74.125.142.84", "rport": 443, "pid": 2660, "status": "SYN_SENT"}
+{"ev": "close", "ts": 1788229551.4854956, "proto": "TCP", "lip": "172.171.53.1", "lport": 23503, "rip": "52.110.12.132", "rport": 443, "pid": 5148, "status": "ESTABLISHED"}
+{"ev": "close", "ts": 1788229551.4854956, "proto": "TCP", "lip": "127.0.0.1", "lport": 53821, "rip": "127.0.0.1", "rport": 9322, "pid": 0, "status": "TIME_WAIT"}
+{"ev": "close", "ts": 1788229551.4854956, "proto": "TCP", "lip": "127.0.0.1", "lport": 35853, "rip": "127.0.0.1", "rport": 50215, "pid": 22264, "status": "ESTABLISHED"}
+{"ev": "close", "ts": 1788229551.4854956, "proto": "TCP", "lip": "172.171.53.1", "lport": 37752, "rip": "101.226.95.60", "rport": 443, "pid": 6204, "status": "ESTABLISHED"}
+{"ev": "close", "ts": 1788229551.4854956, "proto": "TCP", "lip": "127.0.0.1", "lport": 9322, "rip": "127.0.0.1", "rport": 14092, "pid": 7500, "status": "CLOSE_WAIT"}
+{"ev": "close", "ts": 1788229551.4854956, "proto": "TCP", "lip": "172.171.53.1", "lport": 28492, "rip": "8.8.4.4", "rport": 443, "pid": 2660, "status": "SYN_SENT"}
+{"ev": "close", "ts": 1788229551.4854956, "proto": "TCP", "lip": "127.0.0.1", "lport": 26598, "rip": "127.0.0.1", "rport": 9322, "pid": 0, "status": "TIME_WAIT"}
+{"ev": "close", "ts": 1788229551.4854956, "proto": "TCP", "lip": "127.0.0.1", "lport": 14092, "rip": "127.0.0.1", "rport": 9322, "pid": 25856, "status": "FIN_WAIT2"}
+{"ev": "close", "ts": 1788229551.4854956, "proto": "TCP", "lip": "127.0.0.1", "lport": 40910, "rip": "127.0.0.1", "rport": 40911, "pid": 7500, "status": "ESTABLISHED"}
+{"ev": "close", "ts": 1788229551.4854956, "proto": "TCP", "lip": "172.171.53.1", "lport": 23946, "rip": "23.197.49.18", "rport": 443, "pid": 5148, "status": "ESTABLISHED"}
+{"ev": "close", "ts": 1788229551.4854956, "proto": "TCP", "lip": "172.171.53.1", "lport": 19093, "rip": "180.163.150.162", "rport": 443, "pid": 2660, "status": "ESTABLISHED"}
+{"ev": "close", "ts": 1788229551.4854956, "proto": "TCP", "lip": "127.0.0.1", "lport": 40911, "rip": "127.0.0.1", "rport": 40910, "pid": 7500, "status": "ESTABLISHED"}
+{"ev": "close", "ts": 1788229551.4854956, "proto": "TCP", "lip": "172.171.53.1", "lport": 10743, "rip": "23.197.49.18", "rport": 443, "pid": 5148, "status": "ESTABLISHED"}
+{"ev": "close", "ts": 1788229551.4854956, "proto": "TCP", "lip": "172.171.53.1", "lport": 20024, "rip": "8.8.8.8", "rport": 443, "pid": 2660, "status": "SYN_SENT"}
+{"ev": "close", "ts": 1788229551.4854956, "proto": "TCP", "lip": "127.0.0.1", "lport": 15721, "rip": "127.0.0.1", "rport": 56062, "pid": 4436, "status": "ESTABLISHED"}
+{"ev": "close", "ts": 1788229551.4854956, "proto": "TCP", "lip": "127.0.0.1", "lport": 50215, "rip": "127.0.0.1", "rport": 35853, "pid": 5148, "status": "ESTABLISHED"}
+{"ev": "close", "ts": 1788229551.4854956, "proto": "TCP", "lip": "172.171.53.1", "lport": 10740, "rip": "23.197.49.18", "rport": 443, "pid": 5148, "status": "ESTABLISHED"}
+{"ev": "close", "ts": 1788229551.4854956, "proto": "TCP", "lip": "172.171.53.1", "lport": 19913, "rip": "8.8.8.8", "rport": 443, "pid": 2660, "status": "SYN_SENT"}
+{"ev": "close", "ts": 1788229551.4854956, "proto": "TCP", "lip": "172.171.53.1", "lport": 46673, "rip": "8.8.4.4", "rport": 443, "pid": 2660, "status": "SYN_SENT"}
+{"ev": "close", "ts": 1788229551.4854956, "proto": "TCP", "lip": "172.171.53.1", "lport": 60501, "rip": "101.226.95.60", "rport": 443, "pid": 1356, "status": "ESTABLISHED"}
+{"ev": "close", "ts": 1788229551.4854956, "proto": "TCP", "lip": "172.171.53.1", "lport": 34723, "rip": "101.226.95.60", "rport": 443, "pid": 11080, "status": "ESTABLISHED"}
+{"ev": "close", "ts": 1788229551.4854956, "proto": "TCP", "lip": "127.0.0.1", "lport": 10676, "rip": "127.0.0.1", "rport": 15721, "pid": 8756, "status": "ESTABLISHED"}
+{"ev": "close", "ts": 1788229551.4854956, "proto": "TCP", "lip": "127.0.0.1", "lport": 53827, "rip": "127.0.0.1", "rport": 53826, "pid": 30272, "status": "ESTABLISHED"}
+{"ev": "close", "ts": 1788229551.4854956, "proto": "TCP", "lip": "172.171.53.1", "lport": 10239, "rip": "221.229.52.198", "rport": 80, "pid": 13048, "status": "ESTABLISHED"}
+{"ev": "close", "ts": 1788229551.4854956, "proto": "TCP", "lip": "172.171.53.1", "lport": 50593, "rip": "115.227.12.42", "rport": 443, "pid": 13048, "status": "ESTABLISHED"}
+{"ev": "close", "ts": 1788229551.4854956, "proto": "TCP", "lip": "172.171.53.1", "lport": 50587, "rip": "8.8.4.4", "rport": 443, "pid": 2660, "status": "SYN_SENT"}
+{"ev": "close", "ts": 1788229551.4854956, "proto": "TCP", "lip": "127.0.0.1", "lport": 53826, "rip": "127.0.0.1", "rport": 53827, "pid": 30272, "status": "ESTABLISHED"}
+{"ev": "close", "ts": 1788229551.4854956, "proto": "TCP", "lip": "172.171.53.1", "lport": 33558, "rip": "8.8.4.4", "rport": 443, "pid": 2660, "status": "SYN_SENT"}
+{"ev": "close", "ts": 1788229551.4854956, "proto": "TCP", "lip": "127.0.0.1", "lport": 53825, "rip": "127.0.0.1", "rport": 9322, "pid": 0, "status": "TIME_WAIT"}
+{"ev": "close", "ts": 1788229551.4854956, "proto": "TCP", "lip": "172.171.53.1", "lport": 25561, "rip": "8.8.8.8", "rport": 443, "pid": 2660, "status": "SYN_SENT"}
+{"ev": "close", "ts": 1788229551.4854956, "proto": "TCP", "lip": "172.171.53.1", "lport": 23725, "rip": "4.145.79.82", "rport": 443, "pid": 4828, "status": "ESTABLISHED"}
+{"ev": "close", "ts": 1788229551.4854956, "proto": "TCP", "lip": "127.0.0.1", "lport": 15721, "rip": "127.0.0.1", "rport": 10676, "pid": 4436, "status": "ESTABLISHED"}
+{"ev": "close", "ts": 1788229551.4854956, "proto": "TCP", "lip": "172.171.53.1", "lport": 50094, "rip": "8.8.4.4", "rport": 443, "pid": 2660, "status": "SYN_SENT"}
+{"ev": "close", "ts": 1788229551.4854956, "proto": "TCP", "lip": "127.0.0.1", "lport": 53824, "rip": "127.0.0.1", "rport": 9322, "pid": 0, "status": "TIME_WAIT"}
+{"ev": "close", "ts": 1788229551.4854956, "proto": "TCP", "lip": "127.0.0.1", "lport": 56062, "rip": "127.0.0.1", "rport": 15721, "pid": 23216, "status": "ESTABLISHED"}
+{"ev": "close", "ts": 1788229551.4854956, "proto": "TCP", "lip": "172.171.53.1", "lport": 52853, "rip": "8.8.4.4", "rport": 443, "pid": 2660, "status": "SYN_SENT"}
+{"ev": "close", "ts": 1788229551.4854956, "proto": "TCP", "lip": "172.171.53.1", "lport": 24481, "rip": "8.8.4.4", "rport": 443, "pid": 2660, "status": "SYN_SENT"}
+{"ev": "close", "ts": 1788229551.4854956, "proto": "TCP", "lip": "172.171.53.1", "lport": 49980, "rip": "8.8.4.4", "rport": 443, "pid": 2660, "status": "SYN_SENT"}
+{"ev": "close", "ts": 1788229551.4854956, "proto": "TCP", "lip": "172.171.53.1", "lport": 53807, "rip": "34.149.66.163", "rport": 443, "pid": 8756, "status": "ESTABLISHED"}
+{"ev": "close", "ts": 1788229551.4854956, "proto": "TCP", "lip": "172.171.53.1", "lport": 28263, "rip": "8.8.4.4", "rport": 443, "pid": 2660, "status": "SYN_SENT"}
+{"ev": "stop", "ts": 1788229551.4854956, "duration": 58.115, "events": 331}

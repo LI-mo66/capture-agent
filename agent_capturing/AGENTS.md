@@ -44,20 +44,26 @@ python tools/vpn/controller.py proxy on|off        # 系统代理开关
 ## 工具速查
 
 ```bash
-# 抓包 (含连接时间线 — 目标进程须先启动, --target-name 启动时解析 PID)
-python tools/capture/capture_controller.py --app "XX" --sessions 5 --target-name chrome.exe
+# ★ 一键会话 (首选): 清残留→浏览器+PID差集→抓包→驱动播放→join→域名提取 全自动
+python tools/capture/session_runner.py --recipe recipes/腾讯视频.json [--etw]
+#   新站: --app X --entry-url URL --card-selector "…"; 探索完把菜谱存 recipes/<app>.json
 
-# 进程归因 (抓包后, 控制器结束时会打印现成命令; 只用 label=target 的流做分析/规则)
-python -m tools.etljoin join <pcap> --timeline <...>_conns_timeline.jsonl --pid <P>
+# 域名证据 (规则生成读这个, 不手抄 SNI): target_domains.json 含 QUIC 域名
+python tools/analyze/target_domains.py --pcap <主pcap> --flows-labeled <flows_labeled.json>
 
-# pcap 分析
+# 进程归因 (一键 runner 已含; 手动时)
+python -m tools.etljoin join <pcap> --timeline <…>_conns_timeline.jsonl --pid <P>
+
+# pcap 分析 / 覆盖测试 / 盲考
 python tools/analyze/pcap_analyzer.py pcaps/XX/ --batch --output /tmp/a.json
+python tools/generate/test_rules.py --rules r.xml --json /tmp/a.json --app XX      # 冒烟
+python tools/generate/blind_eval.py --rules r.xml --pcap <会话B.pcap> \
+    --flows-labeled <会话B_flows_labeled.json>                                    # held-out 盲考
+python tools/generate/blind_eval.py --rules r.xml --pcap <他应用.pcap> --cross-app # 跨应用负例
 
-# 覆盖测试
-python tools/generate/rule_optimization_loop.py --pcap-dir pcaps/XX/ --app "XX" --max-iterations 3
-
-# 视频计时器(确认播放后调用)
+# 视频计时器 / 回归
 python tools/capture/video_timer.py --max-sec 60
+python -m tools.etljoin selftest
 ```
 
 ## 错误恢复

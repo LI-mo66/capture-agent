@@ -1,0 +1,17 @@
+{
+  "output_dir": "pcaps/爱奇艺/20260901/首页",
+  "pcap": "pcaps\\爱奇艺\\20260901\\首页\\fixed.pcap",
+  "flows_labeled": "pcaps\\爱奇艺\\20260901\\首页\\爱奇艺_20260901_102759_flows_labeled.json",
+  "driver_pids": [
+    1184,
+    4068,
+    5560,
+    14556,
+    17280,
+    19088,
+    22424,
+    25876
+  ],
+  "manifest_hosts": 66,
+  "etw": false
+}

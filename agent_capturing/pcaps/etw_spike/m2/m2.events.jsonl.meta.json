@@ -1,0 +1,19 @@
+{
+  "events": 304,
+  "dropped": {
+    "kn": 304,
+    "non_kn": 102,
+    "v6": 45,
+    "bad_fields": 0,
+    "bad_ts": 0
+  },
+  "kinds": {
+    "recv": 18,
+    "send": 169,
+    "?": 112,
+    "connect": 5
+  },
+  "first_ts": 1788142661.113406,
+  "last_ts": 1788142690.863743,
+  "xml": "D:\\business\\对外\\agent\\抓包\\agent_capturing\\pcaps\\etw_spike\\tmp1w1s_w9v.xml"
+}

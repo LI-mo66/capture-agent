@@ -1,0 +1,10 @@
+{
+  "app": "优酷",
+  "channel": "电视剧",
+  "entry_url": "https://www.youku.com/ku/webtv",
+  "card_selector": "a[href*='v.youku.com']",
+  "card_filter_js": "r.width>50 && r.height>50 && r.y>100 && r.y<900",
+  "ensure_play_js": "v.play();",
+  "total_mb": 60,
+  "stall_timeout": 90
+}

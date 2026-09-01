@@ -1,0 +1,10 @@
+{
+  "app": "腾讯视频",
+  "channel": "电视剧",
+  "entry_url": "https://v.qq.com/channel/tv",
+  "card_selector": "div.focus-list__item",
+  "card_filter_js": "r.width>50 && r.height>50 && r.y>60 && r.y<900",
+  "ensure_play_js": "v.muted=true; v.play();",
+  "total_mb": 60,
+  "stall_timeout": 90
+}

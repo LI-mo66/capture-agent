@@ -1,0 +1,61 @@
+{
+  "result": "PASS",
+  "pid": 17796,
+  "pcap": "pcaps\\selftest_conns\\selftest_101613.pcapng",
+  "timeline": "pcaps\\selftest_conns\\selftest_101613.jsonl",
+  "local_ip": "172.171.53.1",
+  "summary": {
+    "total_bytes": 49319,
+    "bytes_by_label": {
+      "unattributed": 20162,
+      "target": 10287,
+      "background": 18870
+    },
+    "unattributed_ratio": 0.4088,
+    "top_processes": [
+      [
+        "claude.exe(8756)",
+        15591
+      ],
+      [
+        "python.exe(17796)",
+        10287
+      ],
+      [
+        "com.vortex.helper.exe(22824)",
+        1801
+      ],
+      [
+        "wetype_server.exe(6204)",
+        1478
+      ]
+    ],
+    "pid_reuse_downgraded": 0,
+    "etw_rescued": 0,
+    "etw_phase2_trigger": true
+  },
+  "my_flows": [
+    {
+      "a_ip": "104.18.25.232",
+      "a_port": 80,
+      "b_ip": "172.171.53.1",
+      "b_port": 33488,
+      "proto": "TCP",
+      "bytes": 8615,
+      "label": "target",
+      "via": "5tuple",
+      "proc": "python.exe"
+    },
+    {
+      "a_ip": "104.20.23.154",
+      "a_port": 80,
+      "b_ip": "172.171.53.1",
+      "b_port": 33487,
+      "proto": "TCP",
+      "bytes": 1672,
+      "label": "target",
+      "via": "5tuple",
+      "proc": "python.exe"
+    }
+  ]
+}

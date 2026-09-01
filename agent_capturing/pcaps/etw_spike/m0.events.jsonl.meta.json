@@ -1,0 +1,19 @@
+{
+  "events": 2093,
+  "dropped": {
+    "kn": 2093,
+    "non_kn": 101,
+    "v6": 98,
+    "bad_fields": 0,
+    "bad_ts": 0
+  },
+  "kinds": {
+    "?": 1004,
+    "send": 1036,
+    "recv": 38,
+    "connect": 15
+  },
+  "first_ts": 1787917159.291552,
+  "last_ts": 1787917188.237246,
+  "xml": "D:\\business\\对外\\agent\\抓包\\agent_capturing\\pcaps\\etw_spike\\tmpr_e8u1_7.xml"
+}
