@@ -3,6 +3,11 @@ bin-debug/
 bin-release/
 [Oo]bj/
 [Bb]in/
+# 添加到.gitignore
+*.pcap
+*.pcapng
+artifacts/
+agent_capturing/pcaps/
 
 # Other files and folders
 .settings/
